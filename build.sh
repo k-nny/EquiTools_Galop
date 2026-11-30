@@ -34,4 +34,9 @@ if [ -z "${INCLURE_BROUILLONS:-}" ]; then
 fi
 echo "→ INCLURE_BROUILLONS=${INCLURE_BROUILLONS} (VERCEL_ENV=${VERCEL_ENV:-local})"
 
-flutter build web --release --dart-define=INCLURE_BROUILLONS="${INCLURE_BROUILLONS}"
+# Comptes : URL et clé publique (anon) Supabase. Sans elles, l'app marche
+# sans compte (offre Gratuit). L'API Stripe est servie par le même domaine.
+flutter build web --release \
+  --dart-define=INCLURE_BROUILLONS="${INCLURE_BROUILLONS}" \
+  --dart-define=SUPABASE_URL="${SUPABASE_URL:-}" \
+  --dart-define=SUPABASE_ANON_KEY="${SUPABASE_ANON_KEY:-}"

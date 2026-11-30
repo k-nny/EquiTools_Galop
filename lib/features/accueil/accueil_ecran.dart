@@ -13,7 +13,8 @@ import '../../state/providers.dart';
 import '../fiches/fiches_ecran.dart';
 import '../progression/progression_ecran.dart';
 import '../quiz/quiz_ecran.dart';
-import '../reglages/offre_sheet.dart';
+import '../compte/compte_ecran.dart';
+import '../offres/offres_ecran.dart';
 
 class AccueilEcran extends ConsumerWidget {
   const AccueilEcran({super.key});
@@ -36,9 +37,20 @@ class AccueilEcran extends ConsumerWidget {
         ),
         actions: [
           TextButton.icon(
-            onPressed: () => afficherOffreSheet(context),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const OffresEcran()),
+            ),
             icon: const Icon(Icons.workspace_premium_outlined, color: Palette.orFonce),
             label: Text(offre.libelle, style: const TextStyle(color: Palette.orFonce)),
+          ),
+          IconButton(
+            tooltip: 'Mon compte',
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const CompteEcran()),
+            ),
+            icon: Icon(
+              ref.watch(compteProvider).valueOrNull == null ? Icons.person_outline : Icons.person,
+            ),
           ),
         ],
       ),
@@ -138,7 +150,7 @@ class _PanneauGalop extends ConsumerWidget {
                 const SizedBox(height: 12),
                 Text(
                   'Tu as fait tes quiz du mois pour ce Galop. Ils reviennent le 1er du mois, '
-                  'ou passe en Medium ou en Premium pour en faire plus.',
+                  'ou passe en Medium ou en Premium (bouton en haut à droite) pour en faire plus.',
                   style: textes.bodyMedium,
                 ),
               ],

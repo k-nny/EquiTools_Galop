@@ -1,0 +1,398 @@
+{
+  "galop": 6,
+  "version_programme": "à vérifier sur le programme officiel FFE en vigueur",
+  "questions": [
+    {
+      "id": "g6-dents-types",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Les dents qui permettent au cheval de couper l'herbe sont…",
+      "choix": [
+        "les incisives",
+        "les molaires",
+        "les crochets"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les incisives, à l'avant, coupent l'herbe. Les prémolaires et molaires, au fond, la broient. Les crochets (canines) se trouvent surtout chez les mâles.",
+      "difficulte": 1
+    },
+    {
+      "id": "g6-age",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "On estime l'âge d'un cheval surtout en observant…",
+      "choix": [
+        "ses incisives",
+        "sa crinière",
+        "ses sabots"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La forme, l'usure et l'aspect des incisives évoluent avec l'âge. L'estimation est assez précise chez le jeune cheval, plus approximative ensuite.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-dentiste",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Les dents du cheval doivent être contrôlées…",
+      "choix": [
+        "environ une fois par an",
+        "jamais",
+        "chaque semaine"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les dents poussent toute la vie et s'usent de façon irrégulière : des pointes peuvent blesser les joues et la langue.",
+      "difficulte": 1
+    },
+    {
+      "id": "g6-fourbure",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval campé, qui reporte son poids vers l'arrière et refuse d'avancer, peut souffrir…",
+      "choix": [
+        "d'une fourbure",
+        "d'une simple fatigue",
+        "d'un rhume"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La fourbure est une inflammation des lamelles du pied, souvent des antérieurs. C'est une urgence vétérinaire.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-fourbure-cause",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Une cause fréquente de fourbure est…",
+      "choix": [
+        "un excès d'herbe riche ou de céréales",
+        "le froid de l'hiver",
+        "le pansage"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une herbe de printemps très riche, ou trop de céréales, fait partie des causes classiques. Le surpoids augmente le risque.",
+      "difficulte": 1
+    },
+    {
+      "id": "g6-tendinite",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Une tendinite touche le plus souvent…",
+      "choix": [
+        "les tendons à l'arrière du canon",
+        "les oreilles",
+        "le dos"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les tendons fléchisseurs, à l'arrière du canon, sont très sollicités. On repère chaleur, gonflement et boiterie.",
+      "difficulte": 1
+    },
+    {
+      "id": "g6-gourme",
+      "domaine": "soins_cheval",
+      "type": "vrai_faux",
+      "enonce": "Les maladies respiratoires comme la grippe peuvent passer d'un cheval à l'autre dans une écurie.",
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Vrai. Elles sont contagieuses : on isole un cheval qui tousse ou a de la fièvre, et on prévient le vétérinaire.",
+      "difficulte": 1
+    },
+    {
+      "id": "g6-contre-galop",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Le contre-galop consiste à…",
+      "choix": [
+        "galoper volontairement sur le pied extérieur",
+        "galoper à reculons",
+        "changer de pied à chaque foulée"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Au contre-galop, le cheval galope à droite sur un tournant à gauche, par exemple, en gardant son pli vers le pied du galop.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-contre-galop-pli",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Au contre-galop à droite, sur un tournant à gauche, le cheval reste plié…",
+      "choix": [
+        "vers la droite",
+        "vers la gauche",
+        "pas du tout"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Il garde le pli vers le pied du galop, ici la droite, même si la courbe tourne à gauche.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-enrenement",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Un enrênement utilisé à la longe sert à…",
+      "choix": [
+        "guider l'attitude du cheval et l'aider à s'étirer",
+        "attacher le cheval au mur",
+        "remplacer la chambrière"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Bien réglé, l'enrênement encourage le cheval à s'étendre et à travailler son dos. Mal réglé ou trop court, il le bloque.",
+      "difficulte": 1
+    },
+    {
+      "id": "g6-detente",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Une bonne détente commence en général par…",
+      "choix": [
+        "du pas, rênes longues",
+        "des sauts tout de suite",
+        "un galop rapide"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On marche plusieurs minutes, rênes longues, puis on trotte et on galope calmement avant de raccourcir les rênes et de demander plus.",
+      "difficulte": 1
+    },
+    {
+      "id": "g6-trace",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pour bien aborder un obstacle dans un tournant, le cavalier…",
+      "choix": [
+        "prépare un tracé qui lui permet d'arriver droit",
+        "coupe le tournant au plus court",
+        "accélère au dernier moment"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un tracé réfléchi permet d'arriver droit, au centre, avec une cadence régulière.",
+      "difficulte": 1
+    },
+    {
+      "id": "g6-cross",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Sur un parcours de cross, avant une descente, le cavalier…",
+      "choix": [
+        "se redresse, régule l'allure et garde les jambes",
+        "se penche loin en avant",
+        "lâche les rênes"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Il ralentit, se redresse pour rester au-dessus de son cheval et garde le contact pour l'aider à rester équilibré.",
+      "difficulte": 1
+    },
+    {
+      "id": "g6-selle-francais",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Quelle race est un cheval de sport français très présent en saut d'obstacles ?",
+      "choix": [
+        "Le Selle Français",
+        "Le Percheron",
+        "Le Shetland"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le Selle Français est une race de sport réputée, notamment en CSO. Le Percheron est un cheval de trait, le Shetland un petit poney.",
+      "difficulte": 1
+    },
+    {
+      "id": "g6-trait",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Le Percheron et le Comtois sont des…",
+      "choix": [
+        "chevaux de trait",
+        "poneys de sport",
+        "chevaux de course"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Ce sont des races de trait françaises, lourdes et puissantes.",
+      "difficulte": 1
+    },
+    {
+      "id": "g6-gestation",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "La gestation d'une jument dure environ…",
+      "choix": [
+        "11 mois",
+        "3 mois",
+        "2 ans"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Elle dure environ 11 mois (autour de 335 à 340 jours). La jument donne en général naissance à un seul poulain.",
+      "difficulte": 1
+    },
+    {
+      "id": "g6-bien-etre",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Les trois besoins fondamentaux du cheval sont souvent résumés ainsi :",
+      "choix": [
+        "des congénères, du fourrage, de la liberté de mouvement",
+        "un box, des concentrés, une couverture",
+        "une selle, un filet, des fers"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le contact avec d'autres chevaux, la possibilité de mâcher du fourrage longtemps, et de se déplacer librement sont essentiels à son bien-être.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-lettre-b",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "En entrant par A, sur quel grand côté se trouve la lettre B ?",
+      "choix": [
+        "À droite, entre F et M",
+        "À gauche, entre K et H",
+        "Sur le petit côté, à côté de C"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "En entrant par A : K, E, H à gauche ; F, B, M à droite. B est au milieu du grand côté droit, en face de E.",
+      "difficulte": 1,
+      "figure": {
+        "lettres_masquees": [
+          "B"
+        ],
+        "lettres_surlignees": [
+          "F",
+          "M"
+        ]
+      }
+    }
+  ],
+  "fiches": [
+    {
+      "id": "g6-fiche-dents",
+      "domaine": "connaissance_cheval",
+      "titre": "Les dents et l'âge",
+      "rang": 1,
+      "contenu": "## Les dents\n- Les incisives, à l'avant : elles coupent l'herbe.\n- Les crochets (canines) : surtout chez les mâles, entre les incisives et les molaires.\n- Les prémolaires et molaires, au fond : elles broient la nourriture.\n- Entre les incisives et les prémolaires, un espace sans dents, la barre, où repose le mors.\nUn cheval adulte a environ 36 à 44 dents selon son sexe et la présence de dents de loup.\n\n## Estimer l'âge\nLes dents de lait sont remplacées par les dents d'adulte vers 5 ans. Ensuite, on observe l'usure, la forme et l'aspect de la surface des incisives. L'estimation est précise chez le jeune et devient approximative avec l'âge.\n\n## L'entretien\nLes dents poussent toute la vie. Mal usées, elles forment des pointes qui blessent la bouche : un contrôle par an environ, par un vétérinaire ou un dentiste équin."
+    },
+    {
+      "id": "g6-fiche-maladies",
+      "domaine": "soins_cheval",
+      "titre": "Les maladies courantes",
+      "rang": 2,
+      "contenu": "## Les maladies respiratoires\nToux, jetage (écoulement nasal), fièvre : grippe, rhinopneumonie, gourme… Elles sont souvent contagieuses. On isole le cheval, on prévient le vétérinaire, et on vérifie les vaccinations.\n\n## Les maladies de peau\n- Gale de boue : croûtes à l'arrière des paturons, en terrain humide.\n- Teigne : plaques sans poils, contagieuse, même pour l'homme.\n- Dermite estivale : démangeaisons causées par des moucherons.\n\n## Les maladies digestives\nColiques, ulcères d'estomac : liées à l'alimentation, au stress, au manque de fourrage.\n\n## La prévention\nVaccins à jour, vermifuges adaptés, matériel individuel (brosses, seaux) pour limiter la contagion, et une alimentation régulière."
+    },
+    {
+      "id": "g6-fiche-fourbure",
+      "domaine": "soins_cheval",
+      "titre": "La fourbure",
+      "rang": 3,
+      "contenu": "La fourbure est une inflammation des lamelles qui relient la paroi du sabot à l'os du pied. Elle est très douloureuse et peut laisser des séquelles graves.\n\n## Les signes\n- Le cheval se tient campé, en reportant son poids vers l'arrière pour soulager ses antérieurs.\n- Il refuse d'avancer, ou se déplace à petits pas.\n- Le pied est chaud ; on sent un pouls fort au niveau du paturon.\n\n## Les causes fréquentes\n- Herbe trop riche, au printemps notamment.\n- Excès de céréales.\n- Surpoids, troubles hormonaux.\n- Travail prolongé sur sol dur.\n\n## Que faire\nC'est une urgence : on appelle le vétérinaire, on retire la nourriture riche, on ne force pas le cheval à marcher. Un cheval qui a déjà eu une fourbure demande une surveillance particulière."
+    },
+    {
+      "id": "g6-fiche-tendons",
+      "domaine": "soins_cheval",
+      "titre": "Tendons et tendinites",
+      "rang": 4,
+      "contenu": "## Les tendons\nÀ l'arrière du canon passent les tendons fléchisseurs. Ils travaillent beaucoup, en particulier au galop et à l'obstacle.\n\n## La tendinite\nC'est une lésion du tendon.\n- Signes : chaleur, gonflement à l'arrière du canon, douleur à la palpation, boiterie plus ou moins forte.\n- Causes : fatigue, sol inadapté (trop dur, trop profond), échauffement insuffisant, coup.\n\n## Que faire\n- Arrêter le travail.\n- Doucher le membre à l'eau froide.\n- Appeler le vétérinaire, qui fera parfois une échographie.\nLa guérison est longue : souvent plusieurs mois, avec une reprise progressive.\n\n## La prévention\nUn échauffement progressif, un sol adapté, des protections, et des membres vérifiés après chaque séance."
+    },
+    {
+      "id": "g6-fiche-contre-galop",
+      "domaine": "pratique_a_cheval",
+      "titre": "Le contre-galop",
+      "rang": 5,
+      "contenu": "Au contre-galop, le cheval galope volontairement sur le pied extérieur : par exemple, galop à droite sur un tournant à gauche.\n\n## À quoi il sert\n- Équilibrer le cheval et l'apprendre à rester droit.\n- Vérifier qu'il répond aux aides et ne change pas de pied tout seul.\n- Préparer les changements de pied.\n\n## Les aides\nOn garde les aides du galop sur lequel on est : jambe intérieure au pied du galop à la sangle, jambe opposée un peu en arrière. Le cheval reste plié vers le pied du galop, même dans la courbe inverse.\n\n## La progression\n1. Une boucle peu profonde sur un grand côté.\n2. Une demi-volte puis quelques foulées de contre-galop.\n3. Des courbes plus serrées, quand le cheval reste équilibré."
+    },
+    {
+      "id": "g6-fiche-enrenements",
+      "domaine": "pratique_a_pied",
+      "titre": "Les enrênements à la longe",
+      "rang": 6,
+      "contenu": "Un enrênement guide l'attitude du cheval. Il ne doit jamais contraindre ni bloquer.\n\n## Les plus courants\n- Les rênes allemandes et le chambon : ils encouragent le cheval à baisser la tête et à étirer son encolure.\n- Les rênes fixes (ou élastiques) : elles donnent un contact régulier.\n- Le gogue : il agit sur la nuque et la bouche pour inciter à l'extension.\n\n## Les règles d'utilisation\n- Toujours régler après une détente sans enrênement.\n- Commencer long, puis ajuster progressivement.\n- Ne jamais laisser le cheval attaché court au box ou au repos.\n- Retirer l'enrênement pour finir au calme.\n\n## Ce que l'on recherche\nUn cheval qui s'étire vers l'avant et vers le bas, qui travaille son dos, et qui reste actif de l'arrière-main."
+    },
+    {
+      "id": "g6-fiche-detente",
+      "domaine": "pratique_a_cheval",
+      "titre": "La détente avant le travail",
+      "rang": 7,
+      "contenu": "La détente échauffe les muscles, les tendons et les articulations, et met le cheval dans un état d'esprit calme et attentif.\n\n## Une détente type\n1. Dix minutes de pas environ, rênes longues.\n2. Trot enlevé sur de grandes courbes, dans les deux mains.\n3. Galop calme, dans les deux mains, en équilibre.\n4. Puis on ajuste les rênes et on commence le travail.\n\n## Adapter\n- Par temps froid, ou avec un cheval âgé, on allonge le pas.\n- Un cheval tendu se détend souvent mieux sur des courbes et des transitions qu'en courant tout droit.\n\n## La fin de séance\nOn termine toujours par un retour au calme : pas, rênes longues, jusqu'à ce que la respiration soit redevenue normale."
+    },
+    {
+      "id": "g6-fiche-trace",
+      "domaine": "pratique_a_cheval",
+      "titre": "Le tracé d'un parcours",
+      "rang": 8,
+      "contenu": "Le tracé, c'est le chemin choisi entre les obstacles. Un bon tracé facilite chaque saut.\n\n## Les principes\n- Arriver droit, au centre de l'obstacle.\n- Garder une cadence régulière, sans à-coups.\n- Choisir des courbes rondes, ni trop larges, ni coupées.\n\n## La reconnaissance\nOn marche le parcours à pied :\n- on repère l'ordre et les tournants ;\n- on compte les foulées dans les lignes ;\n- on choisit des repères (un arbre, un piquet) pour tourner au bon moment.\n\n## Pendant le parcours\nOn regarde toujours l'obstacle suivant, on anticipe le pied de galop et les changements de pied, et on adapte la longueur des foulées selon les distances."
+    },
+    {
+      "id": "g6-fiche-cross",
+      "domaine": "pratique_a_cheval",
+      "titre": "Le cross",
+      "rang": 9,
+      "contenu": "Le cross se court en terrain varié, sur des obstacles fixes : troncs, fossés, talus, gués.\n\n## La position\n- Une position d'équilibre plus courte, les étriers raccourcis.\n- Le cavalier reste au-dessus de son cheval, prêt à se redresser.\n\n## Les abords\n- Montée : on garde l'impulsion et on se penche avec le mouvement.\n- Descente : on ralentit, on se redresse, on garde les jambes et le contact.\n- Fossé : on regarde loin devant, jamais au fond.\n- Gué : on entre au trot ou au galop calme, le cheval doit pouvoir regarder l'eau.\n\n## La sécurité\nGilet de protection obligatoire, casque, cheval bien préparé. On adapte la vitesse au terrain, à la météo et à la forme du cheval."
+    },
+    {
+      "id": "g6-fiche-races",
+      "domaine": "connaissances_generales",
+      "titre": "Les races de chevaux et de poneys",
+      "rang": 10,
+      "contenu": "## Les chevaux de sport et de course\n- Selle Français : cheval de sport français, réputé en saut d'obstacles.\n- Pur-sang : cheval de course au galop, rapide et sensible.\n- Trotteur Français : cheval de course au trot.\n- Anglo-arabe : croisement du Pur-sang et de l'Arabe, endurant.\n- Arabe : race ancienne, endurante, très utilisée en endurance.\n\n## Les races ibériques et autres\nLusitanien, Pure Race Espagnole, Frison : prisés pour le dressage et le spectacle.\n\n## Les races françaises rustiques et de trait\n- Camargue, Mérens : chevaux rustiques.\n- Percheron, Comtois, Breton, Boulonnais : chevaux de trait.\n\n## Les poneys\nShetland, Welsh, Connemara, Poney Français de Selle : chacun avec sa taille et ses aptitudes."
+    },
+    {
+      "id": "g6-fiche-reproduction",
+      "domaine": "connaissance_cheval",
+      "titre": "La reproduction : notions",
+      "rang": 11,
+      "contenu": "## Le cycle de la jument\nLa jument a des chaleurs surtout au printemps et en été, environ toutes les trois semaines.\n\n## La gestation\nElle dure environ 11 mois. La jument a en général un seul poulain. La naissance a souvent lieu la nuit, au printemps.\n\n## Le poulain\n- Il se lève et tète dans les premières heures : le premier lait, le colostrum, lui apporte ses défenses immunitaires.\n- Il est sevré vers 6 mois.\n- On l'identifie dans l'année de sa naissance.\n\n## Les termes\n- Étalon : mâle reproducteur. Hongre : mâle castré.\n- Jument : femelle. Pouliche : jeune femelle.\n- Poulain : jeune cheval, jusqu'à environ 3 ans."
+    },
+    {
+      "id": "g6-fiche-bien-etre",
+      "domaine": "connaissances_generales",
+      "titre": "Le bien-être du cheval",
+      "rang": 12,
+      "contenu": "Le bien-être, c'est l'état d'un cheval dont les besoins physiques et comportementaux sont satisfaits.\n\n## Les trois besoins fondamentaux\n- Des congénères : le cheval est un animal social.\n- Du fourrage : il a besoin de mâcher longtemps chaque jour.\n- La liberté de mouvement : se déplacer, se rouler, jouer.\n\n## Les signes de mal-être\n- Tics (à l'appui, à l'ours), apathie, agressivité.\n- Perte d'état, poil terne.\n- Réactions de défense au travail : il peut avoir mal.\n\n## Ce que le cavalier peut faire\n- Un travail adapté, varié, jamais dans la douleur.\n- Un matériel bien ajusté.\n- Écouter ce que le cheval exprime, plutôt que de le punir."
+    },
+    {
+      "id": "g6-fiche-entrainement",
+      "domaine": "pratique_a_cheval",
+      "titre": "Organiser l'entraînement",
+      "rang": 13,
+      "contenu": "Un cheval progresse avec un entraînement régulier et varié, comme un sportif.\n\n## Varier\n- Travail sur le plat, pour l'équilibre et la souplesse.\n- Obstacle, pour l'énergie et la technique.\n- Extérieur, pour le mental et le cardio.\n- Longe ou travail à pied, pour changer.\n- Jours de repos, au pré si possible.\n\n## Construire une séance\n1. Détente.\n2. Travail principal, avec un objectif précis.\n3. Retour au calme.\n\n## Progresser\nOn augmente la difficulté par petites étapes. On termine sur un exercice réussi. Si quelque chose ne marche pas, on revient à l'étape d'avant."
+    },
+    {
+      "id": "g6-fiche-deplacements",
+      "domaine": "pratique_a_cheval",
+      "titre": "Les mouvements de côté",
+      "rang": 14,
+      "contenu": "Les mouvements de côté (ou sur deux pistes) assouplissent le cheval et améliorent son obéissance aux jambes.\n\n## Ce qu'ils ont en commun\nLe cheval se déplace en avant et de côté : ses antérieurs et ses postérieurs suivent des traces différentes.\n\n## Les principaux\n- La cession à la jambe : le cheval presque droit, léger pli opposé au déplacement.\n- L'épaule en dedans : les épaules ramenées vers l'intérieur, le cheval incurvé autour de la jambe intérieure.\n- L'appuyer : le cheval incurvé dans la direction du mouvement.\n\n## Les règles\n- Toujours garder l'impulsion : le mouvement en avant prime sur le mouvement de côté.\n- Commencer par quelques foulées.\n- Travailler les deux mains également."
+    }
+  ]
+}

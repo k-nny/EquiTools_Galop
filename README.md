@@ -4,6 +4,7 @@ App mobile de révision de la théorie des Galops FFE (1 à 7), dans la gamme Eq
 
 ## Versions
 
+- **v3 (30/11/2026)** : contenu des sept Galops (139 questions, 99 fiches) ; comptes Supabase ; abonnements Stripe (le niveau ne change qu'après paiement) ; suppression de compte.
 - **v2.2 (30/11/2026)** : dossiers `android/`, `ios/` et `web/` complets dans le projet, icônes EquiTools Galop sur Android et iOS, nom de l'app, Flutter 3.47.9.
 - **v2.1 (30/11/2026)** : déploiement Vercel (`build.sh`, `vercel.json`), version de Flutter figée dans `.flutter-version`, plus de `flutter create` pour la CI et Vercel.
 - **v2 (30/11/2026)** : icône, favicon et logo ; progression sauvegardée sur le téléphone ; écran de premier lancement avec tranche d'âge ; répétition espacée en Premium.
@@ -20,12 +21,14 @@ App mobile de révision de la théorie des Galops FFE (1 à 7), dans la gamme Eq
 - quotas Gratuit / Medium / Premium : 1, 3 ou un nombre illimité de quiz par Galop et par mois ; 5, 12 ou toutes les fiches par Galop ;
 - Premium : « Révision du jour », les questions ratées reviennent à J+1, J+3, J+7 puis J+15. Ces sessions ne consomment pas de quota ;
 - sauvegarde sur le téléphone (SharedPreferences) : Galop visé, tranche d'âge, offre simulée, quiz, réponses, révisions. Rien n'est envoyé en ligne ;
-- niveau d'offre **simulé** depuis le bouton en haut à droite (pas encore de paiement).
+- comptes (Supabase Auth) : inscription, connexion, mot de passe oublié, déconnexion, suppression du compte ; accord parental pour les moins de 15 ans ;
+- abonnements Medium et Premium par Stripe, sur le web. Le niveau d'offre est lu dans le profil et n'est modifié que par le webhook Stripe : impossible d'en changer sans payer.
 
 Pas encore fait :
 
 - le contenu est lu dans `assets/contenu/`, pas encore dans Supabase ;
-- pas de comptes, en attendant la décision sur le compte EquiTools commun ;
+- les quotas de quiz sont comptés sur le téléphone : un contrôle côté serveur viendra avec la synchronisation de la progression ;
+- sur iOS et Android, pas encore d'achat dans l'app (achats intégrés des stores à prévoir) ;
 - le schéma de carrière est provisoire (`lib/widgets/carriere_schema.dart`), en attendant le moteur de Dressage (`equitools_carriere`) ;
 - la palette et le thème sont copiés dans `lib/design/` en attendant le package `equitools_design`.
 
@@ -37,7 +40,19 @@ Pas encore fait :
 
 ## Contenu
 
-`assets/contenu/galop1.json` contient 22 questions et 6 fiches **en brouillon**, à faire relire par un enseignant diplômé. Les questions et les fiches sont rédigées pour l'app, sans reprendre le texte des Guides fédéraux.
+`assets/contenu/galop1.json` à `galop7.json` : 139 questions et 99 fiches (14 à 15 par Galop), **en brouillon**, à faire relire par un enseignant diplômé.
+
+| Galop | Questions | Fiches |
+| --- | --- | --- |
+| 1 | 30 | 15 |
+| 2 | 18 | 14 |
+| 3 | 18 | 14 |
+| 4 | 19 | 14 |
+| 5 | 18 | 14 |
+| 6 | 18 | 14 |
+| 7 | 18 | 14 |
+
+Dans une fiche : paragraphes séparés par une ligne vide, intertitres commençant par `## `, listes avec `- `. Le rang des fiches fixe leur ouverture : 1 à 5 en Gratuit, 1 à 12 en Medium, toutes en Premium. Les questions et les fiches sont rédigées pour l'app, sans reprendre le texte des Guides fédéraux.
 
 Seules les questions `publiee` s'affichent en version release. En debug, les brouillons s'affichent aussi. Pour une version de test en release :
 
@@ -56,10 +71,13 @@ lib/
   state/       providers Riverpod
   design/      palette et thème EquiTools
   widgets/     schéma de carrière
-  features/    bienvenue, accueil, quiz, fiches, progression, réglages
+  comptes/     configuration, service de comptes Supabase, appels à l'API
+  features/    bienvenue, accueil, quiz, fiches, progression, offres, compte
 assets/contenu/  un fichier JSON par Galop
-supabase/migrations/  schéma de base avec règles d'accès (RLS)
-test/          domaine, sauvegarde, contenu, premier lancement
+api/           fonctions Vercel (Stripe, comptes)
+serveur/       logique des fonctions et ses tests (npm test)
+supabase/migrations/  schéma de base, comptes et Stripe, règles d'accès (RLS)
+test/          domaine, sauvegarde, comptes, contenu, premier lancement
 ```
 
 ## Mise en place
@@ -95,13 +113,42 @@ Tant que le Galop 1 n'est pas relu, la production n'affiche aucune question. Pou
 
 `.github/workflows/ci.yml` lance l'analyse, les tests et la compilation web à chaque push sur une branche autre que `main`. Il n'utilise aucun secret et ne déploie rien. La version de Flutter (3.35.x) est à aligner sur celle de Dressage.
 
+## Comptes et abonnements
+
+```
+app Flutter ──(jeton Supabase)──▶ /api/checkout ──▶ Stripe Checkout
+                                                       │ paiement
+Stripe ──(événement signé)──▶ /api/webhook ──▶ profils.plan (clé de service)
+app Flutter ◀── lecture du profil (RLS) ── Supabase
+```
+
+- `api/` : fonctions Vercel (`checkout`, `portail`, `webhook`, `supprimer-compte`). La logique est dans `serveur/`, testée par `npm test` (20 tests, faux Stripe et faux Supabase, vraie vérification de signature).
+- `profils.plan` n'est modifiable ni par l'app ni par l'utilisateur (droits SQL) : seul le webhook, avec la clé de service, le change.
+- Un utilisateur déjà abonné est envoyé vers le portail Stripe (changer d'offre, résilier) : jamais deux abonnements en parallèle.
+
+### Variables d'environnement Vercel
+
+| Variable | Où la trouver | Utilisée par |
+| --- | --- | --- |
+| `SUPABASE_URL` | Supabase → Project Settings → API | app (build) et API |
+| `SUPABASE_ANON_KEY` | Supabase → API → clé `anon` (publique) | app (build) |
+| `SUPABASE_SERVICE_ROLE_KEY` | Supabase → API → clé `service_role` (secrète) | API seulement |
+| `STRIPE_SECRET_KEY` | Stripe → Développeurs → Clés (`sk_test_…`) | API |
+| `STRIPE_WEBHOOK_SECRET` | Stripe → Webhooks → point de terminaison (`whsec_…`) | API |
+| `STRIPE_PRICE_MEDIUM_MENSUEL`, `STRIPE_PRICE_MEDIUM_ANNUEL`, `STRIPE_PRICE_PREMIUM_MENSUEL`, `STRIPE_PRICE_PREMIUM_ANNUEL` | Stripe → Catalogue → prix (`price_…`) | API |
+| `APP_URL` | l'adresse du site, sans `/` final | API (retours de Stripe) |
+
+Les secrets ne vont que dans Vercel, jamais dans le dépôt.
+
 ## Supabase
 
-Appliquer la migration sur le projet de **développement** uniquement :
+Appliquer les migrations dans l'ordre, sur le projet de **développement** d'abord :
 
 ```
 supabase link --project-ref <ref-dev>
 supabase db push
 ```
 
-`user_id` correspond au `sub` du jeton, ce qui fonctionne avec Supabase Auth comme avec Firebase Auth en fournisseur tiers. Le plan d'abonnement ne peut pas être modifié par l'utilisateur ; seul le webhook RevenueCat, avec la clé de service, peut le changer.
+(ou copier-coller les deux fichiers de `supabase/migrations/` dans l'éditeur SQL, dans l'ordre).
+
+Le profil est créé par un déclencheur à l'inscription. `user_id` correspond au `sub` du jeton.

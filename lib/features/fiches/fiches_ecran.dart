@@ -63,7 +63,13 @@ class FicheEcran extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textes = Theme.of(context).textTheme;
-    final blocs = fiche.contenu.split(RegExp(r'\n\s*\n'));
+    // Un intertitre peut être collé au paragraphe qui le suit : on le sépare.
+    final blocs = fiche.contenu
+        .split(RegExp(r'\n\s*\n'))
+        .expand((b) => b.startsWith('## ') && b.contains('\n')
+            ? [b.substring(0, b.indexOf('\n')), b.substring(b.indexOf('\n') + 1)]
+            : [b])
+        .toList();
 
     return Scaffold(
       appBar: AppBar(title: Text(fiche.titre)),
@@ -87,7 +93,8 @@ class FicheEcran extends StatelessWidget {
   }
 }
 
-/// Un paragraphe, ou une liste si toutes ses lignes commencent par « - ».
+/// Un intertitre (« ## »), un paragraphe, ou une liste si toutes ses lignes
+/// commencent par « - ».
 class _Bloc extends StatelessWidget {
   const _Bloc({required this.texte});
 
@@ -96,6 +103,12 @@ class _Bloc extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final style = Theme.of(context).textTheme.bodyLarge;
+    if (texte.startsWith('## ')) {
+      return Padding(
+        padding: const EdgeInsets.only(top: 8),
+        child: Text(texte.substring(3).trim(), style: Theme.of(context).textTheme.titleLarge),
+      );
+    }
     final lignes = texte.split('\n');
     final estListe = lignes.every((l) => l.trimLeft().startsWith('- '));
     if (!estListe) return Text(texte, style: style);

@@ -1,7 +1,7 @@
 name: equitools_galop
 description: EquiTools Galop — révision de la théorie des Galops FFE.
 publish_to: none
-version: 2.2.0+4
+version: 3.0.0+5
 
 environment:
   sdk: ^3.5.0
@@ -12,7 +12,10 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
+  http: ^1.2.2
   shared_preferences: ^2.3.2
+  supabase_flutter: ^2.8.0
+  url_launcher: ^6.3.1
 
 dev_dependencies:
   flutter_test:

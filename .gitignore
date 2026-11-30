@@ -17,3 +17,7 @@ build/
 supabase/.temp/
 **/google-services.json
 **/GoogleService-Info.plist
+
+# Node (fonctions Vercel)
+node_modules/
+.vercel/

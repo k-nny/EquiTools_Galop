@@ -1,0 +1,16 @@
+{
+  "name": "equitools-galop-api",
+  "private": true,
+  "description": "Fonctions Vercel d'EquiTools Galop : paiement Stripe, abonnements, comptes.",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "test": "node --test serveur/tests/*.test.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "stripe": "^23.2.0"
+  }
+}

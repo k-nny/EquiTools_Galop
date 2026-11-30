@@ -1,5 +1,4 @@
 import '../domain/domaine.dart';
-import '../domain/offre.dart';
 import '../domain/progression.dart';
 import '../domain/quota.dart';
 import '../domain/repetition.dart';
@@ -22,11 +21,11 @@ enum TrancheAge {
   }
 }
 
-/// Tout ce que l'app garde sur le téléphone. Rien n'est envoyé en ligne.
+/// Ce que l'app garde sur le téléphone. Le niveau d'offre n'y est pas :
+/// il vient du compte (profil Supabase mis à jour par Stripe).
 class DonneesLocales {
   const DonneesLocales({
     this.galopVise = 1,
-    this.offreSimulee = NiveauOffre.gratuit,
     this.trancheAge,
     this.quiz = const [],
     this.reponses = const [],
@@ -40,7 +39,6 @@ class DonneesLocales {
   static const reponsesMax = 5000;
 
   final int galopVise;
-  final NiveauOffre offreSimulee;
   final TrancheAge? trancheAge;
   final List<QuizTermine> quiz;
   final List<ReponseDonnee> reponses;
@@ -48,7 +46,6 @@ class DonneesLocales {
 
   DonneesLocales copyWith({
     int? galopVise,
-    NiveauOffre? offreSimulee,
     TrancheAge? trancheAge,
     List<QuizTermine>? quiz,
     List<ReponseDonnee>? reponses,
@@ -57,7 +54,6 @@ class DonneesLocales {
     final toutes = reponses ?? this.reponses;
     return DonneesLocales(
       galopVise: galopVise ?? this.galopVise,
-      offreSimulee: offreSimulee ?? this.offreSimulee,
       trancheAge: trancheAge ?? this.trancheAge,
       quiz: quiz ?? this.quiz,
       reponses: toutes.length > reponsesMax ? toutes.sublist(toutes.length - reponsesMax) : toutes,
@@ -68,7 +64,6 @@ class DonneesLocales {
   Map<String, dynamic> toJson() => {
         'version': versionFormat,
         'galop_vise': galopVise,
-        'offre_simulee': offreSimulee.name,
         'tranche_age': trancheAge?.code,
         'quiz': [
           for (final q in quiz)
@@ -104,10 +99,6 @@ class DonneesLocales {
   /// alors de données vides plutôt que de planter.
   factory DonneesLocales.fromJson(Map<String, dynamic> json) {
     final galop = (json['galop_vise'] as int?) ?? 1;
-    final offre = NiveauOffre.values.firstWhere(
-      (n) => n.name == json['offre_simulee'],
-      orElse: () => NiveauOffre.gratuit,
-    );
     final revisions = <String, EtatRevision>{};
     for (final e in (json['revisions'] as List?) ?? const []) {
       final m = e as Map<String, dynamic>;
@@ -123,7 +114,6 @@ class DonneesLocales {
     }
     return DonneesLocales(
       galopVise: galop >= 1 && galop <= 7 ? galop : 1,
-      offreSimulee: offre,
       trancheAge: TrancheAge.depuisCode(json['tranche_age']),
       quiz: [
         for (final e in (json['quiz'] as List?) ?? const [])

@@ -1,0 +1,410 @@
+{
+  "galop": 2,
+  "version_programme": "à vérifier sur le programme officiel FFE en vigueur",
+  "questions": [
+    {
+      "id": "g2-robe-pie",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval avec de grandes taches blanches sur une autre couleur a une robe…",
+      "choix": [
+        "pie",
+        "gris",
+        "isabelle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le pie a de grandes plaques blanches sur une robe colorée (pie noir, pie alezan, pie bai…).",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-robe-isabelle",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval au corps jaune ou beige, avec les crins et le bas des membres noirs, est…",
+      "choix": [
+        "isabelle",
+        "alezan",
+        "palomino"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L'isabelle a le corps jaunâtre, les crins et les extrémités noirs. Le palomino, lui, a le corps doré et les crins clairs.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-liste",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Une bande blanche qui descend le long du chanfrein s'appelle…",
+      "choix": [
+        "une liste",
+        "une balzane",
+        "une étoile"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La liste descend le long du chanfrein. L'étoile (ou en-tête) est une petite marque blanche sur le front ; la balzane se trouve sur un membre.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-balzane",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Une marque blanche sur le bas d'un membre s'appelle…",
+      "choix": [
+        "une balzane",
+        "une liste",
+        "un épi"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On parle de balzane quand le bas du membre est blanc. Selon la hauteur, on dit principe de balzane, balzane ou balzane haut chaussée.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-oreilles",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval qui pointe ses deux oreilles vers l'avant est en général…",
+      "choix": [
+        "attentif ou curieux",
+        "furieux",
+        "endormi"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les oreilles pointées vers l'avant montrent l'attention. Couchées en arrière, elles signalent plutôt le mécontentement.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-angle-mort",
+      "domaine": "connaissance_cheval",
+      "type": "vrai_faux",
+      "enonce": "Le cheval peut voir un objet posé juste sous son nez sans bouger la tête.",
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Faux. Il a un angle mort juste devant et sous son nez : il doit bouger la tête ou reculer pour voir ce qui s'y trouve.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-filet-muserolle",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Quelle partie du filet entoure le nez du cheval ?",
+      "choix": [
+        "La muserolle",
+        "La têtière",
+        "Le frontal"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La muserolle entoure le nez. La têtière passe derrière les oreilles, le frontal devant le front, la sous-gorge sous la gorge.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-selle-pommeau",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "La partie avant et relevée de la selle s'appelle…",
+      "choix": [
+        "le pommeau",
+        "le troussequin",
+        "le quartier"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le pommeau est à l'avant de la selle, le troussequin à l'arrière. Les quartiers sont les parties qui descendent sur les côtés, sous les jambes du cavalier.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-ordre-seller",
+      "domaine": "pratique_a_pied",
+      "type": "ordre",
+      "enonce": "Remets dans l'ordre les étapes pour préparer un cheval.",
+      "choix": [
+        "Panser le cheval",
+        "Poser le tapis et la selle",
+        "Sangler progressivement",
+        "Mettre le filet"
+      ],
+      "explication": "On panse d'abord, puis on selle et on sangle sans serrer d'un coup. Le filet se met en dernier, juste avant de partir travailler.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-curer",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pour curer un pied, on passe le cure-pied…",
+      "choix": [
+        "du talon vers la pince",
+        "de la pince vers le talon",
+        "en cercles"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On cure du talon vers la pince, en suivant les côtés de la fourchette sans la piquer.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-volte",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Une volte est…",
+      "choix": [
+        "un petit cercle",
+        "une ligne droite d'une lettre à l'autre",
+        "un arrêt"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La volte est un petit cercle, en général de 6 à 10 m de diamètre. Le cercle, lui, fait toute la largeur de la carrière (20 m).",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-demi-volte",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Une demi-volte permet…",
+      "choix": [
+        "de changer de main",
+        "de rester à la même main",
+        "de s'arrêter"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La demi-volte est un demi-cercle suivi d'une oblique qui ramène sur la piste à l'autre main.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-diagonale",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Tu changes de main par la diagonale à partir de H. Par quelle lettre arrives-tu ?",
+      "choix": [
+        "F",
+        "M",
+        "B",
+        "K"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La diagonale part d'une lettre de coin, passe par X et arrive au coin opposé : H, X, puis F.",
+      "difficulte": 2,
+      "figure": {
+        "trace": [
+          "H",
+          "X",
+          "F"
+        ],
+        "lettres_masquees": [
+          "F"
+        ],
+        "lettres_surlignees": [
+          "H"
+        ]
+      }
+    },
+    {
+      "id": "g2-doubler",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Tu doubles dans la largeur à partir de E. Vers quelle lettre vas-tu ?",
+      "choix": [
+        "B",
+        "C",
+        "A",
+        "M"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Doubler dans la largeur, c'est traverser la carrière en ligne droite d'un grand côté à l'autre : de E vers B.",
+      "difficulte": 1,
+      "figure": {
+        "trace": [
+          "E",
+          "X",
+          "B"
+        ],
+        "lettres_masquees": [
+          "B"
+        ],
+        "lettres_surlignees": [
+          "E"
+        ]
+      }
+    },
+    {
+      "id": "g2-diagonal-trot",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Au trot enlevé, à quel moment le cavalier est-il assis s'il trotte sur le bon diagonal ?",
+      "choix": [
+        "Quand l'antérieur extérieur se pose",
+        "Quand l'antérieur intérieur se pose",
+        "N'importe quand"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On s'assoit quand l'antérieur extérieur se pose (et donc le postérieur intérieur). Pour changer de diagonal, on reste assis un temps de plus.",
+      "difficulte": 3
+    },
+    {
+      "id": "g2-equilibre",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "En position d'équilibre pour sauter, le cavalier…",
+      "choix": [
+        "se soulève de la selle, buste incliné vers l'avant",
+        "s'assoit au fond de la selle",
+        "se penche en arrière"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "En équilibre, les fesses quittent la selle, le buste s'incline, les talons descendent et les mains avancent pour suivre l'encolure.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-sabot-transition",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Passer du pas au trot est une transition…",
+      "choix": [
+        "montante",
+        "descendante",
+        "latérale"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une transition montante passe à une allure plus rapide ; une transition descendante à une allure plus lente.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-ffe-licence",
+      "domaine": "connaissances_generales",
+      "type": "vrai_faux",
+      "enonce": "Pour passer un Galop, il faut être titulaire d'une licence FFE.",
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Vrai. Les Galops sont enregistrés sur la licence fédérale du cavalier.",
+      "difficulte": 1
+    }
+  ],
+  "fiches": [
+    {
+      "id": "g2-fiche-transitions",
+      "domaine": "pratique_a_cheval",
+      "titre": "Les allures et les transitions",
+      "rang": 1,
+      "contenu": "Au Galop 2, le cavalier enchaîne les trois allures et passe de l'une à l'autre au bon endroit.\n\n## Rappel des allures\n- Pas : 4 temps, allure marchée.\n- Trot : 2 temps par diagonaux, avec suspension.\n- Galop : 3 temps, avec suspension.\n\n## Réussir une transition\n- On prépare : regarder loin, se grandir, avoir les rênes ajustées.\n- On demande clairement, avec des aides dosées : jambes pour monter d'allure, mains et assiette pour descendre.\n- On accompagne le nouveau mouvement, puis on relâche la demande.\n\n## Transitions montantes et descendantes\n- Montantes : arrêt vers pas, pas vers trot, trot vers galop.\n- Descendantes : galop vers trot, trot vers pas, pas vers arrêt.\nUne bonne transition est franche, sans à-coup, à l'endroit choisi."
+    },
+    {
+      "id": "g2-fiche-robes",
+      "domaine": "connaissance_cheval",
+      "titre": "Les robes : pie, isabelle et les autres",
+      "rang": 2,
+      "contenu": "Au Galop 2, on reconnaît plus de robes qu'au Galop 1.\n\n## Les robes simples, rappel\n- Alezan : corps et crins roux, jamais de noir.\n- Bai : corps brun, crins et bas des membres noirs.\n- Noir : tout noir.\n- Gris : poils blancs et foncés mélangés, blanchit avec l'âge.\n\n## D'autres robes courantes\n- Isabelle : corps jaune ou beige, crins et extrémités noirs.\n- Palomino : corps doré, crins clairs, presque blancs.\n- Pie : grandes taches blanches sur une autre couleur. On précise la couleur : pie noir, pie alezan, pie bai.\n- Rouan : poils blancs mêlés à une robe colorée, la tête et les membres restant plus foncés.\n\n## Méthode\nRegarde dans l'ordre : la couleur du corps, celle des crins, puis celle du bas des membres."
+    },
+    {
+      "id": "g2-fiche-marques",
+      "domaine": "connaissance_cheval",
+      "titre": "Les marques blanches",
+      "rang": 3,
+      "contenu": "Les marques blanches servent à reconnaître un cheval. Elles sont notées dans son document d'identification.\n\n## Sur la tête\n- Étoile (ou en-tête) : petite tache blanche sur le front.\n- Liste : bande blanche qui descend le long du chanfrein.\n- Belle face : grande surface blanche qui couvre le chanfrein et déborde sur les côtés.\n- Ladre : zone de peau rose, sans pigment, souvent autour des naseaux.\n\n## Sur les membres\n- Principe de balzane : un peu de blanc juste au-dessus du sabot.\n- Balzane : le blanc monte sur le bas du membre.\n- Balzane haut chaussée : le blanc monte haut, jusqu'au genou ou au jarret.\n\n## À savoir\nUne peau rose sous une marque blanche est plus sensible au soleil et aux irritations."
+    },
+    {
+      "id": "g2-fiche-sens",
+      "domaine": "connaissance_cheval",
+      "titre": "Les sens du cheval",
+      "rang": 4,
+      "contenu": "Les sens du cheval sont ceux d'un animal qui doit repérer le danger très tôt.\n\n## La vue\nSes yeux sont sur les côtés de la tête : il voit presque tout autour de lui. Il a deux angles morts : juste derrière la croupe et juste devant le nez. Il voit bien les mouvements, et s'adapte moins vite que nous aux changements de lumière, par exemple en entrant dans un manège sombre.\n\n## L'ouïe\nTrès fine. Ses oreilles tournent séparément pour suivre les bruits : elles indiquent souvent ce qui attire son attention.\n\n## L'odorat et le goût\nIl reconnaît les chevaux et les personnes à l'odeur. Il trie ce qu'il mange avec ses lèvres.\n\n## Le toucher\nSa peau est très sensible. Les poils autour de la bouche, les vibrisses, l'aident à explorer ce qui est près de son nez, dans son angle mort."
+    },
+    {
+      "id": "g2-fiche-comportement",
+      "domaine": "connaissance_cheval",
+      "titre": "Comprendre son comportement",
+      "rang": 5,
+      "contenu": "Le cheval communique surtout par son corps. Observer ses oreilles, sa queue et sa posture aide à prévoir ses réactions.\n\n## Ce que disent les oreilles\n- Pointées vers l'avant : attention, curiosité.\n- Tournées vers le cavalier : écoute.\n- Couchées en arrière : mécontentement, menace.\n\n## D'autres signaux\n- Queue qui fouette : agacement, ou simplement des mouches.\n- Postérieur levé, au repos sur la pince : le cheval se repose.\n- Postérieur levé en direction de quelqu'un, oreilles couchées : menace de ruer.\n- Naseaux dilatés, tête haute, corps tendu : peur.\n\n## Le bon réflexe\nUn cheval qui a peur n'est pas méchant. On reste calme, on lui laisse le temps de regarder, et on ne se place jamais dans l'axe d'une fuite."
+    },
+    {
+      "id": "g2-fiche-pansage",
+      "domaine": "soins_cheval",
+      "titre": "Le pansage complet",
+      "rang": 6,
+      "contenu": "Au Galop 2, on réalise seul un pansage complet, du début à la fin.\n\n## L'ordre\n1. Attacher le cheval avec un nœud d'attache rapide.\n2. Étriller les parties charnues, en petits cercles.\n3. Passer le bouchon dans le sens du poil.\n4. Finir à la brosse douce, y compris sur la tête.\n5. Démêler la crinière et la queue en tenant les crins.\n6. Curer les quatre pieds.\n7. Nettoyer les yeux et les naseaux avec une éponge humide, si besoin.\n\n## Ce que l'on vérifie en même temps\n- Pas de blessure, de chaleur anormale ou de gonflement.\n- Les fers bien en place.\n- Un cheval à l'air vif, qui mange normalement.\nSi quelque chose paraît anormal, on prévient l'enseignant."
+    },
+    {
+      "id": "g2-fiche-pieds",
+      "domaine": "soins_cheval",
+      "titre": "Curer les pieds en sécurité",
+      "rang": 7,
+      "contenu": "On cure les pieds avant et après le travail : un caillou coincé peut faire boiter le cheval.\n\n## Lever un pied\n- On se place à côté du membre, tourné vers l'arrière du cheval.\n- On glisse la main le long du membre jusqu'au paturon, sans se mettre à genoux.\n- On demande le pied à la voix et en appuyant légèrement.\n\n## Curer\n- On tient le pied, et on passe le cure-pied du talon vers la pince.\n- On nettoie les côtés de la fourchette sans la piquer.\n- On repose le pied doucement, sans le lâcher d'un coup.\n\n## Ce que l'on regarde\nUne mauvaise odeur ou une fourchette noire et humide peut signaler une infection : on prévient l'enseignant."
+    },
+    {
+      "id": "g2-fiche-filet",
+      "domaine": "pratique_a_pied",
+      "titre": "Le filet et ses parties",
+      "rang": 8,
+      "contenu": "Le filet est l'ensemble des pièces de cuir qui tiennent le mors et les rênes.\n\n## Les parties\n- Têtière : passe derrière les oreilles.\n- Montants : descendent le long des joues et tiennent le mors.\n- Frontal : passe devant le front, sous les oreilles.\n- Sous-gorge : sous la gorge, sans serrer.\n- Muserolle : entoure le nez.\n- Mors : dans la bouche, posé sur les barres, l'espace sans dents.\n- Rênes : relient le mors aux mains du cavalier.\n\n## Bien régler\n- Le mors forme un ou deux petits plis au coin des lèvres.\n- On passe la largeur de la main entre la sous-gorge et la ganache.\n- On passe un ou deux doigts sous la muserolle."
+    },
+    {
+      "id": "g2-fiche-selle",
+      "domaine": "pratique_a_pied",
+      "titre": "La selle et ses parties",
+      "rang": 9,
+      "contenu": "La selle répartit le poids du cavalier sur le dos du cheval.\n\n## Les parties\n- Pommeau : l'avant, relevé, au-dessus du garrot.\n- Siège : la partie où l'on s'assoit.\n- Troussequin : l'arrière, relevé.\n- Quartiers : les parties qui descendent sous les jambes du cavalier.\n- Panneaux : le dessous rembourré, en contact avec le dos.\n- Étrivières et étriers : ils soutiennent les pieds.\n- Sangle : passe sous le ventre et s'attache aux contre-sanglons.\n\n## Une selle bien posée\n- Elle ne touche pas le garrot.\n- Elle est posée un peu en arrière de l'épaule, sans gêner ses mouvements.\n- Le tapis est bien tiré vers le haut dans l'arcade, sans pli."
+    },
+    {
+      "id": "g2-fiche-seller",
+      "domaine": "pratique_a_pied",
+      "titre": "Seller et brider",
+      "rang": 10,
+      "contenu": "Préparer son cheval demande de l'ordre et du calme.\n\n## Seller\n1. Poser le tapis un peu en avant du garrot, puis le glisser vers l'arrière dans le sens du poil.\n2. Poser la selle doucement, sans la laisser tomber.\n3. Attacher la sangle sans serrer, puis la resserrer progressivement.\n\n## Brider\n1. Passer les rênes sur l'encolure.\n2. Retirer le licol, ou le passer autour de l'encolure.\n3. Tenir la têtière d'une main entre les oreilles, présenter le mors de l'autre et le faire entrer en glissant le pouce au coin des lèvres.\n4. Passer la têtière derrière les oreilles, puis attacher la sous-gorge et la muserolle.\n\n## Desseller\nOn fait l'inverse, et on range le matériel propre à sa place."
+    },
+    {
+      "id": "g2-fiche-figures",
+      "domaine": "pratique_a_cheval",
+      "titre": "Les figures de manège",
+      "rang": 11,
+      "contenu": "Les figures donnent un tracé précis. Elles aident le cavalier à diriger et le cheval à rester attentif.\n\n## Le cercle et la volte\n- Cercle : il fait toute la largeur de la carrière, soit 20 m. On le trace par exemple en A, en C ou en X.\n- Volte : petit cercle de 6 à 10 m de diamètre.\n\n## La demi-volte\nUn demi-cercle suivi d'une oblique qui ramène sur la piste : on change de main. Dans la demi-volte renversée, on fait d'abord l'oblique, puis le demi-cercle.\n\n## Doubler\nQuitter la piste en ligne droite, perpendiculairement au grand côté, traverser, puis reprendre la piste à la même main. Doubler dans la largeur : de E vers B, ou de B vers E.\n\n## La clé\nRegarder où l'on va, préparer le virage, et sortir de la figure exactement à la lettre prévue."
+    },
+    {
+      "id": "g2-fiche-changements",
+      "domaine": "pratique_a_cheval",
+      "titre": "Les changements de main",
+      "rang": 12,
+      "contenu": "Changer de main, c'est passer de main gauche à main droite, ou l'inverse.\n\n## Par la diagonale\nOn part d'une lettre de coin, on passe par X et on arrive au coin opposé : H-X-F, F-X-H, K-X-M ou M-X-K. On reprend la piste à l'autre main.\n\n## Par la demi-volte\nUn demi-cercle, puis une oblique qui ramène sur la piste à l'autre main.\n\n## Dans la longueur ou par le cercle\nOn peut aussi changer de main en traversant la carrière dans sa longueur (de A vers C), ou en changeant de cercle au passage de X.\n\n## Ne pas oublier\nAu trot enlevé, on change de diagonal en changeant de main. Au galop, il faudra changer de pied."
+    },
+    {
+      "id": "g2-fiche-trot-enleve",
+      "domaine": "pratique_a_cheval",
+      "titre": "Le trot enlevé et le diagonal",
+      "rang": 13,
+      "contenu": "Au trot enlevé, le cavalier se lève et s'assoit en rythme avec le cheval. C'est plus confortable pour lui comme pour le cheval.\n\n## Le mouvement\n- Le cavalier se laisse soulever par le mouvement du cheval, puis se rassoit doucement.\n- Les mains restent stables, les jambes au contact.\n\n## Le bon diagonal\nOn trotte en général sur le diagonal extérieur : le cavalier est assis quand l'antérieur extérieur se pose, c'est-à-dire quand l'épaule extérieure revient vers l'arrière.\n\n## Changer de diagonal\nOn reste assis un temps de plus, puis on reprend le rythme. On change de diagonal à chaque changement de main, et régulièrement en extérieur, pour ne pas fatiguer toujours le même côté."
+    },
+    {
+      "id": "g2-fiche-obstacle",
+      "domaine": "pratique_a_cheval",
+      "titre": "Sauter un petit obstacle",
+      "rang": 14,
+      "contenu": "Au Galop 2, on franchit de petits obstacles isolés en restant équilibré.\n\n## La position d'équilibre\n- Les fesses quittent la selle.\n- Le buste s'incline vers l'avant.\n- Les talons descendent, les genoux restent souples.\n- Les mains avancent pour suivre le mouvement de l'encolure.\n\n## L'abord\n- On regarde l'obstacle, puis plus loin, au-delà.\n- On arrive droit, au milieu, avec une allure régulière.\n- On garde les jambes au contact pour que le cheval reste en avant.\n\n## Après l'obstacle\nOn continue tout droit quelques foulées, on reprend son équilibre, puis on tourne. On ne tire jamais sur la bouche du cheval pendant le saut."
+    }
+  ]
+}

@@ -3,7 +3,6 @@ import 'dart:convert';
 import 'package:equitools_galop/data/depot_local.dart';
 import 'package:equitools_galop/data/donnees_locales.dart';
 import 'package:equitools_galop/domain/domaine.dart';
-import 'package:equitools_galop/domain/offre.dart';
 import 'package:equitools_galop/domain/progression.dart';
 import 'package:equitools_galop/domain/quota.dart';
 import 'package:equitools_galop/domain/repetition.dart';
@@ -14,7 +13,6 @@ void main() {
     final depot = DepotLocal(StockageMemoire());
     expect(depot.donnees.trancheAge, isNull);
     expect(depot.donnees.galopVise, 1);
-    expect(depot.donnees.offreSimulee, NiveauOffre.gratuit);
   });
 
   test('Les données survivent à un redémarrage', () {
@@ -22,7 +20,6 @@ void main() {
     final le = DateTime(2026, 11, 30, 15, 12);
     DepotLocal(stockage).modifier((d) => d.copyWith(
           galopVise: 3,
-          offreSimulee: NiveauOffre.medium,
           trancheAge: TrancheAge.moinsDe15,
           quiz: [QuizTermine(galopId: 'cavalier-3', termineLe: le, bonnes: 15, total: 20)],
           reponses: [
@@ -46,7 +43,6 @@ void main() {
 
     final relu = DepotLocal(stockage).donnees;
     expect(relu.galopVise, 3);
-    expect(relu.offreSimulee, NiveauOffre.medium);
     expect(relu.trancheAge, TrancheAge.moinsDe15);
     expect(relu.quiz.single.termineLe, le);
     expect(relu.quiz.single.noteSur20, 15);

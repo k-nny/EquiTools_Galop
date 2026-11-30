@@ -3,6 +3,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../data/depot_contenu.dart';
 import '../data/depot_local.dart';
+import '../comptes/api_abonnement.dart';
+import '../comptes/profil_compte.dart';
+import '../comptes/service_compte.dart';
 import '../data/donnees_locales.dart';
 import '../domain/contenu_galop.dart';
 import '../domain/galop.dart';
@@ -40,19 +43,32 @@ class GalopViseNotifier extends Notifier<Galop> {
 
 final galopViseProvider = NotifierProvider<GalopViseNotifier, Galop>(GalopViseNotifier.new);
 
-/// Le niveau d'offre est encore simulé depuis l'écran Réglages.
-/// Les achats intégrés (RevenueCat) le remplaceront.
-class OffreNotifier extends Notifier<NiveauOffre> {
-  @override
-  NiveauOffre build() => ref.read(depotLocalProvider).donnees.offreSimulee;
+/// Service de comptes : remplacé dans main() par Supabase quand les
+/// comptes sont configurés. Par défaut (tests) : pas de compte.
+final serviceCompteProvider = Provider<ServiceCompte>((ref) => const ServiceCompteAbsent());
 
-  void simuler(NiveauOffre niveau) {
-    ref.read(depotLocalProvider).modifier((d) => d.copyWith(offreSimulee: niveau));
-    state = niveau;
-  }
-}
+final apiAbonnementProvider = Provider<ApiAbonnement>((ref) => ApiAbonnement());
 
-final offreProvider = NotifierProvider<OffreNotifier, NiveauOffre>(OffreNotifier.new);
+/// Compte connecté, ou `null`.
+final compteProvider = StreamProvider<CompteConnecte?>((ref) async* {
+  final service = ref.watch(serviceCompteProvider);
+  yield service.actuel;
+  yield* service.changements;
+});
+
+/// Profil du compte connecté (plan compris). À invalider après un paiement.
+final profilProvider = FutureProvider<ProfilCompte?>((ref) async {
+  final compte = ref.watch(compteProvider).valueOrNull;
+  if (compte == null) return null;
+  return ref.watch(serviceCompteProvider).lireProfil();
+});
+
+/// Niveau d'offre en vigueur : celui du profil, mis à jour uniquement par le
+/// webhook Stripe. Sans compte ou hors ligne : Gratuit. L'app n'a aucun
+/// moyen de le changer elle-même.
+final offreProvider = Provider<NiveauOffre>((ref) {
+  return ref.watch(profilProvider).valueOrNull?.plan ?? NiveauOffre.gratuit;
+});
 
 class TrancheAgeNotifier extends Notifier<TrancheAge?> {
   @override

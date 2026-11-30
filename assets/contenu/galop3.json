@@ -1,0 +1,399 @@
+{
+  "galop": 3,
+  "version_programme": "à vérifier sur le programme officiel FFE en vigueur",
+  "questions": [
+    {
+      "id": "g3-ganache",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "La ganache se trouve…",
+      "choix": [
+        "à l'arrière de la mâchoire inférieure",
+        "au-dessus du sabot",
+        "à la base de la queue"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La ganache est la partie arrondie et osseuse à l'arrière de la mâchoire inférieure, sous l'oreille.",
+      "difficulte": 1
+    },
+    {
+      "id": "g3-jarret",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Le jarret est une articulation…",
+      "choix": [
+        "des postérieurs",
+        "des antérieurs",
+        "de l'encolure"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le jarret est sur les postérieurs. Sur les antérieurs, l'articulation au même niveau est le genou.",
+      "difficulte": 1
+    },
+    {
+      "id": "g3-boulet",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle articulation se trouve entre le canon et le paturon ?",
+      "choix": [
+        "Le boulet",
+        "Le grasset",
+        "Le coude"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le boulet relie le canon au paturon. Il existe sur les quatre membres.",
+      "difficulte": 1
+    },
+    {
+      "id": "g3-fourchette",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sous le sabot, la partie en forme de V, souple, s'appelle…",
+      "choix": [
+        "la fourchette",
+        "la sole",
+        "la paroi"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La fourchette, en V, amortit les chocs et aide la circulation du sang dans le pied. La sole est le dessous plat, la paroi est la corne visible de l'extérieur.",
+      "difficulte": 1
+    },
+    {
+      "id": "g3-temperature",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "La température normale d'un cheval adulte au repos est d'environ…",
+      "choix": [
+        "37,5 à 38,5 °C",
+        "35 à 36 °C",
+        "40 à 41 °C"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Au-dessus d'environ 38,5 °C au repos, le cheval a de la fièvre : on prévient l'enseignant ou le vétérinaire.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-bonne-sante",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Lequel de ces signes montre qu'un cheval est en bonne santé ?",
+      "choix": [
+        "Il est attentif et mange normalement",
+        "Il reste couché et regarde ses flancs",
+        "Il a le poil terne et l'œil vitreux"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un cheval en bonne santé a l'œil vif, le poil brillant, mange et boit normalement et s'intéresse à ce qui l'entoure.",
+      "difficulte": 1
+    },
+    {
+      "id": "g3-apres-travail",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Après le travail, un cheval en sueur doit…",
+      "choix": [
+        "marcher au pas pour récupérer, puis être séché",
+        "être rentré au box tout de suite",
+        "boire beaucoup d'eau glacée d'un coup"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On le détend au pas, on le douche ou on l'éponge si besoin, puis on le sèche, en particulier par temps froid.",
+      "difficulte": 1
+    },
+    {
+      "id": "g3-fourrage",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Le foin fait partie…",
+      "choix": [
+        "des fourrages",
+        "des concentrés",
+        "des compléments minéraux"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les fourrages (herbe, foin) sont la base de la ration. Les concentrés (granulés, céréales) complètent selon le travail.",
+      "difficulte": 1
+    },
+    {
+      "id": "g3-galop-juste",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "À main gauche, le cheval doit galoper…",
+      "choix": [
+        "à gauche",
+        "à droite",
+        "peu importe"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Sur un tournant à gauche, le cheval galope à gauche : c'est le galop « à juste pied ». S'il galope à droite, il est « à faux ».",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-aide-galop",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pour demander le départ au galop à gauche, la jambe gauche du cavalier agit…",
+      "choix": [
+        "à la sangle",
+        "très en arrière",
+        "pas du tout"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La jambe intérieure agit à la sangle pour l'impulsion, la jambe extérieure un peu en arrière pour indiquer le pied du galop.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-aides",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Les jambes, les mains, l'assiette et la voix sont…",
+      "choix": [
+        "des aides naturelles",
+        "des aides artificielles",
+        "des enrênements"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les aides naturelles viennent du corps du cavalier. La cravache et les éperons sont des aides artificielles, qui complètent les premières.",
+      "difficulte": 1
+    },
+    {
+      "id": "g3-rene-ouverture",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pour tourner avec une rêne d'ouverture, la main…",
+      "choix": [
+        "s'écarte vers l'intérieur du tournant",
+        "tire vers la hanche",
+        "croise au-dessus de l'encolure"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La rêne d'ouverture s'écarte du côté où l'on veut aller, sans tirer vers l'arrière. Elle indique la direction.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-trot-assis",
+      "domaine": "pratique_a_cheval",
+      "type": "vrai_faux",
+      "enonce": "Au trot assis, le cavalier doit rester raide pour ne pas bouger.",
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Faux. Il reste assis en laissant son bassin souple accompagner le mouvement : la raideur le fait rebondir.",
+      "difficulte": 1
+    },
+    {
+      "id": "g3-serpentine",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Une serpentine est une figure qui…",
+      "choix": [
+        "fait plusieurs boucles d'un grand côté à l'autre",
+        "fait un cercle complet",
+        "va tout droit de A à C"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La serpentine enchaîne des boucles d'un côté à l'autre de la carrière, avec un changement de main à chaque passage sur la ligne du milieu.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-cercle-c",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Un cercle de 20 m est tracé à partir de C. Quelle lettre se trouve au milieu du petit côté où il commence ?",
+      "choix": [
+        "C",
+        "A",
+        "X",
+        "E"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le cercle en C part de la lettre C, sur le petit côté, et touche les deux grands côtés.",
+      "difficulte": 1,
+      "figure": {
+        "lettres_masquees": [
+          "C"
+        ],
+        "lettres_surlignees": [
+          "H",
+          "M"
+        ]
+      }
+    },
+    {
+      "id": "g3-enchainement",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pour réussir un enchaînement d'obstacles, le plus important est…",
+      "choix": [
+        "de garder une allure régulière et de regarder l'obstacle suivant",
+        "d'aller le plus vite possible",
+        "de s'asseoir au fond de la selle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une cadence régulière et le regard porté vers l'obstacle suivant permettent de bien préparer chaque abord.",
+      "difficulte": 1
+    },
+    {
+      "id": "g3-groupe",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "En promenade en groupe, la distance de sécurité avec le cheval de devant est d'au moins…",
+      "choix": [
+        "une longueur de cheval",
+        "un mètre",
+        "dix longueurs"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une longueur de cheval au minimum évite les coups de pied et laisse le temps de réagir.",
+      "difficulte": 1
+    },
+    {
+      "id": "g3-presenter",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Pour présenter un cheval en main au trot, on…",
+      "choix": [
+        "trotte à côté de son épaule, en ligne droite",
+        "le tire par la longe en marchant devant lui",
+        "le pousse par derrière"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On reste à hauteur de l'épaule, on part tout droit et on garde la longe détendue pour que le cheval puisse trotter librement.",
+      "difficulte": 1
+    }
+  ],
+  "fiches": [
+    {
+      "id": "g3-fiche-avant-main",
+      "domaine": "connaissance_cheval",
+      "titre": "L'extérieur : tête et avant-main",
+      "rang": 1,
+      "contenu": "L'« extérieur » du cheval, c'est l'ensemble des parties visibles de son corps. Au Galop 3, on les connaît précisément.\n\n## La tête\n- Le toupet, le front, les yeux.\n- Le chanfrein, du front aux naseaux.\n- La bouche et le menton.\n- La ganache : l'arrière arrondi de la mâchoire inférieure.\n- La nuque : derrière les oreilles, là où passe la têtière.\n\n## L'encolure et l'épaule\n- L'encolure relie la tête au corps. Le bord supérieur porte la crinière.\n- Le poitrail est à l'avant, entre les antérieurs.\n- L'épaule est oblique : plus elle est longue et inclinée, plus les mouvements sont amples.\n\n## L'antérieur\nDe haut en bas : l'avant-bras, le genou, le canon, le boulet, le paturon, la couronne, puis le sabot."
+    },
+    {
+      "id": "g3-fiche-arriere-main",
+      "domaine": "connaissance_cheval",
+      "titre": "L'extérieur : corps et arrière-main",
+      "rang": 2,
+      "contenu": "## Le corps\n- Le garrot : la saillie entre l'encolure et le dos.\n- Le dos, puis le rein : la zone qui porte la selle et le cavalier.\n- Le flanc : sur le côté, entre les côtes et la hanche. On y voit la respiration.\n- Le ventre : dessous, là où passe la sangle.\n\n## L'arrière-main\n- La croupe : au-dessus de la queue.\n- La hanche : la pointe osseuse à l'avant de la croupe.\n- La cuisse et la fesse.\n- Le grasset : l'articulation à l'avant de la cuisse, près du ventre.\n\n## Le postérieur\nDe haut en bas : la cuisse, la jambe, le jarret, le canon, le boulet, le paturon, la couronne et le sabot.\n\n## À retenir\nL'arrière-main est le « moteur » : c'est elle qui pousse le cheval vers l'avant."
+    },
+    {
+      "id": "g3-fiche-pied",
+      "domaine": "connaissance_cheval",
+      "titre": "Le pied du cheval",
+      "rang": 3,
+      "contenu": "On dit qu'il n'y a « pas de pied, pas de cheval » : un pied abîmé empêche de travailler.\n\n## Vu de l'extérieur\n- La couronne : la limite entre la peau et la corne.\n- La paroi : la corne visible. Elle pousse vers le bas, environ un centimètre par mois.\n- La pince à l'avant, les quartiers sur les côtés, les talons à l'arrière.\n\n## Vu de dessous\n- La sole : la surface plate du dessous.\n- La fourchette : en forme de V, souple. Elle amortit les chocs et aide le sang à circuler.\n- La ligne blanche : la jonction entre la paroi et la sole. Le maréchal-ferrant y plante les clous.\n\n## L'entretien\nOn cure tous les jours. Le maréchal-ferrant passe régulièrement pour parer les pieds et changer les fers."
+    },
+    {
+      "id": "g3-fiche-sante",
+      "domaine": "soins_cheval",
+      "titre": "Reconnaître un cheval en bonne santé",
+      "rang": 4,
+      "contenu": "Savoir reconnaître un cheval en forme permet de repérer vite ce qui ne va pas.\n\n## Les signes de bonne santé\n- L'œil vif, les oreilles mobiles, le cheval attentif à ce qui l'entoure.\n- Le poil brillant, la peau souple.\n- Il mange et boit normalement.\n- Ses crottins sont bien formés et réguliers.\n- Il se tient en appui sur ses quatre membres, ou se repose sur un postérieur.\n\n## Les constantes au repos (adulte, valeurs habituelles)\n- Température : environ 37,5 à 38,5 °C.\n- Pouls : environ 28 à 40 battements par minute.\n- Respiration : environ 8 à 16 mouvements par minute.\n\n## Les signes d'alerte\nTête basse, œil terne, refus de manger, boiterie, grattage du sol, cheval qui se couche et se roule : on prévient tout de suite un adulte responsable."
+    },
+    {
+      "id": "g3-fiche-apres-travail",
+      "domaine": "soins_cheval",
+      "titre": "Les soins après le travail",
+      "rang": 5,
+      "contenu": "Un cheval bien soigné après l'effort récupère mieux et reste en forme.\n\n## Récupérer\n- On finit la séance au pas, rênes longues, quelques minutes, pour que la respiration redevienne calme.\n- On desselle, puis on vérifie le dos et le passage de sangle.\n\n## Nettoyer et sécher\n- Par temps chaud, on douche ou on éponge les zones en sueur, puis on enlève l'eau au couteau de chaleur.\n- Par temps froid, on sèche avec de la paille ou une couverture séchante, sans laisser le cheval mouillé.\n- On douche les membres à l'eau froide si le travail a été intense.\n\n## Vérifier\n- Curer les pieds.\n- Chercher les blessures, les chaleurs ou les gonflements sur les membres.\n- Laisser le cheval boire calmement."
+    },
+    {
+      "id": "g3-fiche-alimentation",
+      "domaine": "soins_cheval",
+      "titre": "L'alimentation : fourrages et concentrés",
+      "rang": 6,
+      "contenu": "## Les fourrages\nL'herbe et le foin forment la base de la ration. Le cheval a besoin de mâcher longtemps : cela protège son estomac et ses dents, et l'occupe.\n\n## Les concentrés\nGranulés, floconnés, céréales (orge, avoine, maïs…). Ils apportent de l'énergie en plus, selon le travail. Trop de concentrés peut provoquer des coliques ou une fourbure.\n\n## Les compléments\nSel (pierre à lécher), minéraux, vitamines, selon les besoins.\n\n## Les règles de l'alimentation\n- Des repas réguliers, à heures fixes.\n- Plusieurs petits repas plutôt qu'un gros.\n- Pas de changement brutal : on change progressivement, sur plusieurs jours.\n- De l'eau propre à volonté.\n- Pas de travail intense juste après un repas de concentrés."
+    },
+    {
+      "id": "g3-fiche-galop",
+      "domaine": "pratique_a_cheval",
+      "titre": "Le galop à juste pied",
+      "rang": 7,
+      "contenu": "Au galop, l'un des deux antérieurs va plus loin devant que l'autre. On dit que le cheval galope « à gauche » ou « à droite ».\n\n## Juste pied et faux pied\n- À main gauche, le cheval galope à gauche : il est à juste pied.\n- S'il galope à droite sur un tournant à gauche, il est à faux pied.\n- On le voit en regardant discrètement l'épaule : l'épaule intérieure avance plus que l'autre.\n\n## Demander le départ\n- Préparer au trot assis, sur un tournant, l'allure régulière.\n- Jambe intérieure à la sangle : elle donne l'impulsion.\n- Jambe extérieure un peu en arrière : elle indique le pied.\n- Rêne intérieure : elle garde une légère incurvation vers l'intérieur.\n\n## Rester au galop\nL'assiette accompagne le mouvement de bascule, le dos souple, les mains suivent le geste de l'encolure."
+    },
+    {
+      "id": "g3-fiche-aides",
+      "domaine": "pratique_a_cheval",
+      "titre": "Les aides du cavalier",
+      "rang": 8,
+      "contenu": "Les aides sont le langage du cavalier. On les utilise avec le plus de légèreté possible.\n\n## Les aides naturelles\n- Les jambes : elles demandent d'avancer et peuvent déplacer les hanches.\n- Les mains, par les rênes : elles dirigent, ralentissent et règlent l'incurvation.\n- L'assiette (le bassin et le poids du corps) : elle accompagne ou freine le mouvement.\n- La voix : elle encourage, calme ou félicite.\n\n## Les aides artificielles\nLa cravache et les éperons complètent les jambes. On ne s'en sert qu'à bon escient, jamais pour punir.\n\n## Les principes\n- Demander, puis céder dès que le cheval répond.\n- Une seule demande à la fois, claire.\n- Les mains ne doivent pas contredire les jambes."
+    },
+    {
+      "id": "g3-fiche-trot-assis",
+      "domaine": "pratique_a_cheval",
+      "titre": "Trot assis et diagonal",
+      "rang": 9,
+      "contenu": "## Le trot assis\nLe cavalier reste assis à chaque foulée. Pour ne pas rebondir, il laisse son bassin souple accompagner le mouvement, le dos détendu, les jambes descendues. On l'utilise pour demander le départ au galop et pour donner des aides plus précises.\n\n## Le trot enlevé, rappel\nOn se lève et on s'assoit en rythme. Sur le bon diagonal, le cavalier est assis quand l'antérieur extérieur se pose.\n\n## Changer de diagonal\nOn reste assis un temps de plus. On change :\n- à chaque changement de main ;\n- régulièrement en extérieur, pour ne pas fatiguer toujours le même côté.\n\n## Bien choisir\nTrot enlevé pour économiser le dos du cheval et le cavalier ; trot assis pour les transitions et les demandes précises."
+    },
+    {
+      "id": "g3-fiche-renes",
+      "domaine": "pratique_a_cheval",
+      "titre": "Les effets de rênes de base",
+      "rang": 10,
+      "contenu": "## La rêne d'ouverture\nLa main s'écarte vers l'intérieur du tournant, sans tirer vers l'arrière. Elle « ouvre la porte » et indique la direction. C'est la plus simple et la plus claire pour le cheval.\n\n## La rêne d'appui\nLa main extérieure se rapproche de l'encolure, sans la franchir. La rêne s'appuie sur l'encolure et pousse les épaules vers l'intérieur du tournant.\n\n## La rêne directe\nLa main agit vers l'arrière, dans l'axe de la hanche du même côté. Elle ralentit ou incurve.\n\n## Bien utiliser les rênes\n- Les mains restent basses et stables.\n- On agit avec les doigts plus qu'avec les bras.\n- On rend dès que le cheval a répondu."
+    },
+    {
+      "id": "g3-fiche-figures",
+      "domaine": "pratique_a_cheval",
+      "titre": "Cercles, serpentines et boucles",
+      "rang": 11,
+      "contenu": "## Le cercle\nIl fait toute la largeur de la carrière : 20 m. On peut le tracer en A, en C ou en X. Un bon cercle est rond, sans coin ni ligne droite, et le cheval reste incurvé dans sa direction.\n\n## La serpentine\nElle enchaîne des boucles d'un grand côté à l'autre. À chaque passage sur la ligne du milieu, on redresse le cheval, puis on change d'incurvation et de main.\n\n## La boucle\nSur un grand côté, on quitte la piste pour s'en écarter de quelques mètres puis on y revient, sans changer de main.\n\n## Réussir une figure\n- Regarder loin devant, là où l'on veut passer.\n- Garder une allure régulière du début à la fin.\n- Préparer la sortie de la figure."
+    },
+    {
+      "id": "g3-fiche-enchainement",
+      "domaine": "pratique_a_cheval",
+      "titre": "Sauter un enchaînement",
+      "rang": 12,
+      "contenu": "Au Galop 3, on enchaîne plusieurs obstacles en gardant son équilibre et la régularité du cheval.\n\n## Avant de partir\nOn mémorise le parcours : l'ordre des obstacles et les tournants entre eux.\n\n## Pendant le parcours\n- Garder la position d'équilibre entre les obstacles au galop.\n- Regarder le prochain obstacle dès la réception.\n- Garder une cadence régulière : ni trop vite, ni trop lent.\n- Tourner large pour arriver droit au milieu de l'obstacle.\n\n## En cas de refus\nOn reste calme, on fait un cercle pour repartir avec plus d'élan, et on se tient prêt avec les jambes.\n\n## Après le parcours\nOn reprend le pas, on félicite le cheval, et on repense aux passages réussis et à ceux à améliorer."
+    },
+    {
+      "id": "g3-fiche-pied-a-terre",
+      "domaine": "pratique_a_pied",
+      "titre": "Le travail à pied",
+      "rang": 13,
+      "contenu": "Le travail à pied apprend au cheval à respecter l'espace de la personne et à la suivre.\n\n## Mener au pas et au trot\n- On marche à hauteur de l'épaule, à gauche ou à droite.\n- La longe reste détendue, sans tirer.\n- Pour trotter, on trotte soi-même : le cheval doit suivre sans dépasser.\n\n## Présenter un cheval\nOn le présente comme à une visite vétérinaire : en ligne droite, au pas puis au trot, pour qu'on voie s'il est régulier. On fait demi-tour en tournant le cheval autour de soi, en le poussant, pas en le tirant.\n\n## Le faire reculer et céder\nOn demande de reculer en se tournant vers lui et en appuyant doucement sur la longe vers sa poitrine. On fait céder les hanches en appuyant la main sur son flanc."
+    },
+    {
+      "id": "g3-fiche-groupe",
+      "domaine": "connaissances_generales",
+      "titre": "Monter en groupe et en extérieur",
+      "rang": 14,
+      "contenu": "## En carrière\n- Une longueur de cheval au moins entre chaque cavalier.\n- Se croiser main gauche contre main gauche.\n- Annoncer à voix haute quand on s'arrête, qu'on change d'allure ou qu'on entre sur la piste.\n\n## En promenade\n- Suivre le guide, sans le dépasser.\n- Garder ses distances, en file sur les chemins étroits.\n- Prévenir le groupe d'un obstacle (trou, branche, chien).\n- Ralentir à l'approche des piétons, des cyclistes et des autres cavaliers, et les saluer.\n\n## Respecter la nature\nOn reste sur les chemins autorisés, on ne traverse pas les cultures et on referme les barrières derrière soi."
+    }
+  ]
+}
