@@ -4,6 +4,7 @@ App mobile de révision de la théorie des Galops FFE (1 à 7), dans la gamme Eq
 
 ## Versions
 
+- **v2.1 (30/11/2026)** : déploiement Vercel (`build.sh`, `vercel.json`), version de Flutter figée dans `.flutter-version`, plus de `flutter create` pour la CI et Vercel.
 - **v2 (30/11/2026)** : icône, favicon et logo ; progression sauvegardée sur le téléphone ; écran de premier lancement avec tranche d'âge ; répétition espacée en Premium.
 - **v1 (30/11/2026)** : socle (quiz, fiches, progression, quotas, contenu Galop 1, schéma Supabase, CI).
 
@@ -60,18 +61,34 @@ supabase/migrations/  schéma de base avec règles d'accès (RLS)
 test/          domaine, sauvegarde, contenu, premier lancement
 ```
 
-## Mise en place (une seule fois)
+## Mise en place
+
+Chaque livraison contient le projet complet. Pour lancer l'app sur un téléphone, tant que les dossiers `android/` et `ios/` ne sont pas dans le projet :
 
 ```
-# dans le dossier décompressé
-flutter create --platforms=android,ios,web --org fr.equitools --project-name equitools_galop .
-flutter pub get
+flutter create --platforms=android,ios --org fr.equitools --project-name equitools_galop .
 dart run flutter_launcher_icons
-flutter test
 flutter run
 ```
 
-`flutter create` ajoute seulement les dossiers de plateforme ; il ne remplace pas les fichiers existants. L'identifiant `fr.equitools` est provisoire.
+La CI et Vercel n'en ont pas besoin : ils recréent seulement les fichiers web manquants.
+
+## Version de Flutter
+
+Elle est figée dans `.flutter-version` (3.35.7), lu à la fois par la CI et par `build.sh`. Pour en changer, modifier ce seul fichier, de préférence pour la même version qu'EquiTools Dressage.
+
+## Déploiement Vercel
+
+Vercel n'a pas Flutter : `build.sh` installe la version de `.flutter-version`, puis compile dans `build/web`. `vercel.json` déclare ce script, le dossier de sortie, la réécriture vers `index.html` et la mise en cache.
+
+Questions en brouillon (`INCLURE_BROUILLONS`) :
+
+| Environnement Vercel | Brouillons affichés |
+| --- | --- |
+| Preview (branches) | oui |
+| Production | non |
+
+Tant que le Galop 1 n'est pas relu, la production n'affiche aucune question. Pour une démo en production, ajouter la variable d'environnement Vercel `INCLURE_BROUILLONS=true`.
 
 ## CI
 

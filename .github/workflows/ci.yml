@@ -1,7 +1,7 @@
 name: CI
 
 # Analyse, tests et compilation web à chaque push hors main.
-# Aucun secret, aucun déploiement.
+# Aucun secret, aucun déploiement (Vercel déploie de son côté).
 on:
   push:
     branches-ignore: [main]
@@ -14,24 +14,29 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Même version que build.sh (Vercel) : un seul endroit à changer.
+      - name: Version de Flutter
+        run: echo "FLUTTER_VERSION=$(tr -d '[:space:]' < .flutter-version)" >> "$GITHUB_ENV"
+
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
-          # Version figée : à aligner sur celle de build.sh d'EquiTools Dressage.
-          flutter-version: 3.35.x
+          flutter-version: ${{ env.FLUTTER_VERSION }}
           cache: true
 
-      # Ajoute seulement les fichiers web manquants (index.html…) ;
-      # le favicon, les icônes et manifest.json du dépôt sont conservés.
-      - name: Fichiers de plateforme manquants
-        run: flutter create --platforms=web --project-name equitools_galop --org fr.equitools .
+      # Seulement si les dossiers de plateforme n'ont pas encore été commités.
+      - name: Fichiers web manquants
+        run: |
+          if [ ! -f web/index.html ]; then
+            flutter create --platforms=web --project-name equitools_galop --org fr.equitools .
+          fi
 
       - run: flutter pub get
 
       - name: Analyse
         run: flutter analyze --no-fatal-infos
 
-      - name: Tests (domaine, contenu, écran d'accueil)
+      - name: Tests
         run: flutter test
 
       - name: Compilation web
