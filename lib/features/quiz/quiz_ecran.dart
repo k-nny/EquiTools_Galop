@@ -1,0 +1,334 @@
+import 'dart:math';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../../design/palette.dart';
+import '../../domain/question.dart';
+import '../../domain/session_quiz.dart';
+import '../../state/providers.dart';
+import '../../widgets/carriere_schema.dart';
+import 'resultat_ecran.dart';
+
+/// Une question à la fois ; la correction s'affiche dès la réponse.
+/// Quitter avant la fin n'enregistre rien et ne consomme pas de quota.
+class QuizEcran extends ConsumerStatefulWidget {
+  const QuizEcran({super.key, required this.session, this.random});
+
+  final SessionQuiz session;
+
+  /// Pour des tests reproductibles.
+  final Random? random;
+
+  @override
+  ConsumerState<QuizEcran> createState() => _QuizEcranState();
+}
+
+class _QuizEcranState extends ConsumerState<QuizEcran> {
+  late final Random _random = widget.random ?? Random();
+  int _index = 0;
+
+  /// Ordre d'affichage des choix (indices d'origine), mélangé par question.
+  late List<int> _affichage;
+
+  SessionQuiz get _session => widget.session;
+  Question get _question => _session.questions[_index];
+
+  @override
+  void initState() {
+    super.initState();
+    _preparerQuestion();
+  }
+
+  void _preparerQuestion() {
+    final indices = List<int>.generate(_question.choix.length, (i) => i);
+    if (_question.type == TypeQuestion.vraiFaux) {
+      _affichage = indices; // Vrai puis Faux, toujours.
+      return;
+    }
+    indices.shuffle(_random);
+    if (_question.estOrdre && indices.length > 1) {
+      // Ne jamais proposer d'emblée le bon ordre.
+      var essais = 0;
+      while (_question.estCorrecte(indices) && essais < 10) {
+        indices.shuffle(_random);
+        essais++;
+      }
+    }
+    _affichage = indices;
+  }
+
+  void _repondre(List<int> reponse) {
+    setState(() => _session.repondre(_index, reponse));
+  }
+
+  void _suivante() {
+    if (_index + 1 < _session.questions.length) {
+      setState(() {
+        _index++;
+        _preparerQuestion();
+      });
+      return;
+    }
+    ref.read(historiqueProvider.notifier).enregistrer(_session, ref.read(horlogeProvider)());
+    Navigator.of(context).pushReplacement(
+      MaterialPageRoute<void>(builder: (_) => ResultatEcran(session: _session)),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final total = _session.questions.length;
+    final repondue = _session.estRepondue(_index);
+    final textes = Theme.of(context).textTheme;
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text('Question ${_index + 1} sur $total'),
+        bottom: PreferredSize(
+          preferredSize: const Size.fromHeight(4),
+          child: LinearProgressIndicator(value: (_index + (repondue ? 1 : 0)) / total),
+        ),
+      ),
+      body: SafeArea(
+        child: ListView(
+          padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
+          children: [
+            Text(
+              _question.domaine.libelle.toUpperCase(),
+              style: textes.labelMedium?.copyWith(
+                color: Palette.orFonce,
+                fontWeight: FontWeight.w700,
+                letterSpacing: 0.8,
+              ),
+            ),
+            const SizedBox(height: 8),
+            Text(
+              _question.enonce,
+              style: textes.bodyLarge?.copyWith(fontSize: 20, fontWeight: FontWeight.w700),
+            ),
+            if (_question.figure != null) ...[
+              const SizedBox(height: 16),
+              CarriereSchema(figure: _question.figure!),
+            ],
+            const SizedBox(height: 20),
+            if (_question.estOrdre)
+              _ReponseOrdre(
+                key: ValueKey('ordre-$_index'),
+                question: _question,
+                affichageInitial: _affichage,
+                reponse: _session.reponseA(_index),
+                onValider: _repondre,
+              )
+            else
+              for (final indice in _affichage)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: _BoutonChoix(
+                    texte: _question.choix[indice],
+                    etat: _etatChoix(indice),
+                    onTap: repondue ? null : () => _repondre([indice]),
+                  ),
+                ),
+            if (repondue) ...[
+              const SizedBox(height: 8),
+              _Correction(
+                correcte: _session.estCorrecte(_index)!,
+                explication: _question.explication,
+              ),
+              const SizedBox(height: 20),
+              FilledButton(
+                onPressed: _suivante,
+                child: Text(_index + 1 < total ? 'Question suivante' : 'Voir mon résultat'),
+              ),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+
+  _EtatChoix _etatChoix(int indice) {
+    final reponse = _session.reponseA(_index);
+    if (reponse == null) return _EtatChoix.neutre;
+    if (_question.bonneReponse.contains(indice)) return _EtatChoix.juste;
+    if (reponse.contains(indice)) return _EtatChoix.faux;
+    return _EtatChoix.neutre;
+  }
+}
+
+enum _EtatChoix { neutre, juste, faux }
+
+class _BoutonChoix extends StatelessWidget {
+  const _BoutonChoix({required this.texte, required this.etat, required this.onTap});
+
+  final String texte;
+  final _EtatChoix etat;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final (bordure, icone) = switch (etat) {
+      _EtatChoix.neutre => (Palette.traitFin, null),
+      _EtatChoix.juste => (Palette.juste, Icons.check_circle),
+      _EtatChoix.faux => (Palette.faux, Icons.cancel),
+    };
+    return Material(
+      color: Colors.white,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(14),
+        side: BorderSide(color: bordure, width: etat == _EtatChoix.neutre ? 1 : 2),
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: onTap,
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(minHeight: 56),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+            child: Row(
+              children: [
+                Expanded(child: Text(texte, style: Theme.of(context).textTheme.bodyLarge)),
+                if (icone != null) Icon(icone, color: bordure),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _Correction extends StatelessWidget {
+  const _Correction({required this.correcte, required this.explication});
+
+  final bool correcte;
+  final String explication;
+
+  @override
+  Widget build(BuildContext context) {
+    final couleur = correcte ? Palette.juste : Palette.faux;
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Palette.orPale,
+        borderRadius: BorderRadius.circular(14),
+        border: Border(left: BorderSide(color: couleur, width: 4)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Icon(correcte ? Icons.check_circle : Icons.cancel, color: couleur),
+              const SizedBox(width: 8),
+              Text(
+                correcte ? 'Bonne réponse' : 'Pas tout à fait',
+                style: Theme.of(context).textTheme.titleMedium?.copyWith(color: couleur),
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Text(explication, style: Theme.of(context).textTheme.bodyMedium),
+        ],
+      ),
+    );
+  }
+}
+
+/// Remettre des étapes dans l'ordre par glisser-déposer.
+class _ReponseOrdre extends StatefulWidget {
+  const _ReponseOrdre({
+    super.key,
+    required this.question,
+    required this.affichageInitial,
+    required this.reponse,
+    required this.onValider,
+  });
+
+  final Question question;
+  final List<int> affichageInitial;
+  final List<int>? reponse;
+  final ValueChanged<List<int>> onValider;
+
+  @override
+  State<_ReponseOrdre> createState() => _ReponseOrdreState();
+}
+
+class _ReponseOrdreState extends State<_ReponseOrdre> {
+  late final List<int> _ordre = [...widget.affichageInitial];
+
+  @override
+  Widget build(BuildContext context) {
+    final reponse = widget.reponse;
+    if (reponse != null) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (var position = 0; position < reponse.length; position++)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 10),
+              child: _BoutonChoix(
+                texte: '${position + 1}. ${widget.question.choix[reponse[position]]}',
+                etat: reponse[position] == widget.question.bonneReponse[position]
+                    ? _EtatChoix.juste
+                    : _EtatChoix.faux,
+                onTap: null,
+              ),
+            ),
+          if (!widget.question.estCorrecte(reponse))
+            Text(
+              'Bon ordre : ${widget.question.bonneReponse.map((i) => widget.question.choix[i]).join(' → ')}',
+              style: Theme.of(context).textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w700),
+            ),
+        ],
+      );
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text('Fais glisser les étapes pour les remettre dans l’ordre.',
+            style: Theme.of(context).textTheme.bodySmall),
+        const SizedBox(height: 8),
+        ReorderableListView(
+          shrinkWrap: true,
+          physics: const NeverScrollableScrollPhysics(),
+          buildDefaultDragHandles: false,
+          onReorder: (ancien, nouveau) {
+            setState(() {
+              if (nouveau > ancien) nouveau -= 1;
+              final element = _ordre.removeAt(ancien);
+              _ordre.insert(nouveau, element);
+            });
+          },
+          children: [
+            for (var position = 0; position < _ordre.length; position++)
+              Padding(
+                key: ValueKey(_ordre[position]),
+                padding: const EdgeInsets.only(bottom: 10),
+                child: Material(
+                  color: Colors.white,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(14),
+                    side: const BorderSide(color: Palette.traitFin),
+                  ),
+                  child: ListTile(
+                    title: Text(widget.question.choix[_ordre[position]]),
+                    trailing: ReorderableDragStartListener(
+                      index: position,
+                      child: const Icon(Icons.drag_handle),
+                    ),
+                  ),
+                ),
+              ),
+          ],
+        ),
+        const SizedBox(height: 8),
+        FilledButton(
+          onPressed: () => widget.onValider(List<int>.of(_ordre)),
+          child: const Text('Valider l’ordre'),
+        ),
+      ],
+    );
+  }
+}

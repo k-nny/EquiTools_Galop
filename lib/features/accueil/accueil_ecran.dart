@@ -1,0 +1,198 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../../design/palette.dart';
+import '../../domain/contenu_galop.dart';
+import '../../domain/galop.dart';
+import '../../domain/quota.dart';
+import '../../domain/session_quiz.dart';
+import '../../state/providers.dart';
+import '../fiches/fiches_ecran.dart';
+import '../progression/progression_ecran.dart';
+import '../quiz/quiz_ecran.dart';
+import '../reglages/offre_sheet.dart';
+
+class AccueilEcran extends ConsumerWidget {
+  const AccueilEcran({super.key});
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final galop = ref.watch(galopViseProvider);
+    final contenu = ref.watch(contenuProvider(galop));
+    final offre = ref.watch(offreProvider);
+
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('EquiTools Galop'),
+        actions: [
+          TextButton.icon(
+            onPressed: () => afficherOffreSheet(context),
+            icon: const Icon(Icons.workspace_premium_outlined, color: Palette.orFonce),
+            label: Text(offre.libelle, style: const TextStyle(color: Palette.orFonce)),
+          ),
+        ],
+      ),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
+        children: [
+          Text('Quel Galop prépares-tu ?', style: Theme.of(context).textTheme.titleLarge),
+          const SizedBox(height: 12),
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              for (final g in Galop.cavalier)
+                ChoiceChip(
+                  label: Text(g.libelle),
+                  selected: g == galop,
+                  onSelected: (_) => ref.read(galopViseProvider.notifier).choisir(g),
+                ),
+            ],
+          ),
+          const SizedBox(height: 24),
+          contenu.when(
+            data: (c) => c == null ? _BientotDisponible(galop: galop) : _PanneauGalop(contenu: c),
+            loading: () => const Padding(
+              padding: EdgeInsets.all(32),
+              child: Center(child: CircularProgressIndicator()),
+            ),
+            error: (erreur, _) => Text('Le contenu de ce Galop est illisible : $erreur'),
+          ),
+          const SizedBox(height: 32),
+          if (inclureBrouillons)
+            const _Bandeau(
+              'Version de test : les questions sont des brouillons, pas encore relues par un enseignant.',
+            ),
+          const SizedBox(height: 8),
+          Text(
+            'Application indépendante, non affiliée à la Fédération française d’équitation.',
+            textAlign: TextAlign.center,
+            style: Theme.of(context).textTheme.bodySmall,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _PanneauGalop extends ConsumerWidget {
+  const _PanneauGalop({required this.contenu});
+
+  final ContenuGalop contenu;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final offre = ref.watch(offreProvider);
+    final historique = ref.watch(historiqueProvider);
+    final maintenant = ref.watch(horlogeProvider)();
+    final galopId = contenu.galop.id;
+    final questions = contenu.questionsVisibles(inclureBrouillons: inclureBrouillons);
+    final restants = Quota.quizRestants(offre, galopId, maintenant, historique.quiz);
+    final peutLancer = Quota.peutLancerQuiz(offre, galopId, maintenant, historique.quiz);
+    final textes = Theme.of(context).textTheme;
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Container(
+          padding: const EdgeInsets.all(20),
+          decoration: BoxDecoration(
+            color: Palette.orPale,
+            borderRadius: BorderRadius.circular(20),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(contenu.galop.libelle, style: textes.headlineSmall),
+              const SizedBox(height: 4),
+              Text(
+                restants == null
+                    ? 'Quiz illimités'
+                    : 'Quiz restants ce mois-ci : $restants sur ${offre.quizParGalopParMois}',
+                style: textes.bodyMedium,
+              ),
+              const SizedBox(height: 16),
+              FilledButton.icon(
+                onPressed: peutLancer && questions.isNotEmpty
+                    ? () {
+                        final session = SessionQuiz.tirer(galopId: galopId, pool: questions);
+                        Navigator.of(context).push(
+                          MaterialPageRoute<void>(builder: (_) => QuizEcran(session: session)),
+                        );
+                      }
+                    : null,
+                icon: const Icon(Icons.play_arrow_rounded),
+                label: const Text('Lancer un quiz'),
+              ),
+              if (!peutLancer) ...[
+                const SizedBox(height: 12),
+                Text(
+                  'Tu as fait tes quiz du mois pour ce Galop. Ils reviennent le 1er du mois, '
+                  'ou passe en Medium ou en Premium pour en faire plus.',
+                  style: textes.bodyMedium,
+                ),
+              ],
+            ],
+          ),
+        ),
+        const SizedBox(height: 16),
+        OutlinedButton.icon(
+          onPressed: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => FichesEcran(contenu: contenu)),
+          ),
+          icon: const Icon(Icons.menu_book_outlined),
+          label: const Text('Fiches de révision'),
+        ),
+        const SizedBox(height: 12),
+        OutlinedButton.icon(
+          onPressed: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => ProgressionEcran(galop: contenu.galop)),
+          ),
+          icon: const Icon(Icons.insights_outlined),
+          label: const Text('Ma progression'),
+        ),
+      ],
+    );
+  }
+}
+
+class _BientotDisponible extends StatelessWidget {
+  const _BientotDisponible({required this.galop});
+
+  final Galop galop;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.all(20),
+      decoration: BoxDecoration(
+        border: Border.all(color: Palette.traitFin),
+        borderRadius: BorderRadius.circular(20),
+      ),
+      child: Text(
+        'Les questions du ${galop.libelle} arrivent bientôt. '
+        'Commence par réviser les Galops précédents.',
+        style: Theme.of(context).textTheme.bodyLarge,
+      ),
+    );
+  }
+}
+
+class _Bandeau extends StatelessWidget {
+  const _Bandeau(this.texte);
+
+  final String texte;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(
+        color: Palette.orPale,
+        border: Border.all(color: Palette.or),
+        borderRadius: BorderRadius.circular(14),
+      ),
+      child: Text(texte, style: Theme.of(context).textTheme.bodySmall),
+    );
+  }
+}

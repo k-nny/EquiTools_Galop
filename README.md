@@ -1,0 +1,77 @@
+# EquiTools Galop
+
+App mobile de révision de la théorie des Galops FFE (1 à 7), dans la gamme EquiTools avec Dressage et GPS. Cahier des charges : document « EquiTools Galop — Cahier des charges ».
+
+## Lot 1 — socle (30/11/2026)
+
+Ce que fait l'app :
+
+- choix du Galop préparé (1 à 7) ;
+- quiz de 20 questions maximum, correction expliquée à chaque réponse, note sur 20 et récapitulatif des erreurs ;
+- quatre types de questions : QCM, vrai/faux, remise en ordre, question sur schéma de carrière ;
+- fiches de révision ;
+- progression par domaine (les cinq domaines FFE) ;
+- quotas Gratuit / Medium / Premium : 1, 3 ou un nombre illimité de quiz par Galop et par mois ; 5, 12 ou toutes les fiches par Galop ;
+- niveau d'offre **simulé** depuis le bouton en haut à droite (pas encore de paiement).
+
+Ce que le lot 1 ne fait pas encore :
+
+- **historique en mémoire** : la progression se perd à la fermeture de l'app (sauvegarde locale et Supabase au lot 2) ;
+- le contenu est lu dans `assets/contenu/`, pas encore dans Supabase. Le schéma de base est prêt dans `supabase/migrations/` mais l'app ne l'utilise pas encore ;
+- pas de comptes, en attendant la décision sur le compte EquiTools commun ;
+- le schéma de carrière est provisoire (`lib/widgets/carriere_schema.dart`) : il sera remplacé par le moteur de figures de Dressage, extrait dans le package `equitools_carriere` ;
+- la palette et le thème sont copiés dans `lib/design/` en attendant le package `equitools_design`.
+
+## Contenu
+
+`assets/contenu/galop1.json` contient 22 questions et 6 fiches **en brouillon**, à faire relire par un enseignant diplômé. Les questions et les fiches sont rédigées pour l'app, sans reprendre le texte des Guides fédéraux.
+
+Seules les questions `publiee` s'affichent en version release. En debug, les brouillons s'affichent aussi. Pour une version de test en release :
+
+```
+flutter build web --dart-define=INCLURE_BROUILLONS=true
+```
+
+Le test `test/contenu/contenu_test.dart` vérifie chaque fichier de contenu (identifiants, bonnes réponses, rangs des fiches, lettres de carrière). Une erreur de saisie casse donc la CI, pas l'app.
+
+## Structure
+
+```
+lib/
+  domain/      règles métier pures : Galops, questions, quotas, quiz, progression
+  data/        source du contenu (fichiers embarqués)
+  state/       providers Riverpod
+  design/      palette et thème EquiTools
+  widgets/     schéma de carrière
+  features/    accueil, quiz, fiches, progression, réglages
+assets/contenu/  un fichier JSON par Galop
+supabase/migrations/  schéma de base avec règles d'accès (RLS)
+test/          domaine, contenu, écran d'accueil
+```
+
+## Mise en place (une seule fois)
+
+```
+# dans le dossier décompressé
+flutter create --platforms=android,ios,web --org fr.equitools --project-name equitools_galop .
+flutter pub get
+flutter test
+flutter run
+```
+
+`flutter create` ajoute seulement les dossiers de plateforme ; il ne remplace pas les fichiers existants. L'identifiant `fr.equitools` est provisoire.
+
+## CI
+
+`.github/workflows/ci.yml` lance l'analyse, les tests et la compilation web à chaque push sur une branche autre que `main`. Il n'utilise aucun secret et ne déploie rien. La version de Flutter (3.35.x) est à aligner sur celle de Dressage.
+
+## Supabase
+
+Appliquer la migration sur le projet de **développement** uniquement :
+
+```
+supabase link --project-ref <ref-dev>
+supabase db push
+```
+
+`user_id` correspond au `sub` du jeton, ce qui fonctionne avec Supabase Auth comme avec Firebase Auth en fournisseur tiers. Le plan d'abonnement ne peut pas être modifié par l'utilisateur ; seul le webhook RevenueCat, avec la clé de service, peut le changer.

@@ -1,0 +1,39 @@
+name: CI
+
+# Analyse, tests et compilation web à chaque push hors main.
+# Aucun secret, aucun déploiement.
+on:
+  push:
+    branches-ignore: [main]
+  pull_request:
+
+jobs:
+  flutter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          # Version figée : à aligner sur celle de build.sh d'EquiTools Dressage.
+          flutter-version: 3.35.x
+          cache: true
+
+      - name: Dossiers de plateforme manquants
+        run: |
+          if [ ! -d web ]; then
+            flutter create --platforms=web --project-name equitools_galop --org fr.equitools .
+          fi
+
+      - run: flutter pub get
+
+      - name: Analyse
+        run: flutter analyze --no-fatal-infos
+
+      - name: Tests (domaine, contenu, écran d'accueil)
+        run: flutter test
+
+      - name: Compilation web
+        run: flutter build web --release
