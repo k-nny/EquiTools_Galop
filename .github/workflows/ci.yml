@@ -21,11 +21,10 @@ jobs:
           flutter-version: 3.35.x
           cache: true
 
-      - name: Dossiers de plateforme manquants
-        run: |
-          if [ ! -d web ]; then
-            flutter create --platforms=web --project-name equitools_galop --org fr.equitools .
-          fi
+      # Ajoute seulement les fichiers web manquants (index.html…) ;
+      # le favicon, les icônes et manifest.json du dépôt sont conservés.
+      - name: Fichiers de plateforme manquants
+        run: flutter create --platforms=web --project-name equitools_galop --org fr.equitools .
 
       - run: flutter pub get
 

@@ -28,7 +28,10 @@ class ResultatEcran extends StatelessWidget {
     final ratees = session.questionsRatees;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Résultat'), automaticallyImplyLeading: false),
+      appBar: AppBar(
+        title: Text(session.estRevision ? 'Révision terminée' : 'Résultat'),
+        automaticallyImplyLeading: false,
+      ),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
@@ -52,6 +55,14 @@ class ResultatEcran extends StatelessWidget {
                   ),
                   const SizedBox(height: 12),
                   Text(_message, textAlign: TextAlign.center, style: textes.bodyLarge),
+                  if (session.estRevision) ...[
+                    const SizedBox(height: 8),
+                    Text(
+                      'Les questions réussies reviendront plus tard, les ratées dès demain.',
+                      textAlign: TextAlign.center,
+                      style: textes.bodySmall,
+                    ),
+                  ],
                 ],
               ),
             ),

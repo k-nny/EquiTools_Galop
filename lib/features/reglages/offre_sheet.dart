@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../data/donnees_locales.dart';
 import '../../design/palette.dart';
 import '../../domain/offre.dart';
 import '../../state/providers.dart';
@@ -14,7 +15,7 @@ Future<void> afficherOffreSheet(BuildContext context) {
   );
 }
 
-/// Lot 1 : simulation du niveau d'offre pour tester les quotas.
+/// Simulation du niveau d'offre pour tester les quotas.
 /// Les vrais achats arrivent avec RevenueCat.
 class _OffreSheet extends ConsumerWidget {
   const _OffreSheet();
@@ -30,6 +31,7 @@ class _OffreSheet extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final actuel = ref.watch(offreProvider);
+    final moinsDe15 = ref.watch(trancheAgeProvider) == TrancheAge.moinsDe15;
     final textes = Theme.of(context).textTheme;
     return SafeArea(
       child: Padding(
@@ -44,6 +46,13 @@ class _OffreSheet extends ConsumerWidget {
               'Le paiement arrive dans un prochain lot. Ce choix sert à tester les quotas.',
               style: textes.bodySmall,
             ),
+            if (moinsDe15) ...[
+              const SizedBox(height: 8),
+              Text(
+                'Tu as moins de 15 ans : demande à un parent avant tout abonnement.',
+                style: textes.bodyMedium?.copyWith(fontWeight: FontWeight.w700),
+              ),
+            ],
             const SizedBox(height: 12),
             for (final niveau in NiveauOffre.values)
               ListTile(

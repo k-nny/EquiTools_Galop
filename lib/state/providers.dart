@@ -2,11 +2,14 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../data/depot_contenu.dart';
+import '../data/depot_local.dart';
+import '../data/donnees_locales.dart';
 import '../domain/contenu_galop.dart';
 import '../domain/galop.dart';
 import '../domain/offre.dart';
 import '../domain/progression.dart';
 import '../domain/quota.dart';
+import '../domain/repetition.dart';
 import '../domain/session_quiz.dart';
 
 /// Montre les questions et fiches pas encore publiées. Vrai par défaut en
@@ -14,6 +17,10 @@ import '../domain/session_quiz.dart';
 const inclureBrouillons = bool.fromEnvironment('INCLURE_BROUILLONS', defaultValue: kDebugMode);
 
 final depotContenuProvider = Provider<DepotContenu>((ref) => DepotContenuAssets());
+
+/// Remplacé dans main() par un dépôt branché sur SharedPreferences.
+/// Par défaut (tests) : en mémoire.
+final depotLocalProvider = Provider<DepotLocal>((ref) => DepotLocal(StockageMemoire()));
 
 final horlogeProvider = Provider<DateTime Function()>((ref) => DateTime.now);
 
@@ -23,42 +30,67 @@ final contenuProvider = FutureProvider.family<ContenuGalop?, Galop>(
 
 class GalopViseNotifier extends Notifier<Galop> {
   @override
-  Galop build() => Galop.cavalier.first;
+  Galop build() => Galop(ref.read(depotLocalProvider).donnees.galopVise);
 
-  void choisir(Galop galop) => state = galop;
+  void choisir(Galop galop) {
+    ref.read(depotLocalProvider).modifier((d) => d.copyWith(galopVise: galop.niveau));
+    state = galop;
+  }
 }
 
 final galopViseProvider = NotifierProvider<GalopViseNotifier, Galop>(GalopViseNotifier.new);
 
-/// Lot 1 : le niveau d'offre est simulé depuis l'écran Réglages.
+/// Le niveau d'offre est encore simulé depuis l'écran Réglages.
 /// Les achats intégrés (RevenueCat) le remplaceront.
 class OffreNotifier extends Notifier<NiveauOffre> {
   @override
-  NiveauOffre build() => NiveauOffre.gratuit;
+  NiveauOffre build() => ref.read(depotLocalProvider).donnees.offreSimulee;
 
-  void simuler(NiveauOffre niveau) => state = niveau;
+  void simuler(NiveauOffre niveau) {
+    ref.read(depotLocalProvider).modifier((d) => d.copyWith(offreSimulee: niveau));
+    state = niveau;
+  }
 }
 
 final offreProvider = NotifierProvider<OffreNotifier, NiveauOffre>(OffreNotifier.new);
 
+class TrancheAgeNotifier extends Notifier<TrancheAge?> {
+  @override
+  TrancheAge? build() => ref.read(depotLocalProvider).donnees.trancheAge;
+
+  void choisir(TrancheAge tranche) {
+    ref.read(depotLocalProvider).modifier((d) => d.copyWith(trancheAge: tranche));
+    state = tranche;
+  }
+}
+
+final trancheAgeProvider = NotifierProvider<TrancheAgeNotifier, TrancheAge?>(TrancheAgeNotifier.new);
+
 class Historique {
-  const Historique({this.quiz = const [], this.reponses = const []});
+  const Historique({this.quiz = const [], this.reponses = const [], this.revisions = const {}});
 
   final List<QuizTermine> quiz;
   final List<ReponseDonnee> reponses;
+  final Map<String, EtatRevision> revisions;
 }
 
-/// Lot 1 : historique en mémoire, perdu à la fermeture de l'app.
-/// La sauvegarde locale puis Supabase arrivent au lot 2.
+/// Quiz terminés, réponses et révisions, sauvegardés sur le téléphone.
 class HistoriqueNotifier extends Notifier<Historique> {
   @override
-  Historique build() => const Historique();
+  Historique build() {
+    final d = ref.read(depotLocalProvider).donnees;
+    return Historique(quiz: d.quiz, reponses: d.reponses, revisions: d.revisions);
+  }
 
   void enregistrer(SessionQuiz session, DateTime le) {
-    state = Historique(
-      quiz: [...state.quiz, session.resultat(le)],
-      reponses: [...state.reponses, ...session.reponsesDonnees(le)],
-    );
+    final nouvelles = session.reponsesDonnees(le);
+    final apres = ref.read(depotLocalProvider).modifier((d) => d.copyWith(
+          // Une session de révision ne compte pas comme un quiz (quota).
+          quiz: session.estRevision ? d.quiz : [...d.quiz, session.resultat(le)],
+          reponses: [...d.reponses, ...nouvelles],
+          revisions: mettreAJourRevisions(d.revisions, nouvelles),
+        ));
+    state = Historique(quiz: apres.quiz, reponses: apres.reponses, revisions: apres.revisions);
   }
 }
 

@@ -4,7 +4,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../design/palette.dart';
 import '../../domain/contenu_galop.dart';
 import '../../domain/galop.dart';
+import '../../domain/offre.dart';
+import '../../domain/question.dart';
 import '../../domain/quota.dart';
+import '../../domain/repetition.dart';
 import '../../domain/session_quiz.dart';
 import '../../state/providers.dart';
 import '../fiches/fiches_ecran.dart';
@@ -23,7 +26,14 @@ class AccueilEcran extends ConsumerWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('EquiTools Galop'),
+        titleSpacing: 12,
+        title: Row(
+          children: [
+            Image.asset('assets/images/rosette.png', width: 36, height: 36, excludeFromSemantics: true),
+            const SizedBox(width: 10),
+            const Flexible(child: Text('EquiTools Galop', overflow: TextOverflow.ellipsis)),
+          ],
+        ),
         actions: [
           TextButton.icon(
             onPressed: () => afficherOffreSheet(context),
@@ -136,6 +146,15 @@ class _PanneauGalop extends ConsumerWidget {
           ),
         ),
         const SizedBox(height: 16),
+        _RevisionDuJour(
+          offre: offre,
+          aRevoir: [
+            for (final id in questionsDues(historique.revisions, galopId, maintenant))
+              ...questions.where((q) => q.id == id),
+          ],
+          galopId: galopId,
+        ),
+        const SizedBox(height: 16),
         OutlinedButton.icon(
           onPressed: () => Navigator.of(context).push(
             MaterialPageRoute<void>(builder: (_) => FichesEcran(contenu: contenu)),
@@ -152,6 +171,80 @@ class _PanneauGalop extends ConsumerWidget {
           label: const Text('Ma progression'),
         ),
       ],
+    );
+  }
+}
+
+/// Répétition espacée : réservée au Premium, sans effet sur les quotas.
+class _RevisionDuJour extends StatelessWidget {
+  const _RevisionDuJour({required this.offre, required this.aRevoir, required this.galopId});
+
+  final NiveauOffre offre;
+  final List<Question> aRevoir;
+  final String galopId;
+
+  @override
+  Widget build(BuildContext context) {
+    final textes = Theme.of(context).textTheme;
+    if (offre != NiveauOffre.premium) {
+      return Row(
+        children: [
+          const Icon(Icons.lock_outline, color: Palette.orFonce, size: 20),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Text(
+              'Premium : les questions ratées reviennent au bon moment (J+1, J+3, J+7, J+15).',
+              style: textes.bodySmall,
+            ),
+          ),
+        ],
+      );
+    }
+    final nombre = aRevoir.length;
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        border: Border.all(color: Palette.or),
+        borderRadius: BorderRadius.circular(20),
+      ),
+      child: Row(
+        children: [
+          const Icon(Icons.replay_rounded, color: Palette.orFonce),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text('Révision du jour', style: textes.titleMedium),
+                Text(
+                  nombre == 0
+                      ? 'Rien à revoir aujourd’hui.'
+                      : nombre == 1
+                          ? '1 question à revoir'
+                          : '$nombre questions à revoir',
+                  style: textes.bodyMedium,
+                ),
+              ],
+            ),
+          ),
+          TextButton(
+            onPressed: nombre == 0
+                ? null
+                : () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) => QuizEcran(
+                          session: SessionQuiz(
+                            galopId: galopId,
+                            questions: aRevoir.take(SessionQuiz.tailleParDefaut).toList(),
+                            estRevision: true,
+                          ),
+                        ),
+                      ),
+                    ),
+            child: const Text('Réviser'),
+          ),
+        ],
+      ),
     );
   }
 }

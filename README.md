@@ -2,25 +2,36 @@
 
 App mobile de révision de la théorie des Galops FFE (1 à 7), dans la gamme EquiTools avec Dressage et GPS. Cahier des charges : document « EquiTools Galop — Cahier des charges ».
 
-## Lot 1 — socle (30/11/2026)
+## Versions
 
-Ce que fait l'app :
+- **v2 (30/11/2026)** : icône, favicon et logo ; progression sauvegardée sur le téléphone ; écran de premier lancement avec tranche d'âge ; répétition espacée en Premium.
+- **v1 (30/11/2026)** : socle (quiz, fiches, progression, quotas, contenu Galop 1, schéma Supabase, CI).
 
+## Ce que fait l'app
+
+- premier lancement : présentation et tranche d'âge (moins de 15 ans / 15 ans ou plus), sans date de naissance ;
 - choix du Galop préparé (1 à 7) ;
 - quiz de 20 questions maximum, correction expliquée à chaque réponse, note sur 20 et récapitulatif des erreurs ;
 - quatre types de questions : QCM, vrai/faux, remise en ordre, question sur schéma de carrière ;
 - fiches de révision ;
 - progression par domaine (les cinq domaines FFE) ;
 - quotas Gratuit / Medium / Premium : 1, 3 ou un nombre illimité de quiz par Galop et par mois ; 5, 12 ou toutes les fiches par Galop ;
+- Premium : « Révision du jour », les questions ratées reviennent à J+1, J+3, J+7 puis J+15. Ces sessions ne consomment pas de quota ;
+- sauvegarde sur le téléphone (SharedPreferences) : Galop visé, tranche d'âge, offre simulée, quiz, réponses, révisions. Rien n'est envoyé en ligne ;
 - niveau d'offre **simulé** depuis le bouton en haut à droite (pas encore de paiement).
 
-Ce que le lot 1 ne fait pas encore :
+Pas encore fait :
 
-- **historique en mémoire** : la progression se perd à la fermeture de l'app (sauvegarde locale et Supabase au lot 2) ;
-- le contenu est lu dans `assets/contenu/`, pas encore dans Supabase. Le schéma de base est prêt dans `supabase/migrations/` mais l'app ne l'utilise pas encore ;
+- le contenu est lu dans `assets/contenu/`, pas encore dans Supabase ;
 - pas de comptes, en attendant la décision sur le compte EquiTools commun ;
-- le schéma de carrière est provisoire (`lib/widgets/carriere_schema.dart`) : il sera remplacé par le moteur de figures de Dressage, extrait dans le package `equitools_carriere` ;
+- le schéma de carrière est provisoire (`lib/widgets/carriere_schema.dart`), en attendant le moteur de Dressage (`equitools_carriere`) ;
 - la palette et le thème sont copiés dans `lib/design/` en attendant le package `equitools_design`.
+
+## Icônes et logo
+
+- Web : `web/favicon.png`, `web/icons/` et `web/manifest.json` sont dans le dépôt.
+- Android et iOS : `dart run flutter_launcher_icons`, depuis `assets/icon/icon-1024.png`.
+- Le script `outils/logo/generer_logo.py` (Python + Pillow, police Montserrat) régénère toutes les images.
 
 ## Contenu
 
@@ -38,15 +49,15 @@ Le test `test/contenu/contenu_test.dart` vérifie chaque fichier de contenu (ide
 
 ```
 lib/
-  domain/      règles métier pures : Galops, questions, quotas, quiz, progression
-  data/        source du contenu (fichiers embarqués)
+  domain/      règles métier pures : Galops, questions, quotas, quiz, progression, répétition espacée
+  data/        contenu embarqué et sauvegarde locale
   state/       providers Riverpod
   design/      palette et thème EquiTools
   widgets/     schéma de carrière
-  features/    accueil, quiz, fiches, progression, réglages
+  features/    bienvenue, accueil, quiz, fiches, progression, réglages
 assets/contenu/  un fichier JSON par Galop
 supabase/migrations/  schéma de base avec règles d'accès (RLS)
-test/          domaine, contenu, écran d'accueil
+test/          domaine, sauvegarde, contenu, premier lancement
 ```
 
 ## Mise en place (une seule fois)
@@ -55,6 +66,7 @@ test/          domaine, contenu, écran d'accueil
 # dans le dossier décompressé
 flutter create --platforms=android,ios,web --org fr.equitools --project-name equitools_galop .
 flutter pub get
+dart run flutter_launcher_icons
 flutter test
 flutter run
 ```

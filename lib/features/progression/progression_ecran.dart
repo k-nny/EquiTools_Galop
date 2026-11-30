@@ -66,7 +66,7 @@ class ProgressionEcran extends ConsumerWidget {
                 ),
             const SizedBox(height: 16),
             Text(
-              'Lot 1 : la progression est gardée tant que l’app reste ouverte.',
+              'Ta progression est enregistrée sur ce téléphone.',
               style: textes.bodySmall,
             ),
           ],

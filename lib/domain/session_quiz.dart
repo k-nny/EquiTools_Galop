@@ -6,8 +6,15 @@ import 'quota.dart';
 
 /// Un quiz en cours : questions tirées, réponses données une seule fois.
 class SessionQuiz {
-  SessionQuiz({required this.galopId, required List<Question> questions})
-      : questions = List.unmodifiable(questions);
+  SessionQuiz({
+    required this.galopId,
+    required List<Question> questions,
+    this.estRevision = false,
+  }) : questions = List.unmodifiable(questions);
+
+  /// Session de révision espacée : elle ne compte pas comme un quiz et ne
+  /// consomme donc pas de quota.
+  final bool estRevision;
 
   /// Taille d'un quiz : 20 questions notées sur 20 (proposition du cahier
   /// des charges, à valider).
