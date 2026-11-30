@@ -4,6 +4,7 @@ App mobile de révision de la théorie des Galops FFE (1 à 7), dans la gamme Eq
 
 ## Versions
 
+- **v2.2 (30/11/2026)** : dossiers `android/`, `ios/` et `web/` complets dans le projet, icônes EquiTools Galop sur Android et iOS, nom de l'app, Flutter 3.47.9.
 - **v2.1 (30/11/2026)** : déploiement Vercel (`build.sh`, `vercel.json`), version de Flutter figée dans `.flutter-version`, plus de `flutter create` pour la CI et Vercel.
 - **v2 (30/11/2026)** : icône, favicon et logo ; progression sauvegardée sur le téléphone ; écran de premier lancement avec tranche d'âge ; répétition espacée en Premium.
 - **v1 (30/11/2026)** : socle (quiz, fiches, progression, quotas, contenu Galop 1, schéma Supabase, CI).
@@ -31,7 +32,7 @@ Pas encore fait :
 ## Icônes et logo
 
 - Web : `web/favicon.png`, `web/icons/` et `web/manifest.json` sont dans le dépôt.
-- Android et iOS : `dart run flutter_launcher_icons`, depuis `assets/icon/icon-1024.png`.
+- Android et iOS : déjà dans `android/` et `ios/` ; à regénérer avec `dart run flutter_launcher_icons` depuis `assets/icon/icon-1024.png` si l'icône change.
 - Le script `outils/logo/generer_logo.py` (Python + Pillow, police Montserrat) régénère toutes les images.
 
 ## Contenu
@@ -63,19 +64,19 @@ test/          domaine, sauvegarde, contenu, premier lancement
 
 ## Mise en place
 
-Chaque livraison contient le projet complet. Pour lancer l'app sur un téléphone, tant que les dossiers `android/` et `ios/` ne sont pas dans le projet :
+Le projet est complet, dossiers `android/`, `ios/` et `web/` compris : plus de `flutter create`.
 
 ```
-flutter create --platforms=android,ios --org fr.equitools --project-name equitools_galop .
-dart run flutter_launcher_icons
+flutter pub get
+flutter test
 flutter run
 ```
 
-La CI et Vercel n'en ont pas besoin : ils recréent seulement les fichiers web manquants.
+Identifiants : `fr.equitools.equitools_galop` (Android), `fr.equitools.equitoolsGalop` (iOS). Les icônes Android et iOS sont déjà générées ; `dart run flutter_launcher_icons` sert seulement si l'icône change.
 
 ## Version de Flutter
 
-Elle est figée dans `.flutter-version` (3.35.7), lu à la fois par la CI et par `build.sh`. Pour en changer, modifier ce seul fichier, de préférence pour la même version qu'EquiTools Dressage.
+Elle est figée dans `.flutter-version` (3.47.9, celle qui a créé les dossiers de plateforme), lu à la fois par la CI et par `build.sh`. Pour en changer, modifier ce seul fichier, de préférence pour la même version qu'EquiTools Dressage.
 
 ## Déploiement Vercel
 
