@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../design/palette.dart';
+import '../../domain/choix.dart';
 import '../../domain/question.dart';
 import '../../domain/session_quiz.dart';
 import '../../state/providers.dart';
@@ -41,21 +42,7 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
   }
 
   void _preparerQuestion() {
-    final indices = List<int>.generate(_question.choix.length, (i) => i);
-    if (_question.type == TypeQuestion.vraiFaux) {
-      _affichage = indices; // Vrai puis Faux, toujours.
-      return;
-    }
-    indices.shuffle(_random);
-    if (_question.estOrdre && indices.length > 1) {
-      // Ne jamais proposer d'emblée le bon ordre.
-      var essais = 0;
-      while (_question.estCorrecte(indices) && essais < 10) {
-        indices.shuffle(_random);
-        essais++;
-      }
-    }
-    _affichage = indices;
+    _affichage = choixAffiches(_question, _random);
   }
 
   void _repondre(List<int> reponse) {

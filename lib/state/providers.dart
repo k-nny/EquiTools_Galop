@@ -43,8 +43,8 @@ class GalopViseNotifier extends Notifier<Galop> {
 
 final galopViseProvider = NotifierProvider<GalopViseNotifier, Galop>(GalopViseNotifier.new);
 
-/// Service de comptes : remplacé dans main() par Supabase quand les
-/// comptes sont configurés. Par défaut (tests) : pas de compte.
+/// Service de comptes : remplacé dans main() par Firebase quand il est
+/// configuré. Par défaut (tests) : pas de compte.
 final serviceCompteProvider = Provider<ServiceCompte>((ref) => const ServiceCompteAbsent());
 
 final apiAbonnementProvider = Provider<ApiAbonnement>((ref) => ApiAbonnement());
@@ -56,15 +56,16 @@ final compteProvider = StreamProvider<CompteConnecte?>((ref) async* {
   yield* service.changements;
 });
 
-/// Profil du compte connecté (plan compris). À invalider après un paiement.
-final profilProvider = FutureProvider<ProfilCompte?>((ref) async {
+/// Profil Galop du compte connecté (plan compris), lu en direct dans
+/// Firestore : il change dès que le webhook Stripe l'a mis à jour.
+final profilProvider = StreamProvider<ProfilCompte?>((ref) {
   final compte = ref.watch(compteProvider).valueOrNull;
-  if (compte == null) return null;
-  return ref.watch(serviceCompteProvider).lireProfil();
+  if (compte == null) return Stream.value(null);
+  return ref.watch(serviceCompteProvider).profil(compte.id);
 });
 
 /// Niveau d'offre en vigueur : celui du profil, mis à jour uniquement par le
-/// webhook Stripe. Sans compte ou hors ligne : Gratuit. L'app n'a aucun
+/// webhook Stripe. Sans compte : Gratuit. L'app n'a aucun
 /// moyen de le changer elle-même.
 final offreProvider = Provider<NiveauOffre>((ref) {
   return ref.watch(profilProvider).valueOrNull?.plan ?? NiveauOffre.gratuit;

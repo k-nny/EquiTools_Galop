@@ -6,7 +6,7 @@ import '../domain/contenu_galop.dart';
 import '../domain/galop.dart';
 
 /// Source du contenu pédagogique. Pour l'instant : fichiers JSON embarqués dans
-/// l'app. Un lot suivant ajoutera Supabase, avec ces fichiers en secours
+/// l'app. Un lot suivant pourra ajouter un contenu en ligne, avec ces fichiers en secours
 /// hors ligne.
 abstract interface class DepotContenu {
   /// `null` si le Galop n'a pas encore de contenu.

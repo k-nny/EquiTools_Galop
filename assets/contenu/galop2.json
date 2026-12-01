@@ -6,33 +6,73 @@
       "id": "g2-robe-pie",
       "domaine": "connaissance_cheval",
       "type": "qcm",
-      "enonce": "Un cheval avec de grandes taches blanches sur une autre couleur a une robe…",
+      "enonce": "Grandes plaques blanches nettes sur une robe noire : comment nomme-t-on cette robe ?",
       "choix": [
-        "pie",
-        "gris",
-        "isabelle"
+        "Pie noir",
+        "Gris pommelé",
+        "Rouan",
+        "Noir pangaré",
+        "Aubère"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Le pie a de grandes plaques blanches sur une robe colorée (pie noir, pie alezan, pie bai…).",
+      "explication": "Le pie a de grandes taches blanches sur une robe colorée ; on précise la couleur : pie noir, pie alezan, pie bai.",
       "difficulte": 1
     },
     {
       "id": "g2-robe-isabelle",
       "domaine": "connaissance_cheval",
       "type": "qcm",
-      "enonce": "Un cheval au corps jaune ou beige, avec les crins et le bas des membres noirs, est…",
+      "enonce": "Corps jaune ou beige, crins noirs et bas des membres noirs : quelle robe ?",
       "choix": [
-        "isabelle",
-        "alezan",
-        "palomino"
+        "Isabelle",
+        "Palomino",
+        "Alezan clair",
+        "Bai clair",
+        "Souris"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "L'isabelle a le corps jaunâtre, les crins et les extrémités noirs. Le palomino, lui, a le corps doré et les crins clairs.",
-      "difficulte": 1
+      "explication": "L'isabelle a les crins et extrémités noirs. Le palomino a le corps doré mais les crins clairs, presque blancs.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-robe-palomino",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Corps doré et crins blanc crème : quelle robe ?",
+      "choix": [
+        "Palomino",
+        "Isabelle",
+        "Alezan crins lavés",
+        "Gris truité",
+        "Bai doré"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le palomino a le corps couleur or et les crins clairs. L'alezan crins lavés a le corps roux, plus foncé.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-robe-rouan",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Poils blancs mêlés à une robe colorée sur le corps, la tête et les membres restant foncés : c'est…",
+      "choix": [
+        "un rouan",
+        "un gris",
+        "un pie",
+        "un isabelle",
+        "un aubère pangaré"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le rouan garde la tête et les extrémités plus foncées toute sa vie, contrairement au gris qui blanchit partout.",
+      "difficulte": 3
     },
     {
       "id": "g2-liste",
@@ -41,167 +81,803 @@
       "enonce": "Une bande blanche qui descend le long du chanfrein s'appelle…",
       "choix": [
         "une liste",
+        "une étoile",
+        "une belle face",
         "une balzane",
+        "un ladre"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Étoile : petite tache sur le front. Liste : bande le long du chanfrein. Belle face : grande surface blanche qui déborde sur les côtés.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-belle-face",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Une grande marque blanche qui couvre le chanfrein et déborde sur les côtés de la tête est…",
+      "choix": [
+        "une belle face",
+        "une liste large",
+        "une étoile prolongée",
+        "un ladre",
+        "une balzane de tête"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La belle face est plus large que la liste et descend sur les côtés du chanfrein.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-ladre",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Une zone de peau rose, sans pigment, autour des naseaux s'appelle…",
+      "choix": [
+        "du ladre",
+        "une liste",
+        "une belle face",
+        "un épi",
         "une étoile"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La liste descend le long du chanfrein. L'étoile (ou en-tête) est une petite marque blanche sur le front ; la balzane se trouve sur un membre.",
-      "difficulte": 1
+      "explication": "Le ladre est une peau dépigmentée, plus sensible au soleil.",
+      "difficulte": 2
     },
     {
       "id": "g2-balzane",
       "domaine": "connaissance_cheval",
       "type": "qcm",
-      "enonce": "Une marque blanche sur le bas d'un membre s'appelle…",
+      "enonce": "Le blanc d'un membre monte jusqu'au milieu du canon : c'est…",
       "choix": [
         "une balzane",
-        "une liste",
-        "un épi"
+        "un principe de balzane",
+        "une balzane haut chaussée",
+        "une trace de balzane",
+        "un ladre"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "On parle de balzane quand le bas du membre est blanc. Selon la hauteur, on dit principe de balzane, balzane ou balzane haut chaussée.",
-      "difficulte": 1
+      "explication": "Principe de balzane : un peu de blanc juste au-dessus du sabot. Balzane : sur le bas du membre. Haut chaussée : jusqu'au genou ou au jarret, voire au-dessus.",
+      "difficulte": 2
     },
     {
       "id": "g2-oreilles",
       "domaine": "connaissance_cheval",
       "type": "qcm",
-      "enonce": "Un cheval qui pointe ses deux oreilles vers l'avant est en général…",
+      "enonce": "Les deux oreilles pointées vers l'avant, le cheval est le plus souvent…",
       "choix": [
-        "attentif ou curieux",
-        "furieux",
-        "endormi"
+        "attentif, curieux de ce qu'il voit devant lui",
+        "mécontent",
+        "endormi",
+        "malade",
+        "prêt à ruer"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Les oreilles pointées vers l'avant montrent l'attention. Couchées en arrière, elles signalent plutôt le mécontentement.",
+      "explication": "Les oreilles suivent l'attention : vers l'avant, il observe ce qui est devant lui.",
       "difficulte": 1
+    },
+    {
+      "id": "g2-posterieur-repos",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval au box, un postérieur relâché posé sur la pince, tête basse, oreilles détendues : il…",
+      "choix": [
+        "se repose",
+        "menace de ruer",
+        "boite gravement",
+        "a des coliques",
+        "a peur"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le cheval se repose souvent sur trois membres en alternant les postérieurs. Une menace s'accompagne d'oreilles couchées et d'un membre levé vers quelqu'un.",
+      "difficulte": 2
     },
     {
       "id": "g2-angle-mort",
       "domaine": "connaissance_cheval",
       "type": "vrai_faux",
-      "enonce": "Le cheval peut voir un objet posé juste sous son nez sans bouger la tête.",
+      "enonce": "Le cheval voit nettement un objet posé juste sous son nez.",
       "bonne_reponse": [
         1
       ],
-      "explication": "Faux. Il a un angle mort juste devant et sous son nez : il doit bouger la tête ou reculer pour voir ce qui s'y trouve.",
+      "explication": "Faux. Il a un angle mort devant et sous le nez : il bouge la tête ou recule pour voir, et utilise ses vibrisses et son odorat.",
       "difficulte": 2
+    },
+    {
+      "id": "g2-vibrisses",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "À quoi servent les longs poils autour de la bouche, les vibrisses ?",
+      "choix": [
+        "À explorer au toucher ce qui est près du nez, dans l'angle mort",
+        "À chasser les mouches",
+        "À protéger du froid",
+        "À filtrer l'eau en buvant",
+        "Ils n'ont aucun rôle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les vibrisses sont des poils tactiles : le cheval s'en sert pour percevoir ce qu'il ne voit pas sous son nez.",
+      "difficulte": 3
+    },
+    {
+      "id": "g2-lumiere",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Pourquoi un cheval hésite-t-il souvent à entrer dans un manège sombre par grand soleil ?",
+      "choix": [
+        "Ses yeux s'adaptent plus lentement que les nôtres aux changements de lumière",
+        "Il n'aime pas le sable",
+        "Il ne voit pas les couleurs",
+        "Il a peur des murs",
+        "Il entend un écho"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le passage brusque de la lumière à l'ombre l'éblouit un moment : on lui laisse le temps.",
+      "difficulte": 3
+    },
+    {
+      "id": "g2-ordre-seller",
+      "domaine": "soins_cheval",
+      "type": "ordre",
+      "enonce": "Remets dans l'ordre la préparation du cheval.",
+      "choix": [
+        "Panser et curer les pieds",
+        "Poser le tapis et la selle",
+        "Sangler sans serrer, puis progressivement",
+        "Mettre le filet"
+      ],
+      "explication": "On panse d'abord ; on selle ; on sangle progressivement ; le filet se met en dernier, juste avant de partir.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-lever-pied",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pour lever un antérieur en sécurité, on se place…",
+      "choix": [
+        "à côté de l'épaule, face à l'arrière du cheval",
+        "devant le membre, face au cheval",
+        "à genoux à côté du sabot",
+        "derrière le cheval",
+        "sous l'encolure"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Debout, à côté du membre, tourné vers l'arrière : on glisse la main le long du membre jusqu'au paturon et on demande le pied.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-fourchette-noire",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "En curant, tu trouves une fourchette noire, humide, qui sent mauvais. C'est sans doute…",
+      "choix": [
+        "un début d'infection à signaler",
+        "normal pour un cheval ferré",
+        "le signe d'un fer trop serré",
+        "une fourchette en très bonne santé",
+        "de la terre qu'on peut laisser"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une fourchette pourrie (souvent liée à une litière humide) doit être signalée : elle se soigne vite si on la traite tôt.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-pansage-but",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "En plus de nettoyer, le pansage permet surtout…",
+      "choix": [
+        "de vérifier l'absence de blessure, de chaleur ou de gonflement",
+        "de faire maigrir le cheval",
+        "d'user les poils trop longs",
+        "de calmer un cheval qui a des coliques",
+        "de remplacer le travail"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "C'est un moment pour inspecter tout le corps et les membres avant le travail.",
+      "difficulte": 1
     },
     {
       "id": "g2-filet-muserolle",
       "domaine": "pratique_a_pied",
       "type": "qcm",
-      "enonce": "Quelle partie du filet entoure le nez du cheval ?",
+      "enonce": "Quelle pièce du filet entoure le nez du cheval ?",
       "choix": [
         "La muserolle",
-        "La têtière",
-        "Le frontal"
+        "La sous-gorge",
+        "Le frontal",
+        "Le montant",
+        "La têtière"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La muserolle entoure le nez. La têtière passe derrière les oreilles, le frontal devant le front, la sous-gorge sous la gorge.",
+      "explication": "Muserolle : autour du nez. Sous-gorge : sous la gorge. Frontal : sur le front. Montants : le long des joues. Têtière : derrière les oreilles.",
       "difficulte": 1
+    },
+    {
+      "id": "g2-sous-gorge",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Comment règle-t-on la sous-gorge ?",
+      "choix": [
+        "On doit pouvoir passer la largeur d'une main entre elle et la ganache",
+        "Serrée au contact de la gorge",
+        "On passe un seul doigt",
+        "Le plus lâche possible, sans limite",
+        "Elle n'a pas besoin d'être attachée"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Trop serrée, elle gêne la respiration et la flexion de la nuque.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-mors-plis",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Un mors de filet bien réglé…",
+      "choix": [
+        "forme un ou deux petits plis au coin des lèvres",
+        "touche les incisives",
+        "pend sans toucher les commissures",
+        "tire la bouche en formant quatre plis",
+        "se place sur les molaires"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Trop bas, il cogne les dents ; trop haut, il tire sur les commissures.",
+      "difficulte": 2
     },
     {
       "id": "g2-selle-pommeau",
       "domaine": "pratique_a_pied",
       "type": "qcm",
-      "enonce": "La partie avant et relevée de la selle s'appelle…",
+      "enonce": "Comment s'appelle l'avant relevé de la selle ?",
       "choix": [
-        "le pommeau",
-        "le troussequin",
-        "le quartier"
+        "Le pommeau",
+        "Le troussequin",
+        "Le quartier",
+        "Le panneau",
+        "Le siège"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Le pommeau est à l'avant de la selle, le troussequin à l'arrière. Les quartiers sont les parties qui descendent sur les côtés, sous les jambes du cavalier.",
+      "explication": "Pommeau à l'avant, troussequin à l'arrière ; les quartiers descendent sous les jambes ; les panneaux sont le dessous rembourré.",
       "difficulte": 1
     },
     {
-      "id": "g2-ordre-seller",
+      "id": "g2-panneaux",
       "domaine": "pratique_a_pied",
-      "type": "ordre",
-      "enonce": "Remets dans l'ordre les étapes pour préparer un cheval.",
-      "choix": [
-        "Panser le cheval",
-        "Poser le tapis et la selle",
-        "Sangler progressivement",
-        "Mettre le filet"
-      ],
-      "explication": "On panse d'abord, puis on selle et on sangle sans serrer d'un coup. Le filet se met en dernier, juste avant de partir travailler.",
-      "difficulte": 2
-    },
-    {
-      "id": "g2-curer",
-      "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "Pour curer un pied, on passe le cure-pied…",
+      "enonce": "Les panneaux de la selle sont…",
       "choix": [
-        "du talon vers la pince",
-        "de la pince vers le talon",
-        "en cercles"
+        "le dessous rembourré, en contact avec le dos",
+        "les côtés sous les jambes du cavalier",
+        "l'arrière relevé",
+        "les attaches de la sangle",
+        "les étrivières"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "On cure du talon vers la pince, en suivant les côtés de la fourchette sans la piquer.",
+      "explication": "Les panneaux répartissent le poids sur les muscles du dos, de part et d'autre de la colonne.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-selle-garrot",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Une selle bien posée…",
+      "choix": [
+        "ne touche pas le garrot et laisse l'épaule libre",
+        "est posée sur le garrot pour tenir",
+        "recouvre l'épaule pour la protéger",
+        "est placée sur les reins",
+        "touche la colonne vertébrale"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On doit pouvoir passer quelques doigts entre l'arcade et le garrot ; la selle se pose en arrière de l'épaule.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-transition",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Passer du trot au pas est une transition…",
+      "choix": [
+        "descendante",
+        "montante",
+        "latérale",
+        "rassemblée",
+        "allongée"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Descendante : vers une allure plus lente. Montante : vers une allure plus rapide.",
       "difficulte": 1
     },
     {
       "id": "g2-volte",
       "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "Une volte est…",
+      "enonce": "Quel est le diamètre d'une volte ?",
       "choix": [
-        "un petit cercle",
-        "une ligne droite d'une lettre à l'autre",
-        "un arrêt"
+        "Entre 6 et 10 mètres",
+        "20 mètres",
+        "Entre 12 et 15 mètres",
+        "La longueur de la carrière",
+        "3 mètres"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La volte est un petit cercle, en général de 6 à 10 m de diamètre. Le cercle, lui, fait toute la largeur de la carrière (20 m).",
+      "explication": "La volte est un petit cercle de 6, 8 ou 10 m. Le cercle, lui, fait 20 m, toute la largeur de la carrière.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-cercle",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Dans une carrière de 20 m de large, un cercle fait…",
+      "choix": [
+        "20 mètres de diamètre",
+        "10 mètres de diamètre",
+        "40 mètres de diamètre",
+        "6 mètres de diamètre",
+        "toute la longueur de la carrière"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le cercle touche les deux grands côtés : il fait toute la largeur, 20 m.",
       "difficulte": 1
     },
     {
       "id": "g2-demi-volte",
       "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "Une demi-volte permet…",
+      "enonce": "La demi-volte se compose…",
       "choix": [
-        "de changer de main",
-        "de rester à la même main",
-        "de s'arrêter"
+        "d'un demi-cercle puis d'une oblique qui ramène à la piste à l'autre main",
+        "d'une oblique puis d'un demi-cercle",
+        "d'un cercle complet",
+        "d'une ligne droite de E à B",
+        "de deux voltes enchaînées"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La demi-volte est un demi-cercle suivi d'une oblique qui ramène sur la piste à l'autre main.",
+      "explication": "Demi-volte : demi-cercle puis oblique. Demi-volte renversée : oblique puis demi-cercle. Les deux changent de main.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-demi-volte-renversee",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Dans une demi-volte renversée, on fait…",
+      "choix": [
+        "d'abord l'oblique, puis le demi-cercle",
+        "d'abord le demi-cercle, puis l'oblique",
+        "un cercle entier en reculant",
+        "une serpentine",
+        "un arrêt puis un demi-tour"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Renversée : l'ordre est inversé par rapport à la demi-volte.",
+      "difficulte": 3
+    },
+    {
+      "id": "g2-doubler",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Doubler dans la largeur, c'est…",
+      "choix": [
+        "traverser la carrière d'un grand côté à l'autre et reprendre la piste à la même main",
+        "traverser en diagonale et changer de main",
+        "faire un demi-cercle",
+        "suivre la ligne du milieu de A à C",
+        "repasser deux fois au même endroit"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Doubler ne change pas de main : à l'arrivée, on tourne du même côté qu'avant.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-diagonal-trot",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Au trot enlevé, sur le bon diagonal, le cavalier est assis quand…",
+      "choix": [
+        "l'antérieur extérieur se pose",
+        "l'antérieur intérieur se pose",
+        "les deux postérieurs se posent",
+        "le cheval est en suspension",
+        "la tête du cheval monte"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On trotte sur le diagonal extérieur : assis quand l'antérieur extérieur (et le postérieur intérieur) se pose.",
+      "difficulte": 3
+    },
+    {
+      "id": "g2-changer-diagonal",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Comment change-t-on de diagonal au trot enlevé ?",
+      "choix": [
+        "En restant assis un temps de plus",
+        "En se levant deux fois de suite",
+        "En passant au pas",
+        "En changeant de main avec les rênes",
+        "En s'arrêtant"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un temps assis de plus, et l'on se lève maintenant sur l'autre diagonal.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-equilibre",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "En position d'équilibre (pour sauter), le cavalier…",
+      "choix": [
+        "quitte la selle, buste incliné, talons bas, mains avancées",
+        "s'assoit au fond de la selle, buste droit",
+        "se penche en arrière, jambes en avant",
+        "se met debout, jambes tendues",
+        "garde les mains collées au ventre"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les fesses au-dessus de la selle, le poids dans les talons, les mains qui suivent l'encolure.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-abord",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pour aborder un petit obstacle, le cavalier…",
+      "choix": [
+        "arrive droit, au centre, en regardant au-delà de l'obstacle",
+        "arrive en biais pour gagner du temps",
+        "regarde la barre jusqu'au saut",
+        "accélère au dernier moment",
+        "lâche le contact avant l'abord"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le regard au-delà de l'obstacle aide à garder la direction et l'équilibre.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-tirer-saut",
+      "domaine": "pratique_a_cheval",
+      "type": "vrai_faux",
+      "enonce": "Pendant le saut, le cavalier tire sur les rênes pour aider le cheval à monter.",
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Faux. Les mains avancent pour laisser l'encolure s'étendre ; tirer gêne le cheval et peut provoquer une faute ou un refus.",
       "difficulte": 1
     },
     {
-      "id": "g2-diagonale",
+      "id": "g2-ffe-licence",
+      "domaine": "connaissances_generales",
+      "type": "vrai_faux",
+      "enonce": "Pour passer un Galop, il faut être titulaire d'une licence FFE.",
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Vrai. Les Galops sont enregistrés sur la licence fédérale du cavalier.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-reprise-regle",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Un cavalier au pas croise un cavalier au trot sur la piste. Qui laisse la piste ?",
+      "choix": [
+        "Le cavalier le plus lent se met à l'intérieur",
+        "Le cavalier le plus rapide",
+        "Celui qui est à main droite",
+        "Celui qui est arrivé en dernier",
+        "Personne, ils se croisent sur la piste"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La piste revient à l'allure la plus rapide ; le cavalier plus lent se décale vers l'intérieur.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-carriere-milieu-d",
       "domaine": "pratique_a_cheval",
       "type": "figure",
-      "enonce": "Tu changes de main par la diagonale à partir de H. Par quelle lettre arrives-tu ?",
+      "enonce": "Sur la ligne du milieu, quel point se trouve à hauteur de K et de F ?",
       "choix": [
-        "F",
-        "M",
-        "B",
+        "D",
+        "L",
+        "X",
+        "I",
+        "G",
         "K"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La diagonale part d'une lettre de coin, passe par X et arrive au coin opposé : H, X, puis F.",
+      "explication": "La ligne du milieu, de A vers C, porte D, L, X, I et G. Chacun est à hauteur d'une paire de lettres : D (K-F), L (V-P), X (E-B), I (S-R), G (H-M). Ces points ne sont pas marqués au sol.",
+      "difficulte": 2,
+      "figure": {
+        "lettres_masquees": [
+          "D"
+        ],
+        "lettres_surlignees": [
+          "K",
+          "F"
+        ]
+      }
+    },
+    {
+      "id": "g2-carriere-milieu-l",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Sur la ligne du milieu, quel point se trouve à hauteur de V et de P ?",
+      "choix": [
+        "L",
+        "D",
+        "X",
+        "I",
+        "G",
+        "V"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La ligne du milieu, de A vers C, porte D, L, X, I et G. Chacun est à hauteur d'une paire de lettres : D (K-F), L (V-P), X (E-B), I (S-R), G (H-M). Ces points ne sont pas marqués au sol.",
+      "difficulte": 2,
+      "figure": {
+        "lettres_masquees": [
+          "L"
+        ],
+        "lettres_surlignees": [
+          "V",
+          "P"
+        ]
+      }
+    },
+    {
+      "id": "g2-carriere-milieu-x",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Sur la ligne du milieu, quel point se trouve à hauteur de E et de B ?",
+      "choix": [
+        "X",
+        "D",
+        "L",
+        "I",
+        "G",
+        "E"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La ligne du milieu, de A vers C, porte D, L, X, I et G. Chacun est à hauteur d'une paire de lettres : D (K-F), L (V-P), X (E-B), I (S-R), G (H-M). Ces points ne sont pas marqués au sol.",
+      "difficulte": 2,
+      "figure": {
+        "lettres_masquees": [
+          "X"
+        ],
+        "lettres_surlignees": [
+          "E",
+          "B"
+        ]
+      }
+    },
+    {
+      "id": "g2-carriere-milieu-i",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Sur la ligne du milieu, quel point se trouve à hauteur de S et de R ?",
+      "choix": [
+        "I",
+        "D",
+        "L",
+        "X",
+        "G",
+        "S"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La ligne du milieu, de A vers C, porte D, L, X, I et G. Chacun est à hauteur d'une paire de lettres : D (K-F), L (V-P), X (E-B), I (S-R), G (H-M). Ces points ne sont pas marqués au sol.",
+      "difficulte": 2,
+      "figure": {
+        "lettres_masquees": [
+          "I"
+        ],
+        "lettres_surlignees": [
+          "S",
+          "R"
+        ]
+      }
+    },
+    {
+      "id": "g2-carriere-milieu-g",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Sur la ligne du milieu, quel point se trouve à hauteur de H et de M ?",
+      "choix": [
+        "G",
+        "D",
+        "L",
+        "X",
+        "I",
+        "H"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La ligne du milieu, de A vers C, porte D, L, X, I et G. Chacun est à hauteur d'une paire de lettres : D (K-F), L (V-P), X (E-B), I (S-R), G (H-M). Ces points ne sont pas marqués au sol.",
+      "difficulte": 2,
+      "figure": {
+        "lettres_masquees": [
+          "G"
+        ],
+        "lettres_surlignees": [
+          "H",
+          "M"
+        ]
+      }
+    },
+    {
+      "id": "g2-carriere-diag-k",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Tu changes de main par la grande diagonale en partant de K. Par quelle lettre reprends-tu la piste ?",
+      "choix": [
+        "M",
+        "F",
+        "H",
+        "B",
+        "E",
+        "C"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La grande diagonale relie deux coins opposés en passant par X : K, X, puis M. On y change de main.",
+      "difficulte": 2,
+      "figure": {
+        "trace": [
+          "K",
+          "X",
+          "M"
+        ],
+        "lettres_masquees": [
+          "M"
+        ],
+        "lettres_surlignees": [
+          "K"
+        ]
+      }
+    },
+    {
+      "id": "g2-carriere-diag-m",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Tu changes de main par la grande diagonale en partant de M. Par quelle lettre reprends-tu la piste ?",
+      "choix": [
+        "K",
+        "H",
+        "F",
+        "B",
+        "E",
+        "C"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La grande diagonale relie deux coins opposés en passant par X : M, X, puis K. On y change de main.",
+      "difficulte": 2,
+      "figure": {
+        "trace": [
+          "M",
+          "X",
+          "K"
+        ],
+        "lettres_masquees": [
+          "K"
+        ],
+        "lettres_surlignees": [
+          "M"
+        ]
+      }
+    },
+    {
+      "id": "g2-carriere-diag-f",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Tu changes de main par la grande diagonale en partant de F. Par quelle lettre reprends-tu la piste ?",
+      "choix": [
+        "H",
+        "K",
+        "M",
+        "B",
+        "E",
+        "C"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La grande diagonale relie deux coins opposés en passant par X : F, X, puis H. On y change de main.",
+      "difficulte": 2,
+      "figure": {
+        "trace": [
+          "F",
+          "X",
+          "H"
+        ],
+        "lettres_masquees": [
+          "H"
+        ],
+        "lettres_surlignees": [
+          "F"
+        ]
+      }
+    },
+    {
+      "id": "g2-carriere-diag-h",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Tu changes de main par la grande diagonale en partant de H. Par quelle lettre reprends-tu la piste ?",
+      "choix": [
+        "F",
+        "M",
+        "K",
+        "B",
+        "E",
+        "C"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La grande diagonale relie deux coins opposés en passant par X : H, X, puis F. On y change de main.",
       "difficulte": 2,
       "figure": {
         "trace": [
@@ -218,93 +894,85 @@
       }
     },
     {
-      "id": "g2-doubler",
+      "id": "g2-carriere-face-s",
       "domaine": "pratique_a_cheval",
       "type": "figure",
-      "enonce": "Tu doubles dans la largeur à partir de E. Vers quelle lettre vas-tu ?",
+      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de S ?",
       "choix": [
-        "B",
-        "C",
-        "A",
-        "M"
+        "R",
+        "K",
+        "V",
+        "E",
+        "H",
+        "S"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Doubler dans la largeur, c'est traverser la carrière en ligne droite d'un grand côté à l'autre : de E vers B.",
+      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de S, c'est R.",
       "difficulte": 1,
       "figure": {
-        "trace": [
-          "E",
-          "X",
-          "B"
-        ],
         "lettres_masquees": [
-          "B"
+          "R"
         ],
         "lettres_surlignees": [
-          "E"
+          "S"
         ]
       }
     },
     {
-      "id": "g2-diagonal-trot",
+      "id": "g2-carriere-face-r",
       "domaine": "pratique_a_cheval",
-      "type": "qcm",
-      "enonce": "Au trot enlevé, à quel moment le cavalier est-il assis s'il trotte sur le bon diagonal ?",
+      "type": "figure",
+      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de R ?",
       "choix": [
-        "Quand l'antérieur extérieur se pose",
-        "Quand l'antérieur intérieur se pose",
-        "N'importe quand"
+        "S",
+        "K",
+        "V",
+        "E",
+        "H",
+        "F"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "On s'assoit quand l'antérieur extérieur se pose (et donc le postérieur intérieur). Pour changer de diagonal, on reste assis un temps de plus.",
-      "difficulte": 3
+      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de R, c'est S.",
+      "difficulte": 1,
+      "figure": {
+        "lettres_masquees": [
+          "S"
+        ],
+        "lettres_surlignees": [
+          "R"
+        ]
+      }
     },
     {
-      "id": "g2-equilibre",
+      "id": "g2-carriere-face-p",
       "domaine": "pratique_a_cheval",
-      "type": "qcm",
-      "enonce": "En position d'équilibre pour sauter, le cavalier…",
+      "type": "figure",
+      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de P ?",
       "choix": [
-        "se soulève de la selle, buste incliné vers l'avant",
-        "s'assoit au fond de la selle",
-        "se penche en arrière"
+        "V",
+        "K",
+        "E",
+        "S",
+        "H",
+        "F"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "En équilibre, les fesses quittent la selle, le buste s'incline, les talons descendent et les mains avancent pour suivre l'encolure.",
-      "difficulte": 1
-    },
-    {
-      "id": "g2-sabot-transition",
-      "domaine": "pratique_a_cheval",
-      "type": "qcm",
-      "enonce": "Passer du pas au trot est une transition…",
-      "choix": [
-        "montante",
-        "descendante",
-        "latérale"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Une transition montante passe à une allure plus rapide ; une transition descendante à une allure plus lente.",
-      "difficulte": 1
-    },
-    {
-      "id": "g2-ffe-licence",
-      "domaine": "connaissances_generales",
-      "type": "vrai_faux",
-      "enonce": "Pour passer un Galop, il faut être titulaire d'une licence FFE.",
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Vrai. Les Galops sont enregistrés sur la licence fédérale du cavalier.",
-      "difficulte": 1
+      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de P, c'est V.",
+      "difficulte": 1,
+      "figure": {
+        "lettres_masquees": [
+          "V"
+        ],
+        "lettres_surlignees": [
+          "P"
+        ]
+      }
     }
   ],
   "fiches": [
@@ -405,6 +1073,41 @@
       "titre": "Sauter un petit obstacle",
       "rang": 14,
       "contenu": "Au Galop 2, on franchit de petits obstacles isolés en restant équilibré.\n\n## La position d'équilibre\n- Les fesses quittent la selle.\n- Le buste s'incline vers l'avant.\n- Les talons descendent, les genoux restent souples.\n- Les mains avancent pour suivre le mouvement de l'encolure.\n\n## L'abord\n- On regarde l'obstacle, puis plus loin, au-delà.\n- On arrive droit, au milieu, avec une allure régulière.\n- On garde les jambes au contact pour que le cheval reste en avant.\n\n## Après l'obstacle\nOn continue tout droit quelques foulées, on reprend son équilibre, puis on tourne. On ne tire jamais sur la bouche du cheval pendant le saut."
+    },
+    {
+      "id": "g2-fiche-circulation",
+      "domaine": "connaissances_generales",
+      "titre": "Les règles de circulation en carrière",
+      "rang": 15,
+      "contenu": "Quand plusieurs cavaliers travaillent en même temps, des règles communes évitent les accidents.\n\n## Se croiser\nDeux cavaliers en sens inverse se croisent main gauche contre main gauche, comme des voitures qui gardent leur droite.\n\n## Partager la piste\n- L'allure la plus rapide a la priorité sur la piste : au pas, on se décale vers l'intérieur.\n- On ne s'arrête jamais sur la piste : on se met au centre.\n- On annonce à voix haute ce que l'on fait : « je passe », « je m'arrête », « piste ».\n\n## Les distances\n- Une longueur de cheval au minimum derrière un autre cheval.\n- On ne passe pas tout près de la croupe d'un cheval inconnu.\n- Un ruban rouge dans la queue signale un cheval qui peut ruer : on garde encore plus de distance.\n\n## Entrer et sortir\nOn demande avant d'ouvrir la porte, on entre au pas, et on referme derrière soi."
+    },
+    {
+      "id": "g2-fiche-galop-cavalier",
+      "domaine": "pratique_a_cheval",
+      "titre": "Le galop pour le cavalier",
+      "rang": 16,
+      "contenu": "Au Galop 2, le cavalier galope en groupe, sur la piste, en gardant son équilibre.\n\n## Comprendre le mouvement\nLe galop est une allure basculée : le cheval monte et descend à chaque foulée. Le cavalier accompagne ce balancement avec son bassin, sans le subir.\n\n## La position\n- Assis, le dos souple, le buste légèrement en avant ou droit selon la consigne.\n- Ou en équilibre, les fesses juste au-dessus de la selle.\n- Les mains suivent le mouvement de l'encolure d'avant en arrière.\n- Les talons restent bas, les jambes au contact.\n\n## Demander le galop\nAu début, l'enseignant aide en choisissant le coin de la carrière. Le cavalier s'assoit, la jambe intérieure pousse à la sangle, la jambe extérieure recule un peu.\n\n## Repasser au trot\nOn se grandit, on ferme les doigts, et on reprend le trot enlevé sur le bon diagonal."
+    },
+    {
+      "id": "g2-fiche-protections",
+      "domaine": "pratique_a_pied",
+      "titre": "Les protections et l'entretien des crins",
+      "rang": 17,
+      "contenu": "## Protéger les membres\n- Les guêtres : autour du canon, elles protègent des coups que le cheval peut se donner.\n- Les cloches : autour du sabot, elles protègent les talons et les couronnes, notamment à l'obstacle.\n- Les bandes de travail : posées avec un sous-bande, elles demandent de l'entraînement pour ne pas serrer.\nOn les pose propres, sans pli ni sable dessous.\n\n## Entretenir la crinière et la queue\n- On démêle la crinière avec un peigne ou les doigts, mèche par mèche.\n- Pour la queue, on sépare les crins à la main plutôt que de brosser fort : un crin arraché met longtemps à repousser.\n- On ne coupe pas la crinière ni la queue sans l'accord du propriétaire.\n\n## Les ranger\nLes protections se brossent ou se lavent après usage et se rangent par paires."
+    },
+    {
+      "id": "g2-fiche-figures-60",
+      "domaine": "pratique_a_cheval",
+      "titre": "Les figures dans une carrière de 20 × 60",
+      "rang": 18,
+      "contenu": "Dans la grande carrière de dressage, les figures gardent leur nom, mais les repères changent.\n\n## La grande diagonale\nElle relie deux coins opposés en passant par X : K-X-M, M-X-K, F-X-H ou H-X-F. On change de main.\n\n## Les demi-diagonales\nElles partent d'une lettre de coin et arrivent au milieu du grand côté opposé, par exemple de F à E ou de K à B. Elles permettent de changer de main sur une distance plus courte.\n\n## Doubler\nDans la largeur, on traverse en ligne droite entre deux lettres qui se font face : V-P, E-B ou S-R. On reprend la piste à la même main.\n\n## Les cercles\nUn cercle de 20 m peut se tracer en A, en C, ou au centre (en X). Il touche les deux grands côtés et ne suit jamais le mur.\n\n## Repérer la ligne du milieu\nD, L, X, I et G sont alignés de A vers C, à hauteur des paires de lettres. Ils servent pour les arrêts et les départs sur la ligne du milieu."
+    },
+    {
+      "id": "g2-fiche-troupeau-hierarchie",
+      "domaine": "connaissance_cheval",
+      "titre": "La hiérarchie dans le troupeau",
+      "rang": 19,
+      "contenu": "Dans un groupe de chevaux, chacun a sa place. Cette hiérarchie limite les bagarres.\n\n## Comment elle s'établit\nPar des menaces plus que par des coups : oreilles couchées, tête tendue, menace de morsure ou de ruade. Le cheval qui cède s'écarte.\n\n## Ce que l'on observe\n- Certains chevaux mangent et boivent en premier.\n- Les chevaux ont des affinités : ils se grattent mutuellement le garrot et restent ensemble.\n- Un nouveau venu est souvent mis à l'écart quelques jours.\n\n## Ce que cela change pour nous\n- Au pré, on n'entre pas au milieu d'un groupe avec un seau de nourriture : cela déclenche des bousculades.\n- On évite de mettre côte à côte, à l'attache, deux chevaux qui ne s'entendent pas.\n- Pour l'homme aussi, le cheval cherche des repères : un geste calme et cohérent le rassure."
     }
   ]
 }

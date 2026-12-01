@@ -1,22 +1,27 @@
+import 'package:firebase_core/firebase_core.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 
 import 'app.dart';
-import 'comptes/config.dart';
 import 'comptes/service_compte.dart';
 import 'data/depot_local.dart';
+import 'firebase_options.dart';
 import 'state/providers.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final preferences = await SharedPreferences.getInstance();
 
+  // Comptes EquiTools (Firebase) si la configuration est présente ;
+  // sinon l'app reste utilisable sans compte, en Gratuit.
   ServiceCompte service = const ServiceCompteAbsent();
-  if (comptesConfigures) {
-    await Supabase.initialize(url: supabaseUrl, anonKey: supabaseAnonKey);
-    service = ServiceCompteSupabase(Supabase.instance.client);
+  try {
+    await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+    service = ServiceCompteFirebase();
+  } catch (erreur) {
+    debugPrint('Comptes désactivés : $erreur');
   }
 
   runApp(

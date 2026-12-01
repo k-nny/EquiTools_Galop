@@ -46,3 +46,13 @@ List<TauxDomaine> calculerProgression(String galopId, Iterable<ReponseDonnee> re
       ),
   ];
 }
+
+/// Dernière fois où chaque question a été posée, pour renouveler les quiz.
+Map<String, DateTime> dernieresVues(Iterable<ReponseDonnee> reponses) {
+  final vues = <String, DateTime>{};
+  for (final r in reponses) {
+    final avant = vues[r.questionId];
+    if (avant == null || r.le.isAfter(avant)) vues[r.questionId] = r.le;
+  }
+  return vues;
+}

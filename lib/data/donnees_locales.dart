@@ -22,7 +22,7 @@ enum TrancheAge {
 }
 
 /// Ce que l'app garde sur le téléphone. Le niveau d'offre n'y est pas :
-/// il vient du compte (profil Supabase mis à jour par Stripe).
+/// il vient du compte (profil Firestore mis à jour par Stripe).
 class DonneesLocales {
   const DonneesLocales({
     this.galopVise = 1,

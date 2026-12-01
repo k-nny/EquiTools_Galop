@@ -1,0 +1,31 @@
+// Règles Firestore d'EquiTools Galop.
+// À AJOUTER dans le fichier firestore.rules du projet Firebase EquiTools
+// (commun à Dressage et au GPS), à l'intérieur de :
+//   service cloud.firestore { match /databases/{database}/documents { … } }
+// Ne pas remplacer les règles existantes de Dressage et du GPS.
+
+    // Profil EquiTools Galop d'un utilisateur.
+    // plan, planFinLe, stripeCustomerId et stripeSubscriptionId ne sont écrits
+    // que par le serveur (Firebase Admin, webhook Stripe), qui ignore ces règles :
+    // l'app ne peut pas changer d'offre sans paiement.
+    match /galop_profils/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+
+      allow create: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['pseudo', 'trancheAge', 'consentementParent', 'plan', 'creeLe'])
+        && request.resource.data.plan == 'gratuit'
+        && request.resource.data.pseudo is string
+        && request.resource.data.pseudo.size() >= 2
+        && request.resource.data.pseudo.size() <= 30
+        && request.resource.data.trancheAge in ['moins_15', '15_plus']
+        && request.resource.data.consentementParent is bool
+        && request.resource.data.creeLe == request.time;
+
+      allow update: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['pseudo'])
+        && request.resource.data.pseudo is string
+        && request.resource.data.pseudo.size() >= 2
+        && request.resource.data.pseudo.size() <= 30;
+
+      allow delete: if false;
+    }

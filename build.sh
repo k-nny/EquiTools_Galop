@@ -34,9 +34,13 @@ if [ -z "${INCLURE_BROUILLONS:-}" ]; then
 fi
 echo "→ INCLURE_BROUILLONS=${INCLURE_BROUILLONS} (VERCEL_ENV=${VERCEL_ENV:-local})"
 
-# Comptes : URL et clé publique (anon) Supabase. Sans elles, l'app marche
-# sans compte (offre Gratuit). L'API Stripe est servie par le même domaine.
+# Comptes : configuration web Firebase (valeurs publiques). Sans elle, et
+# tant que lib/firebase_options.dart n'est pas généré par flutterfire,
+# l'app marche sans compte (offre Gratuit). L'API Stripe est sur le même domaine.
 flutter build web --release \
   --dart-define=INCLURE_BROUILLONS="${INCLURE_BROUILLONS}" \
-  --dart-define=SUPABASE_URL="${SUPABASE_URL:-}" \
-  --dart-define=SUPABASE_ANON_KEY="${SUPABASE_ANON_KEY:-}"
+  --dart-define=FIREBASE_API_KEY="${FIREBASE_WEB_API_KEY:-}" \
+  --dart-define=FIREBASE_APP_ID="${FIREBASE_WEB_APP_ID:-}" \
+  --dart-define=FIREBASE_PROJECT_ID="${FIREBASE_PROJECT_ID:-}" \
+  --dart-define=FIREBASE_MESSAGING_SENDER_ID="${FIREBASE_MESSAGING_SENDER_ID:-}" \
+  --dart-define=FIREBASE_AUTH_DOMAIN="${FIREBASE_AUTH_DOMAIN:-}"

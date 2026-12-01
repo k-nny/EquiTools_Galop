@@ -1,25 +1,16 @@
 // Logique des fonctions Vercel, avec dépendances injectées (testables).
+//   auth    : { verifierJeton(jeton) → {id, email} | null }
+//   profils : { lire(uid), maj(uid, champs), trouverParClient(clientId), supprimer(uid) }
+//   stripe  : client Stripe
 
 import { appliquerMaj, majDepuisEvenement } from './abonnement.js';
 import { jetonBearer, lireCorpsBrut, lireJson, repondre, urlApp } from './http.js';
 import { prixPour } from './offres.js';
 
-async function utilisateurConnecte(req, supabase) {
+async function utilisateurConnecte(req, auth) {
   const jeton = jetonBearer(req);
   if (!jeton) return null;
-  const { data, error } = await supabase.auth.getUser(jeton);
-  if (error || !data?.user) return null;
-  return data.user;
-}
-
-async function lireProfil(supabase, userId) {
-  const { data, error } = await supabase
-    .from('profils')
-    .select('id, plan, stripe_customer_id, stripe_subscription_id')
-    .eq('id', userId)
-    .maybeSingle();
-  if (error) throw new Error(`Supabase : ${error.message}`);
-  return data;
+  return auth.verifierJeton(jeton);
 }
 
 async function sessionPortail(stripe, clientId, env) {
@@ -32,10 +23,10 @@ async function sessionPortail(stripe, clientId, env) {
 }
 
 /** POST /api/checkout {niveau, periode} → {url} vers Stripe Checkout. */
-export function creerCheckout({ stripe, supabase, env }) {
+export function creerCheckout({ stripe, auth, profils, env }) {
   return async (req, res) => {
     if (req.method !== 'POST') return repondre(res, 405, { erreur: 'methode' });
-    const utilisateur = await utilisateurConnecte(req, supabase);
+    const utilisateur = await utilisateurConnecte(req, auth);
     if (!utilisateur) return repondre(res, 401, { erreur: 'non_connecte' });
 
     let corps;
@@ -48,28 +39,24 @@ export function creerCheckout({ stripe, supabase, env }) {
     if (choix.erreur === 'offre_inconnue') return repondre(res, 400, { erreur: choix.erreur });
     if (choix.erreur) return repondre(res, 500, { erreur: choix.erreur });
 
-    const profil = await lireProfil(supabase, utilisateur.id);
+    const profil = await profils.lire(utilisateur.id);
     if (!profil) return repondre(res, 404, { erreur: 'profil_absent' });
 
     // Déjà abonné : changer d'offre ou résilier passe par le portail Stripe,
     // pour ne jamais créer deux abonnements en parallèle.
-    if (profil.stripe_subscription_id && profil.stripe_customer_id) {
-      const url = await sessionPortail(stripe, profil.stripe_customer_id, env);
+    if (profil.stripeSubscriptionId && profil.stripeCustomerId) {
+      const url = await sessionPortail(stripe, profil.stripeCustomerId, env);
       return repondre(res, 200, { url, portail: true });
     }
 
-    let clientId = profil.stripe_customer_id;
+    let clientId = profil.stripeCustomerId;
     if (!clientId) {
       const client = await stripe.customers.create({
-        email: utilisateur.email,
-        metadata: { user_id: utilisateur.id },
+        email: utilisateur.email ?? undefined,
+        metadata: { user_id: utilisateur.id, app: 'equitools-galop' },
       });
       clientId = client.id;
-      const { error } = await supabase
-        .from('profils')
-        .update({ stripe_customer_id: clientId })
-        .eq('id', utilisateur.id);
-      if (error) throw new Error(`Supabase : ${error.message}`);
+      await profils.maj(utilisateur.id, { stripeCustomerId: clientId });
     }
 
     const app = urlApp(env);
@@ -78,7 +65,7 @@ export function creerCheckout({ stripe, supabase, env }) {
       customer: clientId,
       client_reference_id: utilisateur.id,
       line_items: [{ price: choix.prix, quantity: 1 }],
-      subscription_data: { metadata: { user_id: utilisateur.id } },
+      subscription_data: { metadata: { user_id: utilisateur.id, app: 'equitools-galop' } },
       metadata: { user_id: utilisateur.id },
       success_url: `${app}/?paiement=ok`,
       cancel_url: `${app}/?paiement=annule`,
@@ -89,20 +76,20 @@ export function creerCheckout({ stripe, supabase, env }) {
 }
 
 /** POST /api/portail → {url} du portail Stripe (changer d'offre, résilier, factures). */
-export function creerPortail({ stripe, supabase, env }) {
+export function creerPortail({ stripe, auth, profils, env }) {
   return async (req, res) => {
     if (req.method !== 'POST') return repondre(res, 405, { erreur: 'methode' });
-    const utilisateur = await utilisateurConnecte(req, supabase);
+    const utilisateur = await utilisateurConnecte(req, auth);
     if (!utilisateur) return repondre(res, 401, { erreur: 'non_connecte' });
-    const profil = await lireProfil(supabase, utilisateur.id);
-    if (!profil?.stripe_customer_id) return repondre(res, 400, { erreur: 'aucun_abonnement' });
-    const url = await sessionPortail(stripe, profil.stripe_customer_id, env);
+    const profil = await profils.lire(utilisateur.id);
+    if (!profil?.stripeCustomerId) return repondre(res, 400, { erreur: 'aucun_abonnement' });
+    const url = await sessionPortail(stripe, profil.stripeCustomerId, env);
     return repondre(res, 200, { url });
   };
 }
 
 /** POST /api/webhook : événements Stripe signés → mise à jour du plan. */
-export function creerWebhook({ stripe, supabase, env }) {
+export function creerWebhook({ stripe, profils, env }) {
   return async (req, res) => {
     if (req.method !== 'POST') return repondre(res, 405, { erreur: 'methode' });
     let evenement;
@@ -118,29 +105,27 @@ export function creerWebhook({ stripe, supabase, env }) {
     }
     const maj = await majDepuisEvenement(evenement, { stripe, env });
     if (!maj) return repondre(res, 200, { recu: true, ignore: evenement.type });
-    const resultat = await appliquerMaj(maj, supabase);
+    const resultat = await appliquerMaj(maj, profils);
     return repondre(res, 200, { recu: true, ...resultat });
   };
 }
 
 /**
- * POST /api/supprimer-compte : droit à l'effacement (RGPD).
- * Résilie l'abonnement Stripe, puis supprime le profil (et en cascade les
- * réponses et quiz) et le compte Supabase.
+ * POST /api/supprimer-donnees : droit à l'effacement pour EquiTools Galop.
+ * Résilie l'abonnement Stripe et supprime le profil Galop. Le compte
+ * EquiTools (Firebase Auth), commun à Dressage et au GPS, n'est pas supprimé
+ * ici : sa suppression relève d'un parcours propre à toute la gamme.
  */
-export function creerSuppressionCompte({ stripe, supabase }) {
+export function creerSuppressionDonnees({ stripe, auth, profils }) {
   return async (req, res) => {
     if (req.method !== 'POST') return repondre(res, 405, { erreur: 'methode' });
-    const utilisateur = await utilisateurConnecte(req, supabase);
+    const utilisateur = await utilisateurConnecte(req, auth);
     if (!utilisateur) return repondre(res, 401, { erreur: 'non_connecte' });
-    const profil = await lireProfil(supabase, utilisateur.id);
-    if (profil?.stripe_subscription_id) {
-      await stripe.subscriptions.cancel(profil.stripe_subscription_id);
+    const profil = await profils.lire(utilisateur.id);
+    if (profil?.stripeSubscriptionId) {
+      await stripe.subscriptions.cancel(profil.stripeSubscriptionId);
     }
-    const { error: erreurProfil } = await supabase.from('profils').delete().eq('id', utilisateur.id);
-    if (erreurProfil) throw new Error(`Supabase : ${erreurProfil.message}`);
-    const { error } = await supabase.auth.admin.deleteUser(utilisateur.id);
-    if (error) throw new Error(`Supabase : ${error.message}`);
+    await profils.supprimer(utilisateur.id);
     return repondre(res, 200, { supprime: true });
   };
 }

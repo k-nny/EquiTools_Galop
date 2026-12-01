@@ -116,7 +116,11 @@ class _FormulaireConnexionState extends ConsumerState<_FormulaireConnexion> {
     if (!_cle.currentState!.validate()) return;
     setState(() => _enCours = true);
     try {
-      await ref.read(serviceCompteProvider).connecter(email: _email.text, motDePasse: _motDePasse.text);
+      await ref.read(serviceCompteProvider).connecter(
+            email: _email.text,
+            motDePasse: _motDePasse.text,
+            trancheAge: ref.read(trancheAgeProvider) ?? TrancheAge.quinzeEtPlus,
+          );
     } catch (e) {
       if (mounted) afficherErreur(context, e);
     } finally {
@@ -207,7 +211,7 @@ class _FormulaireInscriptionState extends ConsumerState<_FormulaireInscription> 
     }
     setState(() => _enCours = true);
     try {
-      final resultat = await ref.read(serviceCompteProvider).inscrire(
+      await ref.read(serviceCompteProvider).inscrire(
             email: _email.text,
             motDePasse: _motDePasse.text,
             pseudo: _pseudo.text,
@@ -215,19 +219,9 @@ class _FormulaireInscriptionState extends ConsumerState<_FormulaireInscription> 
             consentementParent: moinsDe15 && _consentement,
           );
       if (!mounted) return;
-      if (resultat == ResultatInscription.confirmationEnvoyee) {
-        await showDialog<void>(
-          context: context,
-          builder: (context) => AlertDialog(
-            title: const Text('Vérifie ta boîte mail'),
-            content: Text(
-              'Un lien de confirmation a été envoyé à ${_email.text.trim()}. '
-              'Ouvre-le, puis reviens te connecter.',
-            ),
-            actions: [TextButton(onPressed: () => Navigator.of(context).pop(), child: const Text('OK'))],
-          ),
-        );
-      }
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Compte créé. Un e-mail de vérification a été envoyé à ${_email.text.trim()}.')),
+      );
     } catch (e) {
       if (mounted) afficherErreur(context, e);
     } finally {
@@ -305,8 +299,9 @@ class _FormulaireInscriptionState extends ConsumerState<_FormulaireInscription> 
           ),
           const SizedBox(height: 12),
           Text(
-            'Le compte garde ton pseudo, ta tranche d’âge et ton abonnement. '
-            'Tu peux le supprimer à tout moment depuis cet écran.',
+            'Ton compte EquiTools sert aussi pour Dressage et le GPS. '
+            'Le profil Galop garde ton pseudo, ta tranche d’âge et ton abonnement ; '
+            'tu peux l’effacer à tout moment depuis cet écran.',
             style: textes.bodySmall,
           ),
         ],
@@ -330,7 +325,8 @@ class _ProfilState extends ConsumerState<_Profil> {
   Future<void> _portail() async {
     setState(() => _enCours = true);
     try {
-      final url = await ref.read(apiAbonnementProvider).portail(jeton: widget.compte.jeton);
+      final jeton = await ref.read(serviceCompteProvider).jeton();
+      final url = await ref.read(apiAbonnementProvider).portail(jeton: jeton);
       await launchUrl(url, webOnlyWindowName: '_self');
     } catch (e) {
       if (mounted) afficherErreur(context, e);
@@ -343,10 +339,10 @@ class _ProfilState extends ConsumerState<_Profil> {
     final confirme = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('Supprimer le compte ?'),
+        title: const Text('Supprimer mes données Galop ?'),
         content: const Text(
-          'L’abonnement en cours est résilié, puis le compte et toute la progression enregistrée '
-          'sont effacés. C’est définitif.',
+          'L’abonnement EquiTools Galop en cours est résilié et ton profil Galop est effacé. '
+          'C’est définitif. Ton compte EquiTools, commun à Dressage et au GPS, est conservé.',
         ),
         actions: [
           TextButton(onPressed: () => Navigator.of(context).pop(false), child: const Text('Annuler')),
@@ -361,7 +357,8 @@ class _ProfilState extends ConsumerState<_Profil> {
     if (confirme != true) return;
     setState(() => _enCours = true);
     try {
-      await ref.read(apiAbonnementProvider).supprimerCompte(jeton: widget.compte.jeton);
+      final jeton = await ref.read(serviceCompteProvider).jeton();
+      await ref.read(apiAbonnementProvider).supprimerDonnees(jeton: jeton);
       await ref.read(serviceCompteProvider).deconnecter();
     } catch (e) {
       if (mounted) afficherErreur(context, e);
@@ -435,7 +432,7 @@ class _ProfilState extends ConsumerState<_Profil> {
           TextButton(
             onPressed: _enCours ? null : _supprimer,
             style: TextButton.styleFrom(foregroundColor: Palette.faux),
-            child: const Text('Supprimer mon compte'),
+            child: const Text('Supprimer mes données Galop'),
           ),
         ],
       ),

@@ -6,17 +6,37 @@
       "id": "g3-ganache",
       "domaine": "connaissance_cheval",
       "type": "qcm",
-      "enonce": "La ganache se trouve…",
+      "enonce": "La ganache est…",
       "choix": [
-        "à l'arrière de la mâchoire inférieure",
-        "au-dessus du sabot",
-        "à la base de la queue"
+        "la partie arrondie à l'arrière de la mâchoire inférieure",
+        "le creux au-dessus de l'œil",
+        "le dessous de l'encolure",
+        "la base des oreilles",
+        "le bord de la lèvre inférieure"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La ganache est la partie arrondie et osseuse à l'arrière de la mâchoire inférieure, sous l'oreille.",
-      "difficulte": 1
+      "explication": "On règle la sous-gorge par rapport à la ganache : la largeur d'une main entre les deux.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-nuque",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Où se trouve la nuque du cheval ?",
+      "choix": [
+        "Juste derrière les oreilles, là où passe la têtière",
+        "À la base de l'encolure, devant le garrot",
+        "Sous la gorge",
+        "Entre les naseaux",
+        "Au milieu du chanfrein"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La nuque est la jonction entre la tête et l'encolure, derrière les oreilles.",
+      "difficulte": 2
     },
     {
       "id": "g3-jarret",
@@ -24,276 +44,822 @@
       "type": "qcm",
       "enonce": "Le jarret est une articulation…",
       "choix": [
-        "des postérieurs",
-        "des antérieurs",
-        "de l'encolure"
+        "du postérieur, entre la jambe et le canon",
+        "de l'antérieur, entre l'avant-bras et le canon",
+        "du postérieur, entre la cuisse et la jambe",
+        "de l'antérieur, au-dessus du boulet",
+        "de la colonne vertébrale"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Le jarret est sur les postérieurs. Sur les antérieurs, l'articulation au même niveau est le genou.",
-      "difficulte": 1
+      "explication": "Sur l'antérieur, l'articulation au même niveau est le genou. Entre la cuisse et la jambe du postérieur, c'est le grasset.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-grasset",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Le grasset se situe…",
+      "choix": [
+        "à l'avant de la cuisse, près du ventre, sur le postérieur",
+        "à l'arrière du genou de l'antérieur",
+        "entre le canon et le paturon",
+        "au sommet de la croupe",
+        "sous le garrot"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le grasset correspond à notre genou : il contient la rotule.",
+      "difficulte": 3
     },
     {
       "id": "g3-boulet",
       "domaine": "connaissance_cheval",
       "type": "qcm",
-      "enonce": "Quelle articulation se trouve entre le canon et le paturon ?",
+      "enonce": "Quelle articulation relie le canon au paturon ?",
       "choix": [
         "Le boulet",
-        "Le grasset",
+        "Le genou",
+        "La couronne",
+        "Le jarret",
         "Le coude"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Le boulet relie le canon au paturon. Il existe sur les quatre membres.",
+      "explication": "Le boulet existe sur les quatre membres, entre le canon et le paturon.",
       "difficulte": 1
+    },
+    {
+      "id": "g3-anterieur-ordre",
+      "domaine": "connaissance_cheval",
+      "type": "ordre",
+      "enonce": "Remets dans l'ordre, de haut en bas, les parties de l'antérieur.",
+      "choix": [
+        "Avant-bras",
+        "Genou",
+        "Canon",
+        "Boulet",
+        "Paturon",
+        "Couronne"
+      ],
+      "explication": "De haut en bas : avant-bras, genou, canon, boulet, paturon, couronne, puis le sabot.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-hanche",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "La pointe osseuse à l'avant de la croupe, de chaque côté, s'appelle…",
+      "choix": [
+        "la hanche",
+        "le grasset",
+        "la pointe de la fesse",
+        "le rein",
+        "le flanc"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La pointe de la hanche est bien visible chez un cheval maigre ; la pointe de la fesse est à l'arrière.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-flanc",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Où observe-t-on le mieux les mouvements respiratoires ?",
+      "choix": [
+        "Au flanc, entre les côtes et la hanche",
+        "Au garrot",
+        "À l'encolure",
+        "Aux naseaux uniquement",
+        "Au poitrail"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On compte les mouvements du flanc pendant une minute.",
+      "difficulte": 2
     },
     {
       "id": "g3-fourchette",
       "domaine": "connaissance_cheval",
       "type": "qcm",
-      "enonce": "Sous le sabot, la partie en forme de V, souple, s'appelle…",
+      "enonce": "La partie souple en forme de V sous le sabot s'appelle…",
       "choix": [
         "la fourchette",
         "la sole",
-        "la paroi"
+        "la ligne blanche",
+        "la pince",
+        "la barre"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La fourchette, en V, amortit les chocs et aide la circulation du sang dans le pied. La sole est le dessous plat, la paroi est la corne visible de l'extérieur.",
+      "explication": "La fourchette amortit les chocs et aide le sang à remonter dans le membre.",
+      "difficulte": 1
+    },
+    {
+      "id": "g3-ligne-blanche",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "La ligne blanche est…",
+      "choix": [
+        "la jonction entre la paroi et la sole, où le maréchal plante les clous",
+        "le bord de la couronne",
+        "la marque blanche d'un principe de balzane",
+        "le centre de la fourchette",
+        "une fissure de la paroi"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "C'est un repère essentiel pour clouer le fer sans toucher les tissus sensibles.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-paroi-pousse",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "La paroi du sabot pousse d'environ…",
+      "choix": [
+        "un centimètre par mois",
+        "un centimètre par an",
+        "un centimètre par semaine",
+        "elle ne pousse pas",
+        "dix centimètres par mois"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "D'où le passage régulier du maréchal-ferrant, toutes les 6 à 8 semaines environ.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-pince",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "La pince du sabot est…",
+      "choix": [
+        "l'avant du sabot",
+        "l'arrière du sabot",
+        "le côté du sabot",
+        "le dessous du sabot",
+        "le haut du sabot"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Pince à l'avant, quartiers sur les côtés, talons à l'arrière.",
       "difficulte": 1
     },
     {
       "id": "g3-temperature",
       "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "La température normale d'un cheval adulte au repos est d'environ…",
+      "enonce": "Température normale d'un cheval adulte au repos ?",
       "choix": [
-        "37,5 à 38,5 °C",
-        "35 à 36 °C",
-        "40 à 41 °C"
+        "Environ 37,5 à 38,5 °C",
+        "Environ 36 à 37 °C",
+        "Environ 39 à 40 °C",
+        "Environ 35 °C",
+        "Environ 40,5 °C"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Au-dessus d'environ 38,5 °C au repos, le cheval a de la fièvre : on prévient l'enseignant ou le vétérinaire.",
+      "explication": "Au-delà d'environ 38,5 °C au repos, on parle de fièvre.",
       "difficulte": 2
     },
     {
       "id": "g3-bonne-sante",
       "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "Lequel de ces signes montre qu'un cheval est en bonne santé ?",
+      "enonce": "Lequel de ces signes est celui d'un cheval en bonne santé ?",
       "choix": [
-        "Il est attentif et mange normalement",
-        "Il reste couché et regarde ses flancs",
-        "Il a le poil terne et l'œil vitreux"
+        "Œil vif, poil brillant, il mange et boit normalement",
+        "Poil terne et piqué, œil mi-clos",
+        "Il reste couché et regarde son flanc",
+        "Il ne fait plus de crottins",
+        "Il transpire au repos"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Un cheval en bonne santé a l'œil vif, le poil brillant, mange et boit normalement et s'intéresse à ce qui l'entoure.",
+      "explication": "Un cheval en forme est attentif, s'alimente normalement et a des crottins bien formés.",
       "difficulte": 1
     },
     {
       "id": "g3-apres-travail",
       "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "Après le travail, un cheval en sueur doit…",
+      "enonce": "Après un travail soutenu, un cheval en sueur doit d'abord…",
       "choix": [
-        "marcher au pas pour récupérer, puis être séché",
+        "marcher au pas, rênes longues, jusqu'à retrouver une respiration calme",
         "être rentré au box tout de suite",
-        "boire beaucoup d'eau glacée d'un coup"
+        "boire un seau d'eau glacée d'un coup",
+        "être douché à l'eau froide sur le dos immédiatement",
+        "recevoir un repas de céréales"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "On le détend au pas, on le douche ou on l'éponge si besoin, puis on le sèche, en particulier par temps froid.",
-      "difficulte": 1
+      "explication": "Le retour au calme au pas laisse le cœur et la respiration redescendre. On douche et on sèche ensuite.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-hiver-sechage",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Par temps froid, un cheval mouillé de sueur…",
+      "choix": [
+        "doit être séché (paille, couverture séchante) avant d'être laissé au repos",
+        "peut rester mouillé, il sèche seul",
+        "doit être douché pour enlever la sueur",
+        "doit être tondu tout de suite",
+        "doit être mis au pré immédiatement"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Laissé mouillé au froid, il risque de prendre froid.",
+      "difficulte": 2
     },
     {
       "id": "g3-fourrage",
       "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "Le foin fait partie…",
+      "enonce": "Le foin et l'herbe sont…",
       "choix": [
-        "des fourrages",
+        "des fourrages, base de la ration",
         "des concentrés",
-        "des compléments minéraux"
+        "des compléments minéraux",
+        "des aliments réservés aux poulains",
+        "des friandises"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Les fourrages (herbe, foin) sont la base de la ration. Les concentrés (granulés, céréales) complètent selon le travail.",
+      "explication": "Fourrages : herbe, foin. Concentrés : granulés, céréales. Les fourrages forment la plus grosse part.",
+      "difficulte": 1
+    },
+    {
+      "id": "g3-concentres-exces",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un excès de céréales peut provoquer…",
+      "choix": [
+        "des coliques ou une fourbure",
+        "une pousse plus rapide des crins",
+        "une meilleure santé des pieds",
+        "un poil plus clair",
+        "rien, le cheval régule seul"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les concentrés en excès dérèglent la digestion : coliques, fourbure, excitation.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-changement-brusque",
+      "domaine": "soins_cheval",
+      "type": "vrai_faux",
+      "enonce": "On peut changer l'alimentation d'un cheval du jour au lendemain sans risque.",
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Faux. Tout changement se fait progressivement, sur une à deux semaines, pour éviter les coliques.",
       "difficulte": 1
     },
     {
       "id": "g3-galop-juste",
       "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "À main gauche, le cheval doit galoper…",
+      "enonce": "À main gauche, le cheval galope « à juste pied » s'il galope…",
       "choix": [
-        "à gauche",
-        "à droite",
-        "peu importe"
+        "à gauche, l'antérieur gauche plus en avant",
+        "à droite, l'antérieur droit plus en avant",
+        "à gauche, l'antérieur droit plus en avant",
+        "sur n'importe quel pied",
+        "au contre-galop"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Sur un tournant à gauche, le cheval galope à gauche : c'est le galop « à juste pied ». S'il galope à droite, il est « à faux ».",
+      "explication": "Sur un tournant à gauche, le galop à gauche est le « juste pied ». À droite, il serait à faux.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-reperer-pied",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Comment vérifier discrètement sur quel pied galope le cheval ?",
+      "choix": [
+        "En jetant un œil à l'épaule : l'intérieure avance plus que l'autre",
+        "En se penchant pour regarder les postérieurs",
+        "En écoutant le bruit des sabots",
+        "En regardant la queue",
+        "En comptant jusqu'à trois"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On ne se penche pas : un coup d'œil vers le bas, sur l'épaule, suffit.",
       "difficulte": 2
     },
     {
       "id": "g3-aide-galop",
       "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "Pour demander le départ au galop à gauche, la jambe gauche du cavalier agit…",
+      "enonce": "Pour le départ au galop à gauche, les jambes du cavalier sont…",
       "choix": [
-        "à la sangle",
-        "très en arrière",
-        "pas du tout"
+        "jambe gauche à la sangle, jambe droite un peu en arrière",
+        "jambe gauche en arrière, jambe droite à la sangle",
+        "les deux jambes en arrière",
+        "les deux jambes écartées du cheval",
+        "jambe gauche en avant de la sangle"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La jambe intérieure agit à la sangle pour l'impulsion, la jambe extérieure un peu en arrière pour indiquer le pied du galop.",
+      "explication": "La jambe intérieure donne l'impulsion à la sangle ; la jambe extérieure, en arrière, indique le pied.",
       "difficulte": 3
     },
     {
-      "id": "g3-aides",
+      "id": "g3-preparer-galop",
       "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "Les jambes, les mains, l'assiette et la voix sont…",
+      "enonce": "Le départ au galop se prépare de préférence…",
       "choix": [
-        "des aides naturelles",
-        "des aides artificielles",
-        "des enrênements"
+        "au trot assis, dans un tournant",
+        "au trot enlevé, en ligne droite, en accélérant",
+        "à l'arrêt, rênes longues",
+        "au pas, en reculant",
+        "en tirant sur les rênes"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Les aides naturelles viennent du corps du cavalier. La cravache et les éperons sont des aides artificielles, qui complètent les premières.",
-      "difficulte": 1
+      "explication": "Le trot assis permet des aides précises ; le tournant aide le cheval à partir sur le bon pied.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-aides-naturelles",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Lesquelles sont toutes des aides naturelles ?",
+      "choix": [
+        "Jambes, mains, assiette, voix",
+        "Cravache, éperons, voix",
+        "Jambes, cravache, mains",
+        "Martingale, mains, voix",
+        "Éperons, assiette, jambes"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les aides naturelles viennent du corps du cavalier ; cravache et éperons sont des aides artificielles.",
+      "difficulte": 2
     },
     {
       "id": "g3-rene-ouverture",
       "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "Pour tourner avec une rêne d'ouverture, la main…",
+      "enonce": "Avec une rêne d'ouverture, la main…",
       "choix": [
-        "s'écarte vers l'intérieur du tournant",
-        "tire vers la hanche",
-        "croise au-dessus de l'encolure"
+        "s'écarte du côté où l'on tourne, sans tirer vers l'arrière",
+        "tire vers la hanche du même côté",
+        "passe au-dessus de l'encolure",
+        "remonte vers le menton du cavalier",
+        "reste immobile au garrot"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La rêne d'ouverture s'écarte du côté où l'on veut aller, sans tirer vers l'arrière. Elle indique la direction.",
+      "explication": "Elle « ouvre la porte » : c'est la plus simple à comprendre pour le cheval.",
       "difficulte": 2
+    },
+    {
+      "id": "g3-rene-appui",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Avec une rêne d'appui, la main extérieure…",
+      "choix": [
+        "se rapproche de l'encolure sans la franchir, pour pousser les épaules",
+        "s'écarte vers l'extérieur",
+        "tire vers l'arrière",
+        "passe de l'autre côté du garrot",
+        "lâche complètement le contact"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La rêne s'appuie sur l'encolure et déplace les épaules vers l'intérieur du tournant.",
+      "difficulte": 3
     },
     {
       "id": "g3-trot-assis",
       "domaine": "pratique_a_cheval",
       "type": "vrai_faux",
-      "enonce": "Au trot assis, le cavalier doit rester raide pour ne pas bouger.",
+      "enonce": "Au trot assis, pour ne pas rebondir, le cavalier se raidit et serre les genoux.",
       "bonne_reponse": [
         1
       ],
-      "explication": "Faux. Il reste assis en laissant son bassin souple accompagner le mouvement : la raideur le fait rebondir.",
-      "difficulte": 1
+      "explication": "Faux. Il garde le bassin et le dos souples pour accompagner le mouvement ; se raidir et serrer les genoux le fait rebondir.",
+      "difficulte": 2
     },
     {
       "id": "g3-serpentine",
       "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "Une serpentine est une figure qui…",
+      "enonce": "Dans une serpentine, à chaque passage sur la ligne du milieu…",
       "choix": [
-        "fait plusieurs boucles d'un grand côté à l'autre",
-        "fait un cercle complet",
-        "va tout droit de A à C"
+        "on redresse le cheval puis on change d'incurvation et de main",
+        "on s'arrête",
+        "on passe au galop",
+        "on garde la même incurvation",
+        "on fait une volte"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La serpentine enchaîne des boucles d'un côté à l'autre de la carrière, avec un changement de main à chaque passage sur la ligne du milieu.",
+      "explication": "Chaque boucle change de main : on passe droit sur la ligne du milieu, puis on s'incurve dans l'autre sens.",
       "difficulte": 2
     },
     {
-      "id": "g3-cercle-c",
+      "id": "g3-boucle",
       "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Un cercle de 20 m est tracé à partir de C. Quelle lettre se trouve au milieu du petit côté où il commence ?",
+      "type": "qcm",
+      "enonce": "Une boucle sur le grand côté…",
       "choix": [
-        "C",
-        "A",
-        "X",
-        "E"
+        "s'écarte de la piste puis y revient, sans changer de main",
+        "change de main",
+        "traverse toute la carrière",
+        "se fait uniquement au galop",
+        "est un cercle de 20 m"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Le cercle en C part de la lettre C, sur le petit côté, et touche les deux grands côtés.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "C"
-        ],
-        "lettres_surlignees": [
-          "H",
-          "M"
-        ]
-      }
+      "explication": "La boucle quitte la piste de quelques mètres et y revient à la même main.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-cercle-rond",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Un cercle est bien tracé quand…",
+      "choix": [
+        "il est rond, sans ligne droite, le cheval incurvé dans sa direction",
+        "il touche les quatre côtés de la carrière",
+        "le cheval regarde vers l'extérieur",
+        "il se fait plus petit à chaque tour",
+        "on longe le mur le plus possible"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un cercle ne suit pas les murs : il n'a ni coin ni ligne droite.",
+      "difficulte": 2
     },
     {
       "id": "g3-enchainement",
       "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "Pour réussir un enchaînement d'obstacles, le plus important est…",
+      "enonce": "Entre deux obstacles d'un enchaînement, le plus important est…",
       "choix": [
-        "de garder une allure régulière et de regarder l'obstacle suivant",
+        "une cadence régulière et le regard porté vers l'obstacle suivant",
         "d'aller le plus vite possible",
-        "de s'asseoir au fond de la selle"
+        "de s'asseoir au fond de la selle",
+        "de regarder le sol devant le cheval",
+        "de raccourcir au maximum les rênes"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Une cadence régulière et le regard porté vers l'obstacle suivant permettent de bien préparer chaque abord.",
-      "difficulte": 1
+      "explication": "Une cadence régulière et un tracé anticipé permettent d'arriver droit sur chaque obstacle.",
+      "difficulte": 2
     },
     {
-      "id": "g3-groupe",
-      "domaine": "connaissances_generales",
+      "id": "g3-refus",
+      "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "En promenade en groupe, la distance de sécurité avec le cheval de devant est d'au moins…",
+      "enonce": "Après un refus, le cavalier…",
       "choix": [
-        "une longueur de cheval",
-        "un mètre",
-        "dix longueurs"
+        "reste calme, fait un cercle et revient avec plus d'impulsion",
+        "punit le cheval devant l'obstacle",
+        "repart immédiatement de très près",
+        "change d'obstacle",
+        "descend de cheval"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Une longueur de cheval au minimum évite les coups de pied et laisse le temps de réagir.",
-      "difficulte": 1
+      "explication": "On reprend de l'élan sur un cercle, on garde les jambes et on regarde au-delà de l'obstacle.",
+      "difficulte": 2
     },
     {
       "id": "g3-presenter",
       "domaine": "pratique_a_pied",
       "type": "qcm",
-      "enonce": "Pour présenter un cheval en main au trot, on…",
+      "enonce": "Pour présenter un cheval au trot en main, on…",
       "choix": [
-        "trotte à côté de son épaule, en ligne droite",
-        "le tire par la longe en marchant devant lui",
-        "le pousse par derrière"
+        "trotte à hauteur de son épaule, en ligne droite, longe détendue",
+        "court devant lui en le tirant",
+        "le pousse par derrière",
+        "le fait trotter en cercle autour de soi",
+        "le tient très court sous le menton"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "On reste à hauteur de l'épaule, on part tout droit et on garde la longe détendue pour que le cheval puisse trotter librement.",
+      "explication": "Il doit pouvoir trotter librement pour qu'on voie s'il est régulier.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-demi-tour-main",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Pour faire demi-tour avec un cheval en main, on tourne…",
+      "choix": [
+        "en s'éloignant de lui, en le poussant devant soi",
+        "en le tirant vers soi",
+        "en passant derrière lui",
+        "en se plaçant devant sa tête",
+        "sur place sans bouger les pieds"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "En tournant à l'opposé de soi, on évite de se faire marcher sur les pieds et on garde le contrôle.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-reculer-main",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Pour faire reculer un cheval à pied, on…",
+      "choix": [
+        "se place face à lui et appuie doucement la longe vers son poitrail",
+        "tire la longe vers le bas",
+        "le pousse au niveau de la croupe",
+        "le frappe sur le chanfrein",
+        "tire la queue"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une pression légère et constante, relâchée dès le premier pas en arrière.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-groupe",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "En promenade en groupe, que fait-on à l'approche d'un piéton ou d'un cycliste ?",
+      "choix": [
+        "On ralentit au pas, on prévient le groupe et on salue",
+        "On accélère pour passer vite",
+        "On s'arrête au milieu du chemin",
+        "On continue sans changer d'allure",
+        "On fait demi-tour"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Ralentir évite les accidents et garde de bonnes relations avec les autres usagers.",
       "difficulte": 1
+    },
+    {
+      "id": "g3-barrieres",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "En extérieur, après avoir franchi une barrière de pâture fermée, on…",
+      "choix": [
+        "la referme derrière soi",
+        "la laisse ouverte pour le retour",
+        "la laisse à moitié ouverte",
+        "l'enlève",
+        "demande au guide de la laisser"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une barrière ouverte peut laisser s'échapper un troupeau.",
+      "difficulte": 1
+    },
+    {
+      "id": "g3-carriere-milieu-apres-d",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Carrière de 20 × 60. En remontant la ligne du milieu depuis A, quel point rencontres-tu juste après D ?",
+      "choix": [
+        "L",
+        "X",
+        "I",
+        "G",
+        "C",
+        "B"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Depuis A, la ligne du milieu passe par D, L, X, I et G avant d'arriver en C. Ces points ne sont pas marqués au sol.",
+      "difficulte": 2,
+      "figure": {
+        "trace": [
+          "A",
+          "D",
+          "L"
+        ],
+        "lettres_masquees": [
+          "L"
+        ],
+        "lettres_surlignees": [
+          "D"
+        ]
+      }
+    },
+    {
+      "id": "g3-carriere-milieu-apres-l",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Carrière de 20 × 60. En remontant la ligne du milieu depuis A, quel point rencontres-tu juste après L ?",
+      "choix": [
+        "X",
+        "D",
+        "I",
+        "G",
+        "C",
+        "B"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Depuis A, la ligne du milieu passe par D, L, X, I et G avant d'arriver en C. Ces points ne sont pas marqués au sol.",
+      "difficulte": 2,
+      "figure": {
+        "trace": [
+          "A",
+          "L",
+          "X"
+        ],
+        "lettres_masquees": [
+          "X"
+        ],
+        "lettres_surlignees": [
+          "L"
+        ]
+      }
+    },
+    {
+      "id": "g3-carriere-milieu-apres-x",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Carrière de 20 × 60. En remontant la ligne du milieu depuis A, quel point rencontres-tu juste après X ?",
+      "choix": [
+        "I",
+        "D",
+        "L",
+        "G",
+        "C",
+        "B"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Depuis A, la ligne du milieu passe par D, L, X, I et G avant d'arriver en C. Ces points ne sont pas marqués au sol.",
+      "difficulte": 2,
+      "figure": {
+        "trace": [
+          "A",
+          "X",
+          "I"
+        ],
+        "lettres_masquees": [
+          "I"
+        ],
+        "lettres_surlignees": [
+          "X"
+        ]
+      }
+    },
+    {
+      "id": "g3-carriere-milieu-apres-i",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Carrière de 20 × 60. En remontant la ligne du milieu depuis A, quel point rencontres-tu juste après I ?",
+      "choix": [
+        "G",
+        "D",
+        "L",
+        "X",
+        "C",
+        "B"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Depuis A, la ligne du milieu passe par D, L, X, I et G avant d'arriver en C. Ces points ne sont pas marqués au sol.",
+      "difficulte": 2,
+      "figure": {
+        "trace": [
+          "A",
+          "I",
+          "G"
+        ],
+        "lettres_masquees": [
+          "G"
+        ],
+        "lettres_surlignees": [
+          "I"
+        ]
+      }
+    },
+    {
+      "id": "g3-carriere-face-h",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de H ?",
+      "choix": [
+        "M",
+        "K",
+        "V",
+        "E",
+        "S",
+        "H"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de H, c'est M.",
+      "difficulte": 1,
+      "figure": {
+        "lettres_masquees": [
+          "M"
+        ],
+        "lettres_surlignees": [
+          "H"
+        ]
+      }
+    },
+    {
+      "id": "g3-carriere-face-c",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de C ?",
+      "choix": [
+        "A",
+        "K",
+        "V",
+        "E",
+        "S",
+        "H"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de C, c'est A.",
+      "difficulte": 1,
+      "figure": {
+        "lettres_masquees": [
+          "A"
+        ],
+        "lettres_surlignees": [
+          "C"
+        ]
+      }
+    },
+    {
+      "id": "g3-carriere-face-f",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de F ?",
+      "choix": [
+        "K",
+        "V",
+        "E",
+        "S",
+        "H",
+        "F"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de F, c'est K.",
+      "difficulte": 1,
+      "figure": {
+        "lettres_masquees": [
+          "K"
+        ],
+        "lettres_surlignees": [
+          "F"
+        ]
+      }
     }
   ],
   "fiches": [
@@ -394,6 +960,41 @@
       "titre": "Monter en groupe et en extérieur",
       "rang": 14,
       "contenu": "## En carrière\n- Une longueur de cheval au moins entre chaque cavalier.\n- Se croiser main gauche contre main gauche.\n- Annoncer à voix haute quand on s'arrête, qu'on change d'allure ou qu'on entre sur la piste.\n\n## En promenade\n- Suivre le guide, sans le dépasser.\n- Garder ses distances, en file sur les chemins étroits.\n- Prévenir le groupe d'un obstacle (trou, branche, chien).\n- Ralentir à l'approche des piétons, des cyclistes et des autres cavaliers, et les saluer.\n\n## Respecter la nature\nOn reste sur les chemins autorisés, on ne traverse pas les cultures et on referme les barrières derrière soi."
+    },
+    {
+      "id": "g3-fiche-digestion",
+      "domaine": "connaissance_cheval",
+      "titre": "La digestion du cheval",
+      "rang": 15,
+      "contenu": "Le système digestif du cheval est adapté à une alimentation pauvre, mâchée longtemps et en continu.\n\n## Le parcours des aliments\n- La bouche : les incisives coupent, les molaires broient. Une longue mastication produit beaucoup de salive.\n- L'estomac : petit, environ 8 à 15 litres pour un cheval de selle. Il se vide vite.\n- L'intestin grêle : une vingtaine de mètres, où sont absorbés sucres et protéines.\n- Le cæcum et le côlon : un gros réservoir où des micro-organismes fermentent les fibres du fourrage.\n\n## Les particularités\n- Le cheval ne peut pas vomir : un estomac trop rempli est dangereux.\n- Ses intestins sont longs et peuvent se tordre ou se boucher : ce sont les coliques.\n- La flore du gros intestin s'adapte lentement : d'où les changements d'alimentation progressifs.\n\n## Les conséquences pratiques\nDu fourrage en quantité, plusieurs repas, de l'eau à volonté, pas de travail intense juste après un repas de concentrés."
+    },
+    {
+      "id": "g3-fiche-crottins",
+      "domaine": "soins_cheval",
+      "titre": "Crottins, urine et appétit : des indicateurs",
+      "rang": 16,
+      "contenu": "Observer ce qui entre et ce qui sort renseigne sur la santé du cheval.\n\n## Les crottins\n- Normalement : en boules bien formées, humides, en quantité régulière (plusieurs fois par jour).\n- Très durs et secs : manque d'eau, risque de coliques.\n- Très mous ou liquides : changement d'alimentation, stress, maladie.\n- Pas de crottins depuis plusieurs heures : signe d'alerte.\n\n## L'urine\nElle peut être trouble chez le cheval, c'est normal. Une urine foncée, rare, ou un cheval qui se campe sans uriner doivent être signalés.\n\n## L'appétit\nUn cheval qui laisse sa ration, qui mange lentement ou qui laisse tomber de la nourriture de sa bouche peut souffrir des dents, du ventre, ou être malade.\n\n## Le bon réflexe\nSignaler tout changement à l'adulte responsable : il vaut mieux une alerte pour rien qu'un problème découvert trop tard."
+    },
+    {
+      "id": "g3-fiche-obstacles",
+      "domaine": "pratique_a_cheval",
+      "titre": "Les types d'obstacles",
+      "rang": 17,
+      "contenu": "## Les obstacles droits\n- Le vertical : barres l'une au-dessus de l'autre, sur un seul plan. Il demande un abord précis et un cheval équilibré.\n- La croix : deux barres croisées, qui guident le cheval vers le centre. Idéale pour débuter.\n\n## Les obstacles larges\n- L'oxer : deux plans de barres, l'un derrière l'autre. Il demande de l'impulsion. L'oxer montant (barre arrière plus haute) est plus facile que l'oxer carré.\n- La spa ou le triple : trois plans de hauteur croissante.\n\n## Les éléments\n- Barre de réglage au sol : aide le cheval à trouver sa battue.\n- Chandeliers : les montants qui portent les barres.\n- Taquets : les supports des barres.\n- Drapeaux : rouge à droite, blanc à gauche pour franchir dans le bon sens.\n\n## Les combinaisons\nDeux ou trois obstacles séparés d'une ou deux foulées (A, B, C). En cas de refus dans une combinaison, on recommence au premier élément."
+    },
+    {
+      "id": "g3-fiche-disciplines",
+      "domaine": "connaissances_generales",
+      "titre": "Les disciplines équestres",
+      "rang": 18,
+      "contenu": "La FFE organise des compétitions dans de nombreuses disciplines. Le cavalier de Galop 3 peut commencer à les découvrir.\n\n## Les disciplines olympiques\n- Saut d'obstacles (CSO) : un parcours d'obstacles à franchir sans faute.\n- Dressage : une reprise de figures imposées, notée par des juges.\n- Concours complet : dressage, cross et saut d'obstacles avec le même cheval.\n\n## D'autres disciplines\n- Endurance : de longues distances en extérieur, avec contrôles vétérinaires.\n- TREC : orientation, maîtrise des allures et parcours en terrain varié.\n- Attelage, voltige, équitation western, horse-ball, pony-games, équitation de travail…\n\n## En club\nLes épreuves Club permettent de débuter dans un cadre adapté, avec des niveaux progressifs."
+    },
+    {
+      "id": "g3-fiche-vocabulaire-travail",
+      "domaine": "pratique_a_cheval",
+      "titre": "Le vocabulaire du travail",
+      "rang": 19,
+      "contenu": "## Rythme et cadence\n- Le rythme, c'est la succession régulière des battues d'une allure : 4 temps au pas, 2 au trot, 3 au galop.\n- La cadence, c'est la régularité et l'énergie de ce rythme. Un cheval cadencé garde la même allure sans accélérer ni ralentir.\n\n## L'impulsion\nC'est l'énergie qui vient des postérieurs, transmise vers l'avant. Un cheval impulsé répond tout de suite aux jambes.\n\n## Le contact\nC'est la liaison souple et constante entre la main du cavalier et la bouche du cheval, par les rênes. Ni rênes flottantes, ni main dure.\n\n## La décontraction\nUn cheval décontracté a les muscles relâchés, mâche son mors, souffle par les naseaux. Elle est indispensable avant de demander plus.\n\n## La mise en main\nLe cheval accepte le contact et cède dans la nuque et la mâchoire, sans résister."
     }
   ]
 }

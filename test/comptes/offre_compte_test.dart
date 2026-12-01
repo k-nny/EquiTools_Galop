@@ -6,7 +6,7 @@ import 'package:equitools_galop/state/providers.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-/// Service de test : un compte connecté dont le serveur renvoie [plan].
+/// Service de test : un compte connecté dont le profil Firestore porte [plan].
 class ServiceFaux implements ServiceCompte {
   ServiceFaux(this.plan);
 
@@ -16,23 +16,25 @@ class ServiceFaux implements ServiceCompte {
   bool get disponible => true;
 
   @override
-  CompteConnecte? get actuel => const CompteConnecte(id: 'u1', email: 'a@b.fr', jeton: 'j');
+  CompteConnecte? get actuel => const CompteConnecte(id: 'u1', email: 'a@b.fr');
 
   @override
   Stream<CompteConnecte?> get changements => const Stream.empty();
 
   @override
-  Stream<void> get recuperationMotDePasse => const Stream.empty();
+  Stream<ProfilCompte?> profil(String uid) => Stream.value(
+        ProfilCompte.depuisDocument(uid, {'pseudo': 'Kenny', 'plan': plan, 'trancheAge': '15_plus'}),
+      );
 
   @override
-  Future<ProfilCompte?> lireProfil() async =>
-      ProfilCompte.depuisLigne({'id': 'u1', 'pseudo': 'Kenny', 'plan': plan, 'tranche_age': '15_plus'});
+  Future<String> jeton() async => 'jeton';
 
   @override
-  Future<void> connecter({required String email, required String motDePasse}) async {}
-
-  @override
-  Future<void> changerMotDePasse(String motDePasse) async {}
+  Future<void> connecter({
+    required String email,
+    required String motDePasse,
+    required TrancheAge trancheAge,
+  }) async {}
 
   @override
   Future<void> deconnecter() async {}
@@ -41,14 +43,13 @@ class ServiceFaux implements ServiceCompte {
   Future<void> envoyerReinitialisation(String email) async {}
 
   @override
-  Future<ResultatInscription> inscrire({
+  Future<void> inscrire({
     required String email,
     required String motDePasse,
     required String pseudo,
     required TrancheAge trancheAge,
     required bool consentementParent,
-  }) async =>
-      ResultatInscription.connecte;
+  }) async {}
 }
 
 Future<NiveauOffre> offreAvec(ServiceCompte service) async {
@@ -65,7 +66,7 @@ void main() {
     expect(await offreAvec(const ServiceCompteAbsent()), NiveauOffre.gratuit);
   });
 
-  test('L’offre vient du profil serveur', () async {
+  test('L’offre vient du profil Firestore', () async {
     expect(await offreAvec(ServiceFaux('premium')), NiveauOffre.premium);
     expect(await offreAvec(ServiceFaux('medium')), NiveauOffre.medium);
   });
@@ -75,12 +76,11 @@ void main() {
   });
 
   test('Lecture du profil', () {
-    final p = ProfilCompte.depuisLigne({
-      'id': 'u1',
+    final p = ProfilCompte.depuisDocument('u1', {
       'pseudo': 'Kenny',
       'plan': 'medium',
-      'plan_fin_le': '2026-12-30T10:00:00+00:00',
-      'tranche_age': 'moins_15',
+      'planFinLe': '2026-12-30T10:00:00.000Z',
+      'trancheAge': 'moins_15',
     });
     expect(p.plan, NiveauOffre.medium);
     expect(p.planFinLe, DateTime.utc(2026, 12, 30, 10));

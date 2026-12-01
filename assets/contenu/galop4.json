@@ -3,35 +3,57 @@
   "version_programme": "à vérifier sur le programme officiel FFE en vigueur",
   "questions": [
     {
-      "id": "g4-transpondeur",
+      "id": "g4-identification",
       "domaine": "connaissances_generales",
       "type": "qcm",
-      "enonce": "En France, un cheval est identifié notamment par…",
+      "enonce": "Qu'est-ce qui est obligatoire pour identifier un équidé en France ?",
       "choix": [
-        "un document d'identification et une puce électronique",
-        "une simple photo",
-        "un tatouage sur l'épaule"
+        "Un document d'identification et une puce électronique, enregistrés dans la base SIRE",
+        "Une simple photo et le nom du cheval",
+        "Un tatouage à l'encolure seulement",
+        "Une carte de membre du club",
+        "Un certificat du maréchal-ferrant"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Chaque équidé doit avoir un document d'identification et un transpondeur (puce électronique), enregistrés dans la base nationale SIRE.",
+      "explication": "Document d'identification + transpondeur, enregistrés dans la base nationale SIRE gérée par l'IFCE.",
       "difficulte": 1
     },
     {
       "id": "g4-puce-place",
       "domaine": "connaissance_cheval",
       "type": "qcm",
-      "enonce": "La puce électronique d'un cheval est en général placée…",
+      "enonce": "Où pose-t-on en général le transpondeur (puce) ?",
       "choix": [
-        "dans l'encolure, côté gauche",
-        "dans la queue",
-        "sous le sabot"
+        "Dans l'encolure, côté gauche, dans son tiers moyen",
+        "Sous la crinière, côté droit, près du garrot",
+        "Dans la croupe",
+        "Derrière l'oreille gauche",
+        "Dans le poitrail"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Le transpondeur est posé dans le tiers moyen de l'encolure, côté gauche. Un lecteur permet de vérifier son numéro.",
+      "explication": "Un lecteur passé sur le milieu de l'encolure gauche affiche le numéro.",
+      "difficulte": 2
+    },
+    {
+      "id": "g4-sire",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Quel organisme gère la base nationale d'identification des équidés (SIRE) ?",
+      "choix": [
+        "L'IFCE (Institut français du cheval et de l'équitation)",
+        "La FFE",
+        "La FEI",
+        "La Société hippique française",
+        "Le ministère de l'Intérieur"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L'IFCE gère le SIRE ; la FFE gère les licences et les Galops.",
       "difficulte": 2
     },
     {
@@ -40,15 +62,53 @@
       "type": "qcm",
       "enonce": "Le signalement d'un cheval décrit…",
       "choix": [
-        "sa robe, ses marques et ses particularités",
-        "son caractère",
-        "son niveau de dressage"
+        "sa robe, ses marques, ses épis et ses particularités",
+        "son caractère et ses habitudes",
+        "son niveau de dressage",
+        "ses résultats en compétition",
+        "sa ration alimentaire"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Le signalement décrit la robe, les marques blanches, les épis (tourbillons de poils) et toute particularité qui permet de reconnaître le cheval.",
+      "explication": "Le signalement sert à reconnaître le cheval à coup sûr.",
       "difficulte": 1
+    },
+    {
+      "id": "g4-epis",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Les épis notés dans le signalement sont…",
+      "choix": [
+        "des tourbillons de poils, stables toute la vie",
+        "des cicatrices",
+        "des marques blanches qui grandissent",
+        "des taches de naissance roses",
+        "des poils blancs sur les flancs"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Ils ne changent pas avec l'âge : c'est un repère fiable d'identification.",
+      "difficulte": 2
+    },
+    {
+      "id": "g4-abattage",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Que précise le document d'identification au sujet de l'abattage ?",
+      "choix": [
+        "Si le cheval est exclu ou non de la consommation humaine",
+        "La date prévue de réforme",
+        "Le prix de vente du cheval",
+        "Le nom du vétérinaire traitant",
+        "Le poids du cheval"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Certains médicaments ne peuvent être donnés qu'à un cheval exclu de la consommation humaine.",
+      "difficulte": 3
     },
     {
       "id": "g4-vaccin-grippe",
@@ -58,72 +118,152 @@
       "bonne_reponse": [
         0
       ],
-      "explication": "Vrai. Le document d'identification doit montrer des vaccinations contre la grippe à jour pour courir en compétition. Le tétanos est aussi vivement conseillé.",
+      "explication": "Vrai. Les vaccinations à jour doivent figurer dans le document d'identification.",
+      "difficulte": 2
+    },
+    {
+      "id": "g4-tetanos",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pourquoi le vaccin contre le tétanos est-il vivement conseillé ?",
+      "choix": [
+        "Le cheval y est très sensible et une petite plaie suffit",
+        "Il est obligatoire pour monter en club",
+        "Il protège de la grippe",
+        "Il évite les coliques",
+        "Il est contenu dans le vermifuge"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le tétanos, souvent mortel chez le cheval, peut entrer par une plaie minime.",
       "difficulte": 2
     },
     {
       "id": "g4-vermifuge",
       "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "Le vermifuge sert à…",
+      "enonce": "Quelle pratique est recommandée pour vermifuger ?",
       "choix": [
-        "lutter contre les parasites intestinaux",
-        "faire pousser les sabots",
-        "calmer un cheval nerveux"
+        "Faire une analyse de crottins (coproscopie) et traiter si besoin",
+        "Vermifuger chaque semaine",
+        "Ne jamais vermifuger un cheval au pré",
+        "Doubler les doses pour être sûr",
+        "Utiliser toujours le même produit sans contrôle"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Les vers intestinaux affaiblissent le cheval. On vermifuge plusieurs fois par an, idéalement après une analyse de crottins (coproscopie).",
-      "difficulte": 1
+      "explication": "Traiter à bon escient limite la résistance des vers aux vermifuges.",
+      "difficulte": 3
+    },
+    {
+      "id": "g4-dentiste",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "À quelle fréquence fait-on contrôler les dents d'un cheval adulte ?",
+      "choix": [
+        "Environ une fois par an",
+        "Tous les 5 ans",
+        "Jamais, elles s'usent seules",
+        "Chaque mois",
+        "Uniquement si le cheval maigrit"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les dents poussent et s'usent en continu ; des pointes peuvent blesser la bouche.",
+      "difficulte": 2
     },
     {
       "id": "g4-marechal",
       "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "Le maréchal-ferrant passe en général tous les…",
+      "enonce": "À quel rythme le maréchal-ferrant passe-t-il en général ?",
       "choix": [
-        "6 à 8 semaines",
-        "ans",
-        "jours"
+        "Toutes les 6 à 8 semaines environ",
+        "Tous les 6 mois",
+        "Chaque semaine",
+        "Une fois par an",
+        "Seulement quand un fer est perdu"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La corne pousse en continu : le maréchal pare les pieds et change les fers toutes les 6 à 8 semaines environ.",
+      "explication": "La corne pousse en continu : on pare et on referre régulièrement, que le cheval soit ferré ou non.",
       "difficulte": 1
+    },
+    {
+      "id": "g4-parer",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "« Parer » un pied, c'est…",
+      "choix": [
+        "retirer la corne en trop et rééquilibrer le pied",
+        "poser un fer neuf",
+        "graisser le sabot",
+        "curer le dessous du pied",
+        "couper les poils du paturon"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le maréchal pare à chaque visite, même un cheval pieds nus.",
+      "difficulte": 2
     },
     {
       "id": "g4-boiterie",
       "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "Pour voir si un cheval boite, on l'observe surtout…",
+      "enonce": "Un cheval boite d'un antérieur. Au trot, sa tête…",
       "choix": [
-        "au trot en main, sur un sol dur et plat",
-        "au box, couché",
-        "au galop en carrière"
+        "se relève quand le membre douloureux se pose",
+        "se baisse quand le membre douloureux se pose",
+        "reste parfaitement immobile",
+        "tourne du côté du membre sain",
+        "bat de gauche à droite"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Au trot, allure symétrique, une irrégularité se voit mieux. Un cheval qui boite d'un antérieur relève la tête quand le membre douloureux se pose.",
+      "explication": "Il relève la tête pour soulager le membre douloureux et la baisse sur le membre sain.",
       "difficulte": 3
+    },
+    {
+      "id": "g4-observer-boiterie",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pour voir si un cheval boite, on l'observe surtout…",
+      "choix": [
+        "au trot en main, en ligne droite, sur un sol dur et plat",
+        "au galop monté, en cercle",
+        "au box, couché",
+        "au pas dans un sable profond",
+        "à l'arrêt, de loin"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Au trot, allure symétrique, les irrégularités se voient mieux.",
+      "difficulte": 2
     },
     {
       "id": "g4-coliques",
       "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "Un cheval qui gratte le sol, regarde son flanc et veut se rouler peut avoir…",
+      "enonce": "Lequel de ces groupes de signes évoque des coliques ?",
       "choix": [
-        "des coliques",
-        "une simple fatigue",
-        "faim"
+        "Il gratte le sol, regarde son flanc, veut se rouler",
+        "Il tousse, a le nez qui coule et de la fièvre",
+        "Il boite d'un membre et a une chaleur au sabot",
+        "Il perd ses poils par plaques",
+        "Il se gratte la crinière contre les murs"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Ce sont des signes classiques de coliques, une douleur du ventre qui peut être grave : on appelle le vétérinaire sans attendre.",
-      "difficulte": 1
+      "explication": "Grattage du sol, regards au flanc, envie de se rouler, sueur : douleur abdominale, urgence vétérinaire.",
+      "difficulte": 2
     },
     {
       "id": "g4-coliques-que-faire",
@@ -131,95 +271,233 @@
       "type": "qcm",
       "enonce": "En attendant le vétérinaire pour des coliques, on…",
       "choix": [
-        "retire la nourriture et surveille le cheval",
-        "lui donne un gros repas",
-        "le fait galoper"
+        "retire la nourriture et note ce que l'on observe",
+        "donne un repas de foin pour le calmer",
+        "donne un médicament de la pharmacie du club",
+        "le fait galoper pour débloquer l'intestin",
+        "lui donne beaucoup de friandises"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "On enlève le foin et les concentrés, on note ce que l'on observe et on suit les consignes du vétérinaire. On ne donne aucun médicament sans son avis.",
-      "difficulte": 1
+      "explication": "On suit les consignes du vétérinaire ; aucun médicament sans son avis.",
+      "difficulte": 2
     },
     {
       "id": "g4-eau",
       "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "Un cheval adulte boit en général par jour…",
+      "enonce": "Combien d'eau boit en général un cheval adulte par jour ?",
       "choix": [
-        "plusieurs dizaines de litres",
-        "un ou deux litres",
-        "plus de 200 litres"
+        "Souvent entre 20 et 50 litres, davantage par forte chaleur",
+        "Entre 2 et 5 litres",
+        "Plus de 200 litres",
+        "Environ 10 litres en toute saison",
+        "Il ne boit que l'eau contenue dans l'herbe"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Selon la chaleur, l'alimentation et le travail, un cheval boit souvent de 20 à 50 litres par jour, parfois plus.",
+      "explication": "Les besoins varient selon la chaleur, l'alimentation (foin sec ou herbe) et le travail.",
+      "difficulte": 2
+    },
+    {
+      "id": "g4-ration-base",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Dans une ration bien construite, la plus grosse part est…",
+      "choix": [
+        "le fourrage (foin ou herbe)",
+        "les céréales",
+        "les granulés",
+        "les compléments minéraux",
+        "les friandises"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le fourrage couvre l'essentiel des besoins et entretient la digestion et les dents.",
+      "difficulte": 1
+    },
+    {
+      "id": "g4-repas-fractionnes",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pourquoi fractionner les concentrés en plusieurs petits repas ?",
+      "choix": [
+        "Parce que l'estomac du cheval est petit et digère mal les gros repas",
+        "Pour que le cheval mange plus vite",
+        "Pour économiser de la nourriture",
+        "Parce que les granulés se périment vite",
+        "Pour qu'il boive moins"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un gros repas de concentrés augmente le risque de coliques.",
       "difficulte": 2
     },
     {
       "id": "g4-route-droite",
       "domaine": "connaissances_generales",
       "type": "qcm",
-      "enonce": "Sur la route, un cavalier circule…",
+      "enonce": "Sur la voie publique, un cavalier…",
       "choix": [
-        "sur la droite de la chaussée",
-        "au milieu de la route",
-        "sur le trottoir"
+        "respecte le Code de la route et circule sur la droite",
+        "circule à gauche face aux voitures",
+        "peut circuler sur les trottoirs",
+        "n'a pas à respecter les feux",
+        "circule au milieu de la route pour être vu"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Le cavalier sur la voie publique respecte le Code de la route : il circule à droite et respecte la signalisation.",
+      "explication": "Le cavalier est un usager de la route : il respecte la signalisation et tient sa droite.",
       "difficulte": 1
     },
     {
       "id": "g4-route-visible",
       "domaine": "connaissances_generales",
       "type": "qcm",
-      "enonce": "Pour être vu sur la route, surtout par mauvais temps, le cavalier porte…",
+      "enonce": "Par temps de brouillard, pour une sortie déjà prévue sur la route, le cavalier…",
       "choix": [
-        "un gilet ou un brassard réfléchissant",
-        "des vêtements sombres",
-        "rien de particulier"
+        "porte un équipement réfléchissant et un éclairage",
+        "porte des vêtements sombres",
+        "accélère pour rester moins longtemps sur la route",
+        "marche au milieu de la chaussée",
+        "n'a besoin de rien de particulier"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Un équipement réfléchissant, pour le cavalier et si possible pour le cheval, le rend visible de loin. De nuit ou par faible visibilité, il faut aussi un éclairage.",
+      "explication": "Être visible de loin est essentiel ; de nuit ou par faible visibilité, il faut un éclairage.",
       "difficulte": 1
+    },
+    {
+      "id": "g4-traverser",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Un groupe de cavaliers doit traverser une route. Il…",
+      "choix": [
+        "traverse en une seule fois, ensemble, au pas",
+        "traverse un par un, chacun à son rythme",
+        "traverse au galop pour aller vite",
+        "se sépare en deux groupes",
+        "attend qu'un automobiliste descende l'aider"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le groupe traverse d'un bloc pour réduire le temps passé sur la chaussée.",
+      "difficulte": 2
     },
     {
       "id": "g4-sortie",
       "domaine": "connaissances_generales",
       "type": "qcm",
-      "enonce": "Avant une sortie en extérieur, on vérifie d'abord…",
+      "enonce": "Avant de partir en extérieur, on prévient quelqu'un…",
       "choix": [
-        "l'itinéraire, la météo et le matériel",
-        "seulement la couleur du tapis",
-        "rien, on part à l'aventure"
+        "de l'itinéraire et de l'heure de retour prévue",
+        "seulement s'il pleut",
+        "uniquement du nom du cheval",
+        "de rien, ce n'est pas utile",
+        "seulement après le retour"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "On prépare l'itinéraire, on vérifie la météo, l'état du cheval et du harnachement, et on prévient quelqu'un de son trajet et de l'heure de retour.",
+      "explication": "En cas de problème, on saura où chercher.",
       "difficulte": 1
+    },
+    {
+      "id": "g4-trousse",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Qu'emporte-t-on de préférence pour une sortie de plusieurs heures ?",
+      "choix": [
+        "Un téléphone chargé, une petite trousse de secours, un licol et une longe",
+        "Une selle de rechange",
+        "Un seau de granulés",
+        "Une couverture d'hiver",
+        "Rien, pour ne pas charger le cheval"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "De quoi prévenir, soigner une petite blessure et tenir un cheval à pied.",
+      "difficulte": 2
+    },
+    {
+      "id": "g4-secours",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "En cas d'accident grave en extérieur, quel numéro appelle-t-on ?",
+      "choix": [
+        "Le 112 (ou le 15 ou le 18)",
+        "Le numéro du club seulement",
+        "Le 17 uniquement",
+        "Le vétérinaire en premier",
+        "On attend le retour au club"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "112 : numéro d'urgence européen. 15 : SAMU. 18 : pompiers.",
+      "difficulte": 1
+    },
+    {
+      "id": "g4-echappe",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Un cheval du groupe s'échappe sans cavalier. Le groupe…",
+      "choix": [
+        "s'arrête et reste calme, sans partir au galop derrière lui",
+        "part au galop pour le rattraper",
+        "se disperse pour l'encercler",
+        "continue la promenade",
+        "crie pour l'arrêter"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Courir derrière lui l'excite et met tout le groupe en danger.",
+      "difficulte": 2
+    },
+    {
+      "id": "g4-descente",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Dans une descente raide en extérieur, on passe…",
+      "choix": [
+        "au pas, droit dans la pente, le cavalier un peu redressé",
+        "au galop pour aller vite",
+        "en travers de la pente",
+        "au trot enlevé",
+        "à pied en tirant le cheval derrière soi en courant"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Au pas et droit dans la pente, le cheval garde son équilibre.",
+      "difficulte": 2
     },
     {
       "id": "g4-longe-triangle",
       "domaine": "pratique_a_pied",
       "type": "qcm",
-      "enonce": "Au travail à la longe, la personne se place…",
+      "enonce": "À la longe, la personne se place…",
       "choix": [
         "au centre du cercle, à hauteur de l'épaule du cheval",
         "devant la tête du cheval",
-        "derrière la croupe"
+        "derrière la croupe, à bonne distance",
+        "à l'extérieur du cercle",
+        "au niveau des postérieurs"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "On forme un triangle : la longe vers la tête, la chambrière vers les hanches, la personne à hauteur de l'épaule, au centre du cercle.",
-      "difficulte": 1
+      "explication": "Longe vers la tête, chambrière vers les hanches : un triangle dont la personne est le sommet.",
+      "difficulte": 2
     },
     {
       "id": "g4-chambriere",
@@ -227,14 +505,45 @@
       "type": "qcm",
       "enonce": "À la longe, la chambrière sert à…",
       "choix": [
-        "demander au cheval d'avancer",
-        "frapper le cheval",
-        "attacher le cheval"
+        "remplacer les jambes du cavalier pour demander l'impulsion",
+        "frapper le cheval qui désobéit",
+        "attacher le cheval",
+        "diriger la tête du cheval",
+        "mesurer le cercle"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La chambrière remplace les jambes du cavalier : on la dirige vers les hanches pour demander d'avancer, sans frapper.",
+      "explication": "On la dirige vers les hanches pour faire avancer ; vers l'épaule pour éloigner le cheval du centre.",
+      "difficulte": 2
+    },
+    {
+      "id": "g4-longe-main",
+      "domaine": "pratique_a_pied",
+      "type": "vrai_faux",
+      "enonce": "À la longe, on peut enrouler la longe autour de sa main pour mieux tenir le cheval.",
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Faux. On la plie en boucles dans la main ; enroulée, elle peut se serrer et entraîner la personne.",
+      "difficulte": 1
+    },
+    {
+      "id": "g4-longe-changer",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Pourquoi change-t-on régulièrement de main à la longe ?",
+      "choix": [
+        "Pour faire travailler les deux côtés du cheval de la même façon",
+        "Pour fatiguer le cheval plus vite",
+        "Parce que le règlement l'impose toutes les minutes",
+        "Pour démêler la longe",
+        "Pour que la personne se repose"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un travail toujours à la même main développe un seul côté.",
       "difficulte": 1
     },
     {
@@ -245,29 +554,87 @@
       "choix": [
         "droit, immobile, le cheval en appui sur ses quatre membres",
         "brutal, avec la tête haute",
-        "fait en tournant"
+        "en tournant légèrement",
+        "suivi immédiatement d'un départ au trot",
+        "obtenu en tirant fort sur les rênes"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "On prépare l'arrêt, on se grandit, on ferme les doigts. Le cheval s'arrête droit et reste immobile, les membres bien répartis.",
+      "explication": "On prépare, on se grandit, on ferme les doigts ; le cheval s'arrête droit et reste immobile.",
       "difficulte": 2
     },
     {
-      "id": "g4-parcours",
+      "id": "g4-transition-lettre",
       "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "Pendant un parcours, entre deux obstacles, le cavalier…",
+      "enonce": "Pour une transition « à la lettre », le cavalier…",
       "choix": [
-        "garde une cadence régulière et prépare l'abord suivant",
-        "s'assoit et s'arrête",
-        "lâche les rênes"
+        "prépare quelques foulées avant et demande quand son corps arrive à la lettre",
+        "demande au moment où la tête du cheval passe la lettre",
+        "demande après la lettre",
+        "accélère juste avant",
+        "regarde la lettre fixement"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Il garde son équilibre et la régularité du galop, et regarde déjà l'obstacle suivant pour bien tourner.",
-      "difficulte": 1
+      "explication": "La transition se fait quand le cavalier (sa jambe) passe à hauteur de la lettre.",
+      "difficulte": 3
+    },
+    {
+      "id": "g4-parcours-reco",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Avant un parcours d'obstacles, on le reconnaît à pied pour…",
+      "choix": [
+        "mémoriser l'ordre, repérer les tracés et compter les foulées",
+        "tester la solidité des barres",
+        "choisir les obstacles à sauter",
+        "mesurer la hauteur avec ses mains",
+        "rien de particulier"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une bonne reconnaissance évite les erreurs de parcours et les mauvais abords.",
+      "difficulte": 2
+    },
+    {
+      "id": "g4-changement-pied-parcours",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pendant un parcours, en changeant de direction, le cheval doit…",
+      "choix": [
+        "changer de pied pour rester à juste pied dans le tournant",
+        "garder le même pied tout le parcours",
+        "passer au trot à chaque tournant",
+        "s'arrêter avant chaque tournant",
+        "galoper à faux pour se rééquilibrer"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "S'il ne change pas seul, le cavalier l'y aide, par exemple par une transition au trot.",
+      "difficulte": 3
+    },
+    {
+      "id": "g4-tournants",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Couper un tournant avant un obstacle risque surtout de…",
+      "choix": [
+        "faire arriver le cheval de travers et provoquer un refus ou une faute",
+        "faire gagner des points",
+        "améliorer l'équilibre du cheval",
+        "rien, c'est conseillé",
+        "faire changer de pied le cheval"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On tourne assez large pour arriver droit et au centre de l'obstacle.",
+      "difficulte": 2
     },
     {
       "id": "g4-pre",
@@ -277,36 +644,137 @@
       "bonne_reponse": [
         1
       ],
-      "explication": "Faux. Il faut vérifier chaque jour l'eau, l'état du cheval, les clôtures, et compléter la nourriture quand l'herbe manque, l'hiver notamment.",
+      "explication": "Faux. On vérifie chaque jour l'eau, l'état du cheval et les clôtures, et on complète en foin quand l'herbe manque.",
       "difficulte": 1
     },
     {
-      "id": "g4-diagonale-k",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Tu changes de main par la diagonale à partir de K. Par quelle lettre arrives-tu ?",
+      "id": "g4-cloture",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Quel type de clôture est déconseillé pour les chevaux ?",
       "choix": [
-        "M",
-        "H",
-        "F",
-        "C"
+        "Le fil barbelé",
+        "La clôture électrique bien visible",
+        "La lice en bois",
+        "Le ruban électrique large",
+        "La haie vive dense"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La diagonale part du coin, passe par X et arrive au coin opposé : K, X, puis M.",
-      "difficulte": 1,
+      "explication": "Le barbelé provoque des blessures graves.",
+      "difficulte": 1
+    },
+    {
+      "id": "g4-litiere",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Une bonne litière de box doit être…",
+      "choix": [
+        "propre, sèche, épaisse, curée chaque jour",
+        "humide pour rafraîchir les pieds",
+        "changée une fois par mois",
+        "fine pour éviter qu'il se couche",
+        "faite de foin"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une litière humide abîme les pieds (fourchette) et les poumons (ammoniac).",
+      "difficulte": 2
+    },
+    {
+      "id": "g4-tics",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval enfermé en permanence au box, sans contact ni activité, risque de développer…",
+      "choix": [
+        "des tics (à l'appui, à l'ours)",
+        "une meilleure condition physique",
+        "une robe plus brillante",
+        "des sabots plus durs",
+        "aucun changement"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L'ennui et l'isolement favorisent les stéréotypies.",
+      "difficulte": 2
+    },
+    {
+      "id": "g4-carriere-dist-coin",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Dans une carrière de dressage, à quelle distance du petit côté se trouvent K, F, H et M ?",
+      "choix": [
+        "6 mètres",
+        "10 mètres",
+        "12 mètres",
+        "3 mètres",
+        "20 mètres"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les lettres de coin sont à 6 m des petits côtés, sur les carrières de 20 × 40 comme de 20 × 60.",
+      "difficulte": 2,
       "figure": {
-        "trace": [
-          "K",
-          "X",
-          "M"
-        ],
-        "lettres_masquees": [
-          "M"
-        ],
         "lettres_surlignees": [
-          "K"
+          "K",
+          "F",
+          "H",
+          "M"
+        ]
+      }
+    },
+    {
+      "id": "g4-carriere-dist-kv",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Dans une carrière de 20 × 60, quelle distance sépare K de V ?",
+      "choix": [
+        "12 mètres",
+        "6 mètres",
+        "10 mètres",
+        "20 mètres",
+        "15 mètres"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Sur le grand côté d'un 20 × 60 : 6 m jusqu'à K, puis 12 m entre chaque lettre (K, V, E, S, H).",
+      "difficulte": 3,
+      "figure": {
+        "lettres_surlignees": [
+          "K",
+          "V"
+        ]
+      }
+    },
+    {
+      "id": "g4-carriere-dist-ex",
+      "domaine": "pratique_a_cheval",
+      "type": "figure",
+      "enonce": "Dans une carrière de 20 × 60, à quelle distance de A se trouve X ?",
+      "choix": [
+        "30 mètres",
+        "20 mètres",
+        "40 mètres",
+        "10 mètres",
+        "60 mètres"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "X est le centre : à mi-longueur, donc 30 m de A et 30 m de C.",
+      "difficulte": 2,
+      "figure": {
+        "lettres_masquees": [
+          "X"
+        ],
+        "trace": [
+          "A",
+          "X"
         ]
       }
     }
@@ -409,6 +877,41 @@
       "titre": "La vie au box et au pré",
       "rang": 14,
       "contenu": "## Au box\n- Une litière propre et sèche (paille, copeaux…), curée chaque jour.\n- De l'eau à volonté et du foin.\n- De l'air sans courant d'air, et un contact visuel avec d'autres chevaux.\n- Des sorties régulières : un cheval enfermé en permanence s'ennuie et peut développer des tics.\n\n## Au pré\n- Des clôtures solides, sans fil barbelé.\n- Un abri contre le soleil, le vent et la pluie.\n- De l'eau propre, vérifiée chaque jour.\n- Un complément de foin quand l'herbe manque.\n\n## La vie en groupe\nLe cheval a besoin de ses congénères. On introduit un nouveau cheval progressivement dans un groupe, pour limiter les bagarres."
+    },
+    {
+      "id": "g4-fiche-plantes",
+      "domaine": "soins_cheval",
+      "titre": "Les plantes toxiques",
+      "rang": 15,
+      "contenu": "Au pré, en balade ou dans un jardin, certaines plantes peuvent empoisonner un cheval, parfois en petite quantité.\n\n## Les plus dangereuses\n- L'if : très toxique, quelques bouchées peuvent tuer. On le trouve dans les haies et les jardins.\n- Le laurier-rose et le laurier-cerise : toxiques pour le cœur.\n- Le séneçon jacobée : fleurs jaunes, toxique pour le foie, même séché dans le foin.\n- Les glands (chêne) en grande quantité, à l'automne.\n- Les graines et jeunes pousses d'érable sycomore : liées à la myopathie atypique, une maladie souvent mortelle.\n\n## Les bons réflexes\n- Ne pas laisser brouter en promenade, surtout près des jardins.\n- Ne jamais donner de déchets de taille de haie.\n- Inspecter les prés et les clôtures régulièrement.\n- En cas de doute (salivation, tremblements, coliques, faiblesse), appeler le vétérinaire et noter ce que le cheval a pu manger."
+    },
+    {
+      "id": "g4-fiche-pharmacie",
+      "domaine": "soins_cheval",
+      "titre": "La pharmacie de l'écurie",
+      "rang": 16,
+      "contenu": "Une trousse bien rangée permet d'agir vite en attendant le vétérinaire.\n\n## Le contenu de base\n- Thermomètre (et de quoi le désinfecter).\n- Compresses stériles, coton, bandes de repos et bandes cohésives.\n- Ciseaux à bouts ronds.\n- Désinfectant adapté aux plaies, conseillé par le vétérinaire.\n- Gel ou poche de froid.\n- Seringues sans aiguille pour rincer une plaie.\n- Gants jetables.\n\n## Les règles\n- Les médicaments (anti-inflammatoires, antibiotiques…) ne se donnent que sur prescription vétérinaire, et sont notés dans le registre d'élevage.\n- On vérifie les dates de péremption.\n- On affiche le numéro du vétérinaire et du maréchal près de la trousse.\n\n## En sortie\nUne petite trousse dans une sacoche : compresses, bande, désinfectant, cure-pied."
+    },
+    {
+      "id": "g4-fiche-imprevus",
+      "domaine": "connaissances_generales",
+      "titre": "Réagir aux imprévus en extérieur",
+      "rang": 17,
+      "contenu": "## L'orage\nOn évite les crêtes, les arbres isolés et les clôtures métalliques. Si l'orage approche, on rentre ou on s'abrite dans un endroit bas, en descendant de cheval si nécessaire.\n\n## Un chien qui aboie ou poursuit\nOn ne part pas au galop : cela excite le chien. On s'arrête, on fait face calmement, on parle d'une voix ferme, et l'on repart au pas.\n\n## Les autres usagers\n- Vélos et VTT : on se signale de loin à la voix ; on demande de ralentir si le cheval est inquiet.\n- Engins agricoles : on se range dans un endroit large et on laisse passer.\n\n## Un cheval qui a peur\nOn lui laisse regarder, on garde le contact, on l'encourage à avancer. Si la situation devient dangereuse, on descend et on passe à pied.\n\n## La chute d'un cavalier\nOn arrête tout le groupe, on vérifie l'état du cavalier sans le déplacer s'il a mal au dos ou à la nuque, et on appelle les secours si besoin."
+    },
+    {
+      "id": "g4-fiche-materiel-longe",
+      "domaine": "pratique_a_pied",
+      "titre": "Le matériel du travail à pied",
+      "rang": 18,
+      "contenu": "## Pour tenir et diriger\n- Le caveçon : une têtière rembourrée avec un anneau sur le nez, où l'on fixe la longe. Il agit sur le nez, pas sur la bouche.\n- La longe : environ 8 m, plate ou ronde, sans nœud.\n- Le licol et la longe courte : pour mener en main.\n\n## Pour demander l'impulsion\n- La chambrière : long manche avec une mèche. Elle remplace les jambes du cavalier.\n- La badine (ou stick) : plus courte, pour le travail rapproché.\n\n## Pour protéger\nGuêtres ou bandes sur les quatre membres, et cloches si le cheval se frappe.\n\n## Pour la personne\nGants, chaussures fermées et solides, et le casque recommandé avec un cheval jeune ou vif.\n\n## Vérifier avant de commencer\nQue la longe n'est pas emmêlée, que la mèche de la chambrière n'est pas au sol devant le cheval, et que l'espace est fermé et dégagé."
+    },
+    {
+      "id": "g4-fiche-itineraire",
+      "domaine": "connaissances_generales",
+      "titre": "Lire un itinéraire et suivre un balisage",
+      "rang": 19,
+      "contenu": "## Préparer avec une carte\n- Une carte de randonnée (au 1/25 000) montre les chemins, le relief et les routes.\n- Les courbes de niveau rapprochées indiquent une pente forte.\n- On repère les traversées de routes, les passages à gué, les points d'eau et les lieux de pause.\n\n## Les balisages\n- Le balisage équestre est en général orange.\n- Le balisage des sentiers de grande randonnée pédestre (GR) est blanc et rouge : ces chemins ne sont pas toujours ouverts aux chevaux.\n- Une croix signifie « mauvaise direction ».\n\n## Le temps de parcours\nOn compte en gros 6 à 8 km par heure en alternant pas et trot, moins en terrain difficile. On ajoute les pauses.\n\n## Respecter les règles\nCertains chemins sont interdits aux chevaux (réserves, sentiers piétons). On se renseigne avant le départ."
     }
   ]
 }

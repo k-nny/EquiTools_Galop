@@ -1,6 +1,6 @@
-// Traduction des événements Stripe en niveau d'offre sur le profil.
-// C'est le SEUL chemin qui modifie profils.plan : l'utilisateur ne peut pas
-// changer son niveau sans un abonnement Stripe payé (colonne protégée en base).
+// Traduction des événements Stripe en niveau d'offre sur le profil Firestore.
+// C'est le SEUL chemin qui modifie le plan : les règles Firestore interdisent
+// à l'app de l'écrire, donc impossible de changer d'offre sans payer.
 
 import { niveauDepuisPrix } from './offres.js';
 
@@ -54,41 +54,41 @@ export async function majDepuisEvenement(evenement, { stripe, env }) {
       return null;
   }
 
+  const supprime = evenement.type === 'customer.subscription.deleted';
   const { plan, planFinLe, actif } = planDepuisAbonnement(abonnement, env);
   const clientId = typeof abonnement.customer === 'string' ? abonnement.customer : abonnement.customer?.id;
   return {
     userId: abonnement.metadata?.user_id ?? null,
     clientId: clientId ?? null,
     abonnementId: abonnement.id,
-    plan: evenement.type === 'customer.subscription.deleted' ? 'gratuit' : plan,
-    planFinLe: evenement.type === 'customer.subscription.deleted' ? null : planFinLe,
-    actif: evenement.type === 'customer.subscription.deleted' ? false : actif,
+    plan: supprime ? 'gratuit' : plan,
+    planFinLe: supprime ? null : planFinLe,
+    actif: supprime ? false : actif,
   };
 }
 
 /**
- * Applique la mise à jour au profil Supabase (clé de service).
+ * Applique la mise à jour au profil (Firebase Admin).
  * Un abonnement inactif ne rétrograde le profil que s'il est bien
  * l'abonnement en cours : un vieil abonnement supprimé n'efface pas le nouveau.
  */
-export async function appliquerMaj(maj, supabase) {
-  const champs = maj.actif
-    ? {
-        plan: maj.plan,
-        plan_fin_le: maj.planFinLe,
-        stripe_subscription_id: maj.abonnementId,
-        ...(maj.clientId ? { stripe_customer_id: maj.clientId } : {}),
-      }
-    : { plan: 'gratuit', plan_fin_le: null, stripe_subscription_id: null };
+export async function appliquerMaj(maj, profils) {
+  let uid = maj.userId;
+  if (!uid && maj.clientId) uid = (await profils.trouverParClient(maj.clientId))?.id ?? null;
+  if (!uid) return { ignore: 'ni_utilisateur_ni_client' };
 
-  let requete = supabase.from('profils').update(champs);
-  if (maj.userId) requete = requete.eq('id', maj.userId);
-  else if (maj.clientId) requete = requete.eq('stripe_customer_id', maj.clientId);
-  else return { ignore: 'ni_utilisateur_ni_client' };
+  if (maj.actif) {
+    await profils.maj(uid, {
+      plan: maj.plan,
+      planFinLe: maj.planFinLe,
+      stripeSubscriptionId: maj.abonnementId,
+      ...(maj.clientId ? { stripeCustomerId: maj.clientId } : {}),
+    });
+    return { ok: true };
+  }
 
-  if (!maj.actif) requete = requete.eq('stripe_subscription_id', maj.abonnementId);
-
-  const { error } = await requete;
-  if (error) throw new Error(`Supabase : ${error.message}`);
+  const profil = await profils.lire(uid);
+  if (profil?.stripeSubscriptionId !== maj.abonnementId) return { ignore: 'ancien_abonnement' };
+  await profils.maj(uid, { plan: 'gratuit', planFinLe: null, stripeSubscriptionId: null });
   return { ok: true };
 }

@@ -6,7 +6,7 @@ import 'config.dart';
 import 'profil_compte.dart';
 
 /// Appels aux fonctions Vercel (dossier api/) : paiement Stripe, portail
-/// d'abonnement, suppression du compte. Le jeton Supabase prouve l'identité.
+/// d'abonnement, suppression des données Galop. Le jeton Firebase prouve l'identité.
 class ApiAbonnement {
   ApiAbonnement({http.Client? client, Uri? base})
       : _client = client ?? http.Client(),
@@ -63,5 +63,7 @@ class ApiAbonnement {
     return Uri.parse(json['url'] as String);
   }
 
-  Future<void> supprimerCompte({required String jeton}) => _post('/api/supprimer-compte', jeton);
+  /// Résilie l'abonnement et efface le profil Galop (le compte EquiTools,
+  /// commun à Dressage et au GPS, est conservé).
+  Future<void> supprimerDonnees({required String jeton}) => _post('/api/supprimer-donnees', jeton);
 }

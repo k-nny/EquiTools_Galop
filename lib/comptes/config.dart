@@ -1,17 +1,8 @@
 import 'package:flutter/foundation.dart';
 
-/// Configuration des comptes, passée à la compilation :
-/// --dart-define=SUPABASE_URL=… --dart-define=SUPABASE_ANON_KEY=…
-/// (clé publique « anon », pas la clé de service).
-/// Sans elles, l'app fonctionne sans compte, en Gratuit.
-const supabaseUrl = String.fromEnvironment('SUPABASE_URL');
-const supabaseAnonKey = String.fromEnvironment('SUPABASE_ANON_KEY');
-
-/// Adresse du site (API Stripe, liens des e-mails) pour les apps mobiles.
-/// Sur le web, c'est le domaine courant.
+/// Adresse du site (API Stripe) pour les apps mobiles :
+/// --dart-define=SITE_URL=https://… . Sur le web, c'est le domaine courant.
 const _siteUrl = String.fromEnvironment('SITE_URL');
-
-bool get comptesConfigures => supabaseUrl.isNotEmpty && supabaseAnonKey.isNotEmpty;
 
 /// `null` sur mobile tant que SITE_URL n'est pas fourni.
 Uri? get urlSite {

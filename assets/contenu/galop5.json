@@ -6,60 +6,192 @@
       "id": "g5-clavicule",
       "domaine": "connaissance_cheval",
       "type": "vrai_faux",
-      "enonce": "Le cheval a une clavicule, comme l'homme.",
+      "enonce": "Le cheval possède une clavicule qui relie l'épaule au thorax.",
       "bonne_reponse": [
         1
       ],
-      "explication": "Faux. Le cheval n'a pas de clavicule : son membre antérieur est relié au tronc uniquement par des muscles et des tendons.",
+      "explication": "Faux. Il n'a pas de clavicule : l'antérieur est relié au tronc uniquement par des muscles et des tendons (sangle thoracique).",
       "difficulte": 2
     },
     {
       "id": "g5-cervicales",
       "domaine": "connaissance_cheval",
       "type": "qcm",
-      "enonce": "Combien de vertèbres cervicales (de l'encolure) le cheval possède-t-il ?",
+      "enonce": "Combien de vertèbres cervicales compte le cheval ?",
       "choix": [
         "7",
+        "5",
         "12",
-        "18"
+        "18",
+        "24"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Comme la plupart des mammifères, le cheval a 7 vertèbres cervicales. Il a ensuite 18 vertèbres dorsales en général.",
+      "explication": "7 cervicales (encolure), 18 dorsales en général, 6 lombaires en général, 5 sacrées soudées, puis la queue.",
       "difficulte": 2
+    },
+    {
+      "id": "g5-dorsales",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Combien de vertèbres dorsales a en général un cheval ?",
+      "choix": [
+        "18",
+        "7",
+        "12",
+        "6",
+        "24"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les 18 dorsales portent les 18 paires de côtes ; leurs grandes apophyses forment le garrot.",
+      "difficulte": 3
+    },
+    {
+      "id": "g5-lombaires",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "La région lombaire, zone fragile sous l'arrière de la selle, correspond…",
+      "choix": [
+        "au rein",
+        "au garrot",
+        "à la croupe",
+        "au flanc",
+        "au poitrail"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le rein n'est pas soutenu par des côtes : une selle mal placée ou trop reculée le fatigue.",
+      "difficulte": 2
+    },
+    {
+      "id": "g5-os-nombre",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Combien d'os compte environ le squelette du cheval ?",
+      "choix": [
+        "Environ 205",
+        "Environ 100",
+        "Environ 300",
+        "Environ 50",
+        "Environ 500"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On retient environ 205 os ; le chiffre varie un peu selon les individus.",
+      "difficulte": 3
     },
     {
       "id": "g5-moteur",
       "domaine": "connaissance_cheval",
       "type": "qcm",
-      "enonce": "La propulsion du cheval vient surtout…",
+      "enonce": "D'où vient principalement la propulsion du cheval ?",
       "choix": [
-        "de l'arrière-main",
-        "de l'encolure",
-        "des antérieurs"
+        "Des postérieurs, qui poussent la masse vers l'avant",
+        "Des antérieurs, qui tirent le corps",
+        "De l'encolure, qui balance",
+        "De la queue, qui équilibre",
+        "Du dos seul"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Les postérieurs poussent le cheval vers l'avant. Les antérieurs portent une grande partie du poids et amortissent.",
-      "difficulte": 1
+      "explication": "L'arrière-main est le moteur ; les antérieurs portent davantage de poids et amortissent.",
+      "difficulte": 2
+    },
+    {
+      "id": "g5-repartition",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "À l'arrêt, sur quels membres repose la plus grande part du poids du cheval ?",
+      "choix": [
+        "Sur les antérieurs",
+        "Sur les postérieurs",
+        "À parts égales sur les quatre",
+        "Sur le membre gauche",
+        "Sur la colonne"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La tête et l'encolure, en avant, chargent les antérieurs (environ 60 % du poids).",
+      "difficulte": 3
+    },
+    {
+      "id": "g5-tendons",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Les tendons relient…",
+      "choix": [
+        "les muscles aux os",
+        "les os entre eux",
+        "les muscles entre eux",
+        "la peau aux muscles",
+        "les sabots aux os"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les ligaments relient les os entre eux ; les tendons, les muscles aux os.",
+      "difficulte": 2
+    },
+    {
+      "id": "g5-dos-travail",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval qui travaille en s'étirant vers l'avant et vers le bas…",
+      "choix": [
+        "renforce les muscles de son dos et porte mieux le cavalier",
+        "se fatigue inutilement le dos",
+        "perd son impulsion à coup sûr",
+        "creuse le dos",
+        "s'abîme les antérieurs"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L'étirement de l'encolure tend et fait travailler les muscles du dos.",
+      "difficulte": 3
     },
     {
       "id": "g5-lhotte",
       "domaine": "connaissances_generales",
       "type": "qcm",
-      "enonce": "Quelle devise résume les principes du général L'Hotte ?",
+      "enonce": "Quelle devise du général L'Hotte résume l'équitation française ?",
       "choix": [
-        "Calme, en avant et droit",
-        "Vite, haut et fort",
-        "Assis, debout, couché"
+        "« Calme, en avant et droit »",
+        "« Haut, fort et léger »",
+        "« Vite, droit et loin »",
+        "« Rassembler, céder, rendre »",
+        "« Assis, debout, en équilibre »"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "« Calme, en avant et droit » : un cheval décontracté, qui se porte franchement en avant, et qui reste droit.",
+      "explication": "Calme (décontracté), en avant (impulsion), droit (rectitude).",
       "difficulte": 2
+    },
+    {
+      "id": "g5-en-avant",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "« En avant », dans la devise de L'Hotte, veut dire…",
+      "choix": [
+        "qu'il se porte franchement en avant aux jambes, de lui-même",
+        "que le cheval va le plus vite possible",
+        "que le cavalier se penche en avant",
+        "que le cheval porte sa tête en avant",
+        "que le cheval ne recule jamais"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "C'est l'impulsion, pas la vitesse : un cheval peut être en avant au pas.",
+      "difficulte": 3
     },
     {
       "id": "g5-incurvation",
@@ -67,63 +199,125 @@
       "type": "qcm",
       "enonce": "Sur un cercle à main gauche, le cheval doit être incurvé…",
       "choix": [
-        "vers la gauche, selon la courbe",
+        "vers la gauche, de la nuque à la queue, selon la courbe",
         "vers la droite",
-        "pas du tout"
+        "seulement de l'encolure vers la gauche",
+        "pas du tout, bien droit",
+        "vers l'extérieur du cercle"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Le cheval s'incurve de la nuque à la queue dans le sens de la courbe. Ses postérieurs suivent la trace des antérieurs.",
-      "difficulte": 1
+      "explication": "Incurvé régulièrement : les postérieurs suivent la trace des antérieurs.",
+      "difficulte": 2
+    },
+    {
+      "id": "g5-incurvation-jambes",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pour incurver le cheval sur un cercle, la jambe intérieure…",
+      "choix": [
+        "agit à la sangle : le cheval s'incurve autour d'elle",
+        "agit très en arrière pour pousser les hanches",
+        "ne fait rien",
+        "tire le cheval vers l'intérieur",
+        "remonte vers la selle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La jambe extérieure, un peu en arrière, empêche les hanches de sortir.",
+      "difficulte": 3
+    },
+    {
+      "id": "g5-casse",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval « cassé » à l'encolure sur un cercle…",
+      "choix": [
+        "plie seulement l'encolure et laisse partir ses épaules ou ses hanches",
+        "est blessé à l'encolure",
+        "a l'encolure parfaitement droite",
+        "est bien incurvé",
+        "galope à faux"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L'incurvation doit être régulière de la nuque à la queue, pas seulement dans l'encolure.",
+      "difficulte": 3
     },
     {
       "id": "g5-cession",
       "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "Dans une cession à la jambe, le cheval se déplace…",
+      "enonce": "Dans une cession à la jambe, le cheval…",
       "choix": [
-        "en avant et de côté, les membres croisés",
-        "uniquement en reculant",
-        "en tournant sur place"
+        "avance et se déplace de côté, presque droit, avec un léger pli opposé au déplacement",
+        "est incurvé dans la direction du déplacement",
+        "se déplace de côté sans avancer",
+        "tourne sur ses épaules",
+        "recule en biais"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Le cheval avance et se déplace latéralement, légèrement plié du côté opposé au déplacement. Ses membres se croisent.",
-      "difficulte": 2
+      "explication": "Le pli opposé au déplacement la distingue de l'appuyer, où le cheval regarde où il va.",
+      "difficulte": 3
     },
     {
       "id": "g5-cession-jambe",
       "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "Pour une cession à la jambe gauche, la jambe gauche du cavalier…",
+      "enonce": "Pour une cession à la jambe gauche, le cheval se déplace…",
       "choix": [
-        "agit un peu en arrière de la sangle pour pousser les hanches vers la droite",
-        "ne fait rien",
-        "tire le cheval vers la gauche"
+        "vers la droite",
+        "vers la gauche",
+        "en arrière",
+        "en cercle à gauche",
+        "vers l'avant seulement"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La jambe qui « donne son nom » à la cession pousse le cheval de côté, vers l'autre côté ; l'autre jambe maintient l'avancée.",
-      "difficulte": 3
+      "explication": "La jambe gauche pousse le cheval : il s'en éloigne, donc vers la droite.",
+      "difficulte": 2
+    },
+    {
+      "id": "g5-changement-trot",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Un changement de pied par le trot consiste à…",
+      "choix": [
+        "repasser quelques foulées au trot puis repartir au galop sur l'autre pied",
+        "changer de pied pendant la suspension",
+        "s'arrêter puis repartir au galop",
+        "galoper à faux jusqu'au coin",
+        "passer au pas quelques foulées"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Par le pas, c'est le changement de pied simple ; pendant la suspension, le changement de pied en l'air.",
+      "difficulte": 2
     },
     {
       "id": "g5-changement-simple",
       "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "Un changement de pied par le trot consiste à…",
+      "enonce": "Le changement de pied « simple » passe par…",
       "choix": [
-        "repasser quelques foulées au trot puis repartir sur l'autre pied",
-        "changer de pied en l'air",
-        "s'arrêter puis reculer"
+        "quelques foulées de pas",
+        "quelques foulées de trot",
+        "un arrêt prolongé",
+        "un temps de suspension",
+        "une volte au galop"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "On fait une transition galop-trot, quelques foulées de trot, puis un nouveau départ au galop sur l'autre pied.",
-      "difficulte": 1
+      "explication": "Galop, quelques foulées de pas, départ sur l'autre pied : plus exigeant que par le trot.",
+      "difficulte": 3
     },
     {
       "id": "g5-allonger",
@@ -132,164 +326,387 @@
       "enonce": "Allonger le trot, c'est…",
       "choix": [
         "agrandir les foulées sans accélérer le rythme",
-        "trotter plus vite à petits pas",
-        "passer au galop"
+        "faire des foulées plus rapides et plus courtes",
+        "passer au galop",
+        "trotter plus vite en levant la tête",
+        "trotter assis"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "En allongeant, le cheval couvre plus de terrain à chaque foulée en gardant la même cadence.",
+      "explication": "Le cheval couvre plus de terrain à chaque foulée, à la même cadence.",
+      "difficulte": 2
+    },
+    {
+      "id": "g5-courir",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval qui « court » quand on lui demande d'allonger…",
+      "choix": [
+        "accélère ses foulées au lieu de les agrandir et tombe sur les épaules",
+        "allonge parfaitement",
+        "passe au rassembler",
+        "se met au contre-galop",
+        "s'arrête"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "C'est l'erreur classique : la cadence doit rester la même.",
+      "difficulte": 3
+    },
+    {
+      "id": "g5-detente",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Une détente sert d'abord à…",
+      "choix": [
+        "échauffer et décontracter le cheval avant le travail",
+        "fatiguer le cheval pour qu'il soit calme",
+        "faire sauter les plus gros obstacles",
+        "travailler les exercices les plus difficiles",
+        "rien, c'est facultatif"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Pas rênes longues, puis trot et galop calmes, avant de demander plus.",
       "difficulte": 1
     },
     {
       "id": "g5-foulee",
       "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "Au galop de travail, une foulée de cheval mesure en moyenne environ…",
+      "enonce": "Au galop de parcours, une foulée de cheval mesure environ…",
       "choix": [
         "3,50 m",
-        "1 m",
-        "8 m"
+        "2 m",
+        "5 m",
+        "1,50 m",
+        "7 m"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "On compte environ 3,50 m par foulée pour un cheval au galop de parcours. Les poneys ont des foulées plus courtes.",
+      "explication": "On retient environ 3,50 m ; les poneys ont des foulées plus courtes.",
       "difficulte": 2
     },
     {
       "id": "g5-distance-1f",
       "domaine": "pratique_a_cheval",
       "type": "qcm",
-      "enonce": "Entre deux obstacles séparés d'une foulée, la distance est d'environ…",
+      "enonce": "Entre deux obstacles séparés d'une foulée (cheval), la distance est d'environ…",
       "choix": [
         "7 m",
-        "3 m",
-        "15 m"
+        "3,50 m",
+        "10,50 m",
+        "5 m",
+        "14 m"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Environ une demi-foulée de réception, une foulée, et une demi-foulée d'appel : à peu près 7 m pour un cheval. Les distances réelles varient selon la taille des obstacles et des chevaux.",
+      "explication": "Réception + une foulée + appel ≈ 7 m. Deux foulées ≈ 10,50 m. Les distances réelles varient selon les obstacles.",
+      "difficulte": 3
+    },
+    {
+      "id": "g5-distance-2f",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Combien de foulées pour une distance d'environ 10,50 m entre deux obstacles (cheval) ?",
+      "choix": [
+        "2 foulées",
+        "1 foulée",
+        "3 foulées",
+        "4 foulées",
+        "Aucune, c'est un saut de puce"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "7 m pour une foulée, puis environ 3,50 m par foulée supplémentaire.",
+      "difficulte": 3
+    },
+    {
+      "id": "g5-pas-homme",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "En marchant une distance à pied, une foulée de cheval correspond à environ…",
+      "choix": [
+        "4 pas d'homme",
+        "1 pas d'homme",
+        "2 pas d'homme",
+        "8 pas d'homme",
+        "10 pas d'homme"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un grand pas fait environ 90 cm : 4 pas ≈ 3,50 m.",
+      "difficulte": 3
+    },
+    {
+      "id": "g5-saut-mains",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pendant le saut, les mains du cavalier…",
+      "choix": [
+        "avancent le long de l'encolure pour laisser le cheval s'étendre",
+        "restent fixes sur le garrot, rênes tendues",
+        "remontent vers le visage",
+        "tirent pour soulever l'avant-main",
+        "lâchent complètement les rênes"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le cheval a besoin de son encolure pour équilibrer son saut.",
+      "difficulte": 2
+    },
+    {
+      "id": "g5-partir-avant",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "« Partir avant son cheval » à l'obstacle, c'est…",
+      "choix": [
+        "jeter le buste en avant avant que le cheval ne décolle",
+        "arriver trop tôt dans la ligne",
+        "anticiper le parcours en regardant loin",
+        "partir au galop avant le signal",
+        "allonger les foulées dans la ligne"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le cavalier déséquilibre le cheval sur l'avant-main au moment de l'appel.",
       "difficulte": 3
     },
     {
       "id": "g5-plaie",
       "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "Devant une plaie profonde près d'une articulation, on…",
+      "enonce": "Quelle plaie demande l'avis rapide d'un vétérinaire ?",
       "choix": [
-        "appelle le vétérinaire",
-        "met un pansement et on remonte à cheval",
-        "attend une semaine"
+        "Une plaie profonde près d'une articulation ou d'un tendon",
+        "Une petite écorchure superficielle sur la croupe",
+        "Une piqûre d'insecte isolée",
+        "Quelques poils arrachés",
+        "Une égratignure déjà sèche"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Une plaie profonde, qui saigne beaucoup ou qui est proche d'une articulation ou d'un tendon, demande l'avis rapide d'un vétérinaire.",
+      "explication": "Profonde, qui saigne beaucoup, près d'une articulation, d'un tendon ou de l'œil, ou cheval non vacciné contre le tétanos : on appelle.",
+      "difficulte": 2
+    },
+    {
+      "id": "g5-premiers-soins",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Premiers soins sur une petite plaie superficielle :",
+      "choix": [
+        "nettoyer à l'eau propre puis désinfecter avec un produit adapté",
+        "appliquer de la graisse à sabots",
+        "frotter avec l'étrille",
+        "laisser sale pour qu'elle croûte",
+        "couvrir de foin"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Nettoyer doucement, désinfecter, protéger si besoin, surveiller.",
       "difficulte": 1
     },
     {
       "id": "g5-pouls",
       "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "Le pouls d'un cheval adulte au repos est d'environ…",
+      "enonce": "Pouls d'un cheval adulte au repos ?",
       "choix": [
-        "28 à 40 battements par minute",
-        "80 à 100 battements par minute",
-        "5 à 10 battements par minute"
+        "Environ 28 à 40 battements par minute",
+        "Environ 60 à 80",
+        "Environ 10 à 15",
+        "Environ 100 à 120",
+        "Environ 45 à 55"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Au repos, le pouls est d'environ 28 à 40 par minute. On le prend sous la ganache ou avec un stéthoscope.",
+      "explication": "On le prend sous la ganache, sur l'artère, ou au stéthoscope derrière le coude.",
       "difficulte": 2
     },
     {
       "id": "g5-respiration",
       "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "Au repos, un cheval adulte respire environ…",
+      "enonce": "Fréquence respiratoire d'un cheval adulte au repos ?",
       "choix": [
-        "8 à 16 fois par minute",
-        "40 à 60 fois par minute",
-        "2 fois par minute"
+        "Environ 8 à 16 mouvements par minute",
+        "Environ 30 à 40",
+        "Environ 2 à 4",
+        "Environ 50 à 60",
+        "Environ 20 à 30"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "On compte les mouvements du flanc pendant une minute. Une respiration rapide au repos est un signe d'alerte.",
+      "explication": "On compte les mouvements du flanc pendant une minute.",
+      "difficulte": 2
+    },
+    {
+      "id": "g5-temperature-prise",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pour prendre la température d'un cheval, on se place…",
+      "choix": [
+        "sur le côté, près de la croupe, jamais juste derrière",
+        "juste derrière lui, face à la queue",
+        "devant sa tête",
+        "sous le ventre",
+        "à genoux derrière les postérieurs"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On reste sur le côté pour éviter un coup de pied ; le thermomètre se met dans le rectum.",
+      "difficulte": 2
+    },
+    {
+      "id": "g5-besoins",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Lequel de ces facteurs augmente les besoins alimentaires d'un cheval ?",
+      "choix": [
+        "Un travail plus long et plus intense",
+        "Une semaine de repos au box",
+        "Un temps doux et sec",
+        "Une baisse du travail",
+        "Un box plus grand"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le travail, le froid, la croissance, la gestation et l'allaitement augmentent les besoins.",
+      "difficulte": 2
+    },
+    {
+      "id": "g5-etat",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pour savoir si la ration convient, on surveille…",
+      "choix": [
+        "l'état corporel : ni côtes saillantes, ni dépôts de graisse",
+        "la couleur des crins",
+        "la longueur des sabots",
+        "la vitesse à laquelle il boit",
+        "le nombre de hennissements"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L'état corporel s'observe aux côtes, à l'encolure, au dos et à la croupe.",
       "difficulte": 2
     },
     {
       "id": "g5-transport",
       "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "Pour transporter un cheval en van, on lui met en général…",
+      "enonce": "Pour transporter un cheval en van, on protège surtout…",
       "choix": [
-        "des protections de transport aux membres",
-        "une selle",
-        "des œillères"
+        "ses membres (guêtres ou bandes de transport) et sa queue",
+        "ses yeux avec des œillères",
+        "son dos avec une selle",
+        "ses oreilles avec un bonnet",
+        "ses dents avec un protège-dents"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Des guêtres ou bandes de transport protègent les membres des coups. Une protection de queue est souvent utilisée aussi.",
+      "explication": "Les chocs contre les parois touchent surtout les membres et la queue.",
       "difficulte": 1
     },
     {
-      "id": "g5-detente",
-      "domaine": "pratique_a_cheval",
+      "id": "g5-embarquer",
+      "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "La détente en début de séance sert à…",
+      "enonce": "À l'embarquement en van, on…",
       "choix": [
-        "échauffer et décontracter le cheval",
-        "le fatiguer au maximum",
-        "rien, on peut s'en passer"
+        "ferme la barre arrière d'abord, puis on attache la tête",
+        "attache la tête d'abord, puis on ferme la barre arrière",
+        "laisse le cheval libre dans le van",
+        "monte derrière le cheval pour le pousser",
+        "attache la tête très court au plancher"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La détente échauffe les muscles et prépare le cheval au travail : pas, trot, galop calmes, rênes souples au début.",
-      "difficulte": 1
+      "explication": "Attaché avant la fermeture de la barre, le cheval qui recule tire sur sa tête et panique. Au débarquement : on détache la tête d'abord.",
+      "difficulte": 3
     },
     {
-      "id": "g5-serpentine-3",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Une serpentine de 3 boucles part de C et arrive en A. Par quelle lettre passe-t-on au centre de la carrière ?",
+      "id": "g5-trajet",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Sur un long trajet en van, on prévoit…",
       "choix": [
-        "X",
-        "E",
-        "B",
-        "M"
+        "des pauses régulières avec de l'eau à proposer",
+        "de ne jamais s'arrêter pour arriver vite",
+        "un gros repas de céréales au départ",
+        "de fermer toutes les aérations",
+        "de rouler le plus vite possible"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "La deuxième boucle de la serpentine coupe la ligne du milieu en X, entre E et B.",
-      "difficulte": 2,
-      "figure": {
-        "trace": [
-          "C",
-          "X",
-          "A"
-        ],
-        "lettres_masquees": [
-          "X"
-        ]
-      }
+      "explication": "Une conduite douce, de l'air sans courant d'air, et de l'eau proposée aux pauses.",
+      "difficulte": 2
     },
     {
       "id": "g5-competition-tenue",
       "domaine": "connaissances_generales",
       "type": "vrai_faux",
-      "enonce": "En compétition, le cavalier doit respecter le règlement de la discipline, y compris pour la tenue et le harnachement.",
+      "enonce": "En compétition, le cavalier respecte le règlement de la discipline, y compris pour la tenue et le harnachement autorisés.",
       "bonne_reponse": [
         0
       ],
-      "explication": "Vrai. Chaque discipline a son règlement FFE : tenue, harnachement autorisé, protections, déroulement de l'épreuve.",
-      "difficulte": 1
+      "explication": "Vrai. Chaque discipline a son règlement FFE ; un équipement non autorisé peut entraîner l'élimination.",
+      "difficulte": 2
+    },
+    {
+      "id": "g5-detente-concours",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Sur le terrain de détente d'un concours, on…",
+      "choix": [
+        "respecte le sens de circulation et ne saute que les obstacles prévus, dans le bon sens",
+        "saute tous les obstacles dans les deux sens",
+        "traverse librement en diagonale au galop",
+        "s'arrête au milieu pour discuter",
+        "fait sauter son cheval le plus possible"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les obstacles de détente sont signalés par des drapeaux rouge à droite, blanc à gauche.",
+      "difficulte": 3
+    },
+    {
+      "id": "g5-drapeaux",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Pour franchir un obstacle dans le bon sens, le drapeau rouge doit être…",
+      "choix": [
+        "à droite du cavalier",
+        "à gauche du cavalier",
+        "au milieu de la barre",
+        "derrière l'obstacle",
+        "n'importe où"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Rouge à droite, blanc à gauche : c'est la règle des obstacles de parcours et de détente.",
+      "difficulte": 2
     }
   ],
   "fiches": [
@@ -390,6 +807,41 @@
       "titre": "Débuter en compétition",
       "rang": 14,
       "contenu": "Les Galops permettent d'accéder aux différents niveaux de compétition, selon les règlements de la FFE.\n\n## Se préparer\n- Choisir une épreuve adaptée à son niveau et à celui de son cheval.\n- Lire le règlement de la discipline : tenue, harnachement, protections autorisées.\n- Vérifier le document d'identification et les vaccinations du cheval.\n\n## Le jour du concours\n- Arriver tôt, repérer le terrain de détente et la piste.\n- Reconnaître le parcours à pied, ou apprendre sa reprise.\n- Respecter les règles du terrain de détente : sens de circulation, distances, obstacles signalés.\n\n## L'esprit sportif\nSaluer le jury, respecter les autres concurrents et les bénévoles, et penser au bien-être de son cheval avant le résultat."
+    },
+    {
+      "id": "g5-fiche-articulations",
+      "domaine": "connaissance_cheval",
+      "titre": "Les articulations et leur rôle",
+      "rang": 15,
+      "contenu": "Les articulations permettent le mouvement ; elles sont protégées par du cartilage et lubrifiées par la synovie.\n\n## Les principales articulations de l'antérieur\n- L'épaule, puis le coude.\n- Le genou (le carpe) : il correspond à notre poignet.\n- Le boulet : entre le canon et le paturon, très sollicité à la réception des sauts.\n- La couronne et l'articulation du pied, à l'intérieur du sabot.\n\n## Les principales articulations du postérieur\n- La hanche, peu visible.\n- Le grasset : il correspond à notre genou.\n- Le jarret : il correspond à notre cheville. C'est le « ressort » de la propulsion.\n- Le boulet, la couronne et le pied.\n\n## Les signes d'un problème\nChaleur, gonflement (molettes au boulet, vessigons au jarret), raideur au démarrage, boiterie. On en parle au vétérinaire.\n\n## Les protéger\nUn échauffement progressif, des sols adaptés, et un poids du cavalier en rapport avec le cheval."
+    },
+    {
+      "id": "g5-fiche-demi-arret",
+      "domaine": "pratique_a_cheval",
+      "titre": "Le demi-arrêt",
+      "rang": 16,
+      "contenu": "Le demi-arrêt est une action brève qui rééquilibre le cheval et le prévient qu'une demande arrive.\n\n## À quoi il sert\n- Préparer une transition, un tournant, un obstacle.\n- Ralentir ou équilibrer sans changer d'allure.\n- Rendre le cheval attentif.\n\n## Comment le faire\n- Le cavalier se grandit et fixe son assiette.\n- Les jambes restent au contact pour garder l'impulsion.\n- Les doigts se ferment un bref instant sur les rênes, puis se relâchent.\nL'action dure une ou deux foulées, et se répète si besoin.\n\n## L'erreur à éviter\nTirer longtemps sur les rênes sans jambes : le cheval ralentit, se cabre de l'encolure et perd son impulsion. Le demi-arrêt combine toujours jambes, assiette et mains."
+    },
+    {
+      "id": "g5-fiche-contact",
+      "domaine": "pratique_a_cheval",
+      "titre": "Le contact et la mise en main",
+      "rang": 17,
+      "contenu": "## Le contact\nC'est une liaison souple, élastique et constante entre la main et la bouche. Le cheval vient chercher la main, il ne la fuit pas et ne s'appuie pas dessus.\n\n## La mise en main\nLe cheval cède dans la nuque et dans la mâchoire. Le chanfrein se rapproche de la verticale, sans passer derrière. La nuque reste le point le plus haut.\n\n## Comment l'obtenir\n- D'abord l'impulsion : un cheval qui se porte en avant vient de lui-même au contact.\n- Des mains basses, fixes, qui cèdent quand le cheval cède.\n- Des courbes et des transitions, qui assouplissent.\n\n## Les défauts\n- Cheval derrière la main : il se dérobe au contact, le chanfrein en arrière de la verticale.\n- Cheval sur la main : il s'appuie lourdement.\n- Cheval au-dessus de la main : tête haute, dos creux."
+    },
+    {
+      "id": "g5-fiche-cuir",
+      "domaine": "pratique_a_pied",
+      "titre": "L'entretien du matériel en cuir",
+      "rang": 18,
+      "contenu": "Un cuir entretenu dure longtemps et reste sûr. Un cuir sec se fend et peut casser au mauvais moment.\n\n## Après chaque utilisation\n- Rincer le mors.\n- Essuyer la sueur et la boue avec une éponge humide.\n\n## Régulièrement\n1. Démonter le filet et la selle (étrivières, sangle).\n2. Nettoyer au savon glycériné, avec une éponge à peine humide.\n3. Laisser sécher à l'air, loin d'une source de chaleur.\n4. Nourrir le cuir avec une graisse ou un baume adapté, sans excès.\n5. Remonter en vérifiant chaque boucle et chaque couture.\n\n## Ce que l'on vérifie\nLes coutures des étrivières et des contre-sanglons, les trous qui s'agrandissent, les boucles tordues, le tapis et l'état des panneaux."
+    },
+    {
+      "id": "g5-fiche-reprise",
+      "domaine": "connaissances_generales",
+      "titre": "Monter une reprise de dressage",
+      "rang": 19,
+      "contenu": "Une reprise est un enchaînement de figures imposées, effectué dans une carrière de 20 × 40 ou de 20 × 60 et noté par des juges.\n\n## Le déroulement\n- On entre par A au signal (cloche).\n- On rejoint X sur la ligne du milieu, on s'arrête et on salue le juge principal, placé en C.\n- On enchaîne les figures à l'endroit précis des lettres.\n- On termine par un arrêt et un salut, puis on sort au pas, rênes longues, par A.\n\n## La notation\nChaque mouvement reçoit une note de 0 à 10. Des notes d'ensemble jugent les allures, l'impulsion, la soumission et la position du cavalier.\n\n## Bien préparer\n- Apprendre la reprise par cœur, en la dessinant sur papier.\n- Repérer chaque transition à sa lettre.\n- Le jour J, regarder loin, préparer chaque mouvement quelques foulées avant.\n\nUne erreur de parcours est pénalisée : un lecteur peut parfois annoncer la reprise, selon le règlement de l'épreuve."
     }
   ]
 }

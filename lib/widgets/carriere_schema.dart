@@ -1,27 +1,33 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 
 import '../design/palette.dart';
 import '../domain/question.dart';
 
-/// Schéma provisoire d'une carrière 20 × 40, vue de dessus, entrée par A
-/// en bas. Il sera remplacé par le moteur de figures d'EquiTools Dressage
-/// (Carriere, classes de figures, animation) une fois extrait dans le
-/// package partagé equitools_carriere.
+/// Schéma d'une carrière vue de dessus, entrée par A en bas : 20 × 60 par
+/// défaut, avec toutes ses lettres (K V E S H à gauche, F P B R M à droite,
+/// D L X I G sur la ligne du milieu, en plus clair car non marquées au sol).
+/// À remplacer par le moteur de figures d'EquiTools Dressage
+/// (package equitools_carriere) quand il sera extrait.
 class CarriereSchema extends StatelessWidget {
-  const CarriereSchema({super.key, this.figure = const FigureCarriere(), this.hauteur = 300});
+  const CarriereSchema({super.key, this.figure = const FigureCarriere(), this.hauteur = 360});
 
   final FigureCarriere figure;
   final double hauteur;
 
   @override
   Widget build(BuildContext context) {
+    final taille = figure.taille;
+    // Largeur 20 m + lettres de chaque côté, longueur + lettres en haut et en bas.
+    final ratio = (20 + 6) / (taille.longueur + 6);
     return Semantics(
-      label: 'Schéma de carrière 20 mètres sur 40',
+      label: 'Schéma de carrière ${taille.code.replaceAll('x', ' mètres sur ')} mètres',
       child: Center(
         child: SizedBox(
           height: hauteur,
           child: AspectRatio(
-            aspectRatio: 0.62,
+            aspectRatio: ratio,
             child: CustomPaint(painter: _PeintreCarriere(figure)),
           ),
         ),
@@ -35,35 +41,14 @@ class _PeintreCarriere extends CustomPainter {
 
   final FigureCarriere figure;
 
-  /// Positions en mètres : x de 0 (gauche) à 20, y de 0 (C, en haut) à 40
-  /// (A, en bas). Pour un cavalier entrant en A, K-E-H sont à gauche et
-  /// F-B-M à droite ; K, F, H, M sont à 6 m des petits côtés.
-  static const positions = <String, Offset>{
-    'A': Offset(10, 40),
-    'K': Offset(0, 34),
-    'E': Offset(0, 20),
-    'H': Offset(0, 6),
-    'C': Offset(10, 0),
-    'M': Offset(20, 6),
-    'B': Offset(20, 20),
-    'F': Offset(20, 34),
-    'X': Offset(10, 20),
-  };
-
-  static const _marge = 30.0;
-
   @override
   void paint(Canvas canvas, Size size) {
-    final zone = Rect.fromLTWH(
-      _marge,
-      _marge,
-      size.width - 2 * _marge,
-      size.height - 2 * _marge,
-    );
-    Offset versEcran(Offset metres) => Offset(
-          zone.left + metres.dx / 20 * zone.width,
-          zone.top + metres.dy / 40 * zone.height,
-        );
+    final positions = figure.taille.positions;
+    final longueur = figure.taille.longueur;
+    final marge = size.width * 3 / 26; // 3 m de marge pour les lettres
+    final zone = Rect.fromLTWH(marge, marge, size.width - 2 * marge, size.height - 2 * marge);
+    Offset versEcran(({double x, double y}) m) =>
+        Offset(zone.left + m.x / 20 * zone.width, zone.top + m.y / longueur * zone.height);
 
     canvas.drawRect(zone, Paint()..color = Palette.orPale);
     canvas.drawRect(
@@ -73,6 +58,16 @@ class _PeintreCarriere extends CustomPainter {
         ..strokeWidth = 2
         ..color = Palette.charbon,
     );
+
+    // Ligne du milieu, en pointillés discrets.
+    final milieuHaut = versEcran((x: 10.0, y: 0.0));
+    final milieuBas = versEcran((x: 10.0, y: longueur));
+    final pointilles = Paint()
+      ..color = Palette.orClair
+      ..strokeWidth = 1;
+    for (var y = milieuHaut.dy; y < milieuBas.dy; y += 8) {
+      canvas.drawLine(Offset(milieuHaut.dx, y), Offset(milieuHaut.dx, math.min(y + 4, milieuBas.dy)), pointilles);
+    }
 
     final trace = figure.trace.where(positions.containsKey).toList();
     if (trace.length >= 2) {
@@ -97,29 +92,36 @@ class _PeintreCarriere extends CustomPainter {
       canvas.drawCircle(versEcran(positions[trace.first]!), 5, Paint()..color = Palette.charbon);
     }
 
+    final taillePolice = math.max(11.0, math.min(17.0, marge * 0.55));
     for (final entree in positions.entries) {
       final lettre = entree.key;
       final masquee = figure.lettresMasquees.contains(lettre);
       final surlignee = figure.lettresSurlignees.contains(lettre);
-      // X n'est pas matérialisé en carrière : on ne l'affiche que s'il sert.
-      if (lettre == 'X' && !masquee && !surlignee && !trace.contains('X')) continue;
-
+      final auMilieu = TailleCarriere.lettresDuMilieu.contains(lettre);
       final surLaPiste = versEcran(entree.value);
-      final position = lettre == 'X' ? surLaPiste : _aLExterieur(surLaPiste, entree.value);
+
+      Offset position;
+      if (auMilieu) {
+        canvas.drawCircle(surLaPiste, 2.5, Paint()..color = Palette.orFonce);
+        position = surLaPiste.translate(taillePolice * 0.9, 0);
+      } else {
+        position = _aLExterieur(surLaPiste, entree.value, longueur, marge / 2);
+      }
+
       if (masquee || surlignee) {
         canvas.drawCircle(
           position,
-          14,
+          taillePolice * 0.85,
           Paint()..color = masquee ? Palette.or : Palette.orClair,
         );
       }
       final texte = TextPainter(
         text: TextSpan(
           text: masquee ? '?' : lettre,
-          style: const TextStyle(
-            color: Palette.charbon,
-            fontWeight: FontWeight.w800,
-            fontSize: 16,
+          style: TextStyle(
+            color: auMilieu && !masquee && !surlignee ? Palette.orFonce : Palette.charbon,
+            fontWeight: auMilieu ? FontWeight.w600 : FontWeight.w800,
+            fontSize: auMilieu ? taillePolice * 0.85 : taillePolice,
           ),
         ),
         textDirection: TextDirection.ltr,
@@ -129,11 +131,10 @@ class _PeintreCarriere extends CustomPainter {
     }
   }
 
-  Offset _aLExterieur(Offset ecran, Offset metres) {
-    const ecart = _marge / 2;
-    if (metres.dy == 0) return ecran.translate(0, -ecart);
-    if (metres.dy == 40) return ecran.translate(0, ecart);
-    if (metres.dx == 0) return ecran.translate(-ecart, 0);
+  Offset _aLExterieur(Offset ecran, ({double x, double y}) metres, double longueur, double ecart) {
+    if (metres.y == 0) return ecran.translate(0, -ecart);
+    if (metres.y == longueur) return ecran.translate(0, ecart);
+    if (metres.x == 0) return ecran.translate(-ecart, 0);
     return ecran.translate(ecart, 0);
   }
 

@@ -5,6 +5,7 @@ import '../../design/palette.dart';
 import '../../domain/contenu_galop.dart';
 import '../../domain/galop.dart';
 import '../../domain/offre.dart';
+import '../../domain/progression.dart';
 import '../../domain/question.dart';
 import '../../domain/quota.dart';
 import '../../domain/repetition.dart';
@@ -137,7 +138,11 @@ class _PanneauGalop extends ConsumerWidget {
               FilledButton.icon(
                 onPressed: peutLancer && questions.isNotEmpty
                     ? () {
-                        final session = SessionQuiz.tirer(galopId: galopId, pool: questions);
+                        final session = SessionQuiz.tirer(
+                          galopId: galopId,
+                          pool: questions,
+                          vues: dernieresVues(historique.reponses),
+                        );
                         Navigator.of(context).push(
                           MaterialPageRoute<void>(builder: (_) => QuizEcran(session: session)),
                         );

@@ -17,7 +17,6 @@ class EquiToolsGalopApp extends ConsumerStatefulWidget {
 
 class _EquiToolsGalopAppState extends ConsumerState<EquiToolsGalopApp> {
   final _messager = GlobalKey<ScaffoldMessengerState>();
-  final _navigateur = GlobalKey<NavigatorState>();
 
   @override
   Widget build(BuildContext context) {
@@ -30,10 +29,8 @@ class _EquiToolsGalopAppState extends ConsumerState<EquiToolsGalopApp> {
       supportedLocales: const [Locale('fr', 'FR')],
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
       scaffoldMessengerKey: _messager,
-      navigatorKey: _navigateur,
       home: Retours(
         messager: _messager,
-        navigateur: _navigateur,
         child: premierLancement ? const BienvenueEcran() : const AccueilEcran(),
       ),
     );

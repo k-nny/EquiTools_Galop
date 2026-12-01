@@ -20,14 +20,24 @@ class SessionQuiz {
   /// des charges, à valider).
   static const tailleParDefaut = 20;
 
+  /// Tire un quiz qui se renouvelle d'une fois sur l'autre : d'abord les
+  /// questions jamais vues (dans un ordre aléatoire), puis celles vues il y
+  /// a le plus longtemps. [vues] associe un identifiant de question à la
+  /// dernière fois où elle a été posée.
   factory SessionQuiz.tirer({
     required String galopId,
     required List<Question> pool,
+    Map<String, DateTime> vues = const {},
     int taille = tailleParDefaut,
     Random? random,
   }) {
-    final melange = [...pool]..shuffle(random ?? Random());
-    return SessionQuiz(galopId: galopId, questions: melange.take(taille).toList());
+    final hasard = random ?? Random();
+    final jamaisVues = [for (final q in pool) if (!vues.containsKey(q.id)) q]..shuffle(hasard);
+    final dejaVues = [for (final q in pool) if (vues.containsKey(q.id)) q]
+      ..shuffle(hasard)
+      ..sort((a, b) => vues[a.id]!.compareTo(vues[b.id]!));
+    final choisies = [...jamaisVues, ...dejaVues].take(taille).toList()..shuffle(hasard);
+    return SessionQuiz(galopId: galopId, questions: choisies);
   }
 
   final String galopId;

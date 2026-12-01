@@ -49,8 +49,9 @@ class _OffresEcranState extends ConsumerState<OffresEcran> {
     }
     setState(() => _enCours = niveau);
     try {
+      final jeton = await ref.read(serviceCompteProvider).jeton();
       final url = await ref.read(apiAbonnementProvider).paiement(
-            jeton: compte.jeton,
+            jeton: jeton,
             niveau: niveau.name,
             periode: _periode.name,
           );

@@ -63,6 +63,23 @@ void main() {
         }
       });
 
+      test('Assez de questions pour renouveler les quiz', () {
+        // Au moins 30 questions : deux quiz de 20 à la suite se renouvellent.
+        expect(contenu.questions.length, greaterThanOrEqualTo(30));
+      });
+
+      test('Chaque QCM a au moins 4 réponses possibles', () {
+        for (final q in contenu.questions.where((q) => q.type == TypeQuestion.qcm || q.type == TypeQuestion.figure)) {
+          expect(q.choix.length, greaterThanOrEqualTo(4), reason: q.id);
+        }
+      });
+
+      test('Identifiants sans accent ni espace', () {
+        for (final q in contenu.questions) {
+          expect(RegExp(r'^[a-z0-9-]+$').hasMatch(q.id), isTrue, reason: q.id);
+        }
+      });
+
       test('Aucun choix en double dans une question', () {
         for (final q in contenu.questions) {
           expect(q.choix.toSet().length, q.choix.length, reason: q.id);

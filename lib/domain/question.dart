@@ -26,9 +26,49 @@ enum TypeQuestion {
   }
 }
 
+/// Dimensions de carrière. Le 20 × 60 (carrière de dressage) est utilisé
+/// par défaut : il porte toutes les lettres.
+enum TailleCarriere {
+  c20x40('20x40', 40),
+  c20x60('20x60', 60);
+
+  const TailleCarriere(this.code, this.longueur);
+
+  final String code;
+
+  /// Longueur en mètres (la largeur est toujours de 20 m).
+  final double longueur;
+
+  static TailleCarriere depuisCode(String? code) =>
+      code == '20x40' ? TailleCarriere.c20x40 : TailleCarriere.c20x60;
+
+  /// Position de chaque lettre, en mètres : x de 0 (gauche) à 20, y de 0
+  /// (C, en haut) à la longueur (A, en bas). En entrant par A, les lettres
+  /// de gauche sont K, V, E, S, H ; celles de droite F, P, B, R, M ; la ligne
+  /// du milieu porte D, L, X, I, G (non marquées au sol).
+  Map<String, ({double x, double y})> get positions => switch (this) {
+        TailleCarriere.c20x40 => const {
+            'A': (x: 10.0, y: 40.0), 'K': (x: 0.0, y: 34.0), 'E': (x: 0.0, y: 20.0), 'H': (x: 0.0, y: 6.0),
+            'C': (x: 10.0, y: 0.0), 'M': (x: 20.0, y: 6.0), 'B': (x: 20.0, y: 20.0), 'F': (x: 20.0, y: 34.0),
+            'D': (x: 10.0, y: 34.0), 'X': (x: 10.0, y: 20.0), 'G': (x: 10.0, y: 6.0),
+          },
+        TailleCarriere.c20x60 => const {
+            'A': (x: 10.0, y: 60.0), 'K': (x: 0.0, y: 54.0), 'V': (x: 0.0, y: 42.0), 'E': (x: 0.0, y: 30.0),
+            'S': (x: 0.0, y: 18.0), 'H': (x: 0.0, y: 6.0), 'C': (x: 10.0, y: 0.0), 'M': (x: 20.0, y: 6.0),
+            'R': (x: 20.0, y: 18.0), 'B': (x: 20.0, y: 30.0), 'P': (x: 20.0, y: 42.0), 'F': (x: 20.0, y: 54.0),
+            'D': (x: 10.0, y: 54.0), 'L': (x: 10.0, y: 42.0), 'X': (x: 10.0, y: 30.0), 'I': (x: 10.0, y: 18.0),
+            'G': (x: 10.0, y: 6.0),
+          },
+      };
+
+  /// Lettres de la ligne du milieu, qui ne sont pas matérialisées au sol.
+  static const lettresDuMilieu = {'D', 'L', 'X', 'I', 'G'};
+}
+
 /// Ce que le schéma de carrière doit montrer pour une question.
 class FigureCarriere {
   const FigureCarriere({
+    this.taille = TailleCarriere.c20x60,
     this.lettresMasquees = const [],
     this.lettresSurlignees = const [],
     this.trace = const [],
@@ -36,11 +76,14 @@ class FigureCarriere {
 
   factory FigureCarriere.fromJson(Map<String, dynamic> json) {
     return FigureCarriere(
+      taille: TailleCarriere.depuisCode(json['carriere'] as String?),
       lettresMasquees: _listeDeTextes(json['lettres_masquees']),
       lettresSurlignees: _listeDeTextes(json['lettres_surlignees']),
       trace: _listeDeTextes(json['trace']),
     );
   }
+
+  final TailleCarriere taille;
 
   /// Lettres affichées « ? » : ce sont elles qu'on demande.
   final List<String> lettresMasquees;
@@ -51,12 +94,11 @@ class FigureCarriere {
   /// Lettres reliées dans l'ordre par un tracé.
   final List<String> trace;
 
-  static const lettresValides = {'A', 'K', 'E', 'H', 'C', 'M', 'B', 'F', 'X'};
-
   void valider(String idQuestion) {
+    final valides = taille.positions.keys.toSet();
     for (final lettre in [...lettresMasquees, ...lettresSurlignees, ...trace]) {
-      if (!lettresValides.contains(lettre)) {
-        throw FormatException('Lettre de carrière inconnue « $lettre » dans $idQuestion');
+      if (!valides.contains(lettre)) {
+        throw FormatException('Lettre « $lettre » absente d’une carrière ${taille.code} dans $idQuestion');
       }
     }
   }

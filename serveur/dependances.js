@@ -1,13 +1,68 @@
-// Clients réels Stripe et Supabase, créés à partir des variables Vercel.
+// Clients réels Stripe et Firebase Admin, créés à partir des variables Vercel.
 
-import { createClient } from '@supabase/supabase-js';
+import { cert, getApps, initializeApp } from 'firebase-admin/app';
+import { getAuth } from 'firebase-admin/auth';
+import { getFirestore } from 'firebase-admin/firestore';
 import Stripe from 'stripe';
 
 import { repondre } from './http.js';
 
-const REQUISES = ['STRIPE_SECRET_KEY', 'SUPABASE_URL', 'SUPABASE_SERVICE_ROLE_KEY'];
+/** Collection Firestore des profils EquiTools Galop (une par app de la gamme). */
+export const COLLECTION_PROFILS = 'galop_profils';
+
+const REQUISES = [
+  'STRIPE_SECRET_KEY',
+  'FIREBASE_PROJECT_ID',
+  'FIREBASE_CLIENT_EMAIL',
+  'FIREBASE_PRIVATE_KEY',
+];
 
 let cache;
+
+function firebase(env) {
+  const app =
+    getApps()[0] ??
+    initializeApp({
+      credential: cert({
+        projectId: env.FIREBASE_PROJECT_ID,
+        clientEmail: env.FIREBASE_CLIENT_EMAIL,
+        // Vercel garde les retours à la ligne de la clé sous forme « \n ».
+        privateKey: env.FIREBASE_PRIVATE_KEY.replace(/\\n/g, '\n'),
+      }),
+    });
+  const collection = getFirestore(app).collection(COLLECTION_PROFILS);
+  const authAdmin = getAuth(app);
+
+  const auth = {
+    async verifierJeton(jeton) {
+      try {
+        const decode = await authAdmin.verifyIdToken(jeton);
+        return { id: decode.uid, email: decode.email ?? null };
+      } catch {
+        return null;
+      }
+    },
+  };
+
+  const profils = {
+    async lire(uid) {
+      const doc = await collection.doc(uid).get();
+      return doc.exists ? { id: doc.id, ...doc.data() } : null;
+    },
+    async maj(uid, champs) {
+      await collection.doc(uid).set(champs, { merge: true });
+    },
+    async trouverParClient(clientId) {
+      const resultat = await collection.where('stripeCustomerId', '==', clientId).limit(1).get();
+      return resultat.empty ? null : { id: resultat.docs[0].id, ...resultat.docs[0].data() };
+    },
+    async supprimer(uid) {
+      await collection.doc(uid).delete();
+    },
+  };
+
+  return { auth, profils };
+}
 
 export function dependances() {
   if (cache) return cache;
@@ -16,13 +71,7 @@ export function dependances() {
   if (manquantes.length > 0) {
     throw new Error(`Variables d'environnement manquantes : ${manquantes.join(', ')}`);
   }
-  cache = {
-    env,
-    stripe: new Stripe(env.STRIPE_SECRET_KEY),
-    supabase: createClient(env.SUPABASE_URL, env.SUPABASE_SERVICE_ROLE_KEY, {
-      auth: { persistSession: false, autoRefreshToken: false },
-    }),
-  };
+  cache = { env, stripe: new Stripe(env.STRIPE_SECRET_KEY), ...firebase(env) };
   return cache;
 }
 

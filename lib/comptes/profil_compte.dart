@@ -1,19 +1,17 @@
 import '../data/donnees_locales.dart';
 import '../domain/offre.dart';
 
-/// Compte connecté (session Supabase).
+/// Compte EquiTools connecté (Firebase Auth, commun à toute la gamme).
 class CompteConnecte {
-  const CompteConnecte({required this.id, required this.email, required this.jeton});
+  const CompteConnecte({required this.id, required this.email});
 
   final String id;
   final String? email;
-
-  /// Jeton d'accès, envoyé à l'API Stripe pour prouver qui paie.
-  final String jeton;
 }
 
-/// Profil lu dans la table `profils`. Le plan n'est modifiable que par le
-/// webhook Stripe côté serveur : l'app ne fait que le lire.
+/// Profil EquiTools Galop, document Firestore `galop_profils/{uid}`.
+/// Le plan n'est écrit que par le webhook Stripe côté serveur : les règles
+/// Firestore interdisent à l'app de le modifier.
 class ProfilCompte {
   const ProfilCompte({
     required this.id,
@@ -23,18 +21,18 @@ class ProfilCompte {
     this.trancheAge,
   });
 
-  factory ProfilCompte.depuisLigne(Map<String, dynamic> ligne) {
-    final planTexte = ligne['plan'] as String?;
-    final fin = ligne['plan_fin_le'] as String?;
+  factory ProfilCompte.depuisDocument(String id, Map<String, dynamic> donnees) {
+    final planTexte = donnees['plan'];
+    final fin = donnees['planFinLe'];
     return ProfilCompte(
-      id: ligne['id'] as String,
-      pseudo: (ligne['pseudo'] as String?) ?? 'Cavalier',
+      id: id,
+      pseudo: (donnees['pseudo'] as String?) ?? 'Cavalier',
       plan: NiveauOffre.values.firstWhere(
         (n) => n.name == planTexte,
         orElse: () => NiveauOffre.gratuit,
       ),
-      planFinLe: fin == null ? null : DateTime.tryParse(fin),
-      trancheAge: TrancheAge.depuisCode(ligne['tranche_age']),
+      planFinLe: fin is String ? DateTime.tryParse(fin) : null,
+      trancheAge: TrancheAge.depuisCode(donnees['trancheAge']),
     );
   }
 
@@ -46,10 +44,6 @@ class ProfilCompte {
   final DateTime? planFinLe;
   final TrancheAge? trancheAge;
 }
-
-/// Résultat d'une inscription : Supabase peut demander de confirmer
-/// l'adresse e-mail avant d'ouvrir la session.
-enum ResultatInscription { connecte, confirmationEnvoyee }
 
 /// Erreur affichable telle quelle à l'utilisateur.
 class ErreurCompte implements Exception {

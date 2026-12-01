@@ -8,7 +8,7 @@ enum Domaine {
 
   const Domaine(this.code, this.libelle);
 
-  /// Code stocké dans le contenu JSON et dans Supabase.
+  /// Code stocké dans le contenu JSON.
   final String code;
 
   /// Libellé affiché à l'utilisateur.
