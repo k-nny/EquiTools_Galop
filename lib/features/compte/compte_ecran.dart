@@ -8,6 +8,7 @@ import '../../data/donnees_locales.dart';
 import '../../design/palette.dart';
 import '../../domain/offre.dart';
 import '../../state/providers.dart';
+import '../infos/pages_info.dart';
 import '../offres/offres_ecran.dart';
 
 /// Connexion, inscription, ou profil du compte connecté.
@@ -304,6 +305,13 @@ class _FormulaireInscriptionState extends ConsumerState<_FormulaireInscription> 
             'Il garde ton pseudo, ta tranche d’âge et ton abonnement ; '
             'tu peux le supprimer à tout moment depuis cet écran.',
             style: textes.bodySmall,
+          ),
+          const Wrap(
+            spacing: 16,
+            children: [
+              LienInfo('confidentialite.html', 'Confidentialité'),
+              LienInfo('conditions-de-vente.html', 'Conditions de vente'),
+            ],
           ),
         ],
       ),

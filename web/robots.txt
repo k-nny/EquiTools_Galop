@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://equitoolsgalop.vercel.app/sitemap.xml

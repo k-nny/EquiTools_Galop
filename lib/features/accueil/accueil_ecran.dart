@@ -14,6 +14,7 @@ import '../../domain/repetition.dart';
 import '../../domain/session_quiz.dart';
 import '../../state/providers.dart';
 import '../fiches/fiches_ecran.dart';
+import '../infos/pages_info.dart';
 import '../progression/progression_ecran.dart';
 import '../quiz/quiz_ecran.dart';
 import '../compte/compte_ecran.dart';
@@ -55,6 +56,7 @@ class AccueilEcran extends ConsumerWidget {
               ref.watch(compteProvider).valueOrNull == null ? Icons.person_outline : Icons.person,
             ),
           ),
+          const MenuInfos(),
         ],
       ),
       body: ListView(

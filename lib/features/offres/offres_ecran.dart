@@ -7,6 +7,7 @@ import '../../data/donnees_locales.dart';
 import '../../design/palette.dart';
 import '../../domain/offre.dart';
 import '../../state/providers.dart';
+import '../infos/pages_info.dart';
 import '../compte/compte_ecran.dart';
 
 enum Periode { mensuel, annuel }
@@ -150,6 +151,14 @@ class _OffresEcranState extends ConsumerState<OffresEcran> {
                 'Ton offre change dès que Stripe confirme le paiement.',
                 style: textes.bodySmall,
               ),
+            const SizedBox(height: 8),
+            const Wrap(
+              spacing: 16,
+              children: [
+                LienInfo('conditions-de-vente.html', 'Conditions de vente'),
+                LienInfo('confidentialite.html', 'Confidentialité'),
+              ],
+            ),
           ],
         ),
       ),

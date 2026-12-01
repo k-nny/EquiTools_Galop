@@ -1,7 +1,7 @@
 name: equitools_galop
 description: EquiTools Galop — révision de la théorie des Galops FFE.
 publish_to: none
-version: 7.0.0+14
+version: 7.1.0+15
 
 environment:
   sdk: ^3.5.0
