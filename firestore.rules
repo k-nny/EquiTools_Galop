@@ -33,6 +33,23 @@ service cloud.firestore {
       // Suppression : par le serveur seulement (/api/supprimer-compte),
       // pour résilier l'abonnement Stripe en même temps.
       allow delete: if false;
+
+      // Quiz commencé, à reprendre sur n'importe quel appareil. Il est créé
+      // par le serveur quand le quiz est décompté (/api/quiz-commence), avec
+      // sa liste de questions. L'app peut seulement :
+      //  - ajouter des réponses (jamais en retirer : pas de quiz rejoué) ;
+      //  - le supprimer (quiz terminé ou abandonné).
+      match /enCours/{galopId} {
+        allow read: if request.auth != null && request.auth.uid == uid;
+        allow create: if false;
+        allow update: if request.auth != null && request.auth.uid == uid
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reponses', 'misAJourLe'])
+          && request.resource.data.reponses is map
+          && request.resource.data.reponses.keys().hasAll(resource.data.reponses.keys())
+          && request.resource.data.reponses.size() <= resource.data.questions.size()
+          && request.resource.data.misAJourLe is string;
+        allow delete: if request.auth != null && request.auth.uid == uid;
+      }
     }
 
     // Tout le reste est fermé.

@@ -1,9 +1,11 @@
 import 'question.dart';
 import 'session_quiz.dart';
 
-/// Un quiz commencé mais pas terminé, gardé sur l'appareil pour être repris
-/// à la question suivante. Il a déjà été décompté du quota (à la première
-/// réponse) : le reprendre ne coûte pas un nouveau quiz.
+/// Un quiz commencé mais pas terminé, à reprendre à la question suivante sur
+/// n'importe quel appareil connecté au compte. Il est gardé dans Firestore
+/// (profils/{uid}/enCours/{galopId}) : créé par le serveur quand le quiz est
+/// décompté, complété par l'app à chaque réponse. Le reprendre ne coûte pas
+/// un nouveau quiz.
 class QuizEnCours {
   const QuizEnCours({
     required this.galopId,
@@ -49,22 +51,38 @@ class QuizEnCours {
     }
   }
 
+  /// Champs écrits par l'app à chaque réponse (les seuls qu'elle peut
+  /// modifier, d'après les règles Firestore).
+  Map<String, dynamic> champsReponses() => {
+        'reponses': {for (final e in reponses.entries) '${e.key}': e.value},
+        'misAJourLe': misAJourLe.toUtc().toIso8601String(),
+      };
+
+  /// Document Firestore complet (créé par le serveur).
   Map<String, dynamic> toJson() => {
-        'galop_id': galopId,
+        'galopId': galopId,
         'periode': periode,
         'questions': questionIds,
-        'reponses': {for (final e in reponses.entries) '${e.key}': e.value},
-        'mis_a_jour_le': misAJourLe.toIso8601String(),
+        ...champsReponses(),
       };
 
   factory QuizEnCours.fromJson(Map<String, dynamic> json) => QuizEnCours(
-        galopId: json['galop_id'] as String,
-        periode: json['periode'] as int,
+        galopId: json['galopId'] as String,
+        periode: (json['periode'] as num).toInt(),
         questionIds: [for (final id in json['questions'] as List) id as String],
         reponses: {
-          for (final e in (json['reponses'] as Map).entries)
-            int.parse(e.key as String): [for (final i in e.value as List) i as int],
+          for (final e in ((json['reponses'] as Map?) ?? const {}).entries)
+            int.parse(e.key as String): [for (final i in e.value as List) (i as num).toInt()],
         },
-        misAJourLe: DateTime.parse(json['mis_a_jour_le'] as String),
+        misAJourLe: DateTime.tryParse('${json['misAJourLe']}') ?? DateTime.fromMillisecondsSinceEpoch(0),
       );
+
+  /// Lecture tolérante : `null` si le document est illisible.
+  static QuizEnCours? lire(Map<String, dynamic> json) {
+    try {
+      return QuizEnCours.fromJson(json);
+    } on Object {
+      return null;
+    }
+  }
 }

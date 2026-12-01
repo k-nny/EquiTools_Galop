@@ -8,6 +8,7 @@ import '../../design/palette.dart';
 import '../../domain/choix.dart';
 import '../../domain/figures/comparaison.dart';
 import '../../domain/question.dart';
+import '../../domain/quiz_en_cours.dart';
 import '../../domain/session_quiz.dart';
 import '../../state/providers.dart';
 import '../../widgets/carriere_schema.dart';
@@ -71,7 +72,12 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
     String? refus;
     try {
       final jeton = await ref.read(serviceCompteProvider).jeton();
-      await ref.read(apiAbonnementProvider).commencerQuiz(jeton: jeton, galopId: _session.galopId);
+      await ref.read(apiAbonnementProvider).commencerQuiz(
+        jeton: jeton,
+        galopId: _session.galopId,
+        periode: _session.periode ?? 0,
+        questions: [for (final q in _session.questions) q.id],
+      );
       _decompte = true;
     } on ErreurCompte catch (erreur) {
       refus = erreur.message;
@@ -102,9 +108,19 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
     _sauver();
   }
 
-  /// Après chaque réponse : le quiz est gardé pour être repris plus tard.
+  /// Après chaque réponse : les réponses sont enregistrées sur le compte
+  /// (Firestore), pour reprendre le quiz sur n'importe quel appareil. Le
+  /// quiz terminé est retiré. Une panne réseau n'interrompt pas le quiz :
+  /// Firestore renvoie l'écriture dès que la connexion revient.
   void _sauver() {
-    ref.read(historiqueProvider.notifier).sauverEnCours(_session, ref.read(horlogeProvider)());
+    if (!_session.seReprend) return;
+    final uid = ref.read(compteProvider).valueOrNull?.id;
+    if (uid == null) return;
+    final service = ref.read(serviceCompteProvider);
+    final ecriture = _session.estTerminee
+        ? service.supprimerQuizEnCours(uid, _session.galopId)
+        : service.sauverReponses(uid, QuizEnCours.depuisSession(_session, ref.read(horlogeProvider)()));
+    ecriture.catchError((Object erreur) => debugPrint('Quiz en cours non enregistré : $erreur'));
   }
 
   Future<void> _repondreDessin(ResultatDessin resultat) async {

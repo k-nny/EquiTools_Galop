@@ -48,10 +48,14 @@ function fauxProfils(initial = {}) {
     supprimer: async (uid) => {
       delete docs[uid];
     },
-    decompterQuiz: async (uid, calcul) => {
+    enCours: {},
+    decompterQuiz: async function (uid, calcul, enCours) {
       if (!docs[uid]) return null;
       const resultat = calcul(structuredClone(docs[uid]));
-      if (resultat.autorise) docs[uid] = { ...docs[uid], quotas: resultat.quotas };
+      if (resultat.autorise) {
+        docs[uid] = { ...docs[uid], quotas: resultat.quotas };
+        if (enCours) this.enCours[`${uid}/${enCours.galopId}`] = enCours;
+      }
       return resultat;
     },
   };
@@ -345,9 +349,14 @@ describe('/api/portail et /api/supprimer-compte', () => {
 describe('Quota de quiz (/api/quiz-commence)', () => {
   const decembre = () => new Date('2026-12-01T10:00:00Z');
 
-  async function commencer(profils, galopId = 'cavalier-1', jeton = 'jeton-valide') {
+  const questions = Array.from({ length: 20 }, (_, i) => `g1-q${i}`);
+
+  async function commencer(profils, galopId = 'cavalier-1', jeton = 'jeton-valide', corps = {}) {
     const res = reponse();
-    await creerDebutQuiz({ auth: fauxAuth(kenny), profils, maintenant: decembre })(requete({ jeton, corps: { galopId } }), res);
+    await creerDebutQuiz({ auth: fauxAuth(kenny), profils, maintenant: decembre })(
+      requete({ jeton, corps: { galopId, periode: 47, questions, ...corps } }),
+      res,
+    );
     return res;
   }
 
@@ -392,6 +401,32 @@ describe('Quota de quiz (/api/quiz-commence)', () => {
   it('un plan inconnu compte comme Gratuit', () => {
     const r = decompter({ plan: 'vip', quotas: { '2026-12': { 'cavalier-1': 1 } } }, 'cavalier-1', '2026-12');
     assert.equal(r.autorise, false);
+  });
+
+  it('crée le quiz en cours, à reprendre sur n’importe quel appareil', async () => {
+    const profils = fauxProfils({ u1: { plan: 'gratuit' } });
+    await commencer(profils);
+    assert.deepEqual(profils.enCours['u1/cavalier-1'], {
+      galopId: 'cavalier-1',
+      periode: 47,
+      questions,
+      reponses: {},
+      misAJourLe: '2026-12-01T10:00:00.000Z',
+    });
+  });
+
+  it('pas de quiz en cours si le quota est atteint', async () => {
+    const profils = fauxProfils({ u1: { plan: 'gratuit', quotas: { '2026-12': { 'cavalier-1': 1 } } } });
+    assert.equal((await commencer(profils)).statusCode, 403);
+    assert.deepEqual(profils.enCours, {});
+  });
+
+  it('refuse un quiz mal formé', async () => {
+    const profils = fauxProfils({ u1: { plan: 'gratuit' } });
+    for (const corps of [{ periode: -1 }, { periode: 1.5 }, { questions: [] }, { questions: ['a', 'a'] }, { questions: [3] }]) {
+      assert.equal((await commencer(profils, 'cavalier-1', 'jeton-valide', corps)).statusCode, 400, JSON.stringify(corps));
+    }
+    assert.equal(profils.docs.u1.quotas, undefined);
   });
 
   it('refusé sans connexion, avec un Galop inconnu ou sans profil', async () => {

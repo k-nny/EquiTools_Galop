@@ -1,6 +1,5 @@
 import 'dart:convert';
 
-import 'package:equitools_galop/data/donnees_locales.dart';
 import 'package:equitools_galop/domain/domaine.dart';
 import 'package:equitools_galop/domain/question.dart';
 import 'package:equitools_galop/domain/quiz_en_cours.dart';
@@ -52,22 +51,30 @@ void main() {
         isFalse);
   });
 
-  test('les quiz en cours sont sauvegardés avec les données locales', () {
-    final session = SessionQuiz.tirer(galopId: 'cavalier-3', pool: pool, periode: 47)..repondre(0, [1]);
-    final donnees = DonneesLocales(enCours: {'cavalier-3': QuizEnCours.depuisSession(session, DateTime(2026, 12, 1))});
-    final relues = DonneesLocales.fromJson(jsonDecode(jsonEncode(donnees.toJson())) as Map<String, dynamic>);
-    expect(relues.enCours['cavalier-3']!.repondues, 1);
-    expect(relues.enCours['cavalier-3']!.total, 20);
+  test('lit le document créé par le serveur (/api/quiz-commence)', () {
+    final quiz = QuizEnCours.fromJson({
+      'galopId': 'cavalier-3',
+      'periode': 47,
+      'questions': ['q1', 'q2', 'q3'],
+      'reponses': <String, dynamic>{},
+      'misAJourLe': '2026-12-01T10:00:00.000Z',
+    });
+    expect(quiz.repondues, 0);
+    expect(quiz.total, 3);
+    expect(quiz.restaurer(pool)!.prochaineQuestion, 0);
   });
 
-  test('un quiz en cours illisible est oublié, le reste est gardé', () {
-    final relues = DonneesLocales.fromJson({
-      'galop_vise': 3,
-      'en_cours': [
-        {'galop_id': 'cavalier-3'},
-      ],
+  test('l’app n’écrit que les réponses et la date (règles Firestore)', () {
+    final session = SessionQuiz.tirer(galopId: 'cavalier-3', pool: pool, periode: 47)..repondre(0, [2]);
+    final champs = QuizEnCours.depuisSession(session, DateTime.utc(2026, 12, 1, 14)).champsReponses();
+    expect(champs.keys, unorderedEquals(['reponses', 'misAJourLe']));
+    expect(champs['reponses'], {
+      '0': [2],
     });
-    expect(relues.enCours, isEmpty);
-    expect(relues.galopVise, 3);
+    expect(champs['misAJourLe'], '2026-12-01T14:00:00.000Z');
+  });
+
+  test('un document illisible est ignoré', () {
+    expect(QuizEnCours.lire({'galopId': 'cavalier-3'}), isNull);
   });
 }

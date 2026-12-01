@@ -1,13 +1,14 @@
 // Logique des fonctions Vercel, avec dépendances injectées (testables).
 //   auth    : { verifierJeton(jeton) → {id, email} | null, supprimerUtilisateur(uid) }
 //   profils : { lire(uid), maj(uid, champs), trouverParClient(clientId), supprimer(uid),
-//               decompterQuiz(uid, calcul) : transaction lecture → calcul(profil) → écriture de quotas }
+//               decompterQuiz(uid, calcul, enCours) : transaction lecture → calcul(profil) →
+//               écriture de quotas et du quiz en cours }
 //   stripe  : client Stripe
 
 import { appliquerMaj, majDepuisEvenement } from './abonnement.js';
 import { jetonBearer, lireCorpsBrut, lireJson, repondre, urlApp } from './http.js';
 import { prixPour } from './offres.js';
-import { decompter, galopValide, moisDe } from './quota.js';
+import { decompter, galopValide, lireDebutQuiz, moisDe, nouveauQuizEnCours } from './quota.js';
 
 async function utilisateurConnecte(req, auth) {
   const jeton = jetonBearer(req);
@@ -134,10 +135,11 @@ export function creerSuppressionCompte({ stripe, auth, profils }) {
 }
 
 /**
- * POST /api/quiz-commence {galopId} : décompte un quiz du mois, dès la
- * première réponse. Le compteur est dans le profil (champ `quotas`), que
- * l'app ne peut pas écrire : effacer les données du navigateur ne rend pas
- * de quiz. → 200 {restants} | 403 {erreur: 'quota_atteint'}
+ * POST /api/quiz-commence {galopId, periode, questions} : décompte un quiz
+ * du mois, dès la première réponse, et crée le quiz en cours
+ * (profils/{uid}/enCours/{galopId}) pour pouvoir le reprendre sur n'importe
+ * quel appareil. Le compteur est dans le profil (champ `quotas`), que l'app
+ * ne peut pas écrire. → 200 {restants} | 403 {erreur: 'quota_atteint'}
  */
 export function creerDebutQuiz({ auth, profils, maintenant = () => new Date() }) {
   return async (req, res) => {
@@ -151,10 +153,17 @@ export function creerDebutQuiz({ auth, profils, maintenant = () => new Date() })
     } catch {
       return repondre(res, 400, { erreur: 'corps_invalide' });
     }
-    if (!galopValide(corps.galopId)) return repondre(res, 400, { erreur: 'galop_inconnu' });
+    if (!galopValide(corps?.galopId)) return repondre(res, 400, { erreur: 'galop_inconnu' });
+    const debut = lireDebutQuiz(corps);
+    if (!debut) return repondre(res, 400, { erreur: 'quiz_invalide' });
 
-    const mois = moisDe(maintenant());
-    const resultat = await profils.decompterQuiz(utilisateur.id, (profil) => decompter(profil, corps.galopId, mois));
+    const date = maintenant();
+    const mois = moisDe(date);
+    const resultat = await profils.decompterQuiz(
+      utilisateur.id,
+      (profil) => decompter(profil, debut.galopId, mois),
+      nouveauQuizEnCours(debut, date),
+    );
     if (!resultat) return repondre(res, 404, { erreur: 'profil_absent' });
     if (!resultat.autorise) return repondre(res, 403, { erreur: 'quota_atteint', limite: resultat.limite });
     return repondre(res, 200, { restants: resultat.restants, limite: resultat.limite, mois });

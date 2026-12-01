@@ -11,6 +11,9 @@ import { repondre } from './http.js';
 /** Collection Firestore des profils, dans le projet Firebase propre à EquiTools Galop. */
 export const COLLECTION_PROFILS = 'profils';
 
+/** Sous-collection des quiz en cours : profils/{uid}/enCours/{galopId}. */
+export const COLLECTION_EN_COURS = 'enCours';
+
 const REQUISES = [
   'STRIPE_SECRET_KEY',
   'FIREBASE_PROJECT_ID',
@@ -60,18 +63,23 @@ function firebase(env) {
       const resultat = await collection.where('stripeCustomerId', '==', clientId).limit(1).get();
       return resultat.empty ? null : { id: resultat.docs[0].id, ...resultat.docs[0].data() };
     },
+    // Le profil et ses sous-collections (quiz en cours).
     async supprimer(uid) {
-      await collection.doc(uid).delete();
+      await collection.firestore.recursiveDelete(collection.doc(uid));
     },
     // Transaction : deux quiz commencés en même temps ne peuvent pas passer
-    // tous les deux sous la limite.
-    async decompterQuiz(uid, calcul) {
+    // tous les deux sous la limite. Le quiz en cours est créé dans la même
+    // transaction que le décompte.
+    async decompterQuiz(uid, calcul, enCours) {
       const ref = collection.doc(uid);
       return collection.firestore.runTransaction(async (transaction) => {
         const doc = await transaction.get(ref);
         if (!doc.exists) return null;
         const resultat = calcul(doc.data());
-        if (resultat.autorise) transaction.update(ref, { quotas: resultat.quotas });
+        if (resultat.autorise) {
+          transaction.update(ref, { quotas: resultat.quotas });
+          if (enCours) transaction.set(ref.collection(COLLECTION_EN_COURS).doc(enCours.galopId), enCours);
+        }
         return resultat;
       });
     },

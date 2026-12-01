@@ -1,6 +1,5 @@
 import '../domain/domaine.dart';
 import '../domain/progression.dart';
-import '../domain/quiz_en_cours.dart';
 import '../domain/quota.dart';
 import '../domain/repetition.dart';
 
@@ -31,7 +30,6 @@ class DonneesLocales {
     this.quiz = const [],
     this.reponses = const [],
     this.revisions = const {},
-    this.enCours = const {},
   });
 
   static const versionFormat = 1;
@@ -46,16 +44,12 @@ class DonneesLocales {
   final List<ReponseDonnee> reponses;
   final Map<String, EtatRevision> revisions;
 
-  /// Quiz commencés et pas terminés, un au plus par Galop (clé : galopId).
-  final Map<String, QuizEnCours> enCours;
-
   DonneesLocales copyWith({
     int? galopVise,
     TrancheAge? trancheAge,
     List<QuizTermine>? quiz,
     List<ReponseDonnee>? reponses,
     Map<String, EtatRevision>? revisions,
-    Map<String, QuizEnCours>? enCours,
   }) {
     final toutes = reponses ?? this.reponses;
     return DonneesLocales(
@@ -64,7 +58,6 @@ class DonneesLocales {
       quiz: quiz ?? this.quiz,
       reponses: toutes.length > reponsesMax ? toutes.sublist(toutes.length - reponsesMax) : toutes,
       revisions: revisions ?? this.revisions,
-      enCours: enCours ?? this.enCours,
     );
   }
 
@@ -100,7 +93,6 @@ class DonneesLocales {
               'prochaine_date': e.prochaineDate.toIso8601String(),
             },
         ],
-        'en_cours': [for (final q in enCours.values) q.toJson()],
       };
 
   /// Lève une exception si le JSON est illisible : l'appelant repart
@@ -143,22 +135,6 @@ class DonneesLocales {
           ),
       ],
       revisions: revisions,
-      enCours: _lireEnCours(json['en_cours']),
     );
-  }
-
-  /// Un quiz en cours illisible est simplement oublié (le reste des données
-  /// est gardé).
-  static Map<String, QuizEnCours> _lireEnCours(Object? brut) {
-    final resultat = <String, QuizEnCours>{};
-    for (final e in (brut as List?) ?? const []) {
-      try {
-        final q = QuizEnCours.fromJson(e as Map<String, dynamic>);
-        resultat[q.galopId] = q;
-      } on Object {
-        continue;
-      }
-    }
-    return resultat;
   }
 }

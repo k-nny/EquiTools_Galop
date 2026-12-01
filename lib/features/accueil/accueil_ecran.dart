@@ -130,9 +130,10 @@ class _PanneauGalop extends ConsumerWidget {
     final restants = Quota.quizRestantsDuMois(offre, utilises);
     final peutLancer = profil != null && Quota.peutCommencer(offre, utilises);
 
-    // Quiz commencé et pas fini : on le reprend avec les questions de sa
-    // période (même si une nouvelle série est sortie depuis).
-    final enCours = historique.enCours[galopId];
+    // Quiz commencé et pas fini (sur cet appareil ou un autre) : on le
+    // reprend avec les questions de sa période, même si une nouvelle série
+    // est sortie depuis.
+    final enCours = ref.watch(quizEnCoursProvider).valueOrNull?[galopId];
     final reprise = enCours == null ? null : enCours.restaurer(_questionsDeLaPeriode(contenu, ecrites, enCours.periode));
 
     return Column(
@@ -256,7 +257,18 @@ Future<void> _abandonner(BuildContext context, WidgetRef ref, String galopId) as
       ],
     ),
   );
-  if (confirme == true) ref.read(historiqueProvider.notifier).abandonnerEnCours(galopId);
+  if (confirme != true) return;
+  final uid = ref.read(compteProvider).valueOrNull?.id;
+  if (uid == null) return;
+  try {
+    await ref.read(serviceCompteProvider).supprimerQuizEnCours(uid, galopId);
+  } catch (_) {
+    if (context.mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Impossible d’abandonner le quiz pour l’instant. Réessaie.')),
+      );
+    }
+  }
 }
 
 /// Sans compte : un quiz découverte fixe (mêmes questions, mêmes réponses),

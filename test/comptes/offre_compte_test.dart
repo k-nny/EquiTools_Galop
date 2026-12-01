@@ -2,6 +2,7 @@ import 'package:equitools_galop/comptes/profil_compte.dart';
 import 'package:equitools_galop/comptes/service_compte.dart';
 import 'package:equitools_galop/data/donnees_locales.dart';
 import 'package:equitools_galop/domain/offre.dart';
+import 'package:equitools_galop/domain/quiz_en_cours.dart';
 import 'package:equitools_galop/state/providers.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -38,6 +39,15 @@ class ServiceFaux implements ServiceCompte {
 
   @override
   Future<void> deconnecter() async {}
+
+  @override
+  Stream<Map<String, QuizEnCours>> quizEnCours(String uid) => Stream.value(const {});
+
+  @override
+  Future<void> sauverReponses(String uid, QuizEnCours quiz) async {}
+
+  @override
+  Future<void> supprimerQuizEnCours(String uid, String galopId) async {}
 
   @override
   Future<void> envoyerReinitialisation(String email) async {}

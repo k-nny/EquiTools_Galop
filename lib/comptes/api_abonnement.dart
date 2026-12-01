@@ -49,6 +49,7 @@ class ApiAbonnement {
         'offre_inconnue' => 'Cette offre n’existe pas.',
         'prix_non_configure' => 'Cette offre n’est pas encore disponible.',
         'quota_atteint' => 'Tu as fait tes quiz du mois pour ce Galop.',
+        'quiz_invalide' => 'Ce quiz ne peut pas être enregistré. Relance-le depuis l’accueil.',
         _ => 'Le serveur n’a pas pu traiter la demande. Réessaie plus tard.',
       };
 
@@ -67,8 +68,19 @@ class ApiAbonnement {
   /// Décompte un quiz du mois pour ce Galop (dès la première réponse).
   /// Renvoie le nombre de quiz restants (`null` : illimité). Lève une
   /// [ErreurCompte] si le quota est atteint.
-  Future<int?> commencerQuiz({required String jeton, required String galopId}) async {
-    final json = await _post('/api/quiz-commence', jeton, {'galopId': galopId});
+  /// Le serveur crée aussi le quiz en cours ([periode] et [questions]),
+  /// pour le reprendre sur n'importe quel appareil.
+  Future<int?> commencerQuiz({
+    required String jeton,
+    required String galopId,
+    required int periode,
+    required List<String> questions,
+  }) async {
+    final json = await _post('/api/quiz-commence', jeton, {
+      'galopId': galopId,
+      'periode': periode,
+      'questions': questions,
+    });
     return (json['restants'] as num?)?.toInt();
   }
 

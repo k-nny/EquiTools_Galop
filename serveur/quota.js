@@ -49,3 +49,27 @@ export function decompter(profil, galopId, mois) {
     quotas: { [mois]: duMois },
   };
 }
+
+/**
+ * Lit le quiz envoyé par l'app au début (POST /api/quiz-commence) :
+ * { galopId, periode, questions: [identifiants] }.
+ * → { galopId, periode, questions } ou null si invalide.
+ */
+export function lireDebutQuiz(corps) {
+  if (!corps || !galopValide(corps.galopId)) return null;
+  const { periode, questions } = corps;
+  if (!Number.isInteger(periode) || periode < 0 || periode > 100000) return null;
+  if (!Array.isArray(questions) || questions.length < 1 || questions.length > 50) return null;
+  if (!questions.every((id) => typeof id === 'string' && id.length >= 1 && id.length <= 120)) return null;
+  if (new Set(questions).size !== questions.length) return null;
+  return { galopId: corps.galopId, periode, questions };
+}
+
+/**
+ * Quiz en cours créé par le serveur quand le quiz est décompté :
+ * profils/{uid}/enCours/{galopId}. L'app peut seulement y ajouter des
+ * réponses (règles Firestore), le supprimer à la fin ou à l'abandon.
+ */
+export function nouveauQuizEnCours({ galopId, periode, questions }, maintenant) {
+  return { galopId, periode, questions, reponses: {}, misAJourLe: maintenant.toISOString() };
+}

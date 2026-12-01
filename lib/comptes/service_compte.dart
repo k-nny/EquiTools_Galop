@@ -2,6 +2,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 
 import '../data/donnees_locales.dart';
+import '../domain/quiz_en_cours.dart';
 import 'profil_compte.dart';
 
 /// Comptes EquiTools Galop. Une implémentation Firebase pour l'app, une
@@ -38,6 +39,15 @@ abstract interface class ServiceCompte {
   Future<void> envoyerReinitialisation(String email);
 
   Future<void> deconnecter();
+
+  /// Quiz commencés (profils/{uid}/enCours), par Galop, en direct.
+  Stream<Map<String, QuizEnCours>> quizEnCours(String uid);
+
+  /// Enregistre les réponses d'un quiz commencé (après chaque réponse).
+  Future<void> sauverReponses(String uid, QuizEnCours quiz);
+
+  /// Retire un quiz commencé : terminé ou abandonné.
+  Future<void> supprimerQuizEnCours(String uid, String galopId);
 }
 
 class ServiceCompteAbsent implements ServiceCompte {
@@ -83,6 +93,15 @@ class ServiceCompteAbsent implements ServiceCompte {
 
   @override
   Future<void> deconnecter() async {}
+
+  @override
+  Stream<Map<String, QuizEnCours>> quizEnCours(String uid) => Stream.value(const {});
+
+  @override
+  Future<void> sauverReponses(String uid, QuizEnCours quiz) async {}
+
+  @override
+  Future<void> supprimerQuizEnCours(String uid, String galopId) async {}
 }
 
 class ServiceCompteFirebase implements ServiceCompte {
@@ -214,4 +233,19 @@ class ServiceCompteFirebase implements ServiceCompte {
 
   @override
   Future<void> deconnecter() => _traduire(() => _auth.signOut());
+
+  CollectionReference<Map<String, dynamic>> _enCours(String uid) => _doc(uid).collection('enCours');
+
+  @override
+  Stream<Map<String, QuizEnCours>> quizEnCours(String uid) => _enCours(uid).snapshots().map((s) => {
+        for (final doc in s.docs)
+          if (QuizEnCours.lire(doc.data()) case final quiz?) quiz.galopId: quiz,
+      });
+
+  @override
+  Future<void> sauverReponses(String uid, QuizEnCours quiz) =>
+      _enCours(uid).doc(quiz.galopId).update(quiz.champsReponses());
+
+  @override
+  Future<void> supprimerQuizEnCours(String uid, String galopId) => _enCours(uid).doc(galopId).delete();
 }
