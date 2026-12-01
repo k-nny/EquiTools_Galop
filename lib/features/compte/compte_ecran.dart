@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../../admin/ecran_admin.dart';
 import '../../comptes/profil_compte.dart';
 import '../../data/donnees_locales.dart';
 import '../../design/palette.dart';
@@ -401,14 +402,19 @@ class _ProfilState extends ConsumerState<_Profil> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text('Offre ${p?.plan.libelle ?? 'Gratuit'}', style: textes.titleLarge),
-                      if (p?.planFinLe != null)
+                      Text(
+                        p?.vie == true ? 'Premium à vie' : 'Offre ${p?.plan.libelle ?? 'Gratuit'}',
+                        style: textes.titleLarge,
+                      ),
+                      if (p?.vie != true && p?.planFinLe != null)
                         Text('Renouvellement le ${_date(p!.planFinLe!)}', style: textes.bodyMedium),
                     ],
                   ),
                 ),
                 const SizedBox(height: 16),
-                if ((p?.plan ?? NiveauOffre.gratuit) == NiveauOffre.gratuit)
+                if (p?.vie == true)
+                  const SizedBox.shrink()
+                else if ((p?.plan ?? NiveauOffre.gratuit) == NiveauOffre.gratuit)
                   FilledButton(
                     onPressed: () => Navigator.of(context).push(
                       MaterialPageRoute<void>(builder: (_) => const OffresEcran()),
@@ -423,6 +429,18 @@ class _ProfilState extends ConsumerState<_Profil> {
               ],
             ),
           ),
+          // Visible seulement pour un compte listé dans ADMIN_UIDS (le serveur
+          // revérifie à chaque action).
+          if (ref.watch(estAdminProvider).valueOrNull == true) ...[
+            const SizedBox(height: 16),
+            OutlinedButton.icon(
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const EcranAdmin()),
+              ),
+              icon: const Icon(Icons.admin_panel_settings_outlined),
+              label: const Text('Administration'),
+            ),
+          ],
           const SizedBox(height: 24),
           OutlinedButton(
             onPressed: _enCours ? null : () => ref.read(serviceCompteProvider).deconnecter(),

@@ -5,7 +5,8 @@ import { describe, it } from 'node:test';
 import Stripe from 'stripe';
 
 import { planDepuisAbonnement } from '../abonnement.js';
-import { creerCheckout, creerDebutQuiz, creerPortail, creerSuppressionCompte, creerWebhook } from '../handlers.js';
+import { estAdmin, validerCodePromo, vuePromo } from '../admin.js';
+import { creerAdmin, creerCheckout, creerDebutQuiz, creerPortail, creerSuppressionCompte, creerWebhook } from '../handlers.js';
 import { niveauDepuisPrix, prixPour } from '../offres.js';
 import { decompter, moisDe } from '../quota.js';
 
@@ -458,5 +459,157 @@ describe('Clé privée Firebase collée dans Vercel', async () => {
   }
   it('message clair, sans la clé, si elle est inutilisable', () => {
     assert.throws(() => normaliserClePrivee('n’importe quoi'), /FIREBASE_PRIVATE_KEY mal formée/);
+  });
+});
+
+describe('Administration (/api/admin)', () => {
+  const admin = { id: 'admin1', email: 'kenny@galop.fr' };
+  const envAdmin = { ...env, ADMIN_UIDS: ' autre , admin1 ' };
+  const comptes = { 'a@b.fr': 'u1', 'c@d.fr': 'u2', 'e@f.fr': 'u3', 'g@h.fr': 'u4' };
+
+  function deps(profilsInitiaux = {}, { utilisateur = admin } = {}) {
+    const entrees = [];
+    const codes = [];
+    const coupons = [];
+    return {
+      entrees,
+      codes,
+      coupons,
+      auth: {
+        ...fauxAuth(utilisateur),
+        trouverParEmail: async (email) => (comptes[email] ? { id: comptes[email], email } : null),
+        emailDe: async (uid) => Object.entries(comptes).find(([, id]) => id === uid)?.[0] ?? null,
+      },
+      profils: Object.assign(fauxProfils(profilsInitiaux), {
+        listerVie: async function () {
+          return Object.entries(this.docs)
+            .filter(([, d]) => d.vie === true)
+            .map(([id, d]) => ({ id, ...d }));
+        },
+        compter: async () => ({ comptes: 0, gratuit: 0, medium: 0, premium: 0, vie: 0 }),
+      }),
+      journal: { ajouter: async (e) => entrees.push(e), lister: async () => entrees },
+      stripe: {
+        coupons: {
+          create: async (c) => (coupons.push(c), { id: `cpn_${coupons.length}`, ...c }),
+          del: async (id) => coupons.splice(coupons.findIndex((c, i) => `cpn_${i + 1}` === id), 1),
+        },
+        promotionCodes: {
+          create: async (p) => {
+            if (codes.some((c) => c.code === p.code)) throw Object.assign(new Error('existe'), { code: 'resource_already_exists' });
+            const c = { id: `promo_${codes.length + 1}`, active: true, times_redeemed: 0, ...p };
+            codes.push(c);
+            return c;
+          },
+          list: async () => ({
+            data: [
+              ...codes.map((c) => ({ ...c, promotion: { type: 'coupon', coupon: coupons[Number(c.promotion.coupon.slice(4)) - 1] } })),
+              { id: 'promo_dressage', code: 'DRESSAGE', active: true, metadata: { app: 'equitools-dressage' }, promotion: {} },
+            ],
+          }),
+          update: async (id, champs) => Object.assign(codes.find((c) => c.id === id), { active: champs.active }),
+        },
+      },
+      env: envAdmin,
+      maintenant: () => Date.parse('2026-12-01T10:00:00Z'),
+    };
+  }
+
+  async function appeler(d, corps, jeton = 'jeton-valide') {
+    const res = reponse();
+    await creerAdmin(d)(requete({ jeton, corps }), res);
+    return res;
+  }
+
+  it('reconnaît l’admin par son UID, jamais par l’e-mail', () => {
+    assert.equal(estAdmin({ id: 'admin1' }, 'x, admin1'), true);
+    assert.equal(estAdmin({ id: 'u1', email: 'kenny@galop.fr' }, 'admin1'), false);
+    assert.equal(estAdmin({ id: 'admin1' }, undefined), false);
+  });
+
+  it('« moi » répond à tous ; le reste est refusé à un non-admin', async () => {
+    const d = deps({}, { utilisateur: { id: 'u1', email: 'a@b.fr' } });
+    assert.deepEqual((await appeler(d, { action: 'moi' })).corps, { admin: false });
+    assert.equal((await appeler(d, { action: 'vieLister' })).statusCode, 403);
+    assert.equal((await appeler(d, { action: 'promoCreer', code: 'X', pourcentage: 10 })).statusCode, 403);
+    assert.equal((await appeler(d, { action: 'moi' }, 'mauvais')).statusCode, 401);
+    assert.deepEqual((await appeler(deps(), { action: 'moi' })).corps, { admin: true });
+  });
+
+  it('Premium à vie : accordé, limité à 3 sans confirmation, retiré, journalisé', async () => {
+    const d = deps({ u1: { plan: 'gratuit' }, u2: { plan: 'gratuit' }, u3: { plan: 'medium' }, u4: { plan: 'gratuit' } });
+    for (const email of ['a@b.fr', 'c@d.fr', 'e@f.fr']) {
+      assert.equal((await appeler(d, { action: 'vieAccorder', email })).statusCode, 200);
+    }
+    assert.equal(d.profils.docs.u1.vie, true);
+    const limite = await appeler(d, { action: 'vieAccorder', email: 'g@h.fr' });
+    assert.equal(limite.statusCode, 409);
+    assert.equal(limite.corps.erreur, 'limite');
+    assert.equal((await appeler(d, { action: 'vieAccorder', email: 'g@h.fr', confirmer: true })).statusCode, 200);
+    const liste = await appeler(d, { action: 'vieLister' });
+    assert.equal(liste.corps.comptes.length, 4);
+    assert.equal(liste.corps.attendu, 3);
+    await appeler(d, { action: 'vieRetirer', email: 'a@b.fr' });
+    assert.equal(d.profils.docs.u1.vie, false);
+    assert.deepEqual(d.entrees.map((e) => e.action), ['vie_accorder', 'vie_accorder', 'vie_accorder', 'vie_accorder', 'vie_retirer']);
+    assert.equal(d.entrees[0].admin, 'admin1');
+  });
+
+  it('Premium à vie : compte inconnu ou e-mail invalide', async () => {
+    const d = deps({});
+    assert.equal((await appeler(d, { action: 'vieAccorder', email: 'inconnu@x.fr' })).statusCode, 404);
+    assert.equal((await appeler(d, { action: 'vieAccorder', email: 'pas un mail' })).statusCode, 400);
+  });
+
+  it('Premium à vie : quiz illimités, et pas de paiement possible', async () => {
+    assert.equal(decompter({ plan: 'gratuit', vie: true, quotas: { '2026-12': { 'cavalier-1': 50 } } }, 'cavalier-1', '2026-12').autorise, true);
+    const res = reponse();
+    const profils = fauxProfils({ u1: { plan: 'gratuit', vie: true } });
+    await creerCheckout({ stripe: fauxStripe(), auth: fauxAuth(kenny), profils, env })(
+      requete({ jeton: 'jeton-valide', corps: { niveau: 'medium', periode: 'mensuel' } }),
+      res,
+    );
+    assert.equal(res.statusCode, 409);
+    assert.equal(res.corps.erreur, 'premium_a_vie');
+  });
+
+  it('codes promo : création chez Stripe, doublon refusé, liste des codes Galop seulement', async () => {
+    const d = deps();
+    const cree = await appeler(d, { action: 'promoCreer', code: 'printemps-26', pourcentage: 20, duree: 'repeating', mois: 3, maxUtilisations: 50 });
+    assert.equal(cree.statusCode, 200);
+    assert.equal(d.codes[0].code, 'PRINTEMPS-26');
+    assert.deepEqual(d.codes[0].promotion, { type: 'coupon', coupon: 'cpn_1' });
+    assert.equal(d.codes[0].max_redemptions, 50);
+    assert.equal(d.coupons[0].duration_in_months, 3);
+    assert.equal((await appeler(d, { action: 'promoCreer', code: 'PRINTEMPS-26', pourcentage: 10 })).statusCode, 409);
+    const liste = await appeler(d, { action: 'promoLister' });
+    assert.deepEqual(liste.corps.codes.map((c) => c.code), ['PRINTEMPS-26']);
+    assert.equal(liste.corps.codes[0].pourcentage, 20);
+    await appeler(d, { action: 'promoActiver', id: 'promo_1', actif: false });
+    assert.equal(d.codes[0].active, false);
+    assert.deepEqual(d.entrees.map((e) => e.action), ['promo_creer', 'promo_desactiver']);
+  });
+
+  it('codes promo : saisies refusées', () => {
+    const maintenant = Date.parse('2026-12-01T10:00:00Z');
+    assert.ok(validerCodePromo({ code: 'a', pourcentage: 10 }, maintenant).erreur);
+    assert.ok(validerCodePromo({ code: 'NOEL', pourcentage: 0 }, maintenant).erreur);
+    assert.ok(validerCodePromo({ code: 'NOEL', pourcentage: 101 }, maintenant).erreur);
+    assert.ok(validerCodePromo({ code: 'NOEL', pourcentage: 10, duree: 'repeating', mois: 40 }, maintenant).erreur);
+    assert.ok(validerCodePromo({ code: 'NOEL', pourcentage: 10, expire: maintenant - 1 }, maintenant).erreur);
+    const ok = validerCodePromo({ code: 'noel', pourcentage: 15, expire: maintenant + 86400000 }, maintenant);
+    assert.equal(ok.code.expires_at, Math.floor((maintenant + 86400000) / 1000));
+    assert.equal(vuePromo({ id: 'promo_1', code: 'NOEL', active: true, promotion: { coupon: { percent_off: 15 } } }).pourcentage, 15);
+  });
+
+  it('le paiement accepte les codes promo', async () => {
+    const stripe = fauxStripe();
+    const res = reponse();
+    await creerCheckout({ stripe, auth: fauxAuth(kenny), profils: fauxProfils({ u1: { plan: 'gratuit' } }), env })(
+      requete({ jeton: 'jeton-valide', corps: { niveau: 'medium', periode: 'mensuel' } }),
+      res,
+    );
+    const session = stripe.appels.find((a) => a.op === 'checkout.create');
+    assert.equal(session.params.allow_promotion_codes, true);
   });
 });

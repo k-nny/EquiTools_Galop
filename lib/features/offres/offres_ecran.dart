@@ -76,6 +76,13 @@ class _OffresEcranState extends ConsumerState<OffresEcran> {
         child: ListView(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
           children: [
+            if (ref.watch(profilProvider).valueOrNull?.vie == true) ...[
+              Text(
+                'Tu as le Premium à vie : tout est inclus, il n’y a rien à payer.',
+                style: textes.bodyMedium?.copyWith(fontWeight: FontWeight.w700),
+              ),
+              const SizedBox(height: 12),
+            ],
             if (moinsDe15) ...[
               Text(
                 'Tu as moins de 15 ans : demande à un parent avant tout abonnement.',

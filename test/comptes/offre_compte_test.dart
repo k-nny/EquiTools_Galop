@@ -109,4 +109,12 @@ void main() {
     expect(profil.quizUtilises('cavalier-1', DateTime(2027, 1, 2)), 0);
     expect(cleMois(DateTime(2026, 3, 1)), '2026-03');
   });
+
+  test('Premium à vie : niveau Premium, même sans abonnement', () {
+    final vie = ProfilCompte.depuisDocument('u1', {'plan': 'gratuit', 'vie': true});
+    expect(vie.niveau, NiveauOffre.premium);
+    final normal = ProfilCompte.depuisDocument('u2', {'plan': 'medium'});
+    expect(normal.vie, isFalse);
+    expect(normal.niveau, NiveauOffre.medium);
+  });
 }

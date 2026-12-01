@@ -48,6 +48,7 @@ class ApiAbonnement {
         'aucun_abonnement' => 'Tu n’as pas d’abonnement en cours.',
         'offre_inconnue' => 'Cette offre n’existe pas.',
         'prix_non_configure' => 'Cette offre n’est pas encore disponible.',
+        'premium_a_vie' => 'Tu as le Premium à vie : il n’y a rien à payer.',
         'quota_atteint' => 'Tu as fait tes quiz du mois pour ce Galop.',
         'quiz_invalide' => 'Ce quiz ne peut pas être enregistré. Relance-le depuis l’accueil.',
         _ => 'Le serveur n’a pas pu traiter la demande. Réessaie plus tard.',

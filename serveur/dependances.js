@@ -41,6 +41,21 @@ function firebase(env) {
     async supprimerUtilisateur(uid) {
       await authAdmin.deleteUser(uid);
     },
+    async trouverParEmail(email) {
+      try {
+        const u = await authAdmin.getUserByEmail(email);
+        return { id: u.uid, email: u.email ?? null };
+      } catch {
+        return null;
+      }
+    },
+    async emailDe(uid) {
+      try {
+        return (await authAdmin.getUser(uid)).email ?? '(sans e-mail)';
+      } catch {
+        return null;
+      }
+    },
     async verifierJeton(jeton) {
       try {
         const decode = await authAdmin.verifyIdToken(jeton);
@@ -62,6 +77,20 @@ function firebase(env) {
     async trouverParClient(clientId) {
       const resultat = await collection.where('stripeCustomerId', '==', clientId).limit(1).get();
       return resultat.empty ? null : { id: resultat.docs[0].id, ...resultat.docs[0].data() };
+    },
+    async listerVie() {
+      const resultat = await collection.where('vie', '==', true).get();
+      return resultat.docs.map((d) => ({ id: d.id, ...d.data() }));
+    },
+    async compter() {
+      const nombre = async (requete) => (await requete.count().get()).data().count;
+      const [comptes, medium, premium, vie] = await Promise.all([
+        nombre(collection),
+        nombre(collection.where('plan', '==', 'medium')),
+        nombre(collection.where('plan', '==', 'premium')),
+        nombre(collection.where('vie', '==', true)),
+      ]);
+      return { comptes, gratuit: Math.max(0, comptes - medium - premium), medium, premium, vie };
     },
     // Le profil et ses sous-collections (quiz en cours).
     async supprimer(uid) {
@@ -85,7 +114,18 @@ function firebase(env) {
     },
   };
 
-  return { auth, profils };
+  const collectionJournal = getFirestore(app).collection('admin_journal');
+  const journal = {
+    async ajouter(entree) {
+      await collectionJournal.add(entree);
+    },
+    async lister(n) {
+      const resultat = await collectionJournal.orderBy('date', 'desc').limit(n).get();
+      return resultat.docs.map((d) => d.data());
+    },
+  };
+
+  return { auth, profils, journal };
 }
 
 export function dependances() {

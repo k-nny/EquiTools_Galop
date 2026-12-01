@@ -20,6 +20,7 @@ class ProfilCompte {
     this.planFinLe,
     this.trancheAge,
     this.quotas = const {},
+    this.vie = false,
   });
 
   factory ProfilCompte.depuisDocument(String id, Map<String, dynamic> donnees) {
@@ -35,6 +36,7 @@ class ProfilCompte {
       planFinLe: fin is String ? DateTime.tryParse(fin) : null,
       trancheAge: TrancheAge.depuisCode(donnees['trancheAge']),
       quotas: _lireQuotas(donnees['quotas']),
+      vie: donnees['vie'] == true,
     );
   }
 
@@ -61,6 +63,13 @@ class ProfilCompte {
   /// Quiz commencés, par mois (« 2026-12 ») puis par Galop. Écrit par le
   /// serveur seulement (/api/quiz-commence) : l'app ne peut pas le modifier.
   final Map<String, Map<String, int>> quotas;
+
+  /// Premium à vie, accordé par l'administrateur (sans abonnement).
+  final bool vie;
+
+  /// Offre en vigueur : Premium si le Premium à vie est accordé, sinon
+  /// celle de l'abonnement ([plan], écrit par le webhook Stripe).
+  NiveauOffre get niveau => vie ? NiveauOffre.premium : plan;
 
   /// Quiz déjà commencés ce mois-ci pour ce Galop.
   int quizUtilises(String galopId, DateTime maintenant) => quotas[cleMois(maintenant)]?[galopId] ?? 0;

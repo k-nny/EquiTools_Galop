@@ -1,11 +1,15 @@
 // Logique des fonctions Vercel, avec dépendances injectées (testables).
-//   auth    : { verifierJeton(jeton) → {id, email} | null, supprimerUtilisateur(uid) }
+//   auth    : { verifierJeton(jeton) → {id, email} | null, supprimerUtilisateur(uid),
+//               trouverParEmail(email) → {id, email} | null, emailDe(uid) → email | null }
 //   profils : { lire(uid), maj(uid, champs), trouverParClient(clientId), supprimer(uid),
 //               decompterQuiz(uid, calcul, enCours) : transaction lecture → calcul(profil) →
-//               écriture de quotas et du quiz en cours }
+//               écriture de quotas et du quiz en cours,
+//               listerVie() → [profil], compter() → {comptes, gratuit, medium, premium, vie} }
+//   journal : { ajouter(entree), lister(n) } (collection admin_journal)
 //   stripe  : client Stripe
 
 import { appliquerMaj, majDepuisEvenement } from './abonnement.js';
+import { NB_VIE_ATTENDU, emailValide, estAdmin, estCodeGalop, validerCodePromo, vuePromo } from './admin.js';
 import { jetonBearer, lireCorpsBrut, lireJson, repondre, urlApp } from './http.js';
 import { prixPour } from './offres.js';
 import { decompter, galopValide, lireDebutQuiz, moisDe, nouveauQuizEnCours } from './quota.js';
@@ -45,6 +49,9 @@ export function creerCheckout({ stripe, auth, profils, env }) {
     const profil = await profils.lire(utilisateur.id);
     if (!profil) return repondre(res, 404, { erreur: 'profil_absent' });
 
+    // Premium à vie (accordé par l'admin) : rien à payer.
+    if (profil.vie === true) return repondre(res, 409, { erreur: 'premium_a_vie' });
+
     // Déjà abonné : changer d'offre ou résilier passe par le portail Stripe,
     // pour ne jamais créer deux abonnements en parallèle.
     if (profil.stripeSubscriptionId && profil.stripeCustomerId) {
@@ -70,6 +77,8 @@ export function creerCheckout({ stripe, auth, profils, env }) {
       line_items: [{ price: choix.prix, quantity: 1 }],
       subscription_data: { metadata: { user_id: utilisateur.id, app: 'equitools-galop' } },
       metadata: { user_id: utilisateur.id },
+      // Codes promo créés depuis l'administration (champ sur la page Stripe).
+      allow_promotion_codes: true,
       success_url: `${app}/?paiement=ok`,
       cancel_url: `${app}/?paiement=annule`,
       locale: 'fr',
@@ -167,5 +176,120 @@ export function creerDebutQuiz({ auth, profils, maintenant = () => new Date() })
     if (!resultat) return repondre(res, 404, { erreur: 'profil_absent' });
     if (!resultat.autorise) return repondre(res, 403, { erreur: 'quota_atteint', limite: resultat.limite });
     return repondre(res, 200, { restants: resultat.restants, limite: resultat.limite, mois });
+  };
+}
+
+/**
+ * POST /api/admin {action, ...} : administration, réservée aux comptes
+ * listés dans ADMIN_UIDS (même principe qu'EquiTools Dressage).
+ *   moi                                   → { admin }
+ *   resume                                → { comptes, gratuit, medium, premium, vie }
+ *   vieLister                             → { comptes: [{uid, email}], attendu }
+ *   vieAccorder {email, confirmer?} / vieRetirer {email}
+ *   promoLister                           → { codes }
+ *   promoCreer {code, pourcentage, duree, mois?, expire?, maxUtilisations?}
+ *   promoActiver {id, actif}
+ *   journalLister                         → { entrees }
+ * Chaque modification est inscrite dans la collection admin_journal.
+ */
+export function creerAdmin({ auth, profils, journal, stripe, env, maintenant = () => Date.now() }) {
+  return async (req, res) => {
+    if (req.method !== 'POST') return repondre(res, 405, { erreur: 'methode' });
+    const utilisateur = await utilisateurConnecte(req, auth);
+    if (!utilisateur) return repondre(res, 401, { erreur: 'non_connecte' });
+
+    let corps;
+    try {
+      corps = (await lireJson(req)) ?? {};
+    } catch {
+      return repondre(res, 400, { erreur: 'corps_invalide' });
+    }
+    const admin = estAdmin(utilisateur, env.ADMIN_UIDS);
+    if (corps.action === 'moi') return repondre(res, 200, { admin });
+    if (!admin) return repondre(res, 403, { erreur: 'reserve_admin', message: 'Accès réservé aux administrateurs.' });
+
+    const noter = (action, cible) =>
+      journal
+        .ajouter({ date: maintenant(), admin: utilisateur.id, action, cible: cible ?? null })
+        .catch((e) => console.error('admin : journal', e));
+
+    switch (corps.action) {
+      case 'resume':
+        return repondre(res, 200, await profils.compter());
+
+      case 'vieLister': {
+        const comptes = await Promise.all(
+          (await profils.listerVie()).map(async (p) => ({
+            uid: p.id,
+            email: (await auth.emailDe(p.id)) ?? '(compte introuvable)',
+          })),
+        );
+        return repondre(res, 200, { comptes, attendu: NB_VIE_ATTENDU });
+      }
+
+      case 'vieAccorder':
+      case 'vieRetirer': {
+        if (!emailValide(corps.email)) return repondre(res, 400, { erreur: 'email_invalide', message: 'Adresse e-mail invalide.' });
+        const cible = await auth.trouverParEmail(corps.email.trim());
+        if (!cible) {
+          return repondre(res, 404, {
+            erreur: 'compte_introuvable',
+            message: "Aucun compte avec cette adresse. La personne doit d'abord créer son compte dans l'app.",
+          });
+        }
+        const profil = await profils.lire(cible.id);
+        if (!profil) return repondre(res, 404, { erreur: 'profil_absent', message: 'Ce compte n’a pas encore de profil Galop.' });
+        const accorder = corps.action === 'vieAccorder';
+        if (accorder && corps.confirmer !== true && profil.vie !== true) {
+          const deja = await profils.listerVie();
+          if (deja.length >= NB_VIE_ATTENDU) {
+            return repondre(res, 409, {
+              erreur: 'limite',
+              message: `${deja.length} comptes ont déjà le Premium à vie (attendu : ${NB_VIE_ATTENDU}).`,
+            });
+          }
+        }
+        if ((profil.vie === true) === accorder) return repondre(res, 200, { ok: true, change: false });
+        await profils.maj(cible.id, { vie: accorder });
+        await noter(accorder ? 'vie_accorder' : 'vie_retirer', corps.email.trim());
+        return repondre(res, 200, { ok: true, change: true });
+      }
+
+      case 'promoLister': {
+        const page = await stripe.promotionCodes.list({ limit: 100, expand: ['data.promotion.coupon'] });
+        return repondre(res, 200, { codes: page.data.filter(estCodeGalop).map(vuePromo) });
+      }
+
+      case 'promoCreer': {
+        const v = validerCodePromo(corps, maintenant());
+        if (v.erreur) return repondre(res, 400, { erreur: 'saisie', message: v.erreur });
+        const coupon = await stripe.coupons.create(v.coupon);
+        try {
+          await stripe.promotionCodes.create({ promotion: { type: 'coupon', coupon: coupon.id }, ...v.code });
+        } catch (e) {
+          await stripe.coupons.del(coupon.id).catch(() => {});
+          if (e?.code === 'resource_already_exists') {
+            return repondre(res, 409, { erreur: 'code_existe', message: 'Ce code existe déjà chez Stripe.' });
+          }
+          throw e;
+        }
+        await noter('promo_creer', `${v.code.code} -${v.coupon.percent_off} %`);
+        return repondre(res, 200, { ok: true });
+      }
+
+      case 'promoActiver': {
+        const id = String(corps.id ?? '');
+        if (!id.startsWith('promo_')) return repondre(res, 400, { erreur: 'saisie', message: 'Code introuvable.' });
+        await stripe.promotionCodes.update(id, { active: corps.actif === true });
+        await noter(corps.actif === true ? 'promo_activer' : 'promo_desactiver', id);
+        return repondre(res, 200, { ok: true });
+      }
+
+      case 'journalLister':
+        return repondre(res, 200, { entrees: await journal.lister(100) });
+
+      default:
+        return repondre(res, 400, { erreur: 'action_inconnue', message: 'Action inconnue.' });
+    }
   };
 }

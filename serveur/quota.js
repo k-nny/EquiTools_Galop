@@ -32,7 +32,8 @@ export function moisDe(date) {
  * → { autorise, utilises, limite, restants, quotas }
  */
 export function decompter(profil, galopId, mois) {
-  const plan = Object.hasOwn(LIMITES, profil?.plan) ? profil.plan : 'gratuit';
+  // Premium à vie (accordé par l'admin) : comme Premium, sans abonnement.
+  const plan = profil?.vie === true ? 'premium' : Object.hasOwn(LIMITES, profil?.plan) ? profil.plan : 'gratuit';
   const limite = LIMITES[plan];
   const duMois = { ...(profil?.quotas?.[mois] ?? {}) };
   const utilises = Number.isInteger(duMois[galopId]) ? duMois[galopId] : 0;

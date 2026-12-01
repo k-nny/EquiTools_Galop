@@ -69,7 +69,7 @@ final profilProvider = StreamProvider<ProfilCompte?>((ref) {
 /// webhook Stripe. Sans compte : Gratuit. L'app n'a aucun
 /// moyen de le changer elle-même.
 final offreProvider = Provider<NiveauOffre>((ref) {
-  return ref.watch(profilProvider).valueOrNull?.plan ?? NiveauOffre.gratuit;
+  return ref.watch(profilProvider).valueOrNull?.niveau ?? NiveauOffre.gratuit;
 });
 
 class TrancheAgeNotifier extends Notifier<TrancheAge?> {
