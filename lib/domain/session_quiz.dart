@@ -3,6 +3,7 @@ import 'dart:math';
 import 'progression.dart';
 import 'question.dart';
 import 'quota.dart';
+import 'rotation.dart';
 
 /// Un quiz en cours : questions tirées, réponses données une seule fois.
 class SessionQuiz {
@@ -10,11 +11,40 @@ class SessionQuiz {
     required this.galopId,
     required List<Question> questions,
     this.estRevision = false,
+    this.estDecouverte = false,
   }) : questions = List.unmodifiable(questions);
 
   /// Session de révision espacée : elle ne compte pas comme un quiz et ne
   /// consomme donc pas de quota.
   final bool estRevision;
+
+  /// Quiz découverte, sans compte : toujours les mêmes questions, avec les
+  /// mêmes réponses proposées. Il ne compte pas dans un quota.
+  final bool estDecouverte;
+
+  /// Le quiz est-il décompté du quota du mois (à la première réponse) ?
+  bool get compteDansLeQuota => !estRevision && !estDecouverte;
+
+  /// Taille du quiz découverte.
+  static const tailleDecouverte = 10;
+
+  /// Quiz découverte : [tailleDecouverte] questions fixes du Galop, prises
+  /// parmi les questions écrites (pas les questions générées chaque semaine),
+  /// toujours dans le même ordre. Les réponses affichées sont fixes elles
+  /// aussi (voir [graineDesChoix]).
+  factory SessionQuiz.decouverte({required String galopId, required List<Question> pool}) {
+    final ecrites = [for (final q in pool) if (!q.id.startsWith('auto-')) q]..sort((a, b) => a.id.compareTo(b.id));
+    ecrites.shuffle(Random(empreinte('decouverte/$galopId')));
+    return SessionQuiz(
+      galopId: galopId,
+      questions: ecrites.take(tailleDecouverte).toList(),
+      estDecouverte: true,
+    );
+  }
+
+  /// Graine du tirage des réponses affichées : fixe pour le quiz découverte
+  /// (mêmes réponses à chaque fois), `null` sinon (tirage au hasard).
+  int? graineDesChoix(int index) => estDecouverte ? empreinte('decouverte/${questions[index].id}') : null;
 
   /// Taille d'un quiz : 20 questions notées sur 20 (proposition du cahier
   /// des charges, à valider).

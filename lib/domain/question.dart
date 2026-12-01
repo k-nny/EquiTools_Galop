@@ -31,8 +31,8 @@ enum TypeQuestion {
   }
 }
 
-/// Dimensions de carrière. Le 20 × 60 (carrière de dressage) est utilisé
-/// par défaut : il porte toutes les lettres.
+/// Dimensions de carrière. Le 20 × 60 est utilisé par défaut ; le 20 × 40
+/// porte lui aussi les 17 lettres (convention EquiTools Dressage).
 enum TailleCarriere {
   c20x40('20x40', 40),
   c20x60('20x60', 60);
@@ -52,10 +52,14 @@ enum TailleCarriere {
   /// de gauche sont K, V, E, S, H ; celles de droite F, P, B, R, M ; la ligne
   /// du milieu porte D, L, X, I, G (non marquées au sol).
   Map<String, ({double x, double y})> get positions => switch (this) {
+        // 20 × 40 : les 17 lettres, espacées de 7 m, comme dans EquiTools
+        // Dressage (même convention de côtés que le 20 × 60).
         TailleCarriere.c20x40 => const {
-            'A': (x: 10.0, y: 40.0), 'K': (x: 0.0, y: 34.0), 'E': (x: 0.0, y: 20.0), 'H': (x: 0.0, y: 6.0),
-            'C': (x: 10.0, y: 0.0), 'M': (x: 20.0, y: 6.0), 'B': (x: 20.0, y: 20.0), 'F': (x: 20.0, y: 34.0),
-            'D': (x: 10.0, y: 34.0), 'X': (x: 10.0, y: 20.0), 'G': (x: 10.0, y: 6.0),
+            'A': (x: 10.0, y: 40.0), 'K': (x: 0.0, y: 34.0), 'V': (x: 0.0, y: 27.0), 'E': (x: 0.0, y: 20.0),
+            'S': (x: 0.0, y: 13.0), 'H': (x: 0.0, y: 6.0), 'C': (x: 10.0, y: 0.0), 'M': (x: 20.0, y: 6.0),
+            'R': (x: 20.0, y: 13.0), 'B': (x: 20.0, y: 20.0), 'P': (x: 20.0, y: 27.0), 'F': (x: 20.0, y: 34.0),
+            'D': (x: 10.0, y: 34.0), 'L': (x: 10.0, y: 27.0), 'X': (x: 10.0, y: 20.0), 'I': (x: 10.0, y: 13.0),
+            'G': (x: 10.0, y: 6.0),
           },
         TailleCarriere.c20x60 => const {
             'A': (x: 10.0, y: 60.0), 'K': (x: 0.0, y: 54.0), 'V': (x: 0.0, y: 42.0), 'E': (x: 0.0, y: 30.0),

@@ -3,6 +3,7 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../comptes/profil_compte.dart';
 import '../../design/palette.dart';
 import '../../domain/choix.dart';
 import '../../domain/figures/comparaison.dart';
@@ -14,7 +15,8 @@ import '../../widgets/dessin_carriere.dart';
 import 'resultat_ecran.dart';
 
 /// Une question à la fois ; la correction s'affiche dès la réponse.
-/// Quitter avant la fin n'enregistre rien et ne consomme pas de quota.
+/// Le quiz est décompté du quota du mois dès la première réponse (par le
+/// serveur) : l'abandonner ensuite ne rend pas le quiz.
 class QuizEcran extends ConsumerStatefulWidget {
   const QuizEcran({super.key, required this.session, this.random});
 
@@ -37,6 +39,12 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
   /// Résultats des questions de dessin, par indice de question.
   final Map<int, ResultatDessin> _dessins = {};
 
+  /// Le quiz a été décompté du quota (première réponse donnée).
+  bool _decompte = false;
+
+  /// Décompte en cours auprès du serveur : les réponses sont bloquées.
+  bool _verification = false;
+
   SessionQuiz get _session => widget.session;
   Question get _question => _session.questions[_index];
 
@@ -47,14 +55,51 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
   }
 
   void _preparerQuestion() {
-    _affichage = choixAffiches(_question, _random);
+    final graine = _session.graineDesChoix(_index);
+    _affichage = choixAffiches(_question, graine == null ? _random : Random(graine));
   }
 
-  void _repondre(List<int> reponse) {
+  /// Avant la première réponse d'un quiz qui compte : le serveur décompte
+  /// le quiz du mois. S'il refuse (quota atteint, pas de connexion), on
+  /// l'explique et on quitte le quiz.
+  Future<bool> _decompterSiBesoin() async {
+    if (_decompte || !_session.compteDansLeQuota) return true;
+    setState(() => _verification = true);
+    String? refus;
+    try {
+      final jeton = await ref.read(serviceCompteProvider).jeton();
+      await ref.read(apiAbonnementProvider).commencerQuiz(jeton: jeton, galopId: _session.galopId);
+      _decompte = true;
+    } on ErreurCompte catch (erreur) {
+      refus = erreur.message;
+    } catch (_) {
+      refus = 'Impossible de joindre le serveur. Vérifie ta connexion et réessaie.';
+    }
+    if (!mounted) return false;
+    setState(() => _verification = false);
+    final message = refus;
+    if (message == null) return true;
+    await showDialog<void>(
+      context: context,
+      builder: (dialogue) => AlertDialog(
+        title: const Text('Quiz impossible'),
+        content: Text(message),
+        actions: [
+          TextButton(onPressed: () => Navigator.of(dialogue).pop(), child: const Text('OK')),
+        ],
+      ),
+    );
+    if (mounted) Navigator.of(context).pop();
+    return false;
+  }
+
+  Future<void> _repondre(List<int> reponse) async {
+    if (!await _decompterSiBesoin()) return;
     setState(() => _session.repondre(_index, reponse));
   }
 
-  void _repondreDessin(ResultatDessin resultat) {
+  Future<void> _repondreDessin(ResultatDessin resultat) async {
+    if (!await _decompterSiBesoin()) return;
     setState(() {
       _dessins[_index] = resultat;
       // Choix 0 : « Figure réussie » ; choix 1 : « Figure à reprendre ».
@@ -70,7 +115,10 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
       });
       return;
     }
-    ref.read(historiqueProvider.notifier).enregistrer(_session, ref.read(horlogeProvider)());
+    // Le quiz découverte (sans compte) n'entre pas dans la progression.
+    if (!_session.estDecouverte) {
+      ref.read(historiqueProvider.notifier).enregistrer(_session, ref.read(horlogeProvider)());
+    }
     Navigator.of(context).pushReplacement(
       MaterialPageRoute<void>(builder: (_) => ResultatEcran(session: _session)),
     );
@@ -140,7 +188,7 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
                   child: _BoutonChoix(
                     texte: _question.choix[indice],
                     etat: _etatChoix(indice),
-                    onTap: repondue ? null : () => _repondre([indice]),
+                    onTap: repondue || _verification ? null : () => _repondre([indice]),
                   ),
                 ),
             if (repondue) ...[
@@ -148,7 +196,7 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
               _Correction(
                 correcte: _session.estCorrecte(_index)!,
                 explication: _dessins[_index] == null
-                    ? _question.explication
+                    ? '${_rappelBonneReponse()}${_question.explication}'
                     : 'Précision : ${_dessins[_index]!.score} %. ${_dessins[_index]!.conseil}\n\n${_question.explication}',
               ),
               const SizedBox(height: 20),
@@ -161,6 +209,15 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
         ),
       ),
     );
+  }
+
+  /// Après une erreur, la bonne réponse écrite en toutes lettres (et pas
+  /// seulement en couleur : lisible aussi par un lecteur d'écran).
+  String _rappelBonneReponse() {
+    if (_session.estCorrecte(_index) != false) return '';
+    if (_question.estOrdre || _question.estDessin) return '';
+    final bonnes = [for (final i in _question.bonneReponse) _question.choix[i]];
+    return 'La bonne réponse : ${bonnes.join(' ; ')}.\n\n';
   }
 
   _EtatChoix _etatChoix(int indice) {

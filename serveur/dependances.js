@@ -62,6 +62,18 @@ function firebase(env) {
     async supprimer(uid) {
       await collection.doc(uid).delete();
     },
+    // Transaction : deux quiz commencés en même temps ne peuvent pas passer
+    // tous les deux sous la limite.
+    async decompterQuiz(uid, calcul) {
+      const ref = collection.doc(uid);
+      return collection.firestore.runTransaction(async (transaction) => {
+        const doc = await transaction.get(ref);
+        if (!doc.exists) return null;
+        const resultat = calcul(doc.data());
+        if (resultat.autorise) transaction.update(ref, { quotas: resultat.quotas });
+        return resultat;
+      });
+    },
   };
 
   return { auth, profils };

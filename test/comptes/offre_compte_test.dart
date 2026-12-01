@@ -86,4 +86,17 @@ void main() {
     expect(p.planFinLe, DateTime.utc(2026, 12, 30, 10));
     expect(p.trancheAge, TrancheAge.moinsDe15);
   });
+
+  test('Le compteur de quiz vient du profil (écrit par le serveur)', () {
+    final profil = ProfilCompte.depuisDocument('u1', {
+      'plan': 'gratuit',
+      'quotas': {
+        '2026-12': {'cavalier-1': 1},
+      },
+    });
+    expect(profil.quizUtilises('cavalier-1', DateTime(2026, 12, 15)), 1);
+    expect(profil.quizUtilises('cavalier-2', DateTime(2026, 12, 15)), 0);
+    expect(profil.quizUtilises('cavalier-1', DateTime(2027, 1, 2)), 0);
+    expect(cleMois(DateTime(2026, 3, 1)), '2026-03');
+  });
 }

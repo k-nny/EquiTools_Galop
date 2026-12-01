@@ -9,7 +9,8 @@ service cloud.firestore {
     // Profil d'un utilisateur. plan, planFinLe, stripeCustomerId et
     // stripeSubscriptionId ne sont écrits que par le serveur (Firebase Admin,
     // webhook Stripe), qui ignore ces règles : l'app ne peut pas changer
-    // d'offre sans paiement.
+    // d'offre sans paiement. Même chose pour quotas (quiz commencés du mois,
+    // écrit par /api/quiz-commence) : l'app ne peut pas se rendre des quiz.
     match /profils/{uid} {
       allow read: if request.auth != null && request.auth.uid == uid;
 

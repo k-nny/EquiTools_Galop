@@ -281,7 +281,7 @@ abstract final class GenerateurCarriere {
     }
 
     if (n >= 2) {
-      for (final lettre in ['A', 'C', 'X']) {
+      for (final lettre in ['A', 'C']) {
         for (final main in Main.values) {
           questions.add(_dessin(
             galop,
@@ -292,6 +292,18 @@ abstract final class GenerateurCarriere {
             statut,
           ));
         }
+      }
+      // Sur la ligne du milieu, la lettre est SUR le cercle : en X, la volte
+      // fait au plus 10 m (elle touche alors la piste).
+      for (final main in Main.values) {
+        questions.add(_dessin(
+          galop,
+          'volte-x-${nom(main)}',
+          Cercle(lettre: 'X', diametre: 10, main: main),
+          'En X, la volte part de X et y revient ; avec 10 m de diamètre, elle touche la piste du côté de la main ${nom(main)}.',
+          2,
+          statut,
+        ));
       }
       final diametresVolte = n >= 4 ? [10.0, 8.0, 6.0] : (n == 3 ? [10.0, 8.0] : [10.0]);
       for (final lettre in ['E', 'B', 'V', 'P', 'S', 'R']) {

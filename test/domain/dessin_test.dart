@@ -21,8 +21,8 @@ void main() {
   group('Figures', () {
     test('la diagonale H-X-F part de H et arrive en F', () {
       final pts = const LigneLettres(['H', 'X', 'F'], '').points(t);
-      expect(pts.first, const Offset(0, 6));
-      expect(pts.last, const Offset(20, 54));
+      expect((pts.first - const Offset(0, 6)).distance, lessThan(1e-6));
+      expect((pts.last - const Offset(20, 54)).distance, lessThan(1e-6));
     });
 
     test('un cercle de 20 m en A part de A, reste dans la carrière et revient en A', () {
@@ -60,16 +60,64 @@ void main() {
 
     test('la serpentine va de A à C en touchant les deux grands côtés', () {
       final pts = const Serpentine(boucles: 3, depuisA: true, main: Main.gauche).points(t);
-      expect(pts.first, const Offset(10, 60));
+      expect((pts.first - const Offset(10, 60)).distance, lessThan(1e-6));
       expect(pts.last.dy, closeTo(0, 0.01));
       expect(pts.map((p) => p.dx).reduce(max), closeTo(20, 0.1));
       expect(pts.map((p) => p.dx).reduce(min), closeTo(0, 0.1));
+    });
+
+    test('une volte de 10 m en X, en venant de A, part du côté de la main', () {
+      final gauche = const Cercle(lettre: 'X', diametre: 10, main: Main.gauche).points(t);
+      expect((gauche.first - const Offset(10, 30)).distance, lessThan(0.01));
+      expect(gauche.map((p) => p.dx).reduce(min), closeTo(0, 0.05));
+      expect(gauche.map((p) => p.dx).reduce(max), closeTo(10, 0.05));
+      final droite = const Cercle(lettre: 'X', diametre: 10, main: Main.droite).points(t);
+      expect(droite.map((p) => p.dx).reduce(max), closeTo(20, 0.05));
+    });
+
+    test('sur la piste, la main est respectée : volte en E à main gauche vers A, en B vers C', () {
+      final e = const Cercle(lettre: 'E', diametre: 10, main: Main.gauche).points(t);
+      expect(e[3].dy, greaterThan(30));
+      final b = const Cercle(lettre: 'B', diametre: 10, main: Main.gauche).points(t);
+      expect(b[3].dy, lessThan(30));
+    });
+
+    test('toutes les figures du générateur partent à la bonne main et restent dans la carrière', () {
+      final figures = <(FigureReprise, Main?)>[
+        for (final l in ['A', 'C']) for (final m in Main.values) (Cercle(lettre: l, diametre: 20, main: m), m),
+        for (final m in Main.values) (Cercle(lettre: 'X', diametre: 10, main: m), null),
+        for (final l in ['E', 'B', 'V', 'P', 'S', 'R'])
+          for (final d in [10.0, 8.0, 6.0])
+            for (final m in Main.values) ...[
+              (Cercle(lettre: l, diametre: d, main: m), m),
+              (DemiVolte(lettre: l, diametre: d, main: m), m),
+              (DemiVolte(lettre: l, diametre: d, main: m, renversee: true), m),
+            ],
+        for (final b in [3, 4, 5])
+          for (final depuisA in [true, false])
+            for (final m in Main.values) (Serpentine(boucles: b, depuisA: depuisA, main: m), m),
+      ];
+      for (final (figure, main) in figures) {
+        final pts = figure.points(t);
+        expect(pts.length, greaterThan(10), reason: figure.consigne);
+        for (final p in pts) {
+          expect(p.dx, inInclusiveRange(-0.05, 20.05), reason: figure.consigne);
+          expect(p.dy, inInclusiveRange(-0.05, 60.05), reason: figure.consigne);
+        }
+        if (main != null) expect(mainAuDepart(pts, t), main, reason: figure.consigne);
+      }
+    });
+
+    test('20 × 40 : les 17 lettres et une volte en B qui part de B', () {
+      expect(TailleCarriere.c20x40.positions.length, 17);
+      final pts = const Cercle(lettre: 'B', diametre: 10, main: Main.gauche).points(TailleCarriere.c20x40);
+      expect((pts.first - const Offset(20, 20)).distance, lessThan(0.01));
     });
   });
 
   group('Comparaison du dessin', () {
     final diagonale = const LigneLettres(['H', 'X', 'F'], '').points(t);
-    final cercle = const Cercle(lettre: 'X', diametre: 20, main: Main.gauche).points(t);
+    final cercle = const Cercle(lettre: 'A', diametre: 20, main: Main.gauche).points(t);
 
     test('le tracé exact est réussi à 100 %', () {
       final r = comparerDessin(diagonale, diagonale);
@@ -99,12 +147,12 @@ void main() {
     });
 
     test('un cercle à la mauvaise main est refusé', () {
-      final autreMain = const Cercle(lettre: 'X', diametre: 20, main: Main.droite).points(t);
+      final autreMain = const Cercle(lettre: 'A', diametre: 20, main: Main.droite).points(t);
       expect(comparerDessin(autreMain, cercle).reussi, isFalse);
     });
 
     test('un cercle trop petit est refusé', () {
-      final volte = const Cercle(lettre: 'X', diametre: 8, main: Main.gauche).points(t);
+      final volte = const Cercle(lettre: 'A', diametre: 8, main: Main.gauche).points(t);
       expect(comparerDessin(volte, cercle).reussi, isFalse);
     });
 

@@ -5,8 +5,9 @@ import { describe, it } from 'node:test';
 import Stripe from 'stripe';
 
 import { planDepuisAbonnement } from '../abonnement.js';
-import { creerCheckout, creerPortail, creerSuppressionCompte, creerWebhook } from '../handlers.js';
+import { creerCheckout, creerDebutQuiz, creerPortail, creerSuppressionCompte, creerWebhook } from '../handlers.js';
 import { niveauDepuisPrix, prixPour } from '../offres.js';
+import { decompter, moisDe } from '../quota.js';
 
 const env = {
   STRIPE_PRICE_MEDIUM_MENSUEL: 'price_mm',
@@ -46,6 +47,12 @@ function fauxProfils(initial = {}) {
     },
     supprimer: async (uid) => {
       delete docs[uid];
+    },
+    decompterQuiz: async (uid, calcul) => {
+      if (!docs[uid]) return null;
+      const resultat = calcul(structuredClone(docs[uid]));
+      if (resultat.autorise) docs[uid] = { ...docs[uid], quotas: resultat.quotas };
+      return resultat;
     },
   };
 }
@@ -332,5 +339,65 @@ describe('/api/portail et /api/supprimer-compte', () => {
     await creerSuppressionCompte({ stripe: fauxStripe(), auth: fauxAuth(kenny), profils, env })(requete({}), res);
     assert.equal(res.statusCode, 401);
     assert.ok(profils.docs.u1);
+  });
+});
+
+describe('Quota de quiz (/api/quiz-commence)', () => {
+  const decembre = () => new Date('2026-12-01T10:00:00Z');
+
+  async function commencer(profils, galopId = 'cavalier-1', jeton = 'jeton-valide') {
+    const res = reponse();
+    await creerDebutQuiz({ auth: fauxAuth(kenny), profils, maintenant: decembre })(requete({ jeton, corps: { galopId } }), res);
+    return res;
+  }
+
+  it('mois à l’heure de Paris', () => {
+    assert.equal(moisDe(new Date('2026-11-30T23:30:00Z')), '2026-12');
+    assert.equal(moisDe(new Date('2026-12-15T12:00:00Z')), '2026-12');
+  });
+
+  it('Gratuit : un quiz par Galop et par mois, puis refus', async () => {
+    const profils = fauxProfils({ u1: { plan: 'gratuit' } });
+    const premier = await commencer(profils);
+    assert.equal(premier.statusCode, 200);
+    assert.equal(premier.corps.restants, 0);
+    assert.deepEqual(profils.docs.u1.quotas, { '2026-12': { 'cavalier-1': 1 } });
+    const second = await commencer(profils);
+    assert.equal(second.statusCode, 403);
+    assert.equal(second.corps.erreur, 'quota_atteint');
+    assert.equal(profils.docs.u1.quotas['2026-12']['cavalier-1'], 1);
+  });
+
+  it('chaque Galop a son propre compteur', async () => {
+    const profils = fauxProfils({ u1: { plan: 'gratuit' } });
+    await commencer(profils, 'cavalier-1');
+    assert.equal((await commencer(profils, 'cavalier-2')).statusCode, 200);
+  });
+
+  it('Medium : trois quiz ; Premium : illimité', async () => {
+    const medium = fauxProfils({ u1: { plan: 'medium' } });
+    for (let i = 0; i < 3; i++) assert.equal((await commencer(medium)).statusCode, 200);
+    assert.equal((await commencer(medium)).statusCode, 403);
+    const premium = fauxProfils({ u1: { plan: 'premium' } });
+    for (let i = 0; i < 10; i++) assert.equal((await commencer(premium)).statusCode, 200);
+    assert.equal((await commencer(premium)).corps.restants, null);
+  });
+
+  it('un nouveau mois remet à zéro et efface les anciens mois', () => {
+    const r = decompter({ plan: 'gratuit', quotas: { '2026-11': { 'cavalier-1': 1 } } }, 'cavalier-1', '2026-12');
+    assert.equal(r.autorise, true);
+    assert.deepEqual(r.quotas, { '2026-12': { 'cavalier-1': 1 } });
+  });
+
+  it('un plan inconnu compte comme Gratuit', () => {
+    const r = decompter({ plan: 'vip', quotas: { '2026-12': { 'cavalier-1': 1 } } }, 'cavalier-1', '2026-12');
+    assert.equal(r.autorise, false);
+  });
+
+  it('refusé sans connexion, avec un Galop inconnu ou sans profil', async () => {
+    const profils = fauxProfils({ u1: { plan: 'gratuit' } });
+    assert.equal((await commencer(profils, 'cavalier-1', 'mauvais')).statusCode, 401);
+    assert.equal((await commencer(profils, 'galop-9')).statusCode, 400);
+    assert.equal((await commencer(fauxProfils({}))).statusCode, 404);
   });
 });

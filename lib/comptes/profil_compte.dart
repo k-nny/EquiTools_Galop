@@ -19,6 +19,7 @@ class ProfilCompte {
     required this.plan,
     this.planFinLe,
     this.trancheAge,
+    this.quotas = const {},
   });
 
   factory ProfilCompte.depuisDocument(String id, Map<String, dynamic> donnees) {
@@ -33,7 +34,20 @@ class ProfilCompte {
       ),
       planFinLe: fin is String ? DateTime.tryParse(fin) : null,
       trancheAge: TrancheAge.depuisCode(donnees['trancheAge']),
+      quotas: _lireQuotas(donnees['quotas']),
     );
+  }
+
+  static Map<String, Map<String, int>> _lireQuotas(Object? brut) {
+    if (brut is! Map) return const {};
+    return {
+      for (final MapEntry(:key, :value) in brut.entries)
+        if (key is String && value is Map)
+          key: {
+            for (final MapEntry(key: galop, value: n) in value.entries)
+              if (galop is String && n is num) galop: n.toInt(),
+          },
+    };
   }
 
   final String id;
@@ -43,7 +57,17 @@ class ProfilCompte {
   /// Fin de la période payée en cours (renouvelée automatiquement).
   final DateTime? planFinLe;
   final TrancheAge? trancheAge;
+
+  /// Quiz commencés, par mois (« 2026-12 ») puis par Galop. Écrit par le
+  /// serveur seulement (/api/quiz-commence) : l'app ne peut pas le modifier.
+  final Map<String, Map<String, int>> quotas;
+
+  /// Quiz déjà commencés ce mois-ci pour ce Galop.
+  int quizUtilises(String galopId, DateTime maintenant) => quotas[cleMois(maintenant)]?[galopId] ?? 0;
 }
+
+/// Clé du mois, au même format que le serveur : « 2026-12 ».
+String cleMois(DateTime date) => '${date.year}-${date.month.toString().padLeft(2, '0')}';
 
 /// Erreur affichable telle quelle à l'utilisateur.
 class ErreurCompte implements Exception {

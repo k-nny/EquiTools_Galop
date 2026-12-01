@@ -6,7 +6,7 @@ import 'config.dart';
 import 'profil_compte.dart';
 
 /// Appels aux fonctions Vercel (dossier api/) : paiement Stripe, portail
-/// d'abonnement, suppression du compte. Le jeton Firebase prouve l'identité.
+/// d'abonnement, quota de quiz, suppression du compte. Le jeton Firebase prouve l'identité.
 class ApiAbonnement {
   ApiAbonnement({http.Client? client, Uri? base})
       : _client = client ?? http.Client(),
@@ -48,6 +48,7 @@ class ApiAbonnement {
         'aucun_abonnement' => 'Tu n’as pas d’abonnement en cours.',
         'offre_inconnue' => 'Cette offre n’existe pas.',
         'prix_non_configure' => 'Cette offre n’est pas encore disponible.',
+        'quota_atteint' => 'Tu as fait tes quiz du mois pour ce Galop.',
         _ => 'Le serveur n’a pas pu traiter la demande. Réessaie plus tard.',
       };
 
@@ -61,6 +62,14 @@ class ApiAbonnement {
   Future<Uri> portail({required String jeton}) async {
     final json = await _post('/api/portail', jeton);
     return Uri.parse(json['url'] as String);
+  }
+
+  /// Décompte un quiz du mois pour ce Galop (dès la première réponse).
+  /// Renvoie le nombre de quiz restants (`null` : illimité). Lève une
+  /// [ErreurCompte] si le quota est atteint.
+  Future<int?> commencerQuiz({required String jeton, required String galopId}) async {
+    final json = await _post('/api/quiz-commence', jeton, {'galopId': galopId});
+    return (json['restants'] as num?)?.toInt();
   }
 
   /// Résilie l'abonnement, puis efface le profil et le compte.

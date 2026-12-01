@@ -114,14 +114,25 @@ class _PanneauGalop extends ConsumerWidget {
     // Le pool change à chaque période de rotation : formulations des
     // questions, questions de carrière et figures à dessiner générées.
     final periode = numeroPeriode(maintenant);
+    final ecrites = contenu.questionsVisibles(inclureBrouillons: inclureBrouillons);
     final questions = [
-      for (final q in contenu.questionsVisibles(inclureBrouillons: inclureBrouillons)) formulationDePeriode(q, periode),
+      for (final q in ecrites) formulationDePeriode(q, periode),
       ...GenerateurCarriere.pourPeriode(contenu.galop, periode)
           .where((q) => q.statut.estVisible(inclureBrouillons: inclureBrouillons)),
     ];
-    final restants = Quota.quizRestants(offre, galopId, maintenant, historique.quiz);
-    final peutLancer = Quota.peutLancerQuiz(offre, galopId, maintenant, historique.quiz);
     final textes = Theme.of(context).textTheme;
+
+    // Sans compte : le quiz découverte, toujours le même.
+    final compte = ref.watch(compteProvider).valueOrNull;
+    if (compte == null) {
+      return _PanneauDecouverte(contenu: contenu, ecrites: ecrites);
+    }
+
+    // Avec un compte : le quota est compté par le serveur (profil Firestore).
+    final profil = ref.watch(profilProvider).valueOrNull;
+    final utilises = profil?.quizUtilises(galopId, maintenant) ?? 0;
+    final restants = Quota.quizRestantsDuMois(offre, utilises);
+    final peutLancer = profil != null && Quota.peutCommencer(offre, utilises);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -164,7 +175,7 @@ class _PanneauGalop extends ConsumerWidget {
                 icon: const Icon(Icons.play_arrow_rounded),
                 label: const Text('Lancer un quiz'),
               ),
-              if (!peutLancer) ...[
+              if (profil != null && !peutLancer) ...[
                 const SizedBox(height: 12),
                 Text(
                   'Tu as fait tes quiz du mois pour ce Galop. Ils reviennent le 1er du mois, '
@@ -199,6 +210,80 @@ class _PanneauGalop extends ConsumerWidget {
           ),
           icon: const Icon(Icons.insights_outlined),
           label: const Text('Ma progression'),
+        ),
+      ],
+    );
+  }
+}
+
+/// Sans compte : un quiz découverte fixe (mêmes questions, mêmes réponses),
+/// pour essayer l'app. Les vrais quiz, renouvelés chaque semaine, demandent
+/// un compte : leur quota est compté sur le serveur.
+class _PanneauDecouverte extends StatelessWidget {
+  const _PanneauDecouverte({required this.contenu, required this.ecrites});
+
+  final ContenuGalop contenu;
+  final List<Question> ecrites;
+
+  @override
+  Widget build(BuildContext context) {
+    final textes = Theme.of(context).textTheme;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Container(
+          padding: const EdgeInsets.all(20),
+          decoration: BoxDecoration(
+            color: Palette.orPale,
+            borderRadius: BorderRadius.circular(20),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(contenu.galop.libelle, style: textes.headlineSmall),
+              const SizedBox(height: 4),
+              Text(
+                'Quiz découverte : ${SessionQuiz.tailleDecouverte} questions pour essayer, toujours les mêmes.',
+                style: textes.bodyMedium,
+              ),
+              const SizedBox(height: 16),
+              FilledButton.icon(
+                onPressed: ecrites.isEmpty
+                    ? null
+                    : () => Navigator.of(context).push(
+                          MaterialPageRoute<void>(
+                            builder: (_) => QuizEcran(
+                              session: SessionQuiz.decouverte(galopId: contenu.galop.id, pool: ecrites),
+                            ),
+                          ),
+                        ),
+                icon: const Icon(Icons.play_arrow_rounded),
+                label: const Text('Quiz découverte'),
+              ),
+              const SizedBox(height: 12),
+              Text(
+                'Crée un compte gratuit pour des quiz de ${SessionQuiz.tailleParDefaut} questions qui changent '
+                'chaque semaine, et pour suivre ta progression.',
+                style: textes.bodyMedium,
+              ),
+              const SizedBox(height: 8),
+              OutlinedButton.icon(
+                onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(builder: (_) => const CompteEcran()),
+                ),
+                icon: const Icon(Icons.person_add_alt_1_outlined),
+                label: const Text('Créer un compte'),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 16),
+        OutlinedButton.icon(
+          onPressed: () => Navigator.of(context).push(
+            MaterialPageRoute<void>(builder: (_) => FichesEcran(contenu: contenu)),
+          ),
+          icon: const Icon(Icons.menu_book_outlined),
+          label: const Text('Fiches de révision'),
         ),
       ],
     );

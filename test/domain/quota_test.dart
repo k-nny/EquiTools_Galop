@@ -19,6 +19,17 @@ Fiche fiche(int rang) => Fiche(
 void main() {
   final novembre = DateTime(2026, 11, 30, 14);
 
+  group('Quota compté par le serveur', () {
+    test('Gratuit : 1 quiz, Medium : 3, Premium : illimité', () {
+      expect(Quota.quizRestantsDuMois(NiveauOffre.gratuit, 0), 1);
+      expect(Quota.peutCommencer(NiveauOffre.gratuit, 1), isFalse);
+      expect(Quota.quizRestantsDuMois(NiveauOffre.medium, 2), 1);
+      expect(Quota.peutCommencer(NiveauOffre.medium, 3), isFalse);
+      expect(Quota.quizRestantsDuMois(NiveauOffre.premium, 99), isNull);
+      expect(Quota.peutCommencer(NiveauOffre.premium, 99), isTrue);
+    });
+  });
+
   group('Quiz par Galop et par mois', () {
     test('Gratuit : un quiz par Galop et par mois', () {
       final historique = [quiz('cavalier-1', DateTime(2026, 11, 2))];

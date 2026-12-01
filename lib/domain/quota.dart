@@ -3,8 +3,9 @@ import 'dart:math' as math;
 import 'fiche.dart';
 import 'offre.dart';
 
-/// Un quiz mené jusqu'au bout. Un quiz abandonné n'est jamais enregistré,
-/// donc ne consomme pas de quota.
+/// Un quiz mené jusqu'au bout, gardé sur l'appareil pour la progression.
+/// Le quota, lui, est compté sur le serveur dès la première réponse
+/// (profil `quotas`, voir [Quota.quizRestantsDuMois]).
 class QuizTermine {
   const QuizTermine({
     required this.galopId,
@@ -24,6 +25,21 @@ class QuizTermine {
 /// Règles de quota : par Galop et par mois calendaire,
 /// remise à zéro le 1er de chaque mois.
 abstract final class Quota {
+  /// Quiz encore possibles ce mois-ci, d'après le compteur du serveur
+  /// ([utilises] : quiz déjà commencés) ; `null` si illimité.
+  static int? quizRestantsDuMois(NiveauOffre offre, int utilises) {
+    final limite = offre.quizParGalopParMois;
+    if (limite == null) return null;
+    return math.max(0, limite - utilises);
+  }
+
+  static bool peutCommencer(NiveauOffre offre, int utilises) {
+    final restants = quizRestantsDuMois(offre, utilises);
+    return restants == null || restants > 0;
+  }
+
+  // Comptage d'après l'historique local (ancienne règle, gardée pour les
+  // tests et pour une app sans serveur de comptes).
   static int quizUtilises(
     String galopId,
     DateTime maintenant,

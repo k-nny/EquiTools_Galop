@@ -1,5 +1,6 @@
 import 'dart:math';
 
+import 'package:equitools_galop/domain/choix.dart';
 import 'package:equitools_galop/domain/domaine.dart';
 import 'package:equitools_galop/domain/progression.dart';
 import 'package:equitools_galop/domain/question.dart';
@@ -116,5 +117,47 @@ void main() {
     expect(cheval.taux, 0.5);
     expect(taux.firstWhere((t) => t.domaine == Domaine.pratiqueAPied).taux, isNull);
     expect(calculerProgression('cavalier-2', session.reponsesDonnees(DateTime(2026, 11, 30))).every((t) => t.total == 0), isTrue);
+  });
+
+  group('Quiz découverte (sans compte)', () {
+    Question large(String id) => Question(
+          id: id,
+          galopId: 'cavalier-1',
+          domaine: Domaine.connaissanceCheval,
+          type: TypeQuestion.qcm,
+          enonce: 'Énoncé $id',
+          choix: const ['bonne', 'm1', 'm2', 'm3', 'm4', 'm5'],
+          bonneReponse: const [0],
+          explication: 'Parce que.',
+        );
+    final pool = [
+      for (var i = 0; i < 30; i++) large('g1-q$i'),
+      for (var i = 0; i < 5; i++) large('auto-g1-carriere-$i'),
+    ];
+
+    test('toujours les mêmes 10 questions, jamais les questions générées', () {
+      final a = SessionQuiz.decouverte(galopId: 'cavalier-1', pool: pool);
+      final b = SessionQuiz.decouverte(galopId: 'cavalier-1', pool: pool.reversed.toList());
+      expect(a.questions, hasLength(SessionQuiz.tailleDecouverte));
+      expect(a.questions.map((q) => q.id), b.questions.map((q) => q.id));
+      expect(a.questions.any((q) => q.id.startsWith('auto-')), isFalse);
+      expect(a.compteDansLeQuota, isFalse);
+    });
+
+    test('toujours les mêmes réponses proposées', () {
+      final a = SessionQuiz.decouverte(galopId: 'cavalier-1', pool: pool);
+      final b = SessionQuiz.decouverte(galopId: 'cavalier-1', pool: pool);
+      for (var i = 0; i < a.questions.length; i++) {
+        final ca = choixAffiches(a.questions[i], Random(a.graineDesChoix(i)!));
+        final cb = choixAffiches(b.questions[i], Random(b.graineDesChoix(i)!));
+        expect(ca, cb);
+      }
+    });
+
+    test('un quiz normal compte dans le quota, pas une révision', () {
+      expect(SessionQuiz.tirer(galopId: 'cavalier-1', pool: pool).compteDansLeQuota, isTrue);
+      expect(SessionQuiz(galopId: 'cavalier-1', questions: const [], estRevision: true).compteDansLeQuota, isFalse);
+      expect(SessionQuiz.tirer(galopId: 'cavalier-1', pool: pool).graineDesChoix(0), isNull);
+    });
   });
 }
