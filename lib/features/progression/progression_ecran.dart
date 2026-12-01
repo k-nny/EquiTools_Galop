@@ -66,7 +66,7 @@ class ProgressionEcran extends ConsumerWidget {
                 ),
             const SizedBox(height: 16),
             Text(
-              'Ta progression est enregistrée sur ce téléphone.',
+              'Ta progression est enregistrée sur cet appareil.',
               style: textes.bodySmall,
             ),
           ],

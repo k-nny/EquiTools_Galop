@@ -1,5 +1,4 @@
 // Fonction Vercel : /api/portail (logique dans serveur/handlers.js).
-import { fonction } from '../serveur/dependances.js';
-import { creerPortail } from '../serveur/handlers.js';
+import { lancer } from '../serveur/lancer.js';
 
-export default fonction(creerPortail);
+export default lancer('creerPortail');

@@ -57,7 +57,7 @@ class BienvenueEcran extends ConsumerWidget {
                 borderRadius: BorderRadius.circular(14),
               ),
               child: Text(
-                'Ta progression reste sur ce téléphone : rien n’est envoyé en ligne et il n’y a pas de publicité.\n\n'
+                'Ta progression reste sur cet appareil. Le compte, facultatif, sert seulement à ton abonnement. Il n’y a pas de publicité.\n\n'
                 'EquiTools Galop est une application indépendante, non affiliée à la Fédération française d’équitation. '
                 'Elle prépare la théorie ; les Galops se valident au club.',
                 style: textes.bodyMedium,

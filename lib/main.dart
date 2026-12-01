@@ -11,7 +11,10 @@ import 'firebase_options.dart';
 import 'state/providers.dart';
 
 Future<void> main() async {
-  WidgetsFlutterBinding.ensureInitialized();
+  final binding = WidgetsFlutterBinding.ensureInitialized();
+  // Web : Flutter dessine dans un canvas. L'arbre d'accessibilité rend les
+  // boutons visibles aux lecteurs d'écran (et aux outils de test).
+  if (kIsWeb) binding.ensureSemantics();
   final preferences = await SharedPreferences.getInstance();
 
   // Comptes EquiTools Galop (Firebase) si la configuration est présente ;

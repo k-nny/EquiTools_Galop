@@ -1,5 +1,4 @@
 // Fonction Vercel : /api/webhook (logique dans serveur/handlers.js).
-import { fonction } from '../serveur/dependances.js';
-import { creerWebhook } from '../serveur/handlers.js';
+import { lancer } from '../serveur/lancer.js';
 
-export default fonction(creerWebhook);
+export default lancer('creerWebhook');
