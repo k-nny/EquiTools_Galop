@@ -23,6 +23,8 @@ List<int> choixAffiches(Question question, Random random, {int maximum = choixPa
         tous.shuffle(random);
       }
       return tous;
+    case TypeQuestion.dessin:
+      return const []; // pas de réponses à choisir : on dessine.
     case TypeQuestion.qcm:
     case TypeQuestion.figure:
       final bonnes = question.bonneReponse.toSet();

@@ -18,7 +18,10 @@
         0
       ],
       "explication": "Le pie a de grandes taches blanches sur une robe colorée ; on précise la couleur : pie noir, pie alezan, pie bai.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Comment appelle-t-on une robe noire avec de grandes plaques blanches nettes ?"
+      ]
     },
     {
       "id": "g2-robe-isabelle",
@@ -36,7 +39,10 @@
         0
       ],
       "explication": "L'isabelle a les crins et extrémités noirs. Le palomino a le corps doré mais les crins clairs, presque blancs.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Quelle robe a un corps beige ou jaune, avec les crins et le bas des membres noirs ?"
+      ]
     },
     {
       "id": "g2-robe-palomino",
@@ -90,7 +96,10 @@
         0
       ],
       "explication": "Étoile : petite tache sur le front. Liste : bande le long du chanfrein. Belle face : grande surface blanche qui déborde sur les côtés.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Comment s'appelle la marque blanche en bande le long du chanfrein ?"
+      ]
     },
     {
       "id": "g2-belle-face",
@@ -144,7 +153,10 @@
         0
       ],
       "explication": "Principe de balzane : un peu de blanc juste au-dessus du sabot. Balzane : sur le bas du membre. Haut chaussée : jusqu'au genou ou au jarret, voire au-dessus.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Du blanc jusqu'au milieu du canon : quel nom donne-t-on à cette marque ?"
+      ]
     },
     {
       "id": "g2-oreilles",
@@ -259,7 +271,10 @@
         0
       ],
       "explication": "Debout, à côté du membre, tourné vers l'arrière : on glisse la main le long du membre jusqu'au paturon et on demande le pied.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Où se place-t-on pour demander un antérieur en sécurité ?"
+      ]
     },
     {
       "id": "g2-fourchette-noire",
@@ -313,7 +328,10 @@
         0
       ],
       "explication": "Muserolle : autour du nez. Sous-gorge : sous la gorge. Frontal : sur le front. Montants : le long des joues. Têtière : derrière les oreilles.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Quelle partie du filet passe autour du nez du cheval ?"
+      ]
     },
     {
       "id": "g2-sous-gorge",
@@ -331,7 +349,10 @@
         0
       ],
       "explication": "Trop serrée, elle gêne la respiration et la flexion de la nuque.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Quel espace laisse-t-on entre la sous-gorge et la ganache ?"
+      ]
     },
     {
       "id": "g2-mors-plis",
@@ -349,7 +370,10 @@
         0
       ],
       "explication": "Trop bas, il cogne les dents ; trop haut, il tire sur les commissures.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "À quoi reconnaît-on un mors de filet réglé à la bonne hauteur ?"
+      ]
     },
     {
       "id": "g2-selle-pommeau",
@@ -367,7 +391,10 @@
         0
       ],
       "explication": "Pommeau à l'avant, troussequin à l'arrière ; les quartiers descendent sous les jambes ; les panneaux sont le dessous rembourré.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Quel est le nom de l'avant relevé de la selle ?"
+      ]
     },
     {
       "id": "g2-panneaux",
@@ -439,7 +466,10 @@
         0
       ],
       "explication": "La volte est un petit cercle de 6, 8 ou 10 m. Le cercle, lui, fait 20 m, toute la largeur de la carrière.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Quel diamètre peut avoir une volte ?"
+      ]
     },
     {
       "id": "g2-cercle",
@@ -475,7 +505,10 @@
         0
       ],
       "explication": "Demi-volte : demi-cercle puis oblique. Demi-volte renversée : oblique puis demi-cercle. Les deux changent de main.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "De quoi se compose une demi-volte ?"
+      ]
     },
     {
       "id": "g2-demi-volte-renversee",
@@ -511,7 +544,10 @@
         0
       ],
       "explication": "Doubler ne change pas de main : à l'arrivée, on tourne du même côté qu'avant.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Que fait-on quand on « double dans la largeur » ?"
+      ]
     },
     {
       "id": "g2-diagonal-trot",
@@ -529,7 +565,10 @@
         0
       ],
       "explication": "On trotte sur le diagonal extérieur : assis quand l'antérieur extérieur (et le postérieur intérieur) se pose.",
-      "difficulte": 3
+      "difficulte": 3,
+      "variantes": [
+        "Sur le bon diagonal au trot enlevé, à quel moment le cavalier s'assoit-il ?"
+      ]
     },
     {
       "id": "g2-changer-diagonal",
@@ -547,7 +586,10 @@
         0
       ],
       "explication": "Un temps assis de plus, et l'on se lève maintenant sur l'autre diagonal.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Que fait-on pour changer de diagonal au trot enlevé ?"
+      ]
     },
     {
       "id": "g2-equilibre",
@@ -565,7 +607,10 @@
         0
       ],
       "explication": "Les fesses au-dessus de la selle, le poids dans les talons, les mains qui suivent l'encolure.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Quelle est la position d'équilibre pour sauter ?"
+      ]
     },
     {
       "id": "g2-abord",
@@ -624,355 +669,6 @@
       ],
       "explication": "La piste revient à l'allure la plus rapide ; le cavalier plus lent se décale vers l'intérieur.",
       "difficulte": 2
-    },
-    {
-      "id": "g2-carriere-milieu-d",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Sur la ligne du milieu, quel point se trouve à hauteur de K et de F ?",
-      "choix": [
-        "D",
-        "L",
-        "X",
-        "I",
-        "G",
-        "K"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "La ligne du milieu, de A vers C, porte D, L, X, I et G. Chacun est à hauteur d'une paire de lettres : D (K-F), L (V-P), X (E-B), I (S-R), G (H-M). Ces points ne sont pas marqués au sol.",
-      "difficulte": 2,
-      "figure": {
-        "lettres_masquees": [
-          "D"
-        ],
-        "lettres_surlignees": [
-          "K",
-          "F"
-        ]
-      }
-    },
-    {
-      "id": "g2-carriere-milieu-l",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Sur la ligne du milieu, quel point se trouve à hauteur de V et de P ?",
-      "choix": [
-        "L",
-        "D",
-        "X",
-        "I",
-        "G",
-        "V"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "La ligne du milieu, de A vers C, porte D, L, X, I et G. Chacun est à hauteur d'une paire de lettres : D (K-F), L (V-P), X (E-B), I (S-R), G (H-M). Ces points ne sont pas marqués au sol.",
-      "difficulte": 2,
-      "figure": {
-        "lettres_masquees": [
-          "L"
-        ],
-        "lettres_surlignees": [
-          "V",
-          "P"
-        ]
-      }
-    },
-    {
-      "id": "g2-carriere-milieu-x",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Sur la ligne du milieu, quel point se trouve à hauteur de E et de B ?",
-      "choix": [
-        "X",
-        "D",
-        "L",
-        "I",
-        "G",
-        "E"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "La ligne du milieu, de A vers C, porte D, L, X, I et G. Chacun est à hauteur d'une paire de lettres : D (K-F), L (V-P), X (E-B), I (S-R), G (H-M). Ces points ne sont pas marqués au sol.",
-      "difficulte": 2,
-      "figure": {
-        "lettres_masquees": [
-          "X"
-        ],
-        "lettres_surlignees": [
-          "E",
-          "B"
-        ]
-      }
-    },
-    {
-      "id": "g2-carriere-milieu-i",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Sur la ligne du milieu, quel point se trouve à hauteur de S et de R ?",
-      "choix": [
-        "I",
-        "D",
-        "L",
-        "X",
-        "G",
-        "S"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "La ligne du milieu, de A vers C, porte D, L, X, I et G. Chacun est à hauteur d'une paire de lettres : D (K-F), L (V-P), X (E-B), I (S-R), G (H-M). Ces points ne sont pas marqués au sol.",
-      "difficulte": 2,
-      "figure": {
-        "lettres_masquees": [
-          "I"
-        ],
-        "lettres_surlignees": [
-          "S",
-          "R"
-        ]
-      }
-    },
-    {
-      "id": "g2-carriere-milieu-g",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Sur la ligne du milieu, quel point se trouve à hauteur de H et de M ?",
-      "choix": [
-        "G",
-        "D",
-        "L",
-        "X",
-        "I",
-        "H"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "La ligne du milieu, de A vers C, porte D, L, X, I et G. Chacun est à hauteur d'une paire de lettres : D (K-F), L (V-P), X (E-B), I (S-R), G (H-M). Ces points ne sont pas marqués au sol.",
-      "difficulte": 2,
-      "figure": {
-        "lettres_masquees": [
-          "G"
-        ],
-        "lettres_surlignees": [
-          "H",
-          "M"
-        ]
-      }
-    },
-    {
-      "id": "g2-carriere-diag-k",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Tu changes de main par la grande diagonale en partant de K. Par quelle lettre reprends-tu la piste ?",
-      "choix": [
-        "M",
-        "F",
-        "H",
-        "B",
-        "E",
-        "C"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "La grande diagonale relie deux coins opposés en passant par X : K, X, puis M. On y change de main.",
-      "difficulte": 2,
-      "figure": {
-        "trace": [
-          "K",
-          "X",
-          "M"
-        ],
-        "lettres_masquees": [
-          "M"
-        ],
-        "lettres_surlignees": [
-          "K"
-        ]
-      }
-    },
-    {
-      "id": "g2-carriere-diag-m",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Tu changes de main par la grande diagonale en partant de M. Par quelle lettre reprends-tu la piste ?",
-      "choix": [
-        "K",
-        "H",
-        "F",
-        "B",
-        "E",
-        "C"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "La grande diagonale relie deux coins opposés en passant par X : M, X, puis K. On y change de main.",
-      "difficulte": 2,
-      "figure": {
-        "trace": [
-          "M",
-          "X",
-          "K"
-        ],
-        "lettres_masquees": [
-          "K"
-        ],
-        "lettres_surlignees": [
-          "M"
-        ]
-      }
-    },
-    {
-      "id": "g2-carriere-diag-f",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Tu changes de main par la grande diagonale en partant de F. Par quelle lettre reprends-tu la piste ?",
-      "choix": [
-        "H",
-        "K",
-        "M",
-        "B",
-        "E",
-        "C"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "La grande diagonale relie deux coins opposés en passant par X : F, X, puis H. On y change de main.",
-      "difficulte": 2,
-      "figure": {
-        "trace": [
-          "F",
-          "X",
-          "H"
-        ],
-        "lettres_masquees": [
-          "H"
-        ],
-        "lettres_surlignees": [
-          "F"
-        ]
-      }
-    },
-    {
-      "id": "g2-carriere-diag-h",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Tu changes de main par la grande diagonale en partant de H. Par quelle lettre reprends-tu la piste ?",
-      "choix": [
-        "F",
-        "M",
-        "K",
-        "B",
-        "E",
-        "C"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "La grande diagonale relie deux coins opposés en passant par X : H, X, puis F. On y change de main.",
-      "difficulte": 2,
-      "figure": {
-        "trace": [
-          "H",
-          "X",
-          "F"
-        ],
-        "lettres_masquees": [
-          "F"
-        ],
-        "lettres_surlignees": [
-          "H"
-        ]
-      }
-    },
-    {
-      "id": "g2-carriere-face-s",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de S ?",
-      "choix": [
-        "R",
-        "K",
-        "V",
-        "E",
-        "H",
-        "S"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de S, c'est R.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "R"
-        ],
-        "lettres_surlignees": [
-          "S"
-        ]
-      }
-    },
-    {
-      "id": "g2-carriere-face-r",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de R ?",
-      "choix": [
-        "S",
-        "K",
-        "V",
-        "E",
-        "H",
-        "F"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de R, c'est S.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "S"
-        ],
-        "lettres_surlignees": [
-          "R"
-        ]
-      }
-    },
-    {
-      "id": "g2-carriere-face-p",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de P ?",
-      "choix": [
-        "V",
-        "K",
-        "E",
-        "S",
-        "H",
-        "F"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de P, c'est V.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "V"
-        ],
-        "lettres_surlignees": [
-          "P"
-        ]
-      }
     }
   ],
   "fiches": [

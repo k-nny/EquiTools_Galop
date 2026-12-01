@@ -1,7 +1,7 @@
 import '../data/donnees_locales.dart';
 import '../domain/offre.dart';
 
-/// Compte EquiTools connecté (Firebase Auth, commun à toute la gamme).
+/// Compte EquiTools Galop connecté (Firebase Auth, projet propre à Galop).
 class CompteConnecte {
   const CompteConnecte({required this.id, required this.email});
 
@@ -9,7 +9,7 @@ class CompteConnecte {
   final String? email;
 }
 
-/// Profil EquiTools Galop, document Firestore `galop_profils/{uid}`.
+/// Profil EquiTools Galop, document Firestore `profils/{uid}`.
 /// Le plan n'est écrit que par le webhook Stripe côté serveur : les règles
 /// Firestore interdisent à l'app de le modifier.
 class ProfilCompte {

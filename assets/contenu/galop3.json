@@ -18,7 +18,10 @@
         0
       ],
       "explication": "On règle la sous-gorge par rapport à la ganache : la largeur d'une main entre les deux.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Comment définir la ganache ?"
+      ]
     },
     {
       "id": "g3-nuque",
@@ -54,7 +57,10 @@
         0
       ],
       "explication": "Sur l'antérieur, l'articulation au même niveau est le genou. Entre la cuisse et la jambe du postérieur, c'est le grasset.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Le jarret est une articulation située…"
+      ]
     },
     {
       "id": "g3-grasset",
@@ -90,7 +96,10 @@
         0
       ],
       "explication": "Le boulet existe sur les quatre membres, entre le canon et le paturon.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Entre le canon et le paturon se trouve…"
+      ]
     },
     {
       "id": "g3-anterieur-ordre",
@@ -160,7 +169,10 @@
         0
       ],
       "explication": "La fourchette amortit les chocs et aide le sang à remonter dans le membre.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Comment s'appelle la partie souple en V sous le pied ?"
+      ]
     },
     {
       "id": "g3-ligne-blanche",
@@ -196,7 +208,10 @@
         0
       ],
       "explication": "D'où le passage régulier du maréchal-ferrant, toutes les 6 à 8 semaines environ.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "À quelle vitesse pousse la paroi du sabot ?"
+      ]
     },
     {
       "id": "g3-pince",
@@ -232,7 +247,10 @@
         0
       ],
       "explication": "Au-delà d'environ 38,5 °C au repos, on parle de fièvre.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Quelle est la température d'un cheval adulte en bonne santé, au repos ?"
+      ]
     },
     {
       "id": "g3-bonne-sante",
@@ -304,7 +322,10 @@
         0
       ],
       "explication": "Fourrages : herbe, foin. Concentrés : granulés, céréales. Les fourrages forment la plus grosse part.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Dans quelle catégorie d'aliments classe-t-on le foin et l'herbe ?"
+      ]
     },
     {
       "id": "g3-concentres-exces",
@@ -351,7 +372,10 @@
         0
       ],
       "explication": "Sur un tournant à gauche, le galop à gauche est le « juste pied ». À droite, il serait à faux.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "À main gauche, comment le cheval doit-il galoper pour être « à juste pied » ?"
+      ]
     },
     {
       "id": "g3-reperer-pied",
@@ -387,7 +411,10 @@
         0
       ],
       "explication": "La jambe intérieure donne l'impulsion à la sangle ; la jambe extérieure, en arrière, indique le pied.",
-      "difficulte": 3
+      "difficulte": 3,
+      "variantes": [
+        "Quelles sont les aides de jambes pour un départ au galop à gauche ?"
+      ]
     },
     {
       "id": "g3-preparer-galop",
@@ -423,7 +450,10 @@
         0
       ],
       "explication": "Les aides naturelles viennent du corps du cavalier ; cravache et éperons sont des aides artificielles.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Quelle liste ne contient que des aides naturelles ?"
+      ]
     },
     {
       "id": "g3-rene-ouverture",
@@ -441,7 +471,10 @@
         0
       ],
       "explication": "Elle « ouvre la porte » : c'est la plus simple à comprendre pour le cheval.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Que fait la main avec une rêne d'ouverture ?"
+      ]
     },
     {
       "id": "g3-rene-appui",
@@ -488,7 +521,10 @@
         0
       ],
       "explication": "Chaque boucle change de main : on passe droit sur la ligne du milieu, puis on s'incurve dans l'autre sens.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Que fait-on en passant la ligne du milieu, dans une serpentine ?"
+      ]
     },
     {
       "id": "g3-boucle",
@@ -578,7 +614,10 @@
         0
       ],
       "explication": "Il doit pouvoir trotter librement pour qu'on voie s'il est régulier.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Comment présente-t-on un cheval au trot en main ?"
+      ]
     },
     {
       "id": "g3-demi-tour-main",
@@ -651,215 +690,6 @@
       ],
       "explication": "Une barrière ouverte peut laisser s'échapper un troupeau.",
       "difficulte": 1
-    },
-    {
-      "id": "g3-carriere-milieu-apres-d",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60. En remontant la ligne du milieu depuis A, quel point rencontres-tu juste après D ?",
-      "choix": [
-        "L",
-        "X",
-        "I",
-        "G",
-        "C",
-        "B"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Depuis A, la ligne du milieu passe par D, L, X, I et G avant d'arriver en C. Ces points ne sont pas marqués au sol.",
-      "difficulte": 2,
-      "figure": {
-        "trace": [
-          "A",
-          "D",
-          "L"
-        ],
-        "lettres_masquees": [
-          "L"
-        ],
-        "lettres_surlignees": [
-          "D"
-        ]
-      }
-    },
-    {
-      "id": "g3-carriere-milieu-apres-l",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60. En remontant la ligne du milieu depuis A, quel point rencontres-tu juste après L ?",
-      "choix": [
-        "X",
-        "D",
-        "I",
-        "G",
-        "C",
-        "B"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Depuis A, la ligne du milieu passe par D, L, X, I et G avant d'arriver en C. Ces points ne sont pas marqués au sol.",
-      "difficulte": 2,
-      "figure": {
-        "trace": [
-          "A",
-          "L",
-          "X"
-        ],
-        "lettres_masquees": [
-          "X"
-        ],
-        "lettres_surlignees": [
-          "L"
-        ]
-      }
-    },
-    {
-      "id": "g3-carriere-milieu-apres-x",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60. En remontant la ligne du milieu depuis A, quel point rencontres-tu juste après X ?",
-      "choix": [
-        "I",
-        "D",
-        "L",
-        "G",
-        "C",
-        "B"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Depuis A, la ligne du milieu passe par D, L, X, I et G avant d'arriver en C. Ces points ne sont pas marqués au sol.",
-      "difficulte": 2,
-      "figure": {
-        "trace": [
-          "A",
-          "X",
-          "I"
-        ],
-        "lettres_masquees": [
-          "I"
-        ],
-        "lettres_surlignees": [
-          "X"
-        ]
-      }
-    },
-    {
-      "id": "g3-carriere-milieu-apres-i",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60. En remontant la ligne du milieu depuis A, quel point rencontres-tu juste après I ?",
-      "choix": [
-        "G",
-        "D",
-        "L",
-        "X",
-        "C",
-        "B"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Depuis A, la ligne du milieu passe par D, L, X, I et G avant d'arriver en C. Ces points ne sont pas marqués au sol.",
-      "difficulte": 2,
-      "figure": {
-        "trace": [
-          "A",
-          "I",
-          "G"
-        ],
-        "lettres_masquees": [
-          "G"
-        ],
-        "lettres_surlignees": [
-          "I"
-        ]
-      }
-    },
-    {
-      "id": "g3-carriere-face-h",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de H ?",
-      "choix": [
-        "M",
-        "K",
-        "V",
-        "E",
-        "S",
-        "H"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de H, c'est M.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "M"
-        ],
-        "lettres_surlignees": [
-          "H"
-        ]
-      }
-    },
-    {
-      "id": "g3-carriere-face-c",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de C ?",
-      "choix": [
-        "A",
-        "K",
-        "V",
-        "E",
-        "S",
-        "H"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de C, c'est A.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "A"
-        ],
-        "lettres_surlignees": [
-          "C"
-        ]
-      }
-    },
-    {
-      "id": "g3-carriere-face-f",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de F ?",
-      "choix": [
-        "K",
-        "V",
-        "E",
-        "S",
-        "H",
-        "F"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de F, c'est K.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "K"
-        ],
-        "lettres_surlignees": [
-          "F"
-        ]
-      }
     }
   ],
   "fiches": [

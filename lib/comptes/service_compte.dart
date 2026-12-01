@@ -28,8 +28,7 @@ abstract interface class ServiceCompte {
     required bool consentementParent,
   });
 
-  /// Connexion avec un compte EquiTools existant (créé dans Galop, Dressage
-  /// ou le GPS). Crée le profil Galop s'il n'existe pas encore.
+  /// Connexion. Crée le profil s'il manque (compte créé mais profil absent).
   Future<void> connecter({
     required String email,
     required String motDePasse,
@@ -91,8 +90,8 @@ class ServiceCompteFirebase implements ServiceCompte {
       : _auth = auth ?? FirebaseAuth.instance,
         _firestore = firestore ?? FirebaseFirestore.instance;
 
-  /// Une collection par app de la gamme, dans le projet Firebase commun.
-  static const collection = 'galop_profils';
+  /// Collection des profils, dans le projet Firebase propre à EquiTools Galop.
+  static const collection = 'profils';
 
   final FirebaseAuth _auth;
   final FirebaseFirestore _firestore;
@@ -140,7 +139,7 @@ class ServiceCompteFirebase implements ServiceCompte {
         'invalid-credential' || 'wrong-password' || 'user-not-found' =>
           'Adresse e-mail ou mot de passe incorrect.',
         'email-already-in-use' =>
-          'Un compte EquiTools existe déjà avec cette adresse : connecte-toi avec le même mot de passe.',
+          'Un compte existe déjà avec cette adresse : connecte-toi.',
         'weak-password' => 'Mot de passe trop faible : 8 caractères minimum.',
         'invalid-email' => 'Adresse e-mail invalide.',
         'too-many-requests' => 'Trop d’essais. Patiente quelques minutes.',

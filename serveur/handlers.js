@@ -1,5 +1,5 @@
 // Logique des fonctions Vercel, avec dépendances injectées (testables).
-//   auth    : { verifierJeton(jeton) → {id, email} | null }
+//   auth    : { verifierJeton(jeton) → {id, email} | null, supprimerUtilisateur(uid) }
 //   profils : { lire(uid), maj(uid, champs), trouverParClient(clientId), supprimer(uid) }
 //   stripe  : client Stripe
 
@@ -111,12 +111,12 @@ export function creerWebhook({ stripe, profils, env }) {
 }
 
 /**
- * POST /api/supprimer-donnees : droit à l'effacement pour EquiTools Galop.
- * Résilie l'abonnement Stripe et supprime le profil Galop. Le compte
- * EquiTools (Firebase Auth), commun à Dressage et au GPS, n'est pas supprimé
- * ici : sa suppression relève d'un parcours propre à toute la gamme.
+ * POST /api/supprimer-compte : droit à l'effacement (RGPD).
+ * Résilie l'abonnement Stripe, supprime le profil, puis le compte Firebase.
+ * Le compte et l'abonnement sont propres à EquiTools Galop : les autres
+ * applications EquiTools ne sont pas concernées.
  */
-export function creerSuppressionDonnees({ stripe, auth, profils }) {
+export function creerSuppressionCompte({ stripe, auth, profils }) {
   return async (req, res) => {
     if (req.method !== 'POST') return repondre(res, 405, { erreur: 'methode' });
     const utilisateur = await utilisateurConnecte(req, auth);
@@ -126,6 +126,7 @@ export function creerSuppressionDonnees({ stripe, auth, profils }) {
       await stripe.subscriptions.cancel(profil.stripeSubscriptionId);
     }
     await profils.supprimer(utilisateur.id);
+    await auth.supprimerUtilisateur(utilisateur.id);
     return repondre(res, 200, { supprime: true });
   };
 }

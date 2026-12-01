@@ -14,7 +14,7 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final preferences = await SharedPreferences.getInstance();
 
-  // Comptes EquiTools (Firebase) si la configuration est présente ;
+  // Comptes EquiTools Galop (Firebase) si la configuration est présente ;
   // sinon l'app reste utilisable sans compte, en Gratuit.
   ServiceCompte service = const ServiceCompteAbsent();
   try {

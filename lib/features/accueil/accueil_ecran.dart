@@ -5,7 +5,9 @@ import '../../design/palette.dart';
 import '../../domain/contenu_galop.dart';
 import '../../domain/galop.dart';
 import '../../domain/offre.dart';
+import '../../domain/generateur_carriere.dart';
 import '../../domain/progression.dart';
+import '../../domain/rotation.dart';
 import '../../domain/question.dart';
 import '../../domain/quota.dart';
 import '../../domain/repetition.dart';
@@ -109,7 +111,14 @@ class _PanneauGalop extends ConsumerWidget {
     final historique = ref.watch(historiqueProvider);
     final maintenant = ref.watch(horlogeProvider)();
     final galopId = contenu.galop.id;
-    final questions = contenu.questionsVisibles(inclureBrouillons: inclureBrouillons);
+    // Le pool change à chaque période de rotation : formulations des
+    // questions, questions de carrière et figures à dessiner générées.
+    final periode = numeroPeriode(maintenant);
+    final questions = [
+      for (final q in contenu.questionsVisibles(inclureBrouillons: inclureBrouillons)) formulationDePeriode(q, periode),
+      ...GenerateurCarriere.pourPeriode(contenu.galop, periode)
+          .where((q) => q.statut.estVisible(inclureBrouillons: inclureBrouillons)),
+    ];
     final restants = Quota.quizRestants(offre, galopId, maintenant, historique.quiz);
     final peutLancer = Quota.peutLancerQuiz(offre, galopId, maintenant, historique.quiz);
     final textes = Theme.of(context).textTheme;
@@ -133,6 +142,10 @@ class _PanneauGalop extends ConsumerWidget {
                     ? 'Quiz illimités'
                     : 'Quiz restants ce mois-ci : $restants sur ${offre.quizParGalopParMois}',
                 style: textes.bodyMedium,
+              ),
+              Text(
+                'Nouvelles questions et nouvelles figures le ${_jour(debutPeriode(periode + 1))}.',
+                style: textes.bodySmall,
               ),
               const SizedBox(height: 16),
               FilledButton.icon(
@@ -264,6 +277,12 @@ class _RevisionDuJour extends StatelessWidget {
       ),
     );
   }
+}
+
+String _jour(DateTime d) {
+  const jours = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
+  final l = d.toLocal();
+  return '${jours[l.weekday - 1]} ${l.day.toString().padLeft(2, '0')}/${l.month.toString().padLeft(2, '0')}';
 }
 
 class _BientotDisponible extends StatelessWidget {

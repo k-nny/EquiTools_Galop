@@ -1,8 +1,8 @@
 // Configuration Firebase d'EquiTools Galop.
 //
 // À REMPLACER par le fichier généré avec la commande :
-//   flutterfire configure --project=<projet Firebase EquiTools>
-// (le même projet que Dressage et le GPS, pour un compte commun).
+//   flutterfire configure --project=<projet Firebase EquiTools Galop>
+// (un projet dédié : Galop a ses propres comptes et abonnements).
 // Le fichier généré garde la même interface : DefaultFirebaseOptions.currentPlatform.
 //
 // En attendant, la version web se configure à la compilation :

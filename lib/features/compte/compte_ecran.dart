@@ -299,9 +299,9 @@ class _FormulaireInscriptionState extends ConsumerState<_FormulaireInscription> 
           ),
           const SizedBox(height: 12),
           Text(
-            'Ton compte EquiTools sert aussi pour Dressage et le GPS. '
-            'Le profil Galop garde ton pseudo, ta tranche d’âge et ton abonnement ; '
-            'tu peux l’effacer à tout moment depuis cet écran.',
+            'Ce compte est propre à EquiTools Galop, avec son propre abonnement. '
+            'Il garde ton pseudo, ta tranche d’âge et ton abonnement ; '
+            'tu peux le supprimer à tout moment depuis cet écran.',
             style: textes.bodySmall,
           ),
         ],
@@ -339,10 +339,10 @@ class _ProfilState extends ConsumerState<_Profil> {
     final confirme = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('Supprimer mes données Galop ?'),
+        title: const Text('Supprimer mon compte ?'),
         content: const Text(
-          'L’abonnement EquiTools Galop en cours est résilié et ton profil Galop est effacé. '
-          'C’est définitif. Ton compte EquiTools, commun à Dressage et au GPS, est conservé.',
+          'L’abonnement EquiTools Galop en cours est résilié, puis ton compte et ton profil sont effacés. '
+          'C’est définitif. Les autres applications EquiTools ne sont pas concernées.',
         ),
         actions: [
           TextButton(onPressed: () => Navigator.of(context).pop(false), child: const Text('Annuler')),
@@ -358,7 +358,7 @@ class _ProfilState extends ConsumerState<_Profil> {
     setState(() => _enCours = true);
     try {
       final jeton = await ref.read(serviceCompteProvider).jeton();
-      await ref.read(apiAbonnementProvider).supprimerDonnees(jeton: jeton);
+      await ref.read(apiAbonnementProvider).supprimerCompte(jeton: jeton);
       await ref.read(serviceCompteProvider).deconnecter();
     } catch (e) {
       if (mounted) afficherErreur(context, e);
@@ -432,7 +432,7 @@ class _ProfilState extends ConsumerState<_Profil> {
           TextButton(
             onPressed: _enCours ? null : _supprimer,
             style: TextButton.styleFrom(foregroundColor: Palette.faux),
-            child: const Text('Supprimer mes données Galop'),
+            child: const Text('Supprimer mon compte'),
           ),
         ],
       ),

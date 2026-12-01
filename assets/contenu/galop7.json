@@ -18,7 +18,10 @@
         0
       ],
       "explication": "Le bridon agit comme un filet ; le mors de bride agit par levier grâce à ses branches et à la gourmette.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Quelles pièces composent une bride complète ?"
+      ]
     },
     {
       "id": "g7-gourmette",
@@ -36,7 +39,10 @@
         0
       ],
       "explication": "Reliée au mors de bride, elle transforme la tension des rênes en effet de levier.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Dans quelle zone se place la gourmette ?"
+      ]
     },
     {
       "id": "g7-gourmette-reglage",
@@ -101,7 +107,10 @@
         0
       ],
       "explication": "Les épaules quittent la piste, les hanches y restent ; il s'éloigne de la jambe intérieure.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Comment décrire l'épaule en dedans ?"
+      ]
     },
     {
       "id": "g7-epaule-pistes",
@@ -155,7 +164,10 @@
         0
       ],
       "explication": "Il regarde là où il va : c'est la différence avec la cession à la jambe.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Dans quel sens le cheval est-il incurvé en appuyer ?"
+      ]
     },
     {
       "id": "g7-appuyer-epaules",
@@ -191,7 +203,10 @@
         0
       ],
       "explication": "Le rassembler vient de l'arrière, pas des rênes.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Que fait le cheval quand il se rassemble ?"
+      ]
     },
     {
       "id": "g7-faux-rassembler",
@@ -227,7 +242,10 @@
         0
       ],
       "explication": "Le cheval change ses deux bipèdes en l'air, sans changer d'allure.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "À quel moment de la foulée se fait le changement de pied en l'air ?"
+      ]
     },
     {
       "id": "g7-changement-prerequis",
@@ -281,7 +299,10 @@
         0
       ],
       "explication": "Les antérieurs et les postérieurs ne sont pas sur le même pied.",
-      "difficulte": 3
+      "difficulte": 3,
+      "variantes": [
+        "Que veut dire « galoper désuni » ?"
+      ]
     },
     {
       "id": "g7-rectitude",
@@ -299,7 +320,10 @@
         0
       ],
       "explication": "La poussée des postérieurs passe alors entièrement vers l'avant.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Qu'est-ce qu'un cheval droit ?"
+      ]
     },
     {
       "id": "g7-redresser",
@@ -369,7 +393,10 @@
         0
       ],
       "explication": "Panard : pinces en dehors. Cagneux : pinces en dedans. Ce sont des défauts vus de face.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Que signifie « panard » ?"
+      ]
     },
     {
       "id": "g7-cagneux",
@@ -387,7 +414,10 @@
         0
       ],
       "explication": "Il risque de se frapper ou de forcer les articulations de façon irrégulière.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Que signifie « cagneux » ?"
+      ]
     },
     {
       "id": "g7-campe",
@@ -405,7 +435,10 @@
         0
       ],
       "explication": "Campé : en avant. Sous lui : en arrière.",
-      "difficulte": 3
+      "difficulte": 3,
+      "variantes": [
+        "Vu de profil, où est placé un antérieur « campé » ?"
+      ]
     },
     {
       "id": "g7-sous-lui",
@@ -524,7 +557,10 @@
         0
       ],
       "explication": "Planifier la prévention évite d'oublier un rappel ou un contrôle.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Que contient un plan sanitaire annuel ?"
+      ]
     },
     {
       "id": "g7-quarantaine",
@@ -560,7 +596,10 @@
         0
       ],
       "explication": "Son squelette et ses tendons sont encore en croissance : on reste progressif.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "À quel âge débourre-t-on habituellement un cheval de selle ?"
+      ]
     },
     {
       "id": "g7-jeune",

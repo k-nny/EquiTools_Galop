@@ -7,8 +7,8 @@ import Stripe from 'stripe';
 
 import { repondre } from './http.js';
 
-/** Collection Firestore des profils EquiTools Galop (une par app de la gamme). */
-export const COLLECTION_PROFILS = 'galop_profils';
+/** Collection Firestore des profils, dans le projet Firebase propre à EquiTools Galop. */
+export const COLLECTION_PROFILS = 'profils';
 
 const REQUISES = [
   'STRIPE_SECRET_KEY',
@@ -34,6 +34,9 @@ function firebase(env) {
   const authAdmin = getAuth(app);
 
   const auth = {
+    async supprimerUtilisateur(uid) {
+      await authAdmin.deleteUser(uid);
+    },
     async verifierJeton(jeton) {
       try {
         const decode = await authAdmin.verifyIdToken(jeton);

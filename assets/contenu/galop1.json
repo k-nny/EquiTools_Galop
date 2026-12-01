@@ -18,7 +18,10 @@
         0
       ],
       "explication": "Au pas, les quatre membres se posent l'un après l'autre et le cheval a toujours au moins un pied au sol : c'est une allure marchée à 4 temps.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Comment décrit-on l'allure du pas ?"
+      ]
     },
     {
       "id": "g1-allures-trot",
@@ -36,7 +39,10 @@
         0
       ],
       "explication": "Au trot, les membres vont par paires en diagonale (antérieur gauche avec postérieur droit), séparées par un temps de suspension.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Comment décrit-on l'allure du trot ?"
+      ]
     },
     {
       "id": "g1-allures-galop",
@@ -54,7 +60,10 @@
         0
       ],
       "explication": "Le galop se fait en 3 temps, puis le cheval a un temps de suspension où aucun pied ne touche le sol.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Comment décrit-on l'allure du galop ?"
+      ]
     },
     {
       "id": "g1-allure-marchee",
@@ -90,7 +99,10 @@
         0
       ],
       "explication": "L'alezan a le corps et les crins dans les tons roux, jamais de noir. Le bai a toujours les crins et les extrémités noirs.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Un cheval roux de la tête à la queue, sans aucun crin noir : quelle robe ?"
+      ]
     },
     {
       "id": "g1-robe-bai",
@@ -108,7 +120,10 @@
         0
       ],
       "explication": "Le bai a le corps brun plus ou moins foncé et les crins et extrémités noirs. Un alezan brûlé est très foncé, mais ses crins ne sont jamais noirs.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Quelle robe a un cheval au corps brun, aux crins noirs et au bas des membres noir ?"
+      ]
     },
     {
       "id": "g1-robe-gris",
@@ -252,7 +267,10 @@
         0
       ],
       "explication": "C'est au garrot qu'on mesure la taille du cheval, avec une toise.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Qu'appelle-t-on le garrot ?"
+      ]
     },
     {
       "id": "g1-chanfrein",
@@ -270,7 +288,10 @@
         0
       ],
       "explication": "Le chanfrein va du front jusqu'aux naseaux. La ganache est l'arrière de la mâchoire ; le toupet, la mèche entre les oreilles.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Quel nom porte la partie de la tête qui va du front aux naseaux ?"
+      ]
     },
     {
       "id": "g1-anterieurs",
@@ -367,7 +388,10 @@
         0
       ],
       "explication": "Du talon vers la pince, en dégageant les côtés de la fourchette sans la piquer.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Comment passe-t-on le cure-pied sous le sabot ?"
+      ]
     },
     {
       "id": "g1-noeud-attache",
@@ -385,7 +409,10 @@
         0
       ],
       "explication": "Il tient quand le cheval tire, mais se défait en tirant sur le bout libre : indispensable en cas de panique.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Quel est l'intérêt du nœud d'attache rapide ?"
+      ]
     },
     {
       "id": "g1-hauteur-attache",
@@ -468,7 +495,10 @@
         0
       ],
       "explication": "On marche à hauteur de l'épaule, généralement à gauche, la main droite près de la tête et l'extrémité de la longe dans la main gauche.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Où se place-t-on pour mener son cheval en main ?"
+      ]
     },
     {
       "id": "g1-enrouler",
@@ -587,7 +617,10 @@
         0
       ],
       "explication": "Les jambes demandent d'avancer ; on relâche la pression dès que le cheval répond.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Avec quoi demande-t-on au cheval de se porter en avant ?"
+      ]
     },
     {
       "id": "g1-arreter",
@@ -605,7 +638,10 @@
         0
       ],
       "explication": "Il se grandit, s'assoit, ferme les doigts sans tirer brusquement, et rend la main dès que le cheval obéit.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Comment le cavalier demande-t-il de ralentir ou de s'arrêter ?"
+      ]
     },
     {
       "id": "g1-tourner",
@@ -659,7 +695,10 @@
         0
       ],
       "explication": "Talons bas, pied posé par l'avant dans l'étrier : la jambe reste stable et le pied ne glisse pas.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Quelle est la bonne position des talons à cheval ?"
+      ]
     },
     {
       "id": "g1-main-gauche",
@@ -677,7 +716,10 @@
         0
       ],
       "explication": "À main gauche, l'intérieur du manège est à gauche du cavalier : on tourne dans le sens inverse des aiguilles d'une montre.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Que signifie « être à main gauche » ?"
+      ]
     },
     {
       "id": "g1-croiser",
@@ -706,7 +748,10 @@
         0
       ],
       "explication": "Une longueur de cheval au minimum évite les coups de pied et laisse le temps de réagir.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Quelle distance minimale garde-t-on derrière un autre cheval ?"
+      ]
     },
     {
       "id": "g1-casque",
@@ -735,7 +780,10 @@
         0
       ],
       "explication": "Les Galops sont des diplômes fédéraux de la FFE, enregistrés sur la licence.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Qui délivre les diplômes des Galops ?"
+      ]
     },
     {
       "id": "g1-tenue",
@@ -753,283 +801,10 @@
         0
       ],
       "explication": "Le petit talon empêche le pied de glisser à travers l'étrier ; une semelle large ou crantée peut s'y coincer.",
-      "difficulte": 1
-    },
-    {
-      "id": "g1-carriere-entre-v",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60, entrée par A. Sur le grand côté de gauche, quelle lettre se trouve entre K et E ?",
-      "choix": [
-        "V",
-        "P",
-        "K",
-        "E",
-        "S",
-        "H"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "En entrant par A, on trouve à gauche K, V, E, S, H et à droite F, P, B, R, M. Entre K et E, c'est donc V, en face de P.",
       "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "V"
-        ],
-        "lettres_surlignees": [
-          "K",
-          "E"
-        ]
-      }
-    },
-    {
-      "id": "g1-carriere-entre-e",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60, entrée par A. Sur le grand côté de gauche, quelle lettre se trouve entre V et S ?",
-      "choix": [
-        "E",
-        "B",
-        "K",
-        "V",
-        "S",
-        "H"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "En entrant par A, on trouve à gauche K, V, E, S, H et à droite F, P, B, R, M. Entre V et S, c'est donc E, en face de B.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "E"
-        ],
-        "lettres_surlignees": [
-          "V",
-          "S"
-        ]
-      }
-    },
-    {
-      "id": "g1-carriere-entre-s",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60, entrée par A. Sur le grand côté de gauche, quelle lettre se trouve entre E et H ?",
-      "choix": [
-        "S",
-        "R",
-        "K",
-        "V",
-        "E",
-        "H"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "En entrant par A, on trouve à gauche K, V, E, S, H et à droite F, P, B, R, M. Entre E et H, c'est donc S, en face de R.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "S"
-        ],
-        "lettres_surlignees": [
-          "E",
-          "H"
-        ]
-      }
-    },
-    {
-      "id": "g1-carriere-entre-p",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60, entrée par A. Sur le grand côté de droite, quelle lettre se trouve entre F et B ?",
-      "choix": [
-        "P",
-        "V",
-        "F",
-        "B",
-        "R",
-        "M"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "En entrant par A, on trouve à gauche K, V, E, S, H et à droite F, P, B, R, M. Entre F et B, c'est donc P, en face de V.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "P"
-        ],
-        "lettres_surlignees": [
-          "F",
-          "B"
-        ]
-      }
-    },
-    {
-      "id": "g1-carriere-entre-b",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60, entrée par A. Sur le grand côté de droite, quelle lettre se trouve entre P et R ?",
-      "choix": [
-        "B",
-        "E",
-        "F",
-        "P",
-        "R",
-        "M"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "En entrant par A, on trouve à gauche K, V, E, S, H et à droite F, P, B, R, M. Entre P et R, c'est donc B, en face de E.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "B"
-        ],
-        "lettres_surlignees": [
-          "P",
-          "R"
-        ]
-      }
-    },
-    {
-      "id": "g1-carriere-entre-r",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60, entrée par A. Sur le grand côté de droite, quelle lettre se trouve entre B et M ?",
-      "choix": [
-        "R",
-        "S",
-        "F",
-        "P",
-        "B",
-        "M"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "En entrant par A, on trouve à gauche K, V, E, S, H et à droite F, P, B, R, M. Entre B et M, c'est donc R, en face de S.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "R"
-        ],
-        "lettres_surlignees": [
-          "B",
-          "M"
-        ]
-      }
-    },
-    {
-      "id": "g1-carriere-face-e",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de E ?",
-      "choix": [
-        "B",
-        "K",
-        "V",
-        "S",
-        "H",
-        "E"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de E, c'est B.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "B"
-        ],
-        "lettres_surlignees": [
-          "E"
-        ]
-      }
-    },
-    {
-      "id": "g1-carriere-face-a",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de A ?",
-      "choix": [
-        "C",
-        "K",
-        "V",
-        "E",
-        "S",
-        "H"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de A, c'est C.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "C"
-        ],
-        "lettres_surlignees": [
-          "A"
-        ]
-      }
-    },
-    {
-      "id": "g1-carriere-face-v",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de V ?",
-      "choix": [
-        "P",
-        "K",
-        "E",
-        "S",
-        "H",
-        "V"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de V, c'est P.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "P"
-        ],
-        "lettres_surlignees": [
-          "V"
-        ]
-      }
-    },
-    {
-      "id": "g1-carriere-face-k",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Carrière de 20 × 60. Quelle lettre se trouve exactement en face de K ?",
-      "choix": [
-        "F",
-        "V",
-        "E",
-        "S",
-        "H",
-        "K"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C sur les petits côtés. En face de K, c'est F.",
-      "difficulte": 1,
-      "figure": {
-        "lettres_masquees": [
-          "F"
-        ],
-        "lettres_surlignees": [
-          "K"
-        ]
-      }
+      "variantes": [
+        "Quel type de chaussures est adapté pour monter à cheval ?"
+      ]
     }
   ],
   "fiches": [

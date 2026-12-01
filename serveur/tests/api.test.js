@@ -5,7 +5,7 @@ import { describe, it } from 'node:test';
 import Stripe from 'stripe';
 
 import { planDepuisAbonnement } from '../abonnement.js';
-import { creerCheckout, creerPortail, creerSuppressionDonnees, creerWebhook } from '../handlers.js';
+import { creerCheckout, creerPortail, creerSuppressionCompte, creerWebhook } from '../handlers.js';
 import { niveauDepuisPrix, prixPour } from '../offres.js';
 
 const env = {
@@ -22,8 +22,13 @@ const env = {
 // ---------------------------------------------------------------------------
 
 function fauxAuth(utilisateur = null) {
+  const supprimes = [];
   return {
+    supprimes,
     verifierJeton: async (jeton) => (jeton === 'jeton-valide' ? utilisateur : null),
+    supprimerUtilisateur: async (uid) => {
+      supprimes.push(uid);
+    },
   };
 }
 
@@ -299,7 +304,7 @@ describe('/api/webhook', () => {
   });
 });
 
-describe('/api/portail et /api/supprimer-donnees', () => {
+describe('/api/portail et /api/supprimer-compte', () => {
   it('portail : refusé sans abonnement', async () => {
     const res = reponse();
     await creerPortail({ stripe: fauxStripe(), auth: fauxAuth(kenny), profils: fauxProfils({ u1: { plan: 'gratuit' } }), env })(
@@ -309,13 +314,23 @@ describe('/api/portail et /api/supprimer-donnees', () => {
     assert.equal(res.statusCode, 400);
   });
 
-  it('suppression : résilie l’abonnement puis supprime le profil Galop', async () => {
+  it('suppression : résilie l’abonnement, supprime le profil puis le compte', async () => {
     const profils = fauxProfils({ u1: { plan: 'premium', stripeSubscriptionId: 'sub_1', stripeCustomerId: 'cus_1' } });
     const stripe = fauxStripe();
+    const auth = fauxAuth(kenny);
     const res = reponse();
-    await creerSuppressionDonnees({ stripe, auth: fauxAuth(kenny), profils, env })(requete({ jeton: 'jeton-valide' }), res);
+    await creerSuppressionCompte({ stripe, auth, profils, env })(requete({ jeton: 'jeton-valide' }), res);
     assert.equal(res.statusCode, 200);
     assert.ok(stripe.appels.some((a) => a.op === 'subscriptions.cancel' && a.id === 'sub_1'));
     assert.equal(profils.docs.u1, undefined);
+    assert.deepEqual(auth.supprimes, ['u1']);
+  });
+
+  it('suppression : refusée sans connexion', async () => {
+    const profils = fauxProfils({ u1: { plan: 'gratuit' } });
+    const res = reponse();
+    await creerSuppressionCompte({ stripe: fauxStripe(), auth: fauxAuth(kenny), profils, env })(requete({}), res);
+    assert.equal(res.statusCode, 401);
+    assert.ok(profils.docs.u1);
   });
 });

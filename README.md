@@ -4,6 +4,7 @@ App mobile de révision de la théorie des Galops FFE (1 à 7), dans la gamme Eq
 
 ## Versions
 
+- **v5 (01/12/2026)** : compte et abonnement propres à Galop (projet Firebase dédié) ; rotation hebdomadaire (formulations, questions de carrière et figures changent chaque semaine) ; questions de dessin de figure ; carrière 20 × 60 partout.
 - **v4 (30/11/2026)** : comptes Firebase (Auth + Firestore) à la place de Supabase ; 303 questions plus difficiles avec réserve de mauvaises réponses ; quiz renouvelés (questions jamais vues d'abord) ; carrière 20 × 60 avec toutes les lettres ; 134 fiches.
 - **v3 (30/11/2026)** : contenu des sept Galops (139 questions, 99 fiches) ; comptes Supabase ; abonnements Stripe (le niveau ne change qu'après paiement) ; suppression de compte.
 - **v2.2 (30/11/2026)** : dossiers `android/`, `ios/` et `web/` complets dans le projet, icônes EquiTools Galop sur Android et iOS, nom de l'app, Flutter 3.47.9.
@@ -22,9 +23,11 @@ App mobile de révision de la théorie des Galops FFE (1 à 7), dans la gamme Eq
 - quotas Gratuit / Medium / Premium : 1, 3 ou un nombre illimité de quiz par Galop et par mois ; 5, 12 ou toutes les fiches par Galop ;
 - Premium : « Révision du jour », les questions ratées reviennent à J+1, J+3, J+7 puis J+15. Ces sessions ne consomment pas de quota ;
 - sauvegarde sur le téléphone (SharedPreferences) : Galop visé, tranche d'âge, offre simulée, quiz, réponses, révisions. Rien n'est envoyé en ligne ;
-- comptes EquiTools (Firebase Auth, projet commun à Dressage et au GPS) : inscription, connexion, mot de passe oublié, déconnexion, effacement des données Galop ; accord parental pour les moins de 15 ans ;
+- comptes EquiTools Galop (Firebase Auth, projet Firebase propre à Galop : pas de compte commun avec les autres apps EquiTools) : inscription, connexion, mot de passe oublié, déconnexion, suppression du compte ; accord parental pour les moins de 15 ans ;
 - quiz renouvelés : les questions jamais vues passent d'abord, puis les plus anciennes ; 4 réponses tirées à chaque fois parmi une réserve de mauvaises réponses vraisemblables ;
-- questions de carrière sur un 20 × 60 avec toutes les lettres (K V E S H, F P B R M, D L X I G) ;
+- rotation chaque semaine (`lib/domain/rotation.dart`, `dureeRotation`) : nouvelle formulation des questions qui en ont plusieurs, nouvelles questions de carrière et nouvelles figures à dessiner (générées, `lib/domain/generateur_carriere.dart`) ; l'accueil annonce la date de la prochaine série ;
+- questions de carrière sur un 20 × 60 avec toutes les lettres (K V E S H, F P B R M, D L X I G). Aucune question en 20 × 40 : une carrière réglementaire de 20 × 40 n'a pas V, S, P, R, L ni I ;
+- questions de dessin : on trace la figure au doigt (diagonale, doubler, cercle, volte, demi-volte, demi-volte renversée, serpentine) ; le tracé est comparé à la figure attendue (départ, sens, forme), avec une précision en % et la figure attendue affichée en or ;
 - abonnements Medium et Premium par Stripe, sur le web. Le niveau d'offre est lu en direct dans le profil Firestore et n'est modifié que par le webhook Stripe : impossible d'en changer sans payer.
 
 Pas encore fait :
@@ -43,19 +46,19 @@ Pas encore fait :
 
 ## Contenu
 
-`assets/contenu/galop1.json` à `galop7.json` : 303 questions et 134 fiches (environ 18 000 mots), **en brouillon**, à faire relire par un enseignant diplômé. Rien n'est repris des Guides fédéraux.
+`assets/contenu/galop1.json` à `galop7.json` : 271 questions écrites et 134 fiches (environ 18 000 mots), **en brouillon**, à faire relire par un enseignant diplômé. S'y ajoutent, chaque semaine, les questions de carrière et les figures à dessiner générées (6 QCM de carrière et 3 ou 4 figures par Galop et par semaine, tirés parmi plusieurs dizaines de possibilités). Rien n'est repris des Guides fédéraux.
 
-| Galop | Questions | Fiches |
-| --- | --- | --- |
-| 1 | 54 | 20 |
-| 2 | 48 | 19 |
-| 3 | 44 | 19 |
-| 4 | 43 | 19 |
-| 5 | 40 | 19 |
-| 6 | 38 | 19 |
-| 7 | 36 | 19 |
+| Galop | Questions écrites | Dont avec une 2e formulation | Fiches |
+| --- | --- | --- | --- |
+| 1 | 44 | 17 | 20 |
+| 2 | 36 | 15 | 19 |
+| 3 | 37 | 13 | 19 |
+| 4 | 40 | 13 | 19 |
+| 5 | 40 | 13 | 19 |
+| 6 | 38 | 13 | 19 |
+| 7 | 36 | 13 | 19 |
 
-Format d'une question à choix : `choix` contient la bonne réponse et une **réserve** de mauvaises réponses (4 à 6) ; `bonne_reponse` donne l'indice de la bonne. L'app en affiche 4, tirées à chaque fois. Une question de carrière ajoute `figure` (`lettres_masquees`, `lettres_surlignees`, `trace`, et `carriere: "20x40"` si besoin ; 20 × 60 par défaut).
+Format d'une question à choix : `choix` contient la bonne réponse et une **réserve** de mauvaises réponses (4 à 6) ; `bonne_reponse` donne l'indice de la bonne. L'app en affiche 4, tirées à chaque fois. `variantes` (facultatif) donne d'autres formulations de l'énoncé, même réponse : une formulation différente est utilisée chaque semaine. Les questions de carrière et de dessin ne sont plus écrites à la main : elles sont générées.
 
 Dans une fiche : paragraphes séparés par une ligne vide, intertitres commençant par `## `, listes avec `- `. Le rang des fiches fixe leur ouverture : 1 à 5 en Gratuit, 1 à 12 en Medium, toutes en Premium. Les questions et les fiches sont rédigées pour l'app, sans reprendre le texte des Guides fédéraux.
 
@@ -71,17 +74,18 @@ Le test `test/contenu/contenu_test.dart` vérifie chaque fichier de contenu (ide
 
 ```
 lib/
-  domain/      règles métier pures : Galops, questions, quotas, quiz, progression, répétition espacée
+  domain/      règles métier pures : Galops, questions, quotas, quiz, progression, répétition espacée,
+               rotation, générateur de carrière, figures/ (moteur provisoire + comparaison des dessins)
   data/        contenu embarqué et sauvegarde locale
   state/       providers Riverpod
   design/      palette et thème EquiTools
-  widgets/     schéma de carrière
+  widgets/     schéma de carrière, carrière à dessiner
   comptes/     configuration, service de comptes Firebase, appels à l'API
   features/    bienvenue, accueil, quiz, fiches, progression, offres, compte
 assets/contenu/  un fichier JSON par Galop
 api/           fonctions Vercel (Stripe, comptes)
 serveur/       logique des fonctions et ses tests (npm test)
-firebase/      règles Firestore de Galop, à ajouter au projet commun
+firestore.rules  règles Firestore du projet Galop (firebase.json pour le déploiement)
 test/          domaine, sauvegarde, comptes, contenu, premier lancement
 ```
 
@@ -123,21 +127,21 @@ Tant que le Galop 1 n'est pas relu, la production n'affiche aucune question. Pou
 ```
 app Flutter ──(jeton Firebase)──▶ /api/checkout ──▶ Stripe Checkout
                                                        │ paiement
-Stripe ──(événement signé)──▶ /api/webhook ──▶ Firestore galop_profils/{uid}.plan (Firebase Admin)
+Stripe ──(événement signé)──▶ /api/webhook ──▶ Firestore profils/{uid}.plan (Firebase Admin)
 app Flutter ◀── lecture en direct du profil (règles Firestore) ──
 ```
 
-- Projet Firebase **commun** à Dressage et au GPS : un seul compte EquiTools. Les données de Galop sont dans la collection `galop_profils`.
-- `api/` : fonctions Vercel (`checkout`, `portail`, `webhook`, `supprimer-donnees`). Logique dans `serveur/`, testée par `npm test` (21 tests, faux Stripe et faux Firebase, vraie vérification de signature).
-- `firebase/firestore.rules.galop` : règles à **ajouter** à celles du projet. L'app peut créer son profil en Gratuit et changer son pseudo, rien d'autre ; le plan et les champs Stripe ne sont écrits que par le serveur.
-- « Supprimer mes données Galop » résilie l'abonnement et efface le profil Galop, mais garde le compte EquiTools (utilisé par Dressage et le GPS).
+- Projet Firebase **propre à EquiTools Galop** : comptes et abonnements séparés de Dressage et du GPS. Profils dans la collection `profils`.
+- `api/` : fonctions Vercel (`checkout`, `portail`, `webhook`, `supprimer-compte`). Logique dans `serveur/`, testée par `npm test` (22 tests, faux Stripe et faux Firebase, vraie vérification de signature).
+- `firestore.rules` (et `firebase.json`) : règles du projet, à déployer avec `firebase deploy --only firestore:rules`. L'app peut créer son profil en Gratuit et changer son pseudo, rien d'autre ; le plan et les champs Stripe ne sont écrits que par le serveur ; tout le reste est fermé.
+- « Supprimer mon compte » résilie l'abonnement, efface le profil puis le compte Firebase.
 
 ### Configuration Firebase de l'app
 
 `lib/firebase_options.dart` est un modèle. Le remplacer par le fichier généré :
 
 ```
-flutterfire configure --project=<projet Firebase EquiTools>
+flutterfire configure --project=<projet Firebase EquiTools Galop>
 ```
 
 En attendant, la version web se configure avec les variables Vercel ci-dessous (valeurs publiques de l'app web Firebase).
@@ -155,3 +159,9 @@ En attendant, la version web se configure avec les variables Vercel ci-dessous (
 | `APP_URL` | l'adresse du site, sans `/` final | API (retours de Stripe) |
 
 Les secrets ne vont que dans Vercel, jamais dans le dépôt.
+
+## Moteur de figures
+
+`lib/domain/figures/figure_reprise.dart` contient un **moteur provisoire** (lignes, cercles, voltes, demi-voltes, demi-voltes renversées, serpentines), en mètres, dans le repère de la carrière (x de 0 à 20, y de C à A). Il sera remplacé par le moteur d'EquiTools Dressage : il suffira que chaque figure renvoie, via `points()`, l'échantillonnage du `Path` du moteur Dressage. La comparaison (`comparaison.dart`) et l'écran de dessin n'en dépendent pas.
+
+La comparaison rééchantillonne les deux tracés (64 points), mesure l'écart moyen point à point (qui tient compte du départ et du sens) et l'écart de forme. Réussi si l'écart moyen est inférieur à 2,5 m dans une carrière de 20 m de large ; précision 100 % sous 1 m, 0 % au-delà de 6 m.

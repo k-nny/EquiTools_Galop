@@ -1,4 +1,5 @@
 import 'domaine.dart';
+import 'figures/figure_reprise.dart';
 import 'statut_contenu.dart';
 
 enum TypeQuestion {
@@ -12,7 +13,11 @@ enum TypeQuestion {
   ordre('ordre'),
 
   /// QCM accompagné d'un schéma de carrière.
-  figure('figure');
+  figure('figure'),
+
+  /// Dessiner une figure au doigt sur la carrière ; le tracé est comparé à
+  /// la figure attendue.
+  dessin('dessin');
 
   const TypeQuestion(this.code);
 
@@ -117,7 +122,33 @@ class Question {
     this.difficulte = 1,
     this.statut = StatutContenu.brouillon,
     this.figure,
+    this.variantes = const [],
+    this.dessin,
   });
+
+  /// Question de dessin : la bonne « réponse » est la figure réussie.
+  factory Question.dessin({
+    required String id,
+    required String galopId,
+    required FigureReprise figure,
+    required String explication,
+    int difficulte = 2,
+    StatutContenu statut = StatutContenu.brouillon,
+  }) {
+    return Question(
+      id: id,
+      galopId: galopId,
+      domaine: Domaine.pratiqueACheval,
+      type: TypeQuestion.dessin,
+      enonce: figure.consigne,
+      choix: const ['Figure réussie', 'Figure à reprendre'],
+      bonneReponse: const [0],
+      explication: explication,
+      difficulte: difficulte,
+      statut: statut,
+      dessin: figure,
+    );
+  }
 
   factory Question.fromJson(Map<String, dynamic> json, {required String galopId}) {
     final id = json['id'] as String;
@@ -143,6 +174,7 @@ class Question {
       figure: figureJson == null
           ? null
           : FigureCarriere.fromJson(figureJson as Map<String, dynamic>),
+      variantes: _listeDeTextes(json['variantes']),
     );
     question.valider();
     return question;
@@ -163,7 +195,36 @@ class Question {
   final StatutContenu statut;
   final FigureCarriere? figure;
 
+  /// Autres formulations de l'énoncé, même réponse. Une formulation est
+  /// choisie à chaque période de rotation.
+  final List<String> variantes;
+
+  /// Figure attendue, pour une question de dessin.
+  final FigureReprise? dessin;
+
   bool get estOrdre => type == TypeQuestion.ordre;
+
+  bool get estDessin => type == TypeQuestion.dessin;
+
+  /// Toutes les formulations : l'énoncé principal puis les variantes.
+  List<String> get formulations => [enonce, ...variantes];
+
+  /// La même question, avec une autre formulation.
+  Question avecEnonce(String nouvelEnonce) => Question(
+        id: id,
+        galopId: galopId,
+        domaine: domaine,
+        type: type,
+        enonce: nouvelEnonce,
+        choix: choix,
+        bonneReponse: bonneReponse,
+        explication: explication,
+        difficulte: difficulte,
+        statut: statut,
+        figure: figure,
+        variantes: variantes,
+        dessin: dessin,
+      );
 
   bool estCorrecte(List<int> reponse) {
     if (reponse.length != bonneReponse.length) return false;
@@ -195,6 +256,12 @@ class Question {
     }
     if (type == TypeQuestion.figure && figure == null) {
       throw FormatException('Question de figure sans schéma : $id');
+    }
+    if (type == TypeQuestion.dessin && dessin == null) {
+      throw FormatException('Question de dessin sans figure attendue : $id');
+    }
+    for (final variante in variantes) {
+      if (variante.trim().isEmpty) throw FormatException('Variante vide : $id');
     }
     figure?.valider(id);
   }

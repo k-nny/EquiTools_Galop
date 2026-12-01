@@ -29,7 +29,10 @@
         0
       ],
       "explication": "7 cervicales (encolure), 18 dorsales en général, 6 lombaires en général, 5 sacrées soudées, puis la queue.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Combien l'encolure du cheval compte-t-elle de vertèbres ?"
+      ]
     },
     {
       "id": "g5-dorsales",
@@ -101,7 +104,10 @@
         0
       ],
       "explication": "L'arrière-main est le moteur ; les antérieurs portent davantage de poids et amortissent.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Quelle partie du corps fournit la propulsion du cheval ?"
+      ]
     },
     {
       "id": "g5-repartition",
@@ -173,7 +179,10 @@
         0
       ],
       "explication": "Calme (décontracté), en avant (impulsion), droit (rectitude).",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Quelle est la devise du général L'Hotte ?"
+      ]
     },
     {
       "id": "g5-en-avant",
@@ -209,7 +218,10 @@
         0
       ],
       "explication": "Incurvé régulièrement : les postérieurs suivent la trace des antérieurs.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Sur un cercle à main gauche, comment le cheval doit-il être incurvé ?"
+      ]
     },
     {
       "id": "g5-incurvation-jambes",
@@ -263,7 +275,10 @@
         0
       ],
       "explication": "Le pli opposé au déplacement la distingue de l'appuyer, où le cheval regarde où il va.",
-      "difficulte": 3
+      "difficulte": 3,
+      "variantes": [
+        "Comment se déplace le cheval dans une cession à la jambe ?"
+      ]
     },
     {
       "id": "g5-cession-jambe",
@@ -299,7 +314,10 @@
         0
       ],
       "explication": "Par le pas, c'est le changement de pied simple ; pendant la suspension, le changement de pied en l'air.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Comment réalise-t-on un changement de pied par le trot ?"
+      ]
     },
     {
       "id": "g5-changement-simple",
@@ -335,7 +353,10 @@
         0
       ],
       "explication": "Le cheval couvre plus de terrain à chaque foulée, à la même cadence.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Que veut dire « allonger » le trot ?"
+      ]
     },
     {
       "id": "g5-courir",
@@ -389,7 +410,10 @@
         0
       ],
       "explication": "On retient environ 3,50 m ; les poneys ont des foulées plus courtes.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Quelle est la longueur moyenne d'une foulée de galop de parcours, pour un cheval ?"
+      ]
     },
     {
       "id": "g5-distance-1f",
@@ -407,7 +431,10 @@
         0
       ],
       "explication": "Réception + une foulée + appel ≈ 7 m. Deux foulées ≈ 10,50 m. Les distances réelles varient selon les obstacles.",
-      "difficulte": 3
+      "difficulte": 3,
+      "variantes": [
+        "Quelle distance pour une foulée entre deux obstacles, pour un cheval ?"
+      ]
     },
     {
       "id": "g5-distance-2f",
@@ -533,7 +560,10 @@
         0
       ],
       "explication": "On le prend sous la ganache, sur l'artère, ou au stéthoscope derrière le coude.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Combien de battements par minute au repos chez un cheval adulte ?"
+      ]
     },
     {
       "id": "g5-respiration",
@@ -551,7 +581,10 @@
         0
       ],
       "explication": "On compte les mouvements du flanc pendant une minute.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Combien de mouvements respiratoires par minute au repos ?"
+      ]
     },
     {
       "id": "g5-temperature-prise",
@@ -641,7 +674,10 @@
         0
       ],
       "explication": "Attaché avant la fermeture de la barre, le cheval qui recule tire sur sa tête et panique. Au débarquement : on détache la tête d'abord.",
-      "difficulte": 3
+      "difficulte": 3,
+      "variantes": [
+        "Dans quel ordre ferme-t-on et attache-t-on à l'embarquement en van ?"
+      ]
     },
     {
       "id": "g5-trajet",
@@ -706,7 +742,10 @@
         0
       ],
       "explication": "Rouge à droite, blanc à gauche : c'est la règle des obstacles de parcours et de détente.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "De quel côté doit se trouver le drapeau rouge pour sauter dans le bon sens ?"
+      ]
     }
   ],
   "fiches": [

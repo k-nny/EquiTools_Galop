@@ -5,10 +5,12 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../design/palette.dart';
 import '../../domain/choix.dart';
+import '../../domain/figures/comparaison.dart';
 import '../../domain/question.dart';
 import '../../domain/session_quiz.dart';
 import '../../state/providers.dart';
 import '../../widgets/carriere_schema.dart';
+import '../../widgets/dessin_carriere.dart';
 import 'resultat_ecran.dart';
 
 /// Une question à la fois ; la correction s'affiche dès la réponse.
@@ -32,6 +34,9 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
   /// Ordre d'affichage des choix (indices d'origine), mélangé par question.
   late List<int> _affichage;
 
+  /// Résultats des questions de dessin, par indice de question.
+  final Map<int, ResultatDessin> _dessins = {};
+
   SessionQuiz get _session => widget.session;
   Question get _question => _session.questions[_index];
 
@@ -47,6 +52,14 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
 
   void _repondre(List<int> reponse) {
     setState(() => _session.repondre(_index, reponse));
+  }
+
+  void _repondreDessin(ResultatDessin resultat) {
+    setState(() {
+      _dessins[_index] = resultat;
+      // Choix 0 : « Figure réussie » ; choix 1 : « Figure à reprendre ».
+      _session.repondre(_index, [resultat.reussi ? 0 : 1]);
+    });
   }
 
   void _suivante() {
@@ -68,6 +81,9 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
     final total = _session.questions.length;
     final repondue = _session.estRepondue(_index);
     final textes = Theme.of(context).textTheme;
+    final dessinEnCours = _question.estDessin && !repondue;
+    // Hauteur de la carrière à dessiner : le plus grand possible à l'écran.
+    final hauteurDessin = (MediaQuery.sizeOf(context).height - 300).clamp(320.0, 560.0).toDouble();
 
     return Scaffold(
       appBar: AppBar(
@@ -79,6 +95,8 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
       ),
       body: SafeArea(
         child: ListView(
+          // Pendant un dessin, la page ne défile pas sous le doigt.
+          physics: dessinEnCours ? const NeverScrollableScrollPhysics() : null,
           padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
           children: [
             Text(
@@ -99,7 +117,15 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
               CarriereSchema(figure: _question.figure!),
             ],
             const SizedBox(height: 20),
-            if (_question.estOrdre)
+            if (_question.estDessin)
+              DessinCarriere(
+                key: ValueKey('dessin-$_index'),
+                figure: _question.dessin!,
+                resultat: _dessins[_index],
+                hauteur: hauteurDessin,
+                onValide: _repondreDessin,
+              )
+            else if (_question.estOrdre)
               _ReponseOrdre(
                 key: ValueKey('ordre-$_index'),
                 question: _question,
@@ -121,7 +147,9 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
               const SizedBox(height: 8),
               _Correction(
                 correcte: _session.estCorrecte(_index)!,
-                explication: _question.explication,
+                explication: _dessins[_index] == null
+                    ? _question.explication
+                    : 'Précision : ${_dessins[_index]!.score} %. ${_dessins[_index]!.conseil}\n\n${_question.explication}',
               ),
               const SizedBox(height: 20),
               FilledButton(

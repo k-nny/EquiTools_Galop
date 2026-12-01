@@ -18,7 +18,10 @@
         0
       ],
       "explication": "Document d'identification + transpondeur, enregistrés dans la base nationale SIRE gérée par l'IFCE.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Quelles sont les pièces obligatoires de l'identification d'un équidé ?"
+      ]
     },
     {
       "id": "g4-puce-place",
@@ -36,7 +39,10 @@
         0
       ],
       "explication": "Un lecteur passé sur le milieu de l'encolure gauche affiche le numéro.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Où le transpondeur est-il implanté ?"
+      ]
     },
     {
       "id": "g4-sire",
@@ -72,7 +78,10 @@
         0
       ],
       "explication": "Le signalement sert à reconnaître le cheval à coup sûr.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Que décrit un signalement ?"
+      ]
     },
     {
       "id": "g4-epis",
@@ -191,7 +200,10 @@
         0
       ],
       "explication": "La corne pousse en continu : on pare et on referre régulièrement, que le cheval soit ferré ou non.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Tous les combien passe le maréchal-ferrant, en général ?"
+      ]
     },
     {
       "id": "g4-parer",
@@ -227,7 +239,10 @@
         0
       ],
       "explication": "Il relève la tête pour soulager le membre douloureux et la baisse sur le membre sain.",
-      "difficulte": 3
+      "difficulte": 3,
+      "variantes": [
+        "Boiterie d'un antérieur : que fait la tête du cheval au trot ?"
+      ]
     },
     {
       "id": "g4-observer-boiterie",
@@ -263,7 +278,10 @@
         0
       ],
       "explication": "Grattage du sol, regards au flanc, envie de se rouler, sueur : douleur abdominale, urgence vétérinaire.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Quels signes font penser à des coliques ?"
+      ]
     },
     {
       "id": "g4-coliques-que-faire",
@@ -299,7 +317,10 @@
         0
       ],
       "explication": "Les besoins varient selon la chaleur, l'alimentation (foin sec ou herbe) et le travail.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Quelle quantité d'eau boit un cheval adulte par jour ?"
+      ]
     },
     {
       "id": "g4-ration-base",
@@ -353,7 +374,10 @@
         0
       ],
       "explication": "Le cavalier est un usager de la route : il respecte la signalisation et tient sa droite.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Quelle règle suit un cavalier sur la voie publique ?"
+      ]
     },
     {
       "id": "g4-route-visible",
@@ -443,7 +467,10 @@
         0
       ],
       "explication": "112 : numéro d'urgence européen. 15 : SAMU. 18 : pompiers.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Quel numéro composer en cas d'accident grave ?"
+      ]
     },
     {
       "id": "g4-echappe",
@@ -497,7 +524,10 @@
         0
       ],
       "explication": "Longe vers la tête, chambrière vers les hanches : un triangle dont la personne est le sommet.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Où se tient la personne qui fait travailler un cheval à la longe ?"
+      ]
     },
     {
       "id": "g4-chambriere",
@@ -515,7 +545,10 @@
         0
       ],
       "explication": "On la dirige vers les hanches pour faire avancer ; vers l'épaule pour éloigner le cheval du centre.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "Quel est le rôle de la chambrière ?"
+      ]
     },
     {
       "id": "g4-longe-main",
@@ -562,7 +595,10 @@
         0
       ],
       "explication": "On prépare, on se grandit, on ferme les doigts ; le cheval s'arrête droit et reste immobile.",
-      "difficulte": 2
+      "difficulte": 2,
+      "variantes": [
+        "À quoi reconnaît-on un arrêt réussi ?"
+      ]
     },
     {
       "id": "g4-transition-lettre",
@@ -663,7 +699,10 @@
         0
       ],
       "explication": "Le barbelé provoque des blessures graves.",
-      "difficulte": 1
+      "difficulte": 1,
+      "variantes": [
+        "Quelle clôture faut-il éviter pour des chevaux ?"
+      ]
     },
     {
       "id": "g4-litiere",
@@ -700,83 +739,6 @@
       ],
       "explication": "L'ennui et l'isolement favorisent les stéréotypies.",
       "difficulte": 2
-    },
-    {
-      "id": "g4-carriere-dist-coin",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Dans une carrière de dressage, à quelle distance du petit côté se trouvent K, F, H et M ?",
-      "choix": [
-        "6 mètres",
-        "10 mètres",
-        "12 mètres",
-        "3 mètres",
-        "20 mètres"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Les lettres de coin sont à 6 m des petits côtés, sur les carrières de 20 × 40 comme de 20 × 60.",
-      "difficulte": 2,
-      "figure": {
-        "lettres_surlignees": [
-          "K",
-          "F",
-          "H",
-          "M"
-        ]
-      }
-    },
-    {
-      "id": "g4-carriere-dist-kv",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Dans une carrière de 20 × 60, quelle distance sépare K de V ?",
-      "choix": [
-        "12 mètres",
-        "6 mètres",
-        "10 mètres",
-        "20 mètres",
-        "15 mètres"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "Sur le grand côté d'un 20 × 60 : 6 m jusqu'à K, puis 12 m entre chaque lettre (K, V, E, S, H).",
-      "difficulte": 3,
-      "figure": {
-        "lettres_surlignees": [
-          "K",
-          "V"
-        ]
-      }
-    },
-    {
-      "id": "g4-carriere-dist-ex",
-      "domaine": "pratique_a_cheval",
-      "type": "figure",
-      "enonce": "Dans une carrière de 20 × 60, à quelle distance de A se trouve X ?",
-      "choix": [
-        "30 mètres",
-        "20 mètres",
-        "40 mètres",
-        "10 mètres",
-        "60 mètres"
-      ],
-      "bonne_reponse": [
-        0
-      ],
-      "explication": "X est le centre : à mi-longueur, donc 30 m de A et 30 m de C.",
-      "difficulte": 2,
-      "figure": {
-        "lettres_masquees": [
-          "X"
-        ],
-        "trace": [
-          "A",
-          "X"
-        ]
-      }
     }
   ],
   "fiches": [
