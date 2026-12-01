@@ -59,6 +59,20 @@ void main() {
       }
     });
 
+    test('une lettre citée dans l’énoncé n’est jamais proposée comme réponse fausse', () {
+      for (final galop in Galop.cavalier) {
+        for (var periode = 0; periode < 12; periode++) {
+          for (final q in GenerateurCarriere.pourPeriode(galop, periode).where((q) => q.type == TypeQuestion.figure)) {
+            final citees = RegExp(r'\b[ABCDEFGHIKLMPRSVX]\b').allMatches(q.enonce).map((m) => m.group(0)).toSet();
+            for (var i = 0; i < q.choix.length; i++) {
+              if (q.bonneReponse.contains(i)) continue;
+              expect(citees.contains(q.choix[i]), isFalse, reason: '${q.id} : ${q.choix[i]}');
+            }
+          }
+        }
+      }
+    });
+
     test('les lettres face à face', () {
       expect(GenerateurCarriere.face('K'), 'F');
       expect(GenerateurCarriere.face('S'), 'R');

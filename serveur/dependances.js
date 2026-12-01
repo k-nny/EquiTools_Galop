@@ -5,6 +5,7 @@ import { getAuth } from 'firebase-admin/auth';
 import { getFirestore } from 'firebase-admin/firestore';
 import Stripe from 'stripe';
 
+import { normaliserClePrivee } from './cle_privee.js';
 import { repondre } from './http.js';
 
 /** Collection Firestore des profils, dans le projet Firebase propre à EquiTools Galop. */
@@ -26,8 +27,8 @@ function firebase(env) {
       credential: cert({
         projectId: env.FIREBASE_PROJECT_ID,
         clientEmail: env.FIREBASE_CLIENT_EMAIL,
-        // Vercel garde les retours à la ligne de la clé sous forme « \n ».
-        privateKey: env.FIREBASE_PRIVATE_KEY.replace(/\\n/g, '\n'),
+        // Guillemets, « \n », retours à la ligne, JSON entier : tout est accepté.
+        privateKey: normaliserClePrivee(env.FIREBASE_PRIVATE_KEY),
       }),
     });
   const collection = getFirestore(app).collection(COLLECTION_PROFILS);

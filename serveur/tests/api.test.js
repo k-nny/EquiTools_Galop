@@ -401,3 +401,27 @@ describe('Quota de quiz (/api/quiz-commence)', () => {
     assert.equal((await commencer(fauxProfils({}))).statusCode, 404);
   });
 });
+
+describe('Clé privée Firebase collée dans Vercel', async () => {
+  const { generateKeyPairSync, createPrivateKey } = await import('node:crypto');
+  const { normaliserClePrivee } = await import('../cle_privee.js');
+  const pem = generateKeyPairSync('rsa', { modulusLength: 2048 }).privateKey.export({ type: 'pkcs8', format: 'pem' });
+  const echappee = pem.replace(/\n/g, '\\n');
+  const variantes = {
+    'telle quelle': pem,
+    'avec des \\n': echappee,
+    'entre guillemets': `"${echappee}"`,
+    'avec des \\\\n': echappee.replace(/\\n/g, '\\\\n'),
+    'fins de ligne Windows': pem.replace(/\n/g, '\r\n'),
+    'fichier JSON entier': JSON.stringify({ type: 'service_account', private_key: pem }),
+    'sur une seule ligne': pem.replace(/\n/g, ' '),
+  };
+  for (const [nom, valeur] of Object.entries(variantes)) {
+    it(`acceptée ${nom}`, () => {
+      assert.doesNotThrow(() => createPrivateKey(normaliserClePrivee(valeur)));
+    });
+  }
+  it('message clair, sans la clé, si elle est inutilisable', () => {
+    assert.throws(() => normaliserClePrivee('n’importe quoi'), /FIREBASE_PRIVATE_KEY mal formée/);
+  });
+});

@@ -50,10 +50,10 @@ abstract final class GenerateurCarriere {
   // QCM sur schéma
   // ---------------------------------------------------------------------
 
-  static List<String> _autres(String bonne, List<String> preferees) {
+  static List<String> _autres(String bonne, List<String> preferees, {List<String> exclues = const []}) {
     final resultat = <String>[];
     for (final l in [...preferees, ..._toutes]) {
-      if (l != bonne && !resultat.contains(l)) resultat.add(l);
+      if (l != bonne && !exclues.contains(l) && !resultat.contains(l)) resultat.add(l);
       if (resultat.length == 5) break;
     }
     return resultat;
@@ -100,7 +100,8 @@ abstract final class GenerateurCarriere {
             id: 'entre-${lettre.toLowerCase()}',
             enonce: 'En entrant par A, sur le grand côté de $nom, quelle lettre se trouve entre ${cote[i - 1]} et ${cote[i + 1]} ?',
             bonne: lettre,
-            mauvaises: _autres(lettre, [face(lettre), ...cote]),
+            // Les deux lettres citées dans l'énoncé ne servent pas de leurres.
+            mauvaises: _autres(lettre, [face(lettre), ...cote], exclues: [cote[i - 1], cote[i + 1], 'A']),
             explication: 'En entrant par A : K, V, E, S, H à gauche ; F, P, B, R, M à droite. '
                 'Entre ${cote[i - 1]} et ${cote[i + 1]}, c’est $lettre, en face de ${face(lettre)}.',
             schema: FigureCarriere(lettresMasquees: [lettre], lettresSurlignees: [cote[i - 1], cote[i + 1]]),
@@ -116,7 +117,7 @@ abstract final class GenerateurCarriere {
           id: 'face-${lettre.toLowerCase()}',
           enonce: 'Quelle lettre se trouve exactement en face de $lettre ?',
           bonne: f,
-          mauvaises: _autres(f, [...gauche, ...droite].where((x) => x != lettre).toList()),
+          mauvaises: _autres(f, [...gauche, ...droite], exclues: [lettre]),
           explication: 'Les lettres vont par paires face à face : K-F, V-P, E-B, S-R, H-M, et A-C.',
           schema: FigureCarriere(lettresMasquees: [f], lettresSurlignees: [lettre]),
           difficulte: 1,
@@ -133,7 +134,7 @@ abstract final class GenerateurCarriere {
           id: 'milieu-${m.toLowerCase()}',
           enonce: 'Quel point de la ligne du milieu se trouve à hauteur de ${gauche[i]} et de ${droite[i]} ?',
           bonne: m,
-          mauvaises: _autres(m, [...milieu, gauche[i], droite[i]]),
+          mauvaises: _autres(m, [...milieu, 'A', 'C'], exclues: [gauche[i], droite[i]]),
           explication: 'De A vers C, la ligne du milieu porte D (K-F), L (V-P), X (E-B), I (S-R) et G (H-M). '
               'Ces points ne sont pas marqués au sol.',
           schema: FigureCarriere(lettresMasquees: [m], lettresSurlignees: [gauche[i], droite[i]]),
@@ -147,7 +148,7 @@ abstract final class GenerateurCarriere {
           id: 'diag-${depart.toLowerCase()}',
           enonce: 'Changement de main par la grande diagonale à partir de $depart : par quelle lettre reprends-tu la piste ?',
           bonne: arrivee,
-          mauvaises: _autres(arrivee, [face(depart), face(arrivee), 'B', 'E', 'S', 'V']),
+          mauvaises: _autres(arrivee, [face(depart), face(arrivee), 'B', 'E', 'S', 'V'], exclues: [depart]),
           explication: 'La grande diagonale relie deux coins opposés en passant par X : $depart, X, $arrivee.',
           schema: FigureCarriere(trace: [depart, 'X', arrivee], lettresMasquees: [arrivee], lettresSurlignees: [depart]),
           difficulte: 2,
@@ -164,7 +165,7 @@ abstract final class GenerateurCarriere {
           id: 'apres-${a.toLowerCase()}',
           enonce: 'En remontant la ligne du milieu depuis A, quel point rencontres-tu juste après $a ?',
           bonne: b,
-          mauvaises: _autres(b, [...milieu, 'C', 'B']),
+          mauvaises: _autres(b, [...milieu, 'C', 'B'], exclues: [a]),
           explication: 'Depuis A, la ligne du milieu passe par D, L, X, I et G avant C.',
           schema: FigureCarriere(trace: ['A', a, b], lettresMasquees: [b], lettresSurlignees: [a]),
           difficulte: 2,
