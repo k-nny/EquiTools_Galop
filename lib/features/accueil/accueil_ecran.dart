@@ -115,11 +115,7 @@ class _PanneauGalop extends ConsumerWidget {
     // questions, questions de carrière et figures à dessiner générées.
     final periode = numeroPeriode(maintenant);
     final ecrites = contenu.questionsVisibles(inclureBrouillons: inclureBrouillons);
-    final questions = [
-      for (final q in ecrites) formulationDePeriode(q, periode),
-      ...GenerateurCarriere.pourPeriode(contenu.galop, periode)
-          .where((q) => q.statut.estVisible(inclureBrouillons: inclureBrouillons)),
-    ];
+    final questions = _questionsDeLaPeriode(contenu, ecrites, periode);
     final textes = Theme.of(context).textTheme;
 
     // Sans compte : le quiz découverte, toujours le même.
@@ -133,6 +129,11 @@ class _PanneauGalop extends ConsumerWidget {
     final utilises = profil?.quizUtilises(galopId, maintenant) ?? 0;
     final restants = Quota.quizRestantsDuMois(offre, utilises);
     final peutLancer = profil != null && Quota.peutCommencer(offre, utilises);
+
+    // Quiz commencé et pas fini : on le reprend avec les questions de sa
+    // période (même si une nouvelle série est sortie depuis).
+    final enCours = historique.enCours[galopId];
+    final reprise = enCours == null ? null : enCours.restaurer(_questionsDeLaPeriode(contenu, ecrites, enCours.periode));
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -149,9 +150,11 @@ class _PanneauGalop extends ConsumerWidget {
               Text(contenu.galop.libelle, style: textes.headlineSmall),
               const SizedBox(height: 4),
               Text(
-                restants == null
-                    ? 'Quiz illimités'
-                    : 'Quiz restants ce mois-ci : $restants sur ${offre.quizParGalopParMois}',
+                profil == null
+                    ? 'Quiz restants ce mois-ci : …'
+                    : restants == null
+                        ? 'Quiz illimités'
+                        : 'Quiz restants ce mois-ci : $restants sur ${offre.quizParGalopParMois}',
                 style: textes.bodyMedium,
               ),
               Text(
@@ -159,23 +162,38 @@ class _PanneauGalop extends ConsumerWidget {
                 style: textes.bodySmall,
               ),
               const SizedBox(height: 16),
-              FilledButton.icon(
-                onPressed: peutLancer && questions.isNotEmpty
-                    ? () {
-                        final session = SessionQuiz.tirer(
-                          galopId: galopId,
-                          pool: questions,
-                          vues: dernieresVues(historique.reponses),
-                        );
-                        Navigator.of(context).push(
-                          MaterialPageRoute<void>(builder: (_) => QuizEcran(session: session)),
-                        );
-                      }
-                    : null,
-                icon: const Icon(Icons.play_arrow_rounded),
-                label: const Text('Lancer un quiz'),
-              ),
-              if (profil != null && !peutLancer) ...[
+              if (reprise != null) ...[
+                FilledButton.icon(
+                  onPressed: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(builder: (_) => QuizEcran(session: reprise)),
+                  ),
+                  icon: const Icon(Icons.play_arrow_rounded),
+                  label: Text('Reprendre le quiz (question ${reprise.prochaineQuestion + 1} sur ${reprise.questions.length})'),
+                ),
+                const SizedBox(height: 4),
+                TextButton(
+                  onPressed: () => _abandonner(context, ref, galopId),
+                  child: const Text('Abandonner ce quiz'),
+                ),
+              ] else
+                FilledButton.icon(
+                  onPressed: peutLancer && questions.isNotEmpty
+                      ? () {
+                          final session = SessionQuiz.tirer(
+                            galopId: galopId,
+                            pool: questions,
+                            vues: dernieresVues(historique.reponses),
+                            periode: periode,
+                          );
+                          Navigator.of(context).push(
+                            MaterialPageRoute<void>(builder: (_) => QuizEcran(session: session)),
+                          );
+                        }
+                      : null,
+                  icon: const Icon(Icons.play_arrow_rounded),
+                  label: const Text('Lancer un quiz'),
+                ),
+              if (reprise == null && profil != null && !peutLancer) ...[
                 const SizedBox(height: 12),
                 Text(
                   'Tu as fait tes quiz du mois pour ce Galop. Ils reviennent le 1er du mois, '
@@ -214,6 +232,31 @@ class _PanneauGalop extends ConsumerWidget {
       ],
     );
   }
+}
+
+/// Questions proposées pendant une période de rotation : les questions
+/// écrites (dans la formulation de la période) et les questions de carrière
+/// générées pour cette période.
+List<Question> _questionsDeLaPeriode(ContenuGalop contenu, List<Question> ecrites, int periode) => [
+      for (final q in ecrites) formulationDePeriode(q, periode),
+      ...GenerateurCarriere.pourPeriode(contenu.galop, periode)
+          .where((q) => q.statut.estVisible(inclureBrouillons: inclureBrouillons)),
+    ];
+
+/// Abandon d'un quiz commencé, après confirmation : il reste décompté.
+Future<void> _abandonner(BuildContext context, WidgetRef ref, String galopId) async {
+  final confirme = await showDialog<bool>(
+    context: context,
+    builder: (dialogue) => AlertDialog(
+      title: const Text('Abandonner ce quiz ?'),
+      content: const Text('Tu ne pourras plus le reprendre, et il reste compté dans tes quiz du mois.'),
+      actions: [
+        TextButton(onPressed: () => Navigator.of(dialogue).pop(false), child: const Text('Continuer plus tard')),
+        TextButton(onPressed: () => Navigator.of(dialogue).pop(true), child: const Text('Abandonner')),
+      ],
+    ),
+  );
+  if (confirme == true) ref.read(historiqueProvider.notifier).abandonnerEnCours(galopId);
 }
 
 /// Sans compte : un quiz découverte fixe (mêmes questions, mêmes réponses),

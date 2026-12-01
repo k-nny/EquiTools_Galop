@@ -31,7 +31,9 @@ class QuizEcran extends ConsumerStatefulWidget {
 
 class _QuizEcranState extends ConsumerState<QuizEcran> {
   late final Random _random = widget.random ?? Random();
-  int _index = 0;
+
+  /// Un quiz repris commence à la première question sans réponse.
+  late int _index = widget.session.prochaineQuestion;
 
   /// Ordre d'affichage des choix (indices d'origine), mélangé par question.
   late List<int> _affichage;
@@ -39,8 +41,9 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
   /// Résultats des questions de dessin, par indice de question.
   final Map<int, ResultatDessin> _dessins = {};
 
-  /// Le quiz a été décompté du quota (première réponse donnée).
-  bool _decompte = false;
+  /// Le quiz a été décompté du quota (première réponse donnée). Un quiz
+  /// repris l'a déjà été.
+  late bool _decompte = widget.session.nombreRepondues > 0;
 
   /// Décompte en cours auprès du serveur : les réponses sont bloquées.
   bool _verification = false;
@@ -96,6 +99,12 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
   Future<void> _repondre(List<int> reponse) async {
     if (!await _decompterSiBesoin()) return;
     setState(() => _session.repondre(_index, reponse));
+    _sauver();
+  }
+
+  /// Après chaque réponse : le quiz est gardé pour être repris plus tard.
+  void _sauver() {
+    ref.read(historiqueProvider.notifier).sauverEnCours(_session, ref.read(horlogeProvider)());
   }
 
   Future<void> _repondreDessin(ResultatDessin resultat) async {
@@ -105,6 +114,7 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
       // Choix 0 : « Figure réussie » ; choix 1 : « Figure à reprendre ».
       _session.repondre(_index, [resultat.reussi ? 0 : 1]);
     });
+    _sauver();
   }
 
   void _suivante() {

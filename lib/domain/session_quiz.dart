@@ -12,7 +12,31 @@ class SessionQuiz {
     required List<Question> questions,
     this.estRevision = false,
     this.estDecouverte = false,
-  }) : questions = List.unmodifiable(questions);
+    this.periode,
+    Map<int, List<int>> reponses = const {},
+  }) : questions = List.unmodifiable(questions) {
+    reponses.forEach((index, reponse) => repondre(index, reponse));
+  }
+
+  /// Période de rotation d'où viennent les questions (formulations et
+  /// questions générées) : sert à retrouver les mêmes questions pour
+  /// reprendre le quiz plus tard. `null` : quiz qui ne se reprend pas.
+  final int? periode;
+
+  /// Le quiz peut-il être repris plus tard, là où on l'a laissé ?
+  bool get seReprend => periode != null && compteDansLeQuota;
+
+  /// Réponses déjà données, par indice de question.
+  Map<int, List<int>> get reponses => Map.unmodifiable(_reponses);
+
+  /// Première question sans réponse (où reprendre), ou la dernière si tout
+  /// est répondu.
+  int get prochaineQuestion {
+    for (var i = 0; i < questions.length; i++) {
+      if (!_reponses.containsKey(i)) return i;
+    }
+    return questions.isEmpty ? 0 : questions.length - 1;
+  }
 
   /// Session de révision espacée : elle ne compte pas comme un quiz et ne
   /// consomme donc pas de quota.
@@ -60,6 +84,7 @@ class SessionQuiz {
     Map<String, DateTime> vues = const {},
     int taille = tailleParDefaut,
     Random? random,
+    int? periode,
   }) {
     final hasard = random ?? Random();
     final jamaisVues = [for (final q in pool) if (!vues.containsKey(q.id)) q]..shuffle(hasard);
@@ -67,7 +92,7 @@ class SessionQuiz {
       ..shuffle(hasard)
       ..sort((a, b) => vues[a.id]!.compareTo(vues[b.id]!));
     final choisies = [...jamaisVues, ...dejaVues].take(taille).toList()..shuffle(hasard);
-    return SessionQuiz(galopId: galopId, questions: choisies);
+    return SessionQuiz(galopId: galopId, questions: choisies, periode: periode);
   }
 
   final String galopId;

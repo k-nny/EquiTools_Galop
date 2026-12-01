@@ -11,6 +11,7 @@ import '../domain/contenu_galop.dart';
 import '../domain/galop.dart';
 import '../domain/offre.dart';
 import '../domain/progression.dart';
+import '../domain/quiz_en_cours.dart';
 import '../domain/quota.dart';
 import '../domain/repetition.dart';
 import '../domain/session_quiz.dart';
@@ -84,11 +85,22 @@ class TrancheAgeNotifier extends Notifier<TrancheAge?> {
 final trancheAgeProvider = NotifierProvider<TrancheAgeNotifier, TrancheAge?>(TrancheAgeNotifier.new);
 
 class Historique {
-  const Historique({this.quiz = const [], this.reponses = const [], this.revisions = const {}});
+  const Historique({
+    this.quiz = const [],
+    this.reponses = const [],
+    this.revisions = const {},
+    this.enCours = const {},
+  });
 
   final List<QuizTermine> quiz;
   final List<ReponseDonnee> reponses;
   final Map<String, EtatRevision> revisions;
+
+  /// Quiz commencés, à reprendre (un par Galop au plus).
+  final Map<String, QuizEnCours> enCours;
+
+  Historique avecEnCours(Map<String, QuizEnCours> enCours) =>
+      Historique(quiz: quiz, reponses: reponses, revisions: revisions, enCours: enCours);
 }
 
 /// Quiz terminés, réponses et révisions, sauvegardés sur le téléphone.
@@ -96,7 +108,7 @@ class HistoriqueNotifier extends Notifier<Historique> {
   @override
   Historique build() {
     final d = ref.read(depotLocalProvider).donnees;
-    return Historique(quiz: d.quiz, reponses: d.reponses, revisions: d.revisions);
+    return Historique(quiz: d.quiz, reponses: d.reponses, revisions: d.revisions, enCours: d.enCours);
   }
 
   void enregistrer(SessionQuiz session, DateTime le) {
@@ -106,8 +118,32 @@ class HistoriqueNotifier extends Notifier<Historique> {
           quiz: session.estRevision ? d.quiz : [...d.quiz, session.resultat(le)],
           reponses: [...d.reponses, ...nouvelles],
           revisions: mettreAJourRevisions(d.revisions, nouvelles),
+          // Terminé : il n'y a plus rien à reprendre pour ce Galop.
+          enCours: session.seReprend ? ({...d.enCours}..remove(session.galopId)) : d.enCours,
         ));
-    state = Historique(quiz: apres.quiz, reponses: apres.reponses, revisions: apres.revisions);
+    state = Historique(quiz: apres.quiz, reponses: apres.reponses, revisions: apres.revisions, enCours: apres.enCours);
+  }
+
+  /// Garde le quiz en cours après chaque réponse, pour le reprendre plus
+  /// tard à la question suivante. Terminé, il est retiré.
+  void sauverEnCours(SessionQuiz session, DateTime le) {
+    if (!session.seReprend) return;
+    final apres = ref.read(depotLocalProvider).modifier((d) {
+      final enCours = {...d.enCours};
+      if (session.estTerminee) {
+        enCours.remove(session.galopId);
+      } else {
+        enCours[session.galopId] = QuizEnCours.depuisSession(session, le);
+      }
+      return d.copyWith(enCours: enCours);
+    });
+    state = state.avecEnCours(apres.enCours);
+  }
+
+  /// Abandonne le quiz en cours de ce Galop (il reste décompté).
+  void abandonnerEnCours(String galopId) {
+    final apres = ref.read(depotLocalProvider).modifier((d) => d.copyWith(enCours: {...d.enCours}..remove(galopId)));
+    state = state.avecEnCours(apres.enCours);
   }
 }
 
