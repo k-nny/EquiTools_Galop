@@ -12,7 +12,8 @@
         "Les molaires",
         "Les prémolaires",
         "Les crochets",
-        "Les dents de loup"
+        "Les dents de loup",
+        "Les barres"
       ],
       "bonne_reponse": [
         0
@@ -29,11 +30,12 @@
       "type": "qcm",
       "enonce": "Où repose le mors dans la bouche ?",
       "choix": [
-        "Sur les barres, l'espace sans dents entre incisives et prémolaires",
-        "Sur les molaires",
-        "Entre les incisives",
-        "Sous la langue, contre le palais",
-        "Derrière les dernières molaires"
+        "Sur les barres, l'espace sans dents de la mâchoire",
+        "Sur les premières prémolaires, au fond de la bouche",
+        "Entre les incisives du haut et du bas",
+        "Contre le palais, au-dessus de la langue",
+        "Derrière les dernières molaires",
+        "Sur les crochets, devant les barres"
       ],
       "bonne_reponse": [
         0
@@ -51,10 +53,11 @@
       "enonce": "Vers quel âge un cheval a-t-il toutes ses dents d'adulte ?",
       "choix": [
         "Vers 5 ans",
-        "Vers 1 an",
         "Vers 3 ans",
-        "Vers 10 ans",
-        "Dès la naissance"
+        "Vers 2 ans",
+        "Vers 7 ans",
+        "Vers 4 ans",
+        "Vers 8 ans"
       ],
       "bonne_reponse": [
         0
@@ -69,10 +72,11 @@
       "enonce": "Pour estimer l'âge d'un cheval, on observe surtout…",
       "choix": [
         "les incisives : forme, usure et aspect de leur surface",
-        "les molaires et leur couleur",
-        "la longueur de la crinière",
-        "la hauteur au garrot",
-        "les épis du front"
+        "les molaires : nombre, usure et couleur",
+        "les crochets : taille et position",
+        "les épis : nombre, forme et place sur le front et l'encolure",
+        "la hauteur au garrot et l'épaisseur des crins",
+        "les molaires du fond : forme, usure et aspect de leur surface"
       ],
       "bonne_reponse": [
         0
@@ -90,10 +94,11 @@
       "enonce": "Les crochets sont…",
       "choix": [
         "les canines, présentes surtout chez les mâles",
-        "les incisives des juments",
-        "des pointes des molaires",
-        "les dents de lait",
-        "des dents de loup obligatoires"
+        "les canines, présentes surtout chez les juments",
+        "les petites prémolaires, appelées dents de loup",
+        "les pointes qui se forment sur les molaires",
+        "les incisives de lait qui ne tombent pas",
+        "les dernières molaires, au fond de la bouche"
       ],
       "bonne_reponse": [
         0
@@ -108,10 +113,11 @@
       "enonce": "Des pointes dentaires non soignées peuvent provoquer…",
       "choix": [
         "des blessures aux joues et à la langue, et des défenses au mors",
-        "une meilleure mastication",
-        "une boiterie des postérieurs",
-        "une toux",
-        "une perte des crins"
+        "des blessures aux barres et une boiterie des deux antérieurs",
+        "une toux sèche et un jetage nasal, surtout le matin",
+        "des blessures aux joues et à la langue, sans gêne avec le mors",
+        "une fourbure des antérieurs par mauvaise mastication",
+        "une mastication plus rapide et plus efficace du foin"
       ],
       "bonne_reponse": [
         0
@@ -126,10 +132,11 @@
       "enonce": "Toux, jetage (écoulement nasal) et fièvre évoquent surtout…",
       "choix": [
         "une maladie respiratoire, souvent contagieuse",
-        "des coliques",
-        "une fourbure",
-        "une tendinite",
-        "une gale de boue"
+        "une maladie digestive, rarement contagieuse",
+        "une maladie de peau, très contagieuse",
+        "une fourbure débutante",
+        "une tendinite après l'effort",
+        "une simple allergie, toujours sans fièvre"
       ],
       "bonne_reponse": [
         0
@@ -156,9 +163,10 @@
       "choix": [
         "de la gale de boue",
         "de la teigne",
-        "une dermite estivale",
-        "une fourbure",
-        "une tendinite"
+        "de la dermite estivale",
+        "une seime",
+        "un javart",
+        "une fourmilière"
       ],
       "bonne_reponse": [
         0
@@ -173,10 +181,11 @@
       "enonce": "La teigne est une maladie de peau…",
       "choix": [
         "contagieuse, y compris pour l'homme",
-        "sans aucun risque de contagion",
-        "due au soleil",
-        "causée par les moucherons",
-        "qui touche seulement les sabots"
+        "contagieuse entre chevaux, mais pas pour l'homme",
+        "non contagieuse, due à une allergie",
+        "causée par les piqûres de moucherons",
+        "due au soleil sur les zones sans pigment",
+        "qui ne touche que le bas des membres"
       ],
       "bonne_reponse": [
         0
@@ -191,10 +200,11 @@
       "enonce": "La dermite estivale est causée par…",
       "choix": [
         "une réaction aux piqûres de moucherons",
-        "une alimentation trop riche",
-        "le froid humide",
+        "une réaction aux piqûres de tiques",
         "un champignon contagieux",
-        "une mauvaise selle"
+        "une alimentation trop riche en céréales",
+        "le froid humide sur les paturons",
+        "un frottement de la selle en été"
       ],
       "bonne_reponse": [
         0
@@ -209,10 +219,11 @@
       "enonce": "La fourbure est…",
       "choix": [
         "une inflammation des lamelles qui relient la paroi à l'os du pied",
-        "une lésion des tendons du canon",
-        "une infection de la fourchette",
-        "une fracture du sabot",
-        "une maladie respiratoire"
+        "une lésion des tendons fléchisseurs à l'arrière du canon",
+        "une infection de la fourchette et de la sole due à l'humidité",
+        "une fêlure de la paroi qui part de la couronne vers le bas",
+        "une inflammation du petit os naviculaire, à l'arrière du pied",
+        "une inflammation de la peau de la couronne due à la boue"
       ],
       "bonne_reponse": [
         0
@@ -230,10 +241,11 @@
       "enonce": "Quelle posture évoque une fourbure des antérieurs ?",
       "choix": [
         "Le cheval campé, le poids reporté sur les postérieurs",
-        "Le cheval couché en se roulant",
-        "Un postérieur levé au repos",
-        "La tête basse et la queue serrée",
-        "Le cheval qui gratte le sol des antérieurs"
+        "Le cheval campé, le poids reporté sur les antérieurs",
+        "Un postérieur levé, posé sur la pince",
+        "Le cheval qui gratte le sol et se roule",
+        "Le cheval qui pointe un antérieur en avant",
+        "Le cheval qui piétine sans cesse des postérieurs"
       ],
       "bonne_reponse": [
         0
@@ -251,10 +263,11 @@
       "enonce": "Laquelle est une cause classique de fourbure ?",
       "choix": [
         "Une herbe de printemps très riche ou un excès de céréales",
-        "Un travail régulier au pas",
-        "Un pansage trop fréquent",
-        "Un hiver froid et sec",
-        "Une ferrure récente bien faite"
+        "Un travail régulier au pas sur un sol souple et plat",
+        "Une herbe d'hiver très pauvre ou un manque de céréales",
+        "Un pansage trop fréquent ou trop énergique des membres",
+        "Une ferrure récente, bien posée et bien équilibrée",
+        "Un hiver froid et sec passé au pré avec des abris"
       ],
       "bonne_reponse": [
         0
@@ -269,10 +282,11 @@
       "enonce": "Chaleur, gonflement à l'arrière du canon et boiterie évoquent…",
       "choix": [
         "une tendinite des fléchisseurs",
-        "une fourbure",
-        "une colique",
-        "une fracture du genou",
-        "une gale de boue"
+        "une fourbure des antérieurs",
+        "une molette au-dessus du boulet",
+        "une suros sur le canon",
+        "une gale de boue des paturons",
+        "un javart à la couronne"
       ],
       "bonne_reponse": [
         0
@@ -290,10 +304,11 @@
       "enonce": "Qu'est-ce qui aide le plus à prévenir les tendinites ?",
       "choix": [
         "Un échauffement progressif et un sol adapté",
-        "Travailler toujours sur sol dur",
-        "Supprimer toute détente",
-        "Galoper longtemps en terrain profond",
-        "Ne jamais vérifier les membres"
+        "Un travail toujours sur sol dur",
+        "Un travail toujours en terrain profond",
+        "Un échauffement court et intense",
+        "Pas de détente, pour éviter la fatigue",
+        "Des galops longs dès la sortie du box"
       ],
       "bonne_reponse": [
         0
@@ -308,10 +323,11 @@
       "enonce": "Le contre-galop, c'est…",
       "choix": [
         "galoper volontairement sur le pied extérieur",
-        "galoper à faux sans le vouloir",
-        "galoper en reculant",
-        "changer de pied à chaque foulée",
-        "galoper sur deux pistes"
+        "galoper sans le vouloir sur le pied extérieur",
+        "galoper volontairement sur le pied intérieur",
+        "changer de pied volontairement à chaque foulée",
+        "galoper volontairement sur deux pistes",
+        "galoper volontairement désuni"
       ],
       "bonne_reponse": [
         0
@@ -330,9 +346,10 @@
       "choix": [
         "vers la droite, vers le pied du galop",
         "vers la gauche, selon la courbe",
-        "pas du tout",
-        "vers la droite puis la gauche à chaque foulée",
-        "vers l'intérieur du manège"
+        "droit, sans aucun pli",
+        "vers la droite, puis vers la gauche à chaque foulée",
+        "vers la gauche, vers l'intérieur du manège",
+        "vers la gauche, l'encolure seulement"
       ],
       "bonne_reponse": [
         0
@@ -347,10 +364,11 @@
       "enonce": "Pour débuter le contre-galop, on commence par…",
       "choix": [
         "une boucle peu profonde sur le grand côté",
-        "un cercle serré de 10 m",
-        "une volte au contre-galop",
+        "une boucle profonde jusqu'à la ligne du milieu",
+        "un cercle de 10 m au contre-galop",
         "une serpentine de 5 boucles",
-        "un changement de main par la diagonale complète"
+        "une volte de 6 m au contre-galop",
+        "un cercle de 20 m au contre-galop"
       ],
       "bonne_reponse": [
         0
@@ -366,9 +384,10 @@
       "choix": [
         "les épaules qui quittent la piste vers l'intérieur",
         "les hanches qui quittent la piste vers l'intérieur",
-        "les quatre membres qui restent sur la piste",
-        "les épaules qui vont vers le mur",
-        "la tête seule qui se tourne vers l'intérieur"
+        "les épaules qui restent sur la piste, les hanches en dedans",
+        "la tête seule qui se tourne vers l'intérieur",
+        "les épaules et les hanches qui quittent la piste ensemble",
+        "les épaules qui se tournent vers le mur"
       ],
       "bonne_reponse": [
         0
@@ -386,10 +405,11 @@
       "enonce": "Qu'est-ce qui distingue l'appuyer de la cession à la jambe ?",
       "choix": [
         "En appuyer, le cheval est incurvé dans la direction du déplacement",
-        "En appuyer, le cheval recule",
-        "En appuyer, les membres ne se croisent pas",
-        "La cession se fait seulement au galop",
-        "Il n'y a aucune différence"
+        "En appuyer, le cheval est incurvé à l'opposé du déplacement",
+        "En appuyer, le cheval se déplace sans avancer",
+        "En appuyer, les membres ne se croisent jamais",
+        "En cession, le cheval est incurvé vers le déplacement",
+        "Il n'y a aucune différence, seulement le nom"
       ],
       "bonne_reponse": [
         0
@@ -405,9 +425,10 @@
       "choix": [
         "de garder le mouvement en avant et la cadence",
         "d'aller le plus de côté possible",
-        "de ralentir au maximum",
-        "de croiser le plus possible les membres",
-        "de baisser la tête du cheval"
+        "de croiser les membres le plus possible à chaque pas",
+        "de ralentir pour mieux contrôler",
+        "de baisser la tête du cheval",
+        "de garder le cheval parfaitement droit et immobile"
       ],
       "bonne_reponse": [
         0
@@ -422,10 +443,11 @@
       "enonce": "Bien réglé, un enrênement de longe sert à…",
       "choix": [
         "encourager le cheval à s'étirer et à travailler son dos",
-        "bloquer la tête du cheval très haut",
-        "remplacer la chambrière",
-        "attacher le cheval au box",
-        "punir un cheval qui tire"
+        "maintenir la tête du cheval très haute pendant le travail",
+        "forcer la tête du cheval à rester à la verticale",
+        "remplacer la chambrière pour entretenir l'impulsion",
+        "empêcher le cheval de sortir du cercle de longe",
+        "punir un cheval qui tire trop fort sur la longe"
       ],
       "bonne_reponse": [
         0
@@ -440,10 +462,11 @@
       "enonce": "Quand règle-t-on un enrênement à la longe ?",
       "choix": [
         "Après quelques minutes de détente sans enrênement, d'abord long",
-        "Dès le départ, le plus court possible",
-        "Jamais, on le laisse toujours pareil",
-        "Uniquement au galop",
-        "Seulement pour le laisser au box"
+        "Dès le début de la séance, sans détente, le plus court possible",
+        "Après la détente, directement le plus court possible",
+        "Avant la détente, d'abord long, sans le modifier ensuite",
+        "Uniquement au galop, assez court pour tenir la tête",
+        "À la fin de la séance, pendant le retour au calme"
       ],
       "bonne_reponse": [
         0
@@ -457,11 +480,12 @@
       "type": "qcm",
       "enonce": "Un bon tracé de parcours permet surtout…",
       "choix": [
-        "d'arriver droit et au centre de chaque obstacle à cadence régulière",
-        "de passer au plus court partout",
-        "de sauter les obstacles en biais pour gagner du temps",
-        "de changer de pied le moins possible",
-        "d'aller toujours plus vite"
+        "d'arriver droit et au centre de chaque obstacle, à cadence régulière",
+        "de passer au plus court partout, quitte à arriver en biais",
+        "d'arriver droit sur chaque obstacle, en accélérant",
+        "d'arriver au centre de chaque obstacle, en coupant les tournants",
+        "de changer de pied le moins souvent possible",
+        "de sauter chaque obstacle en biais pour gagner du temps"
       ],
       "bonne_reponse": [
         0
@@ -476,10 +500,11 @@
       "enonce": "Sur un cross, avant une descente, le cavalier…",
       "choix": [
         "régule l'allure, se redresse et garde les jambes et le contact",
-        "accélère et se penche en avant",
-        "lâche les rênes",
+        "accélère, se penche en avant et rend les rênes",
+        "régule l'allure, se penche en avant et lâche les jambes",
         "se met debout dans les étriers, jambes tendues",
-        "s'assoit en arrière en tirant fort"
+        "garde la même allure et se couche sur l'encolure pour l'alléger",
+        "lâche les rênes et les jambes pour laisser le cheval choisir"
       ],
       "bonne_reponse": [
         0
@@ -494,10 +519,11 @@
       "enonce": "En abordant un fossé, le cavalier regarde…",
       "choix": [
         "loin devant, au-delà du fossé",
-        "au fond du fossé",
+        "au fond du fossé, pour en juger la largeur",
+        "le bord du fossé, juste devant",
         "les antérieurs du cheval",
-        "le ciel",
-        "derrière lui"
+        "le ciel, pour se grandir",
+        "le sol devant le cheval"
       ],
       "bonne_reponse": [
         0
@@ -512,10 +538,11 @@
       "enonce": "Quel équipement est obligatoire pour le cavalier en cross ?",
       "choix": [
         "Un gilet de protection, en plus du casque",
-        "Des éperons",
-        "Une cravache longue",
-        "Des gants blancs",
-        "Une bombe en velours sans jugulaire"
+        "Un casque seul, le gilet est seulement conseillé",
+        "Des éperons, en plus du casque",
+        "Un gilet airbag, sans casque",
+        "Un casque et des gants",
+        "Une cravache courte, en plus du casque"
       ],
       "bonne_reponse": [
         0
@@ -530,10 +557,11 @@
       "enonce": "Quelle race française de sport brille notamment en saut d'obstacles ?",
       "choix": [
         "Le Selle Français",
+        "Le Trotteur Français",
         "Le Percheron",
         "Le Camargue",
-        "Le Trotteur Français",
-        "Le Mérens"
+        "Le Mérens",
+        "Le Cob normand"
       ],
       "bonne_reponse": [
         0
@@ -548,10 +576,11 @@
       "enonce": "Percheron, Comtois, Breton et Boulonnais sont…",
       "choix": [
         "des races françaises de trait",
-        "des races de poneys",
-        "des chevaux de course",
-        "des races ibériques",
-        "des races de sport"
+        "des races françaises de sport",
+        "des races françaises de course",
+        "des races françaises de poneys",
+        "des races ibériques de selle",
+        "des races françaises de selle légère"
       ],
       "bonne_reponse": [
         0
@@ -566,10 +595,11 @@
       "enonce": "L'Anglo-arabe est issu du croisement…",
       "choix": [
         "du Pur-sang et de l'Arabe",
-        "du Selle Français et du Trotteur",
-        "du Percheron et du Pur-sang",
-        "du Lusitanien et de l'Arabe",
-        "du Camargue et du Mérens"
+        "du Selle Français et de l'Arabe",
+        "du Pur-sang et du Selle Français",
+        "du Barbe et de l'Arabe",
+        "du Pur-sang et du Trotteur",
+        "du Lusitanien et de l'Arabe"
       ],
       "bonne_reponse": [
         0
@@ -588,9 +618,10 @@
       "choix": [
         "11 mois",
         "9 mois",
-        "6 mois",
+        "10 mois",
+        "12 mois",
         "13 mois",
-        "15 mois"
+        "8 mois"
       ],
       "bonne_reponse": [
         0
@@ -607,11 +638,12 @@
       "type": "qcm",
       "enonce": "Pourquoi le poulain doit-il téter dans les premières heures ?",
       "choix": [
-        "Le premier lait, le colostrum, lui apporte ses défenses immunitaires",
-        "Pour apprendre à marcher",
-        "Parce que la jument n'a plus de lait ensuite",
-        "Pour se réchauffer",
-        "Ce n'est pas important"
+        "Le premier lait lui apporte ses défenses immunitaires",
+        "Le premier lait l'aide surtout à se réchauffer",
+        "La jument n'a plus de lait après quelques heures",
+        "Téter l'aide surtout à apprendre à marcher",
+        "Le premier lait lui fait pousser ses dents de lait",
+        "Le premier lait lui apporte l'eau dont il manque"
       ],
       "bonne_reponse": [
         0
@@ -630,9 +662,10 @@
       "choix": [
         "un mâle castré",
         "un jeune mâle de moins de 3 ans",
-        "un étalon reproducteur",
-        "une jument âgée",
-        "un cheval de trait"
+        "un étalon approuvé pour la reproduction",
+        "un mâle âgé qui ne sert plus",
+        "une jument qui n'a jamais pouliné",
+        "un mâle cryptorchide"
       ],
       "bonne_reponse": [
         0
@@ -651,9 +684,10 @@
       "choix": [
         "Vers 6 mois",
         "Vers 1 mois",
-        "Vers 2 ans",
-        "À la naissance",
-        "Vers 3 ans"
+        "Vers 3 mois",
+        "Vers 1 an",
+        "Vers 18 mois",
+        "Vers 2 ans"
       ],
       "bonne_reponse": [
         0
@@ -668,10 +702,11 @@
       "enonce": "Les trois besoins fondamentaux du cheval sont…",
       "choix": [
         "des congénères, du fourrage à volonté, de la liberté de mouvement",
-        "un box, des céréales, une couverture",
-        "une selle, un filet, des fers",
-        "un pré, du sel, des friandises",
-        "un cavalier, un manège, un van"
+        "un box spacieux, des céréales chaque jour et une couverture",
+        "des congénères, des céréales à volonté et un box spacieux",
+        "du fourrage à volonté, un box individuel et de la solitude",
+        "de la liberté de mouvement, des friandises et un cavalier",
+        "un pré, des congénères et une ration de céréales chaque jour"
       ],
       "bonne_reponse": [
         0
@@ -686,10 +721,11 @@
       "enonce": "Un tic à l'appui (le cheval mord une surface en avalant de l'air) est souvent lié…",
       "choix": [
         "à l'ennui, l'isolement ou le manque de fourrage",
-        "à une très bonne santé",
-        "à une ferrure trop légère",
-        "à un excès de travail en extérieur",
-        "à la couleur de la robe"
+        "à un excès de fourrage, de liberté et de contacts",
+        "à une ferrure trop légère ou mal équilibrée",
+        "à un excès de travail en extérieur, en groupe",
+        "à une ration trop riche en foin de bonne qualité",
+        "à un manque de sel, uniquement en été"
       ],
       "bonne_reponse": [
         0
@@ -704,10 +740,11 @@
       "enonce": "Une séance bien construite comprend dans l'ordre…",
       "choix": [
         "détente, travail principal avec un objectif, retour au calme",
-        "travail intense, détente, sauts",
-        "galop immédiat puis pas",
-        "retour au calme, détente, travail",
-        "seulement du travail sans pause"
+        "travail principal, détente, retour au calme",
+        "détente, retour au calme, travail principal",
+        "détente, travail principal, puis galop final sans pas ni étirement",
+        "retour au calme, travail principal, détente",
+        "travail principal intense, puis détente courte et retour au box"
       ],
       "bonne_reponse": [
         0

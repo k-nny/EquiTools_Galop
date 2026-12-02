@@ -74,6 +74,32 @@ void main() {
         }
       });
 
+      // Les QCM ne doivent pas se résoudre par élimination : la bonne réponse
+      // ne se repère pas à sa longueur (même règle que
+      // outils/verifier_longueurs.py).
+      test('La bonne réponse ne se devine pas à sa longueur', () {
+        for (final q in contenu.questions.where((q) => q.type == TypeQuestion.qcm)) {
+          final bonne = q.choix[q.bonneReponse.first].length;
+          final leurres = [
+            for (var i = 0; i < q.choix.length; i++)
+              if (!q.bonneReponse.contains(i)) q.choix[i].length,
+          ];
+          final plusLong = leurres.reduce((a, b) => a > b ? a : b);
+          final moyenne = leurres.reduce((a, b) => a + b) / leurres.length;
+          final seRepere = bonne > plusLong && bonne >= 1.4 * moyenne && bonne - moyenne >= 12;
+          expect(seRepere, isFalse, reason: '${q.id} : bonne réponse de $bonne caractères, leurres de ${moyenne.round()} en moyenne');
+        }
+      });
+
+      test('La bonne réponse n’est pas le plus souvent la plus longue', () {
+        final qcm = contenu.questions.where((q) => q.type == TypeQuestion.qcm).toList();
+        final plusLongue = qcm.where((q) {
+          final bonne = q.choix[q.bonneReponse.first].length;
+          return q.choix.every((c) => c.length <= bonne);
+        }).length;
+        expect(plusLongue / qcm.length, lessThan(0.45));
+      });
+
       test('Identifiants sans accent ni espace', () {
         for (final q in contenu.questions) {
           expect(RegExp(r'^[a-z0-9-]+$').hasMatch(q.id), isTrue, reason: q.id);

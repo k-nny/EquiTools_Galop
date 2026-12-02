@@ -11,8 +11,9 @@
         "marchée, à 4 temps",
         "sautée, à 4 temps",
         "marchée, à 2 temps",
+        "marchée, à 3 temps",
         "sautée, à 3 temps",
-        "marchée, à 3 temps"
+        "sautée, à 2 temps"
       ],
       "bonne_reponse": [
         0
@@ -30,10 +31,11 @@
       "enonce": "Le trot est une allure…",
       "choix": [
         "sautée, à 2 temps, par diagonaux",
-        "marchée, à 2 temps, par latéraux",
-        "sautée, à 3 temps",
-        "marchée, à 4 temps",
-        "sautée, à 2 temps, par latéraux"
+        "marchée, à 2 temps, par diagonaux",
+        "sautée, à 2 temps, par latéraux",
+        "sautée, à 4 temps, par diagonaux",
+        "marchée, à 4 temps, par latéraux",
+        "sautée, à 3 temps, par diagonaux"
       ],
       "bonne_reponse": [
         0
@@ -50,11 +52,12 @@
       "type": "qcm",
       "enonce": "Le galop est une allure…",
       "choix": [
-        "sautée, à 3 temps, suivie d'une suspension",
-        "marchée, à 3 temps",
-        "sautée, à 2 temps",
-        "sautée, à 4 temps sans suspension",
-        "marchée, à 4 temps"
+        "sautée, à 3 temps, avec une suspension",
+        "sautée, à 2 temps, avec une suspension",
+        "marchée, à 3 temps, sans suspension",
+        "sautée, à 4 temps, sans suspension",
+        "sautée, à 3 temps, sans suspension",
+        "marchée, à 4 temps, avec une suspension"
       ],
       "bonne_reponse": [
         0
@@ -71,11 +74,12 @@
       "type": "qcm",
       "enonce": "Qu'appelle-t-on une allure « marchée » ?",
       "choix": [
-        "Une allure où le cheval a toujours au moins un pied au sol",
-        "Une allure où le cheval marche en ligne droite",
-        "Une allure plus lente que le trot",
-        "Une allure où deux membres se posent ensemble",
-        "Une allure où le cavalier reste assis"
+        "Le cheval a toujours au moins un pied au sol",
+        "Le cheval pose ses membres deux par deux",
+        "Le cheval a toujours ses quatre pieds au sol",
+        "Le cheval n'a qu'un seul pied au sol à la fois",
+        "Le cheval avance sans balancer l'encolure",
+        "Les deux membres d'un diagonal se posent ensemble"
       ],
       "bonne_reponse": [
         0
@@ -91,8 +95,9 @@
       "choix": [
         "Alezan",
         "Bai",
+        "Bai clair",
         "Isabelle",
-        "Bai cerise",
+        "Louvet",
         "Rouan"
       ],
       "bonne_reponse": [
@@ -112,9 +117,10 @@
       "choix": [
         "Bai",
         "Alezan brûlé",
-        "Noir pangaré",
         "Alezan",
-        "Isabelle"
+        "Isabelle",
+        "Noir pangaré",
+        "Louvet"
       ],
       "bonne_reponse": [
         0
@@ -131,11 +137,12 @@
       "type": "qcm",
       "enonce": "Un cheval gris…",
       "choix": [
-        "naît souvent foncé et blanchit avec l'âge",
+        "naît foncé et blanchit avec l'âge",
         "naît blanc et fonce avec l'âge",
         "garde la même couleur toute sa vie",
-        "a toujours la peau rose",
-        "a forcément les crins noirs"
+        "naît blanc et le reste toute sa vie",
+        "naît gris et devient noir en vieillissant",
+        "naît pie et devient uni avec l'âge"
       ],
       "bonne_reponse": [
         0
@@ -149,11 +156,12 @@
       "type": "qcm",
       "enonce": "Comment distinguer un cheval noir d'un bai très foncé ?",
       "choix": [
-        "Le noir n'a aucun reflet roux, même au bout du nez et aux flancs",
-        "Le noir a toujours une étoile",
-        "Le bai foncé a les crins clairs",
-        "On ne peut pas les distinguer",
-        "Le noir a les membres blancs"
+        "Le noir n'a aucun reflet roux, même au bout du nez",
+        "Le noir a les crins plus clairs que le corps",
+        "Le bai foncé n'a jamais les membres noirs",
+        "Le noir a toujours au moins une balzane",
+        "Le bai foncé a toujours une liste en tête",
+        "On les distingue seulement à la couleur des sabots"
       ],
       "bonne_reponse": [
         0
@@ -168,10 +176,11 @@
       "enonce": "Quel est le régime alimentaire naturel du cheval ?",
       "choix": [
         "Herbivore : il mange surtout de l'herbe",
-        "Omnivore : il mange de tout",
-        "Granivore : il mange surtout des céréales",
+        "Ruminant : il remâche l'herbe avalée",
+        "Granivore : il mange surtout des grains",
+        "Omnivore : il mange un peu de tout",
         "Frugivore : il mange surtout des fruits",
-        "Carnivore occasionnel"
+        "Foliovore : il mange surtout des feuilles"
       ],
       "bonne_reponse": [
         0
@@ -187,9 +196,10 @@
       "choix": [
         "Son estomac est petit pour sa taille",
         "Il a quatre estomacs comme la vache",
-        "Il ne sait pas mâcher",
-        "Il ne boit qu'en mangeant",
-        "Il digère seulement la nuit"
+        "Son intestin est court pour sa taille",
+        "Il ne digère que lorsqu'il bouge",
+        "Son estomac ne travaille que la nuit",
+        "Il ne mâche pas, il avale tout rond"
       ],
       "bonne_reponse": [
         0
@@ -204,10 +214,11 @@
       "enonce": "Un cheval couche ses oreilles en arrière, le regard dur. Il exprime le plus souvent…",
       "choix": [
         "du mécontentement ou une menace",
-        "de la curiosité",
-        "de la détente",
-        "de l'attention envers son cavalier",
-        "de la fatigue"
+        "de l'attention à ce qui se passe derrière",
+        "de la détente ou de la somnolence",
+        "de la curiosité ou de l'intérêt",
+        "de la peur juste avant de s'enfuir",
+        "de la douleur au dos uniquement"
       ],
       "bonne_reponse": [
         0
@@ -222,10 +233,11 @@
       "enonce": "Face à un bruit inconnu, la première réaction d'un cheval est le plus souvent de…",
       "choix": [
         "fuir ou sursauter",
-        "attaquer",
+        "se figer puis attaquer",
         "s'approcher pour sentir",
-        "se coucher",
-        "hennir sans bouger"
+        "ruer sur place",
+        "se coucher pour se cacher",
+        "hennir pour appeler les autres"
       ],
       "bonne_reponse": [
         0
@@ -239,11 +251,12 @@
       "type": "qcm",
       "enonce": "Où se trouvent les angles morts du cheval ?",
       "choix": [
-        "Juste derrière sa croupe et juste devant son nez",
-        "Sur ses côtés",
-        "Au-dessus de sa tête seulement",
-        "Il n'en a pas",
-        "Devant lui, à plus de 10 mètres"
+        "Juste derrière lui et juste devant son nez",
+        "Sur ses deux côtés, au niveau des épaules",
+        "Juste au-dessus de sa tête et sous son ventre",
+        "Devant lui, au-delà de quelques mètres",
+        "Derrière lui seulement, jamais devant",
+        "Devant son nez seulement, jamais derrière"
       ],
       "bonne_reponse": [
         0
@@ -257,11 +270,12 @@
       "type": "qcm",
       "enonce": "Le garrot est…",
       "choix": [
-        "la saillie entre l'encolure et le dos, où l'on mesure la taille",
-        "le haut de la croupe",
-        "l'articulation du genou",
-        "la mèche de crins entre les oreilles",
-        "l'arrière de la mâchoire"
+        "la saillie entre l'encolure et le dos",
+        "le haut de la croupe, au-dessus des hanches",
+        "la pointe de l'épaule, devant le poitrail",
+        "la saillie entre le dos et la croupe",
+        "le dessus de la nuque, derrière les oreilles",
+        "le creux du dos, sous la selle"
       ],
       "bonne_reponse": [
         0
@@ -279,10 +293,11 @@
       "enonce": "Comment s'appelle le devant de la tête, entre les yeux et les naseaux ?",
       "choix": [
         "Le chanfrein",
-        "Le toupet",
+        "Le front",
         "La ganache",
+        "Le bout du nez",
         "La nuque",
-        "Le front"
+        "Le toupet"
       ],
       "bonne_reponse": [
         0
@@ -302,8 +317,9 @@
         "les membres de devant",
         "les membres de derrière",
         "les membres du côté gauche",
-        "les dents de devant",
-        "les sabots ferrés"
+        "les membres du côté droit",
+        "les deux membres d'un diagonal",
+        "les membres du côté montoir"
       ],
       "bonne_reponse": [
         0
@@ -318,10 +334,11 @@
       "enonce": "Que regroupe-t-on sous le nom de « crins » ?",
       "choix": [
         "La crinière, le toupet et la queue",
-        "Tous les poils du corps",
-        "Les poils des oreilles et du ventre",
-        "Seulement la queue",
-        "Les poils autour des sabots"
+        "La crinière et la queue seulement",
+        "La crinière, les fanons et la barbe",
+        "La queue, les poils des oreilles et la barbe",
+        "Tous les poils longs, y compris les cils",
+        "La crinière seule, de la nuque au garrot"
       ],
       "bonne_reponse": [
         0
@@ -361,10 +378,11 @@
       "enonce": "Sur quelles parties du corps passe-t-on l'étrille ?",
       "choix": [
         "Les parties charnues : encolure, épaules, dos, croupe",
-        "La tête et les membres",
-        "Uniquement les membres",
-        "Le chanfrein et les oreilles",
-        "Partout, os compris"
+        "Les parties osseuses : tête, membres, garrot",
+        "Tout le corps, en insistant sur la tête et les membres",
+        "L'encolure et la tête, puis les membres",
+        "Les membres d'abord, puis le dos et la croupe",
+        "Le dos et la croupe seulement, là où passe la selle"
       ],
       "bonne_reponse": [
         0
@@ -380,9 +398,10 @@
       "choix": [
         "Du talon vers la pince",
         "De la pince vers le talon",
-        "En cercles",
-        "De gauche à droite",
-        "Seulement le long de la paroi"
+        "De la paroi vers la fourchette",
+        "En tournant autour de la fourchette",
+        "Du talon vers la fourchette",
+        "D'un talon à l'autre, en travers"
       ],
       "bonne_reponse": [
         0
@@ -399,11 +418,12 @@
       "type": "qcm",
       "enonce": "Pourquoi attache-t-on un cheval avec un nœud d'attache rapide ?",
       "choix": [
-        "Pour pouvoir le libérer d'un geste s'il panique",
-        "Parce qu'il serre davantage quand le cheval tire",
-        "Parce qu'il est plus joli",
+        "Pour le libérer d'un geste s'il panique",
+        "Pour qu'il serre plus fort si le cheval tire",
         "Pour que le cheval ne puisse pas le défaire",
-        "Parce qu'il évite d'utiliser une longe"
+        "Pour qu'il se défasse seul si le cheval tire",
+        "Pour attacher le cheval sans longe",
+        "Pour attacher deux chevaux au même anneau"
       ],
       "bonne_reponse": [
         0
@@ -420,11 +440,12 @@
       "type": "qcm",
       "enonce": "À quelle hauteur attache-t-on un cheval ?",
       "choix": [
-        "À peu près à hauteur du garrot, longe assez courte",
-        "Au ras du sol",
-        "Le plus haut possible, longe très longue",
-        "À hauteur du genou",
-        "Peu importe"
+        "À hauteur du garrot environ, longe assez courte",
+        "À hauteur du genou environ, longe assez longue",
+        "Au ras du sol, pour qu'il puisse brouter",
+        "À hauteur du garrot, longe très longue",
+        "Le plus haut possible, longe courte et bien tendue",
+        "À hauteur du poitrail, longe jusqu'au sol"
       ],
       "bonne_reponse": [
         0
@@ -439,10 +460,11 @@
       "enonce": "Combien d'eau un cheval doit-il avoir à disposition ?",
       "choix": [
         "De l'eau propre à volonté",
-        "Un seau par jour",
-        "Seulement après le travail",
-        "Deux litres matin et soir",
-        "Uniquement en été"
+        "Un seau d'eau propre par jour",
+        "De l'eau propre après chaque repas",
+        "De l'eau seulement après le travail",
+        "Deux seaux le matin, deux le soir",
+        "De l'eau tiède, en hiver seulement"
       ],
       "bonne_reponse": [
         0
@@ -456,11 +478,12 @@
       "type": "qcm",
       "enonce": "Qu'est-ce que le foin ?",
       "choix": [
-        "De l'herbe fauchée et séchée",
-        "De la paille de céréales",
-        "Des granulés compressés",
+        "De l'herbe fauchée puis séchée",
+        "Des tiges de céréales séchées",
+        "De l'herbe fauchée et ensilée humide",
+        "Des granulés d'herbe compressée",
         "De l'herbe fraîche coupée le matin",
-        "Un mélange d'orge et d'avoine"
+        "Des tiges de céréales après battage"
       ],
       "bonne_reponse": [
         0
@@ -485,11 +508,12 @@
       "type": "qcm",
       "enonce": "Pour mener un cheval en main, on se place…",
       "choix": [
-        "à côté de son épaule gauche",
-        "devant sa tête, face à lui",
-        "à hauteur de sa croupe",
-        "derrière lui, longe tendue",
-        "à sa droite, au niveau du ventre"
+        "à gauche, au niveau de son épaule",
+        "à gauche, devant sa tête, face à lui",
+        "à droite, au niveau de sa croupe",
+        "à gauche, au niveau de sa croupe",
+        "devant lui, la longe bien tendue",
+        "à gauche, en arrière de la selle"
       ],
       "bonne_reponse": [
         0
@@ -518,10 +542,11 @@
       "enonce": "À quoi servent les rênes, reliées au mors du filet ?",
       "choix": [
         "À diriger et ralentir le cheval",
-        "À tenir la selle en place",
-        "À faire avancer le cheval",
-        "À attacher le cheval au box",
-        "À protéger la bouche du cheval"
+        "À faire avancer et accélérer le cheval",
+        "À maintenir la tête du cheval haute",
+        "À diriger le cheval, mais pas à freiner",
+        "À ralentir le cheval, mais pas à tourner",
+        "À attacher le cheval à l'anneau"
       ],
       "bonne_reponse": [
         0
@@ -538,8 +563,9 @@
         "À maintenir la selle sur le dos",
         "À régler la longueur des étriers",
         "À tenir le mors dans la bouche",
-        "À attacher le tapis à la crinière",
-        "À mener le cheval en main"
+        "À fixer les étrivières à la selle",
+        "À relier la selle à la croupière",
+        "À protéger le ventre du cheval"
       ],
       "bonne_reponse": [
         0
@@ -553,11 +579,12 @@
       "type": "qcm",
       "enonce": "Avant de monter, comment estime-t-on la bonne longueur d'étriers, à pied ?",
       "choix": [
-        "La longueur du bras tendu, du bout des doigts à l'aisselle",
-        "La longueur d'un avant-bras",
-        "Une main au-dessus du sol",
-        "La hauteur du garrot",
-        "On ne peut la régler qu'à cheval"
+        "Du bout des doigts à l'aisselle, bras tendu",
+        "Du coude au bout des doigts, bras plié",
+        "Du poignet à l'aisselle, bras tendu",
+        "De l'épaule au bout des doigts, bras levé",
+        "Du bout des doigts au coude, bras tendu",
+        "De la hanche au genou du cavalier"
       ],
       "bonne_reponse": [
         0
@@ -573,9 +600,10 @@
       "choix": [
         "Du côté gauche",
         "Du côté droit",
-        "Par l'arrière",
-        "Indifféremment, sans habitude",
-        "Par la tête"
+        "Du côté du mur",
+        "Du côté où le cheval regarde",
+        "Du côté hors montoir",
+        "Du côté opposé à la longe"
       ],
       "bonne_reponse": [
         0
@@ -590,10 +618,11 @@
       "enonce": "Que vérifie-t-on juste avant de monter à cheval ?",
       "choix": [
         "La sangle",
-        "La couleur du tapis",
-        "La longueur de la queue",
-        "Le nombre de fers",
-        "La propreté des bottes"
+        "La muserolle",
+        "Le tapis de selle",
+        "La têtière",
+        "La croupière",
+        "Les fers"
       ],
       "bonne_reponse": [
         0
@@ -609,9 +638,10 @@
       "choix": [
         "ses jambes",
         "ses rênes",
-        "sa voix uniquement",
-        "son buste penché en avant",
-        "ses talons tournés vers l'extérieur"
+        "sa voix",
+        "son buste",
+        "sa cravache",
+        "ses talons tournés en dehors"
       ],
       "bonne_reponse": [
         0
@@ -629,10 +659,11 @@
       "enonce": "Pour ralentir ou s'arrêter, le cavalier…",
       "choix": [
         "se grandit et ferme les doigts sur les rênes",
-        "se penche en avant et tire fort",
-        "donne un coup de talons",
-        "lâche les rênes",
-        "écarte les jambes"
+        "se penche en avant et tire sur les rênes",
+        "se grandit et ouvre les doigts sur les rênes",
+        "se penche en arrière et lâche les rênes",
+        "serre les jambes et ferme les doigts",
+        "baisse les mains et arrondit le dos"
       ],
       "bonne_reponse": [
         0
@@ -650,10 +681,11 @@
       "enonce": "Pour tourner à droite au pas, le cavalier débutant…",
       "choix": [
         "regarde à droite et ouvre la rêne droite",
-        "tire les deux rênes vers lui",
-        "ouvre la rêne gauche",
-        "se penche fort à gauche",
-        "serre uniquement la jambe droite"
+        "regarde à droite et ouvre la rêne gauche",
+        "regarde à gauche et ouvre la rêne droite",
+        "regarde devant et tire la rêne droite",
+        "regarde à droite et serre la jambe droite",
+        "regarde à droite et lâche la rêne droite"
       ],
       "bonne_reponse": [
         0
@@ -668,10 +700,11 @@
       "enonce": "Vu de profil, quels points du cavalier sont à peu près alignés sur une verticale ?",
       "choix": [
         "L'oreille, l'épaule, la hanche et le talon",
-        "Le genou, la main et le nez",
-        "L'épaule et la pointe du pied",
-        "La main, le coude et le genou seulement",
-        "Le menton et le genou"
+        "L'oreille, le coude, le genou et le talon",
+        "Le nez, l'épaule, le genou et la pointe du pied",
+        "L'oreille, la main, la hanche et le genou",
+        "L'épaule, le coude, la main et le genou",
+        "Le menton, la main, le genou et la pointe du pied"
       ],
       "bonne_reponse": [
         0
@@ -686,10 +719,11 @@
       "enonce": "Où doivent se trouver les talons du cavalier ?",
       "choix": [
         "Un peu plus bas que la pointe des pieds",
-        "Plus haut que la pointe des pieds",
-        "Collés au ventre du cheval, pointes en dehors",
-        "Enfoncés au fond des étriers",
-        "Écartés du cheval"
+        "Un peu plus haut que la pointe des pieds",
+        "À la même hauteur que la pointe des pieds",
+        "Nettement plus haut, pointes vers le bas",
+        "Collés au cheval, pointes en dehors",
+        "Enfoncés au fond des étriers"
       ],
       "bonne_reponse": [
         0
@@ -706,11 +740,12 @@
       "type": "qcm",
       "enonce": "Être « à main gauche » dans le manège, c'est…",
       "choix": [
-        "tourner avec la main gauche vers l'intérieur",
-        "tenir les rênes dans la main gauche",
-        "avoir le mur à sa gauche",
+        "avoir l'intérieur du manège à sa gauche",
+        "avoir le mur du manège à sa gauche",
         "tourner dans le sens des aiguilles d'une montre",
-        "monter du côté gauche"
+        "tenir les deux rênes dans la main gauche",
+        "avoir la lice à sa gauche",
+        "être sur le grand côté de gauche"
       ],
       "bonne_reponse": [
         0
@@ -739,10 +774,11 @@
       "enonce": "En reprise, quelle distance garde-t-on avec le cheval de devant ?",
       "choix": [
         "Au moins une longueur de cheval",
-        "Un mètre",
-        "Aucune, on le suit de près",
-        "Dix longueurs",
-        "La largeur de la carrière"
+        "Au moins une demi-longueur de cheval",
+        "Au moins un mètre",
+        "Au moins cinq longueurs de cheval",
+        "Exactement deux mètres",
+        "La longueur d'un grand côté"
       ],
       "bonne_reponse": [
         0
@@ -772,9 +808,10 @@
       "choix": [
         "La Fédération française d'équitation (FFE)",
         "La Fédération équestre internationale (FEI)",
-        "L'Institut français du cheval (IFCE)",
-        "Le ministère des Sports",
-        "Le Cadre noir de Saumur"
+        "L'Institut français du cheval et de l'équitation (IFCE)",
+        "La Société hippique française (SHF)",
+        "Le ministère chargé des Sports",
+        "L'École nationale d'équitation (ENE)"
       ],
       "bonne_reponse": [
         0
@@ -792,10 +829,11 @@
       "enonce": "Quelles chaussures conviennent pour monter ?",
       "choix": [
         "Des boots ou des bottes avec un petit talon",
-        "Des baskets à grosse semelle",
+        "Des baskets avec une semelle épaisse",
+        "Des boots ou des bottes souples, sans aucun talon",
         "Des chaussures de randonnée crantées",
-        "Des chaussures sans talon",
-        "Des bottes de pluie larges"
+        "Des bottes de pluie larges, à semelle crantée",
+        "Des chaussures de ville à talon haut"
       ],
       "bonne_reponse": [
         0

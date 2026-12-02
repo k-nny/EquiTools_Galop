@@ -8,11 +8,12 @@
       "type": "qcm",
       "enonce": "Une bride complète se compose…",
       "choix": [
-        "d'un bridon et d'un mors de bride à branches avec gourmette, soit quatre rênes",
-        "d'un seul mors à branches et de deux rênes",
-        "d'un filet et d'une martingale",
-        "d'un hackamore et de deux rênes",
-        "d'un bridon et d'une muserolle croisée"
+        "d'un bridon et d'un mors de bride avec gourmette, soit quatre rênes",
+        "d'un bridon et d'un mors de bride sans gourmette, soit deux rênes",
+        "d'un seul mors à branches avec gourmette, soit deux rênes",
+        "d'un filet et d'un mors de bride, soit trois rênes",
+        "d'un bridon et d'un hackamore, soit quatre rênes",
+        "d'un mors de bride avec gourmette et d'une martingale"
       ],
       "bonne_reponse": [
         0
@@ -30,10 +31,11 @@
       "enonce": "Où se place la gourmette ?",
       "choix": [
         "Dans la barbe, le creux sous le menton",
-        "Derrière les oreilles",
-        "Sur le chanfrein",
-        "Sous la gorge, près de la ganache",
-        "Entre les incisives"
+        "Sous la gorge, près de la ganache, sous la sous-gorge",
+        "Sur le chanfrein, sous la muserolle",
+        "Derrière la nuque, sous la têtière",
+        "Entre les incisives et les crochets",
+        "Sur les barres, sous le mors"
       ],
       "bonne_reponse": [
         0
@@ -51,10 +53,11 @@
       "enonce": "Une gourmette bien réglée laisse les branches du mors de bride…",
       "choix": [
         "former un angle d'environ 45° quand on tend les rênes",
-        "parallèles à la bouche, sans bouger",
-        "pivoter jusqu'à 90°",
-        "toucher l'encolure",
-        "remonter vers les yeux"
+        "former un angle d'environ 90° quand on tend les rênes",
+        "rester parallèles à la bouche quand on tend les rênes",
+        "former un angle d'environ 15° quand on tend les rênes",
+        "former un angle d'environ 45° sans tension des rênes",
+        "toucher l'encolure quand on tend les rênes"
       ],
       "bonne_reponse": [
         0
@@ -68,11 +71,12 @@
       "type": "qcm",
       "enonce": "Le mors de bride agit…",
       "choix": [
-        "par levier sur la bouche, la barbe et la nuque, plus finement mais plus fortement qu'un filet",
-        "exactement comme un filet",
-        "uniquement sur le nez",
-        "uniquement sur les barres, sans levier",
-        "en relevant l'encolure comme une martingale"
+        "par levier sur la bouche, la barbe et la nuque",
+        "sans levier, sur les barres seulement, comme un filet",
+        "par levier sur le chanfrein seulement, sans toucher la bouche",
+        "par levier sur la bouche seulement, sans agir sur la nuque",
+        "directement sur les commissures, comme un filet",
+        "par levier sur la nuque seulement, en relevant l'encolure"
       ],
       "bonne_reponse": [
         0
@@ -97,11 +101,12 @@
       "type": "qcm",
       "enonce": "Dans l'épaule en dedans, le cheval…",
       "choix": [
-        "est incurvé autour de la jambe intérieure et s'éloigne d'elle, épaules vers l'intérieur",
-        "est incurvé vers le mur et se déplace vers l'intérieur",
-        "a les hanches vers l'intérieur et les épaules sur la piste",
-        "reste droit et recule en biais",
-        "regarde dans la direction de son déplacement"
+        "est incurvé autour de la jambe intérieure, épaules vers l'intérieur",
+        "est incurvé autour de la jambe extérieure, hanches vers l'intérieur",
+        "est incurvé vers son déplacement, épaules vers l'intérieur",
+        "est droit, épaules vers l'intérieur, hanches sur la piste",
+        "est incurvé autour de la jambe intérieure, hanches vers l'intérieur",
+        "est incurvé vers le mur et se déplace vers l'intérieur"
       ],
       "bonne_reponse": [
         0
@@ -119,10 +124,11 @@
       "enonce": "Vue de face, l'épaule en dedans se fait souvent sur…",
       "choix": [
         "trois pistes, l'antérieur extérieur et le postérieur intérieur alignés",
-        "une seule piste",
-        "deux pistes parfaitement séparées",
-        "quatre pistes",
-        "cinq pistes"
+        "trois pistes, l'antérieur intérieur et le postérieur extérieur alignés",
+        "quatre pistes, aucun membre aligné avec un autre, vu de face",
+        "deux pistes, les deux antérieurs alignés",
+        "trois pistes, les deux antérieurs alignés",
+        "une seule piste, comme en ligne droite"
       ],
       "bonne_reponse": [
         0
@@ -138,9 +144,10 @@
       "choix": [
         "François Robichon de La Guérinière",
         "François Baucher",
-        "Le général L'Hotte",
-        "Nuno Oliveira",
-        "Xénophon"
+        "Le général Alexis L'Hotte",
+        "Antoine de Pluvinel de La Baume, écuyer d'Henri IV",
+        "Le comte Antoine d'Aure",
+        "Gaspard de Saunier"
       ],
       "bonne_reponse": [
         0
@@ -156,9 +163,10 @@
       "choix": [
         "dans la direction de son déplacement",
         "à l'opposé de son déplacement",
-        "seulement à l'encolure",
-        "pas du tout",
-        "vers le mur"
+        "dans la direction de son déplacement, l'encolure seulement",
+        "vers le mur, quel que soit le déplacement",
+        "pas du tout, il reste droit",
+        "à l'opposé, comme en cession à la jambe"
       ],
       "bonne_reponse": [
         0
@@ -176,10 +184,11 @@
       "enonce": "En appuyer, les épaules doivent…",
       "choix": [
         "précéder légèrement les hanches",
-        "suivre les hanches",
-        "rester derrière les hanches",
-        "être sur la même ligne que la queue",
-        "rester sur la piste"
+        "suivre légèrement les hanches",
+        "rester exactement à hauteur des hanches",
+        "rester sur la piste pendant que les hanches se déplacent",
+        "précéder les hanches de toute une longueur",
+        "être en retard sur les hanches, pour les pousser"
       ],
       "bonne_reponse": [
         0
@@ -194,10 +203,11 @@
       "enonce": "Dans le rassembler, le cheval…",
       "choix": [
         "engage ses postérieurs, abaisse ses hanches et allège son avant-main",
-        "allonge son encolure vers le sol",
-        "accélère ses foulées",
-        "raccourcit l'encolure sous l'action des mains",
-        "porte davantage sur les épaules"
+        "engage ses postérieurs, relève ses hanches et charge son avant-main",
+        "allonge ses postérieurs, abaisse ses hanches et charge son avant-main",
+        "engage ses antérieurs, abaisse son encolure et allège ses hanches",
+        "raccourcit son encolure, accélère et allège son avant-main",
+        "étend ses postérieurs en arrière et allège son avant-main"
       ],
       "bonne_reponse": [
         0
@@ -215,10 +225,11 @@
       "enonce": "Un cheval qui ralentit et raccourcit son encolure parce que le cavalier tire…",
       "choix": [
         "n'est pas rassemblé : il est retenu",
-        "est parfaitement rassemblé",
-        "est en extension",
-        "fait une épaule en dedans",
-        "est droit"
+        "est rassemblé, puisqu'il ralentit",
+        "est en extension, l'encolure raccourcie",
+        "est droit et en équilibre sur les hanches",
+        "est rassemblé, s'il reste calme",
+        "est rassemblé, s'il garde la cadence"
       ],
       "bonne_reponse": [
         0
@@ -233,10 +244,11 @@
       "enonce": "Le changement de pied en l'air a lieu…",
       "choix": [
         "pendant le temps de suspension du galop",
-        "au moment où l'antérieur se pose",
-        "à l'arrêt",
-        "au trot",
-        "pendant la phase de pas"
+        "au moment où l'antérieur de tête se pose",
+        "au moment où le postérieur extérieur se pose",
+        "pendant le temps du diagonal, à l'appui",
+        "pendant une foulée de trot intercalée",
+        "juste après un arrêt, au départ"
       ],
       "bonne_reponse": [
         0
@@ -254,10 +266,11 @@
       "enonce": "Avant d'apprendre les changements de pied en l'air, il faut maîtriser…",
       "choix": [
         "des départs au galop précis et un contre-galop établi",
-        "le passage et le piaffer",
-        "les sauts de plus d'un mètre",
-        "le reculer au galop",
-        "la pirouette au trot"
+        "des départs au galop précis et le piaffer",
+        "le passage, le piaffer et le reculer",
+        "un contre-galop établi et des sauts d'un mètre",
+        "un galop allongé rapide et des transitions au trot",
+        "la pirouette au galop et l'appuyer au galop"
       ],
       "bonne_reponse": [
         0
@@ -272,10 +285,11 @@
       "enonce": "Un changement de pied « en retard du postérieur », c'est…",
       "choix": [
         "le cheval change devant, puis derrière une foulée plus tard",
-        "le cheval change derrière avant de changer devant",
-        "le cheval ne change pas du tout",
-        "le cheval change de pied deux fois",
-        "le cheval passe au trot"
+        "le cheval change derrière, puis devant une foulée plus tard",
+        "le cheval change devant et derrière en même temps, sans suspension",
+        "le cheval change derrière seulement, jamais devant",
+        "le cheval change de pied deux fois de suite",
+        "le cheval passe au trot avant de changer"
       ],
       "bonne_reponse": [
         0
@@ -290,10 +304,11 @@
       "enonce": "Un cheval « désuni » galope…",
       "choix": [
         "à gauche devant et à droite derrière (ou l'inverse)",
-        "sur le bon pied devant et derrière",
-        "au contre-galop bien établi",
-        "en suspension prolongée",
-        "en ligne droite sans pied particulier"
+        "à gauche devant et à gauche derrière",
+        "au contre-galop, à droite devant et derrière",
+        "à gauche devant, puis à droite devant la foulée suivante",
+        "sur le bon pied, mais en quatre temps",
+        "sur deux pistes, les hanches en dedans"
       ],
       "bonne_reponse": [
         0
@@ -310,11 +325,12 @@
       "type": "qcm",
       "enonce": "Un cheval droit est un cheval…",
       "choix": [
-        "dont les postérieurs suivent la trace des antérieurs, en ligne droite comme en courbe",
-        "qui garde la tête haute et droite",
-        "qui ne tourne jamais",
-        "dont l'encolure ne se plie jamais",
-        "qui marche le long du mur"
+        "dont les postérieurs suivent les antérieurs, en ligne droite comme en courbe",
+        "dont les postérieurs suivent les antérieurs, en ligne droite seulement",
+        "dont l'encolure reste toujours droite, même sur un cercle",
+        "qui garde la tête haute et bien dans l'axe de son corps",
+        "dont les hanches restent toujours un peu vers l'intérieur",
+        "qui ne s'incurve jamais, ni en ligne droite ni en courbe"
       ],
       "bonne_reponse": [
         0
@@ -332,10 +348,11 @@
       "enonce": "Pour redresser un cheval naturellement de travers, on…",
       "choix": [
         "place les épaules devant les hanches, par exemple avec l'épaule en dedans",
-        "pousse toujours les hanches avec la cravache",
-        "travaille uniquement son côté facile",
-        "le laisse aller de travers le long du mur",
-        "raccourcit fortement une rêne"
+        "place les hanches devant les épaules, par exemple en croupe en dedans",
+        "pousse les hanches vers le mur avec la cravache, à chaque foulée",
+        "travaille uniquement son côté facile, pour ne pas le gêner",
+        "raccourcit fortement la rêne du côté creux pendant tout le travail",
+        "le laisse aller de travers le long du mur, sans intervenir"
       ],
       "bonne_reponse": [
         0
@@ -367,9 +384,10 @@
       "choix": [
         "Le Cadre noir de Saumur",
         "L'École espagnole de Vienne",
-        "La Garde républicaine seule",
-        "Le Haras du Pin",
-        "La FEI"
+        "L'École royale andalouse de Jerez",
+        "La Garde républicaine",
+        "Le Haras national du Pin",
+        "L'École portugaise d'art équestre"
       ],
       "bonne_reponse": [
         0
@@ -385,9 +403,10 @@
       "choix": [
         "les pinces tournées vers l'extérieur",
         "les pinces tournées vers l'intérieur",
-        "les membres trop écartés",
-        "les jarrets rapprochés",
-        "les paturons trop longs"
+        "les membres trop écartés, pinces droites",
+        "les membres trop serrés, pinces droites",
+        "les genoux tournés vers l'intérieur",
+        "les paturons trop longs et couchés"
       ],
       "bonne_reponse": [
         0
@@ -406,9 +425,10 @@
       "choix": [
         "les pinces tournées vers l'intérieur",
         "les pinces tournées vers l'extérieur",
-        "les membres en avant de la verticale",
-        "les boulets portés en avant",
-        "les jarrets écartés"
+        "les membres trop écartés, pinces droites",
+        "les membres trop serrés, pinces droites",
+        "les genoux portés en avant de la verticale",
+        "les jarrets écartés, pinces rapprochées"
       ],
       "bonne_reponse": [
         0
@@ -426,10 +446,11 @@
       "enonce": "Vu de profil, un antérieur « campé » est…",
       "choix": [
         "placé en avant de la verticale",
-        "placé en arrière, sous le corps",
-        "parfaitement vertical",
-        "tourné vers l'extérieur",
-        "plus court que l'autre"
+        "placé en arrière de la verticale, sous le corps",
+        "parfaitement vertical, mais trop écarté",
+        "tourné vers l'extérieur, pince en dehors",
+        "plus court que l'autre antérieur",
+        "placé en arrière, le genou en avant"
       ],
       "bonne_reponse": [
         0
@@ -447,10 +468,11 @@
       "enonce": "Vu de profil, un antérieur « sous lui » est…",
       "choix": [
         "placé en arrière de la verticale, sous le corps",
-        "placé en avant de la verticale",
-        "tourné vers l'intérieur",
-        "plus long que l'autre",
-        "parfaitement vertical"
+        "placé en avant de la verticale, loin du corps",
+        "parfaitement vertical, sous l'épaule",
+        "tourné vers l'intérieur, pince en dedans",
+        "placé en arrière, le genou creusé vers l'arrière",
+        "plus long que l'autre antérieur"
       ],
       "bonne_reponse": [
         0
@@ -466,9 +488,10 @@
       "choix": [
         "jarrets rapprochés et pieds écartés",
         "jarrets écartés et pieds rapprochés",
+        "jarrets et pieds trop rapprochés",
+        "jarrets et pieds trop écartés",
         "postérieurs en avant de la verticale",
-        "croupe plus haute que le garrot",
-        "queue portée basse"
+        "postérieurs en arrière de la verticale"
       ],
       "bonne_reponse": [
         0
@@ -483,10 +506,11 @@
       "enonce": "De profil, la verticale de référence d'un antérieur part…",
       "choix": [
         "du milieu de l'avant-bras et tombe juste derrière le talon",
-        "de la pointe du garrot jusqu'à la pince",
-        "de la nuque jusqu'au sabot",
-        "du coude jusqu'à la pince",
-        "de l'épaule jusqu'au genou seulement"
+        "du milieu de l'avant-bras et tombe juste sur la pince",
+        "du coude et tombe au milieu du sabot",
+        "de la pointe du garrot et tombe juste derrière le talon",
+        "du milieu du genou et tombe devant la pince",
+        "de la pointe du coude et tombe sur la couronne"
       ],
       "bonne_reponse": [
         0
@@ -501,10 +525,11 @@
       "enonce": "Au départ d'un concours, quelle vérification fait-on dans le document d'identification ?",
       "choix": [
         "Le signalement correspond au cheval et les vaccinations sont à jour",
-        "Le nom du cavalier habituel",
-        "Les résultats des concours précédents",
-        "Le prix d'achat du cheval",
-        "La couleur des protections autorisées"
+        "Le signalement correspond au cheval et la ferrure est récente",
+        "Le propriétaire est présent et les vaccinations sont toutes à jour",
+        "Les résultats des concours précédents sont notés",
+        "Le signalement correspond à la licence du cavalier",
+        "Le prix et la date d'achat du cheval sont indiqués"
       ],
       "bonne_reponse": [
         0
@@ -530,10 +555,11 @@
       "enonce": "Dans un document d'identification, le relevé graphique…",
       "choix": [
         "dessine les marques et les épis sur des silhouettes du cheval",
-        "indique le poids du cheval chaque année",
-        "liste les résultats sportifs",
-        "trace le plan de l'écurie",
-        "donne l'arbre généalogique"
+        "liste par écrit la robe, sans aucun dessin",
+        "dessine les cicatrices et la ferrure du cheval sur des silhouettes",
+        "trace l'arbre généalogique sur trois générations",
+        "indique le poids et la taille du cheval chaque année",
+        "dessine les marques blanches seulement, sans les épis ni les cicatrices"
       ],
       "bonne_reponse": [
         0
@@ -548,10 +574,11 @@
       "enonce": "Un plan sanitaire annuel organise…",
       "choix": [
         "vaccins, vermifuges, dentiste et maréchal pour chaque cheval",
-        "les horaires des reprises",
-        "le calendrier des concours",
-        "les achats de selles",
-        "le nettoyage des vans uniquement"
+        "les horaires des reprises et des soins",
+        "vaccins et vermifuges, pour les chevaux malades seulement",
+        "le calendrier des concours et des transports",
+        "les achats de foin, de paille et de granulés pour chaque cheval de l'écurie",
+        "vaccins et ferrures, pour les chevaux de concours seulement"
       ],
       "bonne_reponse": [
         0
@@ -569,10 +596,11 @@
       "enonce": "Pourquoi isoler un cheval qui arrive dans une écurie ?",
       "choix": [
         "Pour éviter d'introduire une maladie contagieuse",
-        "Pour qu'il s'habitue au silence",
-        "Parce que le règlement FFE interdit le contact",
-        "Pour le faire maigrir",
-        "Pour qu'il oublie son ancienne écurie"
+        "Pour qu'il s'habitue au calme et au silence avant de travailler",
+        "Parce que le règlement FFE interdit tout contact",
+        "Pour qu'il oublie son ancienne écurie",
+        "Pour adapter sa ration avant de le mettre au pré",
+        "Pour le faire maigrir avant le travail"
       ],
       "bonne_reponse": [
         0
@@ -588,9 +616,10 @@
       "choix": [
         "Vers 3 ans",
         "Vers 1 an",
+        "Vers 2 ans",
+        "Vers 5 ans",
         "Vers 6 mois",
-        "Vers 8 ans",
-        "Dès qu'il marche"
+        "Vers 7 ans"
       ],
       "bonne_reponse": [
         0
@@ -608,10 +637,11 @@
       "enonce": "Avec un jeune cheval, la priorité est…",
       "choix": [
         "la confiance, le calme et le mouvement en avant, en séances courtes",
-        "les mouvements de haute école",
-        "les sauts de plus en plus hauts",
-        "les longues séances de rassembler",
-        "la compétition le plus tôt possible"
+        "la confiance, le calme et le rassembler, en séances longues et répétées",
+        "le mouvement en avant et les sauts, en séances longues et fréquentes",
+        "la compétition au plus tôt, pour l'habituer",
+        "le rassembler et les airs relevés, en séances courtes",
+        "la soumission, en séances longues et répétées"
       ],
       "bonne_reponse": [
         0
@@ -626,10 +656,11 @@
       "enonce": "Avant un concours important, quand programme-t-on le maréchal-ferrant ?",
       "choix": [
         "Quelques jours avant, pas la veille",
-        "La veille au soir",
-        "Le matin même",
+        "La veille au soir, pour des fers neufs",
+        "Le matin même, juste avant le départ",
         "Juste après le concours seulement",
-        "Un mois avant, pour être tranquille"
+        "Un mois et demi avant, pour être tranquille",
+        "Quelques heures avant l'épreuve"
       ],
       "bonne_reponse": [
         0
@@ -644,10 +675,11 @@
       "enonce": "La détente avant une épreuve doit être…",
       "choix": [
         "adaptée : assez pour échauffer et mettre en main, sans épuiser",
-        "la plus longue possible",
-        "supprimée pour garder de l'énergie",
-        "faite uniquement au galop rapide",
-        "identique pour tous les chevaux"
+        "la plus longue possible, pour fatiguer le cheval avant l'épreuve",
+        "supprimée, pour garder toute l'énergie du cheval pour l'épreuve",
+        "identique pour tous les chevaux, quel que soit leur caractère",
+        "faite uniquement au galop rapide, avec quelques sauts",
+        "courte et intense, avec les plus gros sauts possibles"
       ],
       "bonne_reponse": [
         0
@@ -661,11 +693,12 @@
       "type": "qcm",
       "enonce": "Après le Galop 7, un cavalier peut notamment…",
       "choix": [
-        "accéder à des épreuves de niveau supérieur et à certaines formations professionnelles",
-        "passer un Galop 8 fédéral",
-        "arrêter de licencier son cheval",
-        "monter sans casque",
-        "juger les Galops seul"
+        "accéder à des épreuves de niveau supérieur et à des formations",
+        "juger seul les Galops des autres cavaliers, sans formation",
+        "enseigner contre rémunération, sans aucun autre diplôme",
+        "monter en compétition officielle sans licence fédérale",
+        "encadrer seul un club, sans diplôme d'enseignant d'équitation",
+        "obtenir automatiquement un diplôme d'enseignant d'équitation"
       ],
       "bonne_reponse": [
         0

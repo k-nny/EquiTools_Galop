@@ -15,6 +15,8 @@ OR = (0xB3, 0x83, 0x28)
 OR_FONCE = (0x8F, 0x6A, 0x1D)
 OR_CLAIR = (0xD9, 0xB7, 0x80)
 IVOIRE = (0xFB, 0xF8, 0xF2)
+# Fond des icônes d'app : le charbon des autres applications EquiTools.
+NOIR = CHARBON
 
 SRC = Path(sys.argv[1])
 SORTIE = Path(sys.argv[2])
@@ -23,13 +25,25 @@ SORTIE.mkdir(parents=True, exist_ok=True)
 LOGO = Image.open(SRC / 'logo_equitools.png').convert('RGBA')
 
 
+def _disque_hd():
+    """Logo EquiTools haute définition dans un disque blanc pur (920 px)."""
+    source = Image.open(SRC / 'logo_equitools_hd.png').convert('RGB')
+    # Fond presque blanc (254, 254, 253) ramené au blanc pur.
+    source = source.point(lambda v: 255 if v >= 248 else v)
+    cx, cy, r = 512, 512, 460
+    return source.crop((cx - r, cy - r, cx + r, cy + r)).convert('RGBA')
+
+
+DISQUE_HD = _disque_hd()
+
+
 def police(taille, graisse):
     f = ImageFont.truetype(POLICE, taille)
     f.set_variation_by_axes([graisse])
     return f
 
 
-def rosette(taille, rubans=True):
+def rosette(taille, rubans=True, ruban_interieur=CHARBON):
     """Rosette sur fond transparent, dessinée en 4x puis réduite."""
     s = taille * 4
     img = Image.new('RGBA', (s, s), (0, 0, 0, 0))
@@ -66,7 +80,7 @@ def rosette(taille, rubans=True):
                 (x1 - px * (h - m) - ux * m, y1 - py * (h - m) - uy * m),
                 (x0 - px * (h - m), y0 - py * (h - m)),
             ]
-            d.polygon(interieur, fill=CHARBON)
+            d.polygon(interieur, fill=ruban_interieur)
 
     # Couronne plissée : 28 plis, deux tons d'or.
     plis = 28
@@ -95,10 +109,77 @@ def rosette(taille, rubans=True):
     return img.resize((taille, taille), Image.LANCZOS)
 
 
-def icone_app(taille, fond, echelle=0.92):
+def rosette_trait(taille, echelle=1.0):
+    """Rosette au trait doré, comme les symboles des autres icônes
+    EquiTools (écurie, repère GPS, carrière) : contour plissé et deux rubans
+    dessinés d'un trait d'or, logo EquiTools dans un disque blanc."""
+    s = taille * 4
+    img = Image.new('RGBA', (s, s), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    trait = max(2, int(s * 0.022))
+    cx = s / 2
+    cy = s * (0.5 - 0.09 * echelle)
+    r_ext = s * 0.31 * echelle
+    r_creux = r_ext * 0.88
+
+    # Rubans (dessous) : contour doré, intérieur charbon.
+    for sens in (-1, 1):
+        angle = math.radians(90 + sens * 24)
+        longueur = s * 0.40 * echelle
+        largeur = s * 0.13 * echelle
+        ux, uy = math.cos(angle), math.sin(angle)
+        px, py = -uy, ux
+        x0, y0 = cx + ux * r_ext * 0.4, cy + uy * r_ext * 0.4
+        x1, y1 = x0 + ux * longueur, y0 + uy * longueur
+        h = largeur / 2
+        encoche = largeur * 0.6
+        forme = [
+            (x0 + px * h, y0 + py * h),
+            (x1 + px * h, y1 + py * h),
+            (x1 - ux * encoche, y1 - uy * encoche),
+            (x1 - px * h, y1 - py * h),
+            (x0 - px * h, y0 - py * h),
+        ]
+        d.polygon(forme, fill=CHARBON)
+        d.line(forme + forme[:2], fill=OR, width=trait, joint='curve')
+
+    # Couronne plissée au trait, par-dessus le haut des rubans.
+    plis = 24
+    points = []
+    for k in range(plis):
+        a0 = 2 * math.pi * k / plis - math.pi / 2
+        a1 = 2 * math.pi * (k + 0.5) / plis - math.pi / 2
+        points.append((cx + math.cos(a0) * r_creux, cy + math.sin(a0) * r_creux))
+        points.append((cx + math.cos(a1) * r_ext, cy + math.sin(a1) * r_ext))
+    d.polygon(points, fill=CHARBON)
+    d.line(points + points[:2], fill=OR, width=trait, joint='curve')
+    r_anneau = r_ext * 0.74
+    d.ellipse([cx - r_anneau, cy - r_anneau, cx + r_anneau, cy + r_anneau], outline=OR, width=trait)
+
+    # Disque blanc et logo, comme sur les autres icônes. Le logo vient de la
+    # source haute définition (icône 1024 de Dressage) : il est toujours
+    # réduit, jamais agrandi, pour rester net.
+    r_disque = r_ext * 0.64
+    diametre = int(2 * r_disque)
+    disque = DISQUE_HD.resize((diametre, diametre), Image.LANCZOS)
+    masque = Image.new('L', (diametre * 2, diametre * 2), 0)
+    ImageDraw.Draw(masque).ellipse([0, 0, diametre * 2 - 1, diametre * 2 - 1], fill=255)
+    disque.putalpha(masque.resize((diametre, diametre), Image.LANCZOS))
+    img.alpha_composite(disque, (int(cx - diametre / 2), int(cy - diametre / 2)))
+    # Supersampling 4x puis réduction : traits et logo nets.
+    return img.resize((taille, taille), Image.LANCZOS)
+
+
+def icone_app(taille, fond=NOIR, echelle=1.0, arrondi=False):
+    """Icône d'app sur fond charbon. `arrondi` : coins transparents (icônes
+    web, comme celles des autres apps) ; sinon carré plein (Android et iOS
+    appliquent eux-mêmes leur masque)."""
     img = Image.new('RGBA', (taille, taille), fond + (255,))
-    r = rosette(int(taille * echelle))
-    img.alpha_composite(r, ((taille - r.width) // 2, int((taille - r.height) * 0.62)))
+    img.alpha_composite(rosette_trait(taille, echelle))
+    if arrondi:
+        masque = Image.new('L', (taille * 4, taille * 4), 0)
+        ImageDraw.Draw(masque).rounded_rectangle([0, 0, taille * 4 - 1, taille * 4 - 1], radius=int(taille * 4 * 0.22), fill=255)
+        img.putalpha(masque.resize((taille, taille), Image.LANCZOS))
     return img
 
 
@@ -117,8 +198,8 @@ def logo_horizontal(fond, texte, accent):
     return img
 
 
-# Icône d'app (stores, lanceur) : fond ivoire, sans transparence.
-icone = icone_app(1024, IVOIRE).convert('RGB')
+# Icône d'app (stores, lanceur) : fond noir, sans transparence.
+icone = icone_app(1024).convert('RGB')
 icone.save(SORTIE / 'icon-1024.png')
 
 # Web : favicon et icônes du manifeste.
@@ -128,10 +209,10 @@ favicon = rosette(256, rubans=False)
 favicon.resize((32, 32), Image.LANCZOS).save(web / 'favicon.png')
 favicon.save(SORTIE / 'favicon.ico', sizes=[(16, 16), (32, 32), (48, 48)])
 for t in (192, 512):
-    icone_app(t, IVOIRE).convert('RGB').save(web / 'icons' / f'Icon-{t}.png')
+    icone_app(t, arrondi=True).save(web / 'icons' / f'Icon-{t}.png')
     # Masquable : contenu dans la zone sûre de 80 %.
-    icone_app(t, IVOIRE, echelle=0.72).convert('RGB').save(web / 'icons' / f'Icon-maskable-{t}.png')
-icone_app(180, IVOIRE).convert('RGB').save(SORTIE / 'apple-touch-icon.png')
+    icone_app(t, echelle=0.80).convert('RGB').save(web / 'icons' / f'Icon-maskable-{t}.png')
+icone_app(180).convert('RGB').save(SORTIE / 'apple-touch-icon.png')
 
 # Logo complet, clair et sombre.
 logo_horizontal(IVOIRE, CHARBON, OR_FONCE).convert('RGB').save(SORTIE / 'logo-galop-clair.png')
@@ -142,7 +223,7 @@ rosette(1024).save(SORTIE / 'rosette-transparente.png')
 planche = Image.new('RGB', (1400, 520), (0xED, 0xE6, 0xD6))
 x = 40
 for t in (360, 180, 96, 48):
-    i = icone_app(t, IVOIRE)
+    i = icone_app(t)
     masque = Image.new('L', (t, t), 0)
     ImageDraw.Draw(masque).rounded_rectangle([0, 0, t - 1, t - 1], radius=int(t * 0.22), fill=255)
     planche.paste(i.convert('RGB'), (x, 80 + (360 - t) // 2), masque)

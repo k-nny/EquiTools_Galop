@@ -1,0 +1,338 @@
+{
+ "g6-dents-types": {
+  "pieges": [
+   "Les molaires",
+   "Les prémolaires",
+   "Les crochets",
+   "Les dents de loup",
+   "Les barres"
+  ]
+ },
+ "g6-barres": {
+  "bonne": "Sur les barres, l'espace sans dents de la mâchoire",
+  "pieges": [
+   "Sur les premières prémolaires, au fond de la bouche",
+   "Entre les incisives du haut et du bas",
+   "Contre le palais, au-dessus de la langue",
+   "Derrière les dernières molaires",
+   "Sur les crochets, devant les barres"
+  ]
+ },
+ "g6-dents-lait": {
+  "pieges": [
+   "Vers 3 ans",
+   "Vers 2 ans",
+   "Vers 7 ans",
+   "Vers 4 ans",
+   "Vers 8 ans"
+  ]
+ },
+ "g6-age": {
+  "pieges": [
+   "les molaires : nombre, usure et couleur",
+   "les crochets : taille et position",
+   "les épis : nombre, forme et place sur le front et l'encolure",
+   "la hauteur au garrot et l'épaisseur des crins",
+   "les molaires du fond : forme, usure et aspect de leur surface"
+  ]
+ },
+ "g6-crochets": {
+  "pieges": [
+   "les canines, présentes surtout chez les juments",
+   "les petites prémolaires, appelées dents de loup",
+   "les pointes qui se forment sur les molaires",
+   "les incisives de lait qui ne tombent pas",
+   "les dernières molaires, au fond de la bouche"
+  ]
+ },
+ "g6-pointes": {
+  "pieges": [
+   "des blessures aux barres et une boiterie des deux antérieurs",
+   "une toux sèche et un jetage nasal, surtout le matin",
+   "des blessures aux joues et à la langue, sans gêne avec le mors",
+   "une fourbure des antérieurs par mauvaise mastication",
+   "une mastication plus rapide et plus efficace du foin"
+  ]
+ },
+ "g6-respiratoire-signes": {
+  "pieges": [
+   "une maladie digestive, rarement contagieuse",
+   "une maladie de peau, très contagieuse",
+   "une fourbure débutante",
+   "une tendinite après l'effort",
+   "une simple allergie, toujours sans fièvre"
+  ]
+ },
+ "g6-gale-boue": {
+  "pieges": [
+   "de la teigne",
+   "de la dermite estivale",
+   "une seime",
+   "un javart",
+   "une fourmilière"
+  ]
+ },
+ "g6-teigne": {
+  "pieges": [
+   "contagieuse entre chevaux, mais pas pour l'homme",
+   "non contagieuse, due à une allergie",
+   "causée par les piqûres de moucherons",
+   "due au soleil sur les zones sans pigment",
+   "qui ne touche que le bas des membres"
+  ]
+ },
+ "g6-dermite": {
+  "pieges": [
+   "une réaction aux piqûres de tiques",
+   "un champignon contagieux",
+   "une alimentation trop riche en céréales",
+   "le froid humide sur les paturons",
+   "un frottement de la selle en été"
+  ]
+ },
+ "g6-fourbure": {
+  "pieges": [
+   "une lésion des tendons fléchisseurs à l'arrière du canon",
+   "une infection de la fourchette et de la sole due à l'humidité",
+   "une fêlure de la paroi qui part de la couronne vers le bas",
+   "une inflammation du petit os naviculaire, à l'arrière du pied",
+   "une inflammation de la peau de la couronne due à la boue"
+  ]
+ },
+ "g6-fourbure-posture": {
+  "pieges": [
+   "Le cheval campé, le poids reporté sur les antérieurs",
+   "Un postérieur levé, posé sur la pince",
+   "Le cheval qui gratte le sol et se roule",
+   "Le cheval qui pointe un antérieur en avant",
+   "Le cheval qui piétine sans cesse des postérieurs"
+  ]
+ },
+ "g6-fourbure-cause": {
+  "pieges": [
+   "Un travail régulier au pas sur un sol souple et plat",
+   "Une herbe d'hiver très pauvre ou un manque de céréales",
+   "Un pansage trop fréquent ou trop énergique des membres",
+   "Une ferrure récente, bien posée et bien équilibrée",
+   "Un hiver froid et sec passé au pré avec des abris"
+  ]
+ },
+ "g6-tendinite": {
+  "pieges": [
+   "une fourbure des antérieurs",
+   "une molette au-dessus du boulet",
+   "une suros sur le canon",
+   "une gale de boue des paturons",
+   "un javart à la couronne"
+  ]
+ },
+ "g6-tendinite-prevention": {
+  "pieges": [
+   "Un travail toujours sur sol dur",
+   "Un travail toujours en terrain profond",
+   "Un échauffement court et intense",
+   "Pas de détente, pour éviter la fatigue",
+   "Des galops longs dès la sortie du box"
+  ]
+ },
+ "g6-contre-galop": {
+  "pieges": [
+   "galoper sans le vouloir sur le pied extérieur",
+   "galoper volontairement sur le pied intérieur",
+   "changer de pied volontairement à chaque foulée",
+   "galoper volontairement sur deux pistes",
+   "galoper volontairement désuni"
+  ]
+ },
+ "g6-contre-galop-pli": {
+  "pieges": [
+   "vers la gauche, selon la courbe",
+   "droit, sans aucun pli",
+   "vers la droite, puis vers la gauche à chaque foulée",
+   "vers la gauche, vers l'intérieur du manège",
+   "vers la gauche, l'encolure seulement"
+  ]
+ },
+ "g6-contre-galop-progression": {
+  "pieges": [
+   "une boucle profonde jusqu'à la ligne du milieu",
+   "un cercle de 10 m au contre-galop",
+   "une serpentine de 5 boucles",
+   "une volte de 6 m au contre-galop",
+   "un cercle de 20 m au contre-galop"
+  ]
+ },
+ "g6-epaule-dedans-def": {
+  "pieges": [
+   "les hanches qui quittent la piste vers l'intérieur",
+   "les épaules qui restent sur la piste, les hanches en dedans",
+   "la tête seule qui se tourne vers l'intérieur",
+   "les épaules et les hanches qui quittent la piste ensemble",
+   "les épaules qui se tournent vers le mur"
+  ]
+ },
+ "g6-appuyer-vs-cession": {
+  "pieges": [
+   "En appuyer, le cheval est incurvé à l'opposé du déplacement",
+   "En appuyer, le cheval se déplace sans avancer",
+   "En appuyer, les membres ne se croisent jamais",
+   "En cession, le cheval est incurvé vers le déplacement",
+   "Il n'y a aucune différence, seulement le nom"
+  ]
+ },
+ "g6-impulsion-lateral": {
+  "pieges": [
+   "d'aller le plus de côté possible",
+   "de croiser les membres le plus possible à chaque pas",
+   "de ralentir pour mieux contrôler",
+   "de baisser la tête du cheval",
+   "de garder le cheval parfaitement droit et immobile"
+  ]
+ },
+ "g6-enrenement": {
+  "pieges": [
+   "maintenir la tête du cheval très haute pendant le travail",
+   "forcer la tête du cheval à rester à la verticale",
+   "remplacer la chambrière pour entretenir l'impulsion",
+   "empêcher le cheval de sortir du cercle de longe",
+   "punir un cheval qui tire trop fort sur la longe"
+  ]
+ },
+ "g6-enrenement-regle": {
+  "pieges": [
+   "Dès le début de la séance, sans détente, le plus court possible",
+   "Après la détente, directement le plus court possible",
+   "Avant la détente, d'abord long, sans le modifier ensuite",
+   "Uniquement au galop, assez court pour tenir la tête",
+   "À la fin de la séance, pendant le retour au calme"
+  ]
+ },
+ "g6-trace": {
+  "bonne": "d'arriver droit et au centre de chaque obstacle, à cadence régulière",
+  "pieges": [
+   "de passer au plus court partout, quitte à arriver en biais",
+   "d'arriver droit sur chaque obstacle, en accélérant",
+   "d'arriver au centre de chaque obstacle, en coupant les tournants",
+   "de changer de pied le moins souvent possible",
+   "de sauter chaque obstacle en biais pour gagner du temps"
+  ]
+ },
+ "g6-cross-descente": {
+  "pieges": [
+   "accélère, se penche en avant et rend les rênes",
+   "régule l'allure, se penche en avant et lâche les jambes",
+   "se met debout dans les étriers, jambes tendues",
+   "garde la même allure et se couche sur l'encolure pour l'alléger",
+   "lâche les rênes et les jambes pour laisser le cheval choisir"
+  ]
+ },
+ "g6-fosse": {
+  "pieges": [
+   "au fond du fossé, pour en juger la largeur",
+   "le bord du fossé, juste devant",
+   "les antérieurs du cheval",
+   "le ciel, pour se grandir",
+   "le sol devant le cheval"
+  ]
+ },
+ "g6-gilet": {
+  "pieges": [
+   "Un casque seul, le gilet est seulement conseillé",
+   "Des éperons, en plus du casque",
+   "Un gilet airbag, sans casque",
+   "Un casque et des gants",
+   "Une cravache courte, en plus du casque"
+  ]
+ },
+ "g6-selle-francais": {
+  "pieges": [
+   "Le Trotteur Français",
+   "Le Percheron",
+   "Le Camargue",
+   "Le Mérens",
+   "Le Cob normand"
+  ]
+ },
+ "g6-trait": {
+  "pieges": [
+   "des races françaises de sport",
+   "des races françaises de course",
+   "des races françaises de poneys",
+   "des races ibériques de selle",
+   "des races françaises de selle légère"
+  ]
+ },
+ "g6-anglo-arabe": {
+  "pieges": [
+   "du Selle Français et de l'Arabe",
+   "du Pur-sang et du Selle Français",
+   "du Barbe et de l'Arabe",
+   "du Pur-sang et du Trotteur",
+   "du Lusitanien et de l'Arabe"
+  ]
+ },
+ "g6-gestation": {
+  "pieges": [
+   "9 mois",
+   "10 mois",
+   "12 mois",
+   "13 mois",
+   "8 mois"
+  ]
+ },
+ "g6-colostrum": {
+  "bonne": "Le premier lait lui apporte ses défenses immunitaires",
+  "pieges": [
+   "Le premier lait l'aide surtout à se réchauffer",
+   "La jument n'a plus de lait après quelques heures",
+   "Téter l'aide surtout à apprendre à marcher",
+   "Le premier lait lui fait pousser ses dents de lait",
+   "Le premier lait lui apporte l'eau dont il manque"
+  ]
+ },
+ "g6-hongre": {
+  "pieges": [
+   "un jeune mâle de moins de 3 ans",
+   "un étalon approuvé pour la reproduction",
+   "un mâle âgé qui ne sert plus",
+   "une jument qui n'a jamais pouliné",
+   "un mâle cryptorchide"
+  ]
+ },
+ "g6-sevrage": {
+  "pieges": [
+   "Vers 1 mois",
+   "Vers 3 mois",
+   "Vers 1 an",
+   "Vers 18 mois",
+   "Vers 2 ans"
+  ]
+ },
+ "g6-besoins-fondamentaux": {
+  "pieges": [
+   "un box spacieux, des céréales chaque jour et une couverture",
+   "des congénères, des céréales à volonté et un box spacieux",
+   "du fourrage à volonté, un box individuel et de la solitude",
+   "de la liberté de mouvement, des friandises et un cavalier",
+   "un pré, des congénères et une ration de céréales chaque jour"
+  ]
+ },
+ "g6-tic": {
+  "pieges": [
+   "à un excès de fourrage, de liberté et de contacts",
+   "à une ferrure trop légère ou mal équilibrée",
+   "à un excès de travail en extérieur, en groupe",
+   "à une ration trop riche en foin de bonne qualité",
+   "à un manque de sel, uniquement en été"
+  ]
+ },
+ "g6-seance": {
+  "pieges": [
+   "travail principal, détente, retour au calme",
+   "détente, retour au calme, travail principal",
+   "détente, travail principal, puis galop final sans pas ni étirement",
+   "retour au calme, travail principal, détente",
+   "travail principal intense, puis détente courte et retour au box"
+  ]
+ }
+}

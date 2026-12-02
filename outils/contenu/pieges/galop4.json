@@ -1,0 +1,341 @@
+{
+ "g4-identification": {
+  "bonne": "Un document d'identification et une puce, enregistrés au SIRE",
+  "pieges": [
+   "Un document d'identification seul, sans puce électronique",
+   "Une puce seule, sans document d'identification",
+   "Un tatouage et une carte enregistrée au SIRE",
+   "Un document d'identification et un marquage au fer",
+   "Une licence FFE et une puce électronique, enregistrées au SIRE"
+  ]
+ },
+ "g4-puce-place": {
+  "pieges": [
+   "Dans l'encolure, côté droit, dans son tiers moyen",
+   "Dans l'encolure, côté gauche, près du garrot",
+   "Dans l'encolure, côté gauche, près de la tête",
+   "Sous la crinière, côté droit, près du garrot",
+   "Derrière l'oreille gauche, sous la peau"
+  ]
+ },
+ "g4-sire": {
+  "pieges": [
+   "La FFE (Fédération française d'équitation)",
+   "La FEI (Fédération équestre internationale)",
+   "La SHF (Société hippique française)",
+   "Le SECF (Société d'encouragement à l'élevage du cheval français)",
+   "France Galop (société mère des courses au galop)"
+  ]
+ },
+ "g4-signalement": {
+  "pieges": [
+   "sa robe, ses marques, sa taille et son caractère",
+   "sa race, sa taille, son âge et son propriétaire",
+   "sa robe, ses marques, ses aplombs et ses allures",
+   "son caractère, ses habitudes et ses vices",
+   "sa robe, sa ferrure, ses vaccins et ses soins"
+  ]
+ },
+ "g4-epis": {
+  "pieges": [
+   "des tourbillons de poils, qui changent avec la mue",
+   "des cicatrices, stables toute la vie",
+   "des marques blanches, qui grandissent avec l'âge",
+   "des zones de peau rose, sans poils",
+   "des poils blancs, mêlés à la robe"
+  ]
+ },
+ "g4-abattage": {
+  "bonne": "S'il est exclu ou non de la consommation humaine",
+  "pieges": [
+   "S'il peut ou non être vendu à l'étranger",
+   "S'il a été ou non vacciné contre le tétanos",
+   "S'il peut ou non concourir en compétition",
+   "S'il est exclu ou non de la reproduction",
+   "La date prévue de sa réforme"
+  ]
+ },
+ "g4-tetanos": {
+  "pieges": [
+   "Il est obligatoire pour monter en club",
+   "Il protège aussi de la grippe équine et de la rhinopneumonie",
+   "Le cheval y est sensible, mais seulement au pré",
+   "Il n'est utile que pour les chevaux ferrés",
+   "Il évite la contagion entre les chevaux d'une même écurie"
+  ]
+ },
+ "g4-vermifuge": {
+  "pieges": [
+   "Vermifuger tous les mois, toute l'année",
+   "Changer de produit à chaque fois, sans analyse",
+   "Doubler la dose habituelle pour être sûr de l'effet",
+   "Vermifuger seulement les chevaux qui maigrissent",
+   "Faire une prise de sang chaque année, puis traiter si besoin"
+  ]
+ },
+ "g4-dentiste": {
+  "pieges": [
+   "Environ tous les 3 ans",
+   "Environ tous les 5 ans",
+   "Environ une fois par mois",
+   "Environ tous les 3 mois",
+   "Seulement à l'achat du cheval"
+  ]
+ },
+ "g4-marechal": {
+  "pieges": [
+   "Toutes les 2 à 3 semaines environ",
+   "Tous les 3 à 4 mois environ",
+   "Tous les 6 mois environ",
+   "Une fois par an environ",
+   "Seulement quand un fer est perdu"
+  ]
+ },
+ "g4-parer": {
+  "pieges": [
+   "poser un fer neuf et le clouer sur la paroi",
+   "graisser la paroi pour la nourrir et l'assouplir",
+   "curer la sole et la fourchette en profondeur",
+   "râper la paroi pour la rendre lisse et brillante",
+   "couper les poils du paturon et des fanons au ciseau"
+  ]
+ },
+ "g4-boiterie": {
+  "pieges": [
+   "se baisse quand le membre douloureux se pose",
+   "se relève quand le membre sain se pose",
+   "tourne vers le membre douloureux à chaque pas",
+   "reste immobile, seule la croupe s'abaisse",
+   "bat de gauche à droite à chaque foulée"
+  ]
+ },
+ "g4-observer-boiterie": {
+  "pieges": [
+   "au pas en main, en ligne droite, sur un sol mou",
+   "au galop monté, en cercle, sur le sable",
+   "au trot en main, en cercle serré, sur un sol profond",
+   "à l'arrêt, de profil, sur un sol plat",
+   "au trot monté, en ligne droite, dans l'herbe haute"
+  ]
+ },
+ "g4-coliques": {
+  "pieges": [
+   "Il tousse, a le nez qui coule et de la fièvre",
+   "Il boite d'un membre et a une chaleur au sabot",
+   "Il mange vite, boit beaucoup et se roule après le travail",
+   "Il se gratte contre les murs et perd ses crins",
+   "Il bâille souvent, tique et mâche le bois du box"
+  ]
+ },
+ "g4-coliques-que-faire": {
+  "pieges": [
+   "donne du foin pour faire repartir l'intestin",
+   "le fait trotter longtemps pour débloquer l'intestin",
+   "lui donne un antidouleur de la pharmacie",
+   "lui donne un grand seau d'eau froide",
+   "le laisse se rouler autant qu'il veut au box"
+  ]
+ },
+ "g4-eau": {
+  "pieges": [
+   "Souvent entre 5 et 10 litres, davantage par forte chaleur",
+   "Souvent entre 80 et 120 litres, même au repos",
+   "Souvent entre 20 et 50 litres, moins par forte chaleur",
+   "Souvent entre 2 et 5 litres, l'herbe fournit le reste",
+   "Toujours 10 litres environ, en toute saison"
+  ]
+ },
+ "g4-ration-base": {
+  "pieges": [
+   "les céréales (orge, avoine)",
+   "les granulés complets",
+   "les compléments minéraux",
+   "les aliments floconnés",
+   "les carottes et les pommes"
+  ]
+ },
+ "g4-repas-fractionnes": {
+  "bonne": "Son estomac est petit et digère mal les gros repas",
+  "pieges": [
+   "Son estomac est très grand mais se vide lentement",
+   "Parce qu'il rumine longuement entre deux repas",
+   "Parce que son intestin est trop court",
+   "Pour qu'il boive moins entre les repas",
+   "Pour économiser de la nourriture"
+  ]
+ },
+ "g4-route-droite": {
+  "pieges": [
+   "respecte le Code de la route et circule sur la gauche",
+   "circule sur la gauche, face aux voitures, comme un piéton",
+   "peut circuler sur le trottoir s'il est assez large",
+   "respecte le Code de la route, sauf les feux",
+   "circule au milieu de la voie pour être vu"
+  ]
+ },
+ "g4-route-visible": {
+  "pieges": [
+   "porte un gilet sombre pour ne pas effrayer les chevaux",
+   "porte un équipement réfléchissant, l'éclairage est inutile",
+   "accélère pour rester moins longtemps sur la route",
+   "circule au milieu de la chaussée pour être vu",
+   "n'a besoin de rien s'il reste sur le bas-côté"
+  ]
+ },
+ "g4-traverser": {
+  "pieges": [
+   "traverse un par un, chacun à son rythme",
+   "traverse en une seule fois, ensemble, au trot",
+   "traverse en deux groupes, au pas",
+   "traverse un par un, au galop",
+   "attend qu'un automobiliste arrête la circulation"
+  ]
+ },
+ "g4-sortie": {
+  "pieges": [
+   "du nom des chevaux et de leur ferrure",
+   "de l'heure de départ seulement",
+   "de l'itinéraire seulement, pas de l'heure",
+   "de la météo prévue et du niveau du groupe",
+   "de rien, si l'on part en groupe"
+  ]
+ },
+ "g4-trousse": {
+  "pieges": [
+   "Un téléphone chargé, une selle de rechange, un seau et une éponge",
+   "Une couverture d'hiver, un seau de granulés et un licol",
+   "Une trousse de secours, un mors de rechange, une étrille et une brosse",
+   "Un seau, une éponge, un cure-pied et une brosse",
+   "Une carte, une boussole et une couverture séchante"
+  ]
+ },
+ "g4-secours": {
+  "pieges": [
+   "Le 17 (ou le 115)",
+   "Le 119 (ou le 116)",
+   "Le 115 seulement",
+   "Le numéro du club en premier",
+   "Le vétérinaire en premier"
+  ]
+ },
+ "g4-echappe": {
+  "pieges": [
+   "part au galop derrière lui pour le rattraper au plus vite",
+   "se disperse au trot dans le pré pour l'encercler",
+   "continue au pas, sans s'arrêter, pour ne pas l'affoler",
+   "fait demi-tour vers l'écurie au trot, tous ensemble",
+   "crie et agite les bras pour l'arrêter dans sa course"
+  ]
+ },
+ "g4-descente": {
+  "pieges": [
+   "au pas, en travers de la pente, buste en avant",
+   "au trot, droit dans la pente, buste en avant",
+   "au pas, en zigzag serré, rênes tendues",
+   "au galop, droit dans la pente, en équilibre",
+   "au pas, droit dans la pente, couché sur l'encolure"
+  ]
+ },
+ "g4-longe-triangle": {
+  "pieges": [
+   "au centre du cercle, à hauteur de la croupe du cheval",
+   "au centre du cercle, devant la tête du cheval",
+   "sur le cercle, juste derrière le cheval",
+   "hors du cercle, à hauteur de l'épaule du cheval",
+   "au centre du cercle, dos tourné au cheval"
+  ]
+ },
+ "g4-chambriere": {
+  "pieges": [
+   "remplacer les rênes pour diriger la tête",
+   "remplacer les jambes, en touchant le cheval à chaque foulée",
+   "frapper le cheval qui ne répond pas",
+   "remplacer la voix pour ralentir le cheval",
+   "mesurer le diamètre du cercle"
+  ]
+ },
+ "g4-longe-changer": {
+  "bonne": "Pour faire travailler les deux côtés de la même façon",
+  "pieges": [
+   "Pour fatiguer le cheval plus vite et le rendre calme",
+   "Pour démêler la longe et la chambrière entre deux tours",
+   "Pour reposer le bras de la personne qui tient la longe",
+   "Pour obliger le cheval à changer de pied au galop",
+   "Parce que le cheval s'ennuie à tourner du même côté"
+  ]
+ },
+ "g4-arret-carre": {
+  "pieges": [
+   "droit, immobile, le cheval en appui sur ses antérieurs",
+   "droit, la tête haute, après quelques pas de recul",
+   "légèrement incurvé, immobile, sur trois membres",
+   "obtenu en tirant fort, le cheval immobile",
+   "suivi aussitôt d'un départ au trot"
+  ]
+ },
+ "g4-transition-lettre": {
+  "bonne": "prépare avant et demande quand son corps arrive à la lettre",
+  "pieges": [
+   "prépare avant et demande quand la tête du cheval passe la lettre",
+   "demande sans préparer, quand son corps arrive à la lettre",
+   "prépare à la lettre et demande quelques foulées après",
+   "demande dès qu'il voit la lettre, sans préparer",
+   "prépare avant et demande quand les postérieurs passent la lettre"
+  ]
+ },
+ "g4-parcours-reco": {
+  "pieges": [
+   "mémoriser l'ordre et tester la solidité de chaque barre",
+   "choisir les obstacles à sauter et ceux à éviter",
+   "mesurer la hauteur des obstacles avec ses mains",
+   "repérer les tracés et déplacer les barres qui semblent mal placées",
+   "échauffer le cheval en le menant en main"
+  ]
+ },
+ "g4-changement-pied-parcours": {
+  "pieges": [
+   "garder le même pied pendant tout le parcours",
+   "passer au trot à chaque tournant",
+   "galoper à faux dans les tournants pour s'équilibrer",
+   "s'arrêter avant chaque changement de direction",
+   "changer de pied à chaque foulée"
+  ]
+ },
+ "g4-tournants": {
+  "pieges": [
+   "faire gagner du temps sans le moindre risque de faute",
+   "améliorer l'équilibre du cheval juste avant l'abord",
+   "faire arriver le cheval trop lentement sur l'obstacle",
+   "obliger le cheval à changer de pied avant le saut",
+   "allonger la foulée du cheval juste avant l'obstacle"
+  ],
+  "bonne": "faire arriver le cheval de travers : refus ou faute"
+ },
+ "g4-cloture": {
+  "pieges": [
+   "La clôture électrique bien visible",
+   "La lice en bois",
+   "Le ruban électrique large",
+   "La haie vive dense",
+   "La lisse en PVC"
+  ]
+ },
+ "g4-litiere": {
+  "pieges": [
+   "propre, humide, épaisse, curée chaque semaine",
+   "propre, sèche, fine, changée chaque mois",
+   "sèche, épaisse, curée une fois par semaine",
+   "humide et fine, pour rafraîchir les pieds",
+   "faite de foin, pour qu'il mange la nuit"
+  ]
+ },
+ "g4-tics": {
+  "pieges": [
+   "des boiteries (fourbure, naviculaire)",
+   "des maladies de peau (gale, teigne)",
+   "des problèmes de dents (surdents)",
+   "une meilleure condition physique",
+   "des sabots plus durs"
+  ]
+ }
+}

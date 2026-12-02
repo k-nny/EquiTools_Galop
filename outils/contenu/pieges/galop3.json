@@ -1,0 +1,319 @@
+{
+ "g3-ganache": {
+  "bonne": "l'arrière arrondi de la mâchoire inférieure",
+  "pieges": [
+   "l'avant arrondi de la mâchoire inférieure",
+   "le creux situé au-dessus de l'œil",
+   "le dessous de la gorge, sous l'encolure",
+   "le haut de la tête, entre les oreilles",
+   "le bord épais de la lèvre inférieure"
+  ]
+ },
+ "g3-nuque": {
+  "pieges": [
+   "Juste devant les oreilles, là où passe le frontal",
+   "À la base de l'encolure, devant le garrot",
+   "Sous la gorge, là où passe la sous-gorge",
+   "Au milieu de l'encolure, sous la crinière",
+   "Au-dessus des yeux, là où tombe le toupet"
+  ]
+ },
+ "g3-jarret": {
+  "pieges": [
+   "de l'antérieur, entre l'avant-bras et le canon",
+   "du postérieur, entre la cuisse et la jambe",
+   "du postérieur, entre le canon et le paturon",
+   "de l'antérieur, entre l'épaule et le bras",
+   "du postérieur, entre la croupe et la cuisse"
+  ]
+ },
+ "g3-grasset": {
+  "bonne": "sur le postérieur, à l'avant de la cuisse, près du ventre",
+  "pieges": [
+   "sur l'antérieur, à l'arrière du genou",
+   "sur le postérieur, à l'arrière de la cuisse, sous la fesse",
+   "sur le postérieur, entre le canon et le paturon",
+   "sur l'antérieur, à la pointe du coude",
+   "sur le postérieur, au sommet de la croupe"
+  ]
+ },
+ "g3-boulet": {
+  "pieges": [
+   "Le genou",
+   "La couronne",
+   "Le jarret",
+   "Le grasset",
+   "Le coude"
+  ]
+ },
+ "g3-hanche": {
+  "pieges": [
+   "le grasset",
+   "la pointe de la fesse",
+   "le rein",
+   "le sacrum",
+   "le flanc"
+  ]
+ },
+ "g3-flanc": {
+  "pieges": [
+   "Au poitrail, entre les deux épaules",
+   "À l'encolure, sous la crinière",
+   "Au ventre, juste derrière le coude",
+   "Au passage de sangle, sous les côtes",
+   "Au garrot, entre les omoplates"
+  ]
+ },
+ "g3-fourchette": {
+  "pieges": [
+   "la sole",
+   "la ligne blanche",
+   "la barre",
+   "la paroi",
+   "le glome"
+  ]
+ },
+ "g3-ligne-blanche": {
+  "bonne": "la jonction entre la paroi et la sole",
+  "pieges": [
+   "la jonction entre la paroi et la couronne",
+   "la jonction entre la sole et la fourchette",
+   "la bordure claire en haut de la paroi",
+   "le sillon au centre de la fourchette",
+   "la jonction entre la barre et la fourchette"
+  ]
+ },
+ "g3-paroi-pousse": {
+  "pieges": [
+   "un centimètre par an",
+   "un centimètre par semaine",
+   "un millimètre par mois",
+   "cinq centimètres par mois",
+   "trois centimètres par an"
+  ]
+ },
+ "g3-pince": {
+  "pieges": [
+   "l'arrière du sabot",
+   "le côté du sabot",
+   "le dessous du sabot",
+   "le haut du sabot, sous la couronne",
+   "le milieu de la fourchette"
+  ]
+ },
+ "g3-temperature": {
+  "pieges": [
+   "Environ 36,5 à 37,5 °C",
+   "Environ 38,5 à 39,5 °C",
+   "Environ 39,5 à 40,5 °C",
+   "Environ 35,5 à 36,5 °C",
+   "Environ 40 à 41 °C"
+  ]
+ },
+ "g3-bonne-sante": {
+  "pieges": [
+   "Œil vif, poil piqué, il mange peu mais boit bien",
+   "Œil mi-clos, poil brillant, il boit beaucoup plus que d'habitude",
+   "Poil terne et piqué, il mange mais maigrit",
+   "Il gratte le sol, se couche et regarde son flanc",
+   "Il transpire au repos et respire vite"
+  ]
+ },
+ "g3-apres-travail": {
+  "bonne": "marcher au pas, rênes longues, jusqu'à respirer calmement",
+  "pieges": [
+   "rentrer au box tout de suite, sous une couverture épaisse",
+   "boire un grand seau d'eau froide d'un coup",
+   "être douché à l'eau froide sur le dos aussitôt",
+   "recevoir sa ration de céréales aussitôt",
+   "trotter encore quelques minutes, rênes courtes, pour sécher"
+  ]
+ },
+ "g3-hiver-sechage": {
+  "bonne": "doit être séché (paille, couverture séchante) avant le repos",
+  "pieges": [
+   "peut rester mouillé, il sèche mieux seul au box",
+   "doit être douché à l'eau chaude puis laissé ainsi",
+   "doit être tondu pour sécher plus vite",
+   "doit être mis au pré pour sécher au vent",
+   "doit être couvert d'une couverture imperméable aussitôt"
+  ]
+ },
+ "g3-fourrage": {
+  "pieges": [
+   "des concentrés, base de la ration",
+   "des fourrages, complément de la ration",
+   "des compléments, à donner en petite quantité",
+   "des concentrés, à donner après le travail",
+   "des fibres réservées aux poulains"
+  ]
+ },
+ "g3-concentres-exces": {
+  "pieges": [
+   "une gourme ou une toux",
+   "des crevasses ou de la gale",
+   "une conjonctivite ou un larmoiement",
+   "des vers ou des poux",
+   "une tendinite ou une suros"
+  ]
+ },
+ "g3-galop-juste": {
+  "pieges": [
+   "à droite, l'antérieur droit plus en avant",
+   "à gauche, l'antérieur droit plus en avant",
+   "à droite, l'antérieur gauche plus en avant",
+   "à gauche, le postérieur gauche plus en arrière",
+   "à gauche, les deux antérieurs ensemble"
+  ]
+ },
+ "g3-reperer-pied": {
+  "bonne": "En jetant un œil à l'épaule : l'intérieure avance plus",
+  "pieges": [
+   "En jetant un œil à l'épaule : l'extérieure avance plus",
+   "En se penchant pour voir les postérieurs",
+   "En regardant l'encolure : elle penche vers l'intérieur",
+   "En écoutant le rythme des sabots",
+   "En sentant de quel côté la selle bascule"
+  ]
+ },
+ "g3-aide-galop": {
+  "pieges": [
+   "jambe droite à la sangle, jambe gauche un peu en arrière",
+   "jambe gauche en arrière, jambe droite en avant de la sangle",
+   "les deux jambes à la sangle, sans différence",
+   "jambe gauche en avant de la sangle, jambe droite à la sangle",
+   "les deux jambes un peu en arrière de la sangle"
+  ]
+ },
+ "g3-preparer-galop": {
+  "pieges": [
+   "au trot enlevé, en ligne droite",
+   "au trot assis, en ligne droite, en accélérant",
+   "au trot enlevé, dans un tournant",
+   "au pas, rênes longues, en ligne droite",
+   "au trot enlevé, en accélérant le trot"
+  ]
+ },
+ "g3-aides-naturelles": {
+  "pieges": [
+   "Jambes, mains, cravache, voix",
+   "Éperons, mains, assiette, voix",
+   "Jambes, rênes, assiette, cravache",
+   "Jambes, mains, martingale, voix",
+   "Assiette, éperons, jambes, voix"
+  ]
+ },
+ "g3-rene-ouverture": {
+  "bonne": "s'écarte du côté où l'on tourne, sans tirer en arrière",
+  "pieges": [
+   "s'écarte du côté opposé au tournant, sans tirer",
+   "tire vers la hanche, du côté où l'on tourne",
+   "s'écarte du côté où l'on tourne en tirant en arrière",
+   "se rapproche de l'encolure, du côté où l'on tourne",
+   "remonte vers le menton du cavalier"
+  ]
+ },
+ "g3-rene-appui": {
+  "bonne": "s'appuie contre l'encolure sans la franchir",
+  "pieges": [
+   "s'écarte de l'encolure vers l'extérieur",
+   "passe par-dessus l'encolure, de l'autre côté",
+   "tire vers l'arrière, vers la hanche extérieure",
+   "lâche le contact pour libérer l'épaule",
+   "descend sous l'encolure, vers le poitrail"
+  ]
+ },
+ "g3-serpentine": {
+  "bonne": "on redresse le cheval, puis on change d'incurvation et de main",
+  "pieges": [
+   "on garde la même incurvation et la même main jusqu'au bout",
+   "on change de main, mais on garde la même incurvation",
+   "on change d'incurvation, mais on garde la même main",
+   "on fait une volte avant de changer d'incurvation et de main",
+   "on marque un arrêt, puis on change d'incurvation et de main"
+  ]
+ },
+ "g3-boucle": {
+  "pieges": [
+   "s'écarte de la piste puis y revient, en changeant de main",
+   "traverse jusqu'à la ligne du milieu et change de main",
+   "s'écarte de la piste et revient par une volte",
+   "se fait sur toute la largeur, sans changer de main",
+   "s'écarte de la piste par une demi-volte"
+  ]
+ },
+ "g3-cercle-rond": {
+  "pieges": [
+   "il est rond, le cheval incurvé vers l'extérieur",
+   "il longe la piste quelques mètres à chaque tour",
+   "il touche les quatre côtés de la carrière",
+   "il rétrécit un peu à chaque tour",
+   "il est rond, le cheval droit comme sur une ligne"
+  ],
+  "bonne": "il est rond, le cheval incurvé selon la courbe"
+ },
+ "g3-enchainement": {
+  "bonne": "une cadence régulière et le regard vers l'obstacle suivant",
+  "pieges": [
+   "une cadence rapide et le regard vers l'obstacle suivant",
+   "une cadence régulière et le regard sur la barre",
+   "une cadence de plus en plus lente avant chaque saut",
+   "de s'asseoir au fond de la selle entre les sauts",
+   "de raccourcir les rênes au maximum entre les sauts"
+  ]
+ },
+ "g3-refus": {
+  "pieges": [
+   "reste calme et repart aussitôt de très près, sans élan",
+   "fait un cercle et revient beaucoup plus vite, en tapant fort",
+   "punit le cheval devant l'obstacle avant de repartir",
+   "change d'obstacle pour éviter un nouveau refus",
+   "fait reculer le cheval devant l'obstacle"
+  ]
+ },
+ "g3-presenter": {
+  "pieges": [
+   "trotte devant sa tête, en ligne droite, longe courte et tendue",
+   "trotte à hauteur de sa croupe, en le poussant",
+   "trotte à hauteur de son épaule, en cercle autour de soi",
+   "trotte à hauteur de son épaule, longe très courte sous le menton",
+   "marche à côté de lui pendant qu'il trotte en longe"
+  ]
+ },
+ "g3-demi-tour-main": {
+  "pieges": [
+   "en le tirant vers soi, de son côté",
+   "en passant derrière lui pour le faire tourner",
+   "en se plaçant devant sa tête et en reculant",
+   "en le faisant pivoter sur ses antérieurs",
+   "en s'arrêtant puis en tirant la longe"
+  ]
+ },
+ "g3-reculer-main": {
+  "pieges": [
+   "se place à côté de son épaule et tire la longe vers le bas",
+   "se place derrière lui et le pousse à la croupe",
+   "se place face à lui et tire doucement la longe vers soi, en reculant",
+   "se place à côté de lui et pousse son encolure",
+   "se place face à lui et secoue la longe vers le haut"
+  ]
+ },
+ "g3-groupe": {
+  "pieges": [
+   "On accélère pour passer vite, puis on salue",
+   "On passe au trot en s'écartant largement",
+   "On s'arrête au milieu du chemin pour le laisser passer",
+   "On continue à la même allure, bien groupés",
+   "On ralentit au pas et on passe en file sans rien dire"
+  ]
+ },
+ "g3-barrieres": {
+  "pieges": [
+   "la laisse ouverte pour le retour",
+   "la referme seulement s'il y a des animaux",
+   "la laisse ouverte si le pré est vide",
+   "la laisse ouverte si le guide passe en dernier",
+   "la signale au propriétaire en rentrant"
+  ]
+ }
+}

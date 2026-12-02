@@ -20,10 +20,11 @@
       "enonce": "Combien de vertèbres cervicales compte le cheval ?",
       "choix": [
         "7",
+        "6",
+        "8",
         "5",
         "12",
-        "18",
-        "24"
+        "18"
       ],
       "bonne_reponse": [
         0
@@ -41,10 +42,11 @@
       "enonce": "Combien de vertèbres dorsales a en général un cheval ?",
       "choix": [
         "18",
-        "7",
+        "15",
         "12",
-        "6",
-        "24"
+        "20",
+        "24",
+        "7"
       ],
       "bonne_reponse": [
         0
@@ -62,7 +64,8 @@
         "au garrot",
         "à la croupe",
         "au flanc",
-        "au poitrail"
+        "au sacrum",
+        "au dos"
       ],
       "bonne_reponse": [
         0
@@ -77,10 +80,11 @@
       "enonce": "Combien d'os compte environ le squelette du cheval ?",
       "choix": [
         "Environ 205",
-        "Environ 100",
+        "Environ 150",
+        "Environ 250",
         "Environ 300",
-        "Environ 50",
-        "Environ 500"
+        "Environ 180",
+        "Environ 120"
       ],
       "bonne_reponse": [
         0
@@ -95,10 +99,11 @@
       "enonce": "D'où vient principalement la propulsion du cheval ?",
       "choix": [
         "Des postérieurs, qui poussent la masse vers l'avant",
-        "Des antérieurs, qui tirent le corps",
-        "De l'encolure, qui balance",
-        "De la queue, qui équilibre",
-        "Du dos seul"
+        "Des antérieurs, qui tirent la masse vers l'avant",
+        "De l'encolure, qui balance la masse vers l'avant",
+        "Des postérieurs, qui retiennent la masse vers l'arrière",
+        "Du dos, qui ondule et pousse la masse",
+        "Des antérieurs, qui soulèvent la masse vers le haut"
       ],
       "bonne_reponse": [
         0
@@ -117,9 +122,10 @@
       "choix": [
         "Sur les antérieurs",
         "Sur les postérieurs",
-        "À parts égales sur les quatre",
-        "Sur le membre gauche",
-        "Sur la colonne"
+        "À parts égales sur les quatre membres",
+        "Sur les membres du côté gauche",
+        "Sur les deux membres d'un diagonal",
+        "Sur le dos et la croupe"
       ],
       "bonne_reponse": [
         0
@@ -137,7 +143,8 @@
         "les os entre eux",
         "les muscles entre eux",
         "la peau aux muscles",
-        "les sabots aux os"
+        "les os au sabot",
+        "les nerfs aux muscles"
       ],
       "bonne_reponse": [
         0
@@ -152,10 +159,11 @@
       "enonce": "Un cheval qui travaille en s'étirant vers l'avant et vers le bas…",
       "choix": [
         "renforce les muscles de son dos et porte mieux le cavalier",
-        "se fatigue inutilement le dos",
-        "perd son impulsion à coup sûr",
-        "creuse le dos",
-        "s'abîme les antérieurs"
+        "relâche les muscles de son dos et porte moins bien le cavalier",
+        "renforce les muscles de son encolure seulement",
+        "creuse le dos et porte mieux la tête",
+        "fatigue son dos et charge ses antérieurs",
+        "renforce les muscles de son dos mais perd toute impulsion"
       ],
       "bonne_reponse": [
         0
@@ -170,10 +178,11 @@
       "enonce": "Quelle devise du général L'Hotte résume l'équitation française ?",
       "choix": [
         "« Calme, en avant et droit »",
-        "« Haut, fort et léger »",
-        "« Vite, droit et loin »",
+        "« Calme, léger et droit »",
+        "« Calme, en avant et léger »",
+        "« En avant, rond et léger »",
         "« Rassembler, céder, rendre »",
-        "« Assis, debout, en équilibre »"
+        "« Calme, droit et rassemblé »"
       ],
       "bonne_reponse": [
         0
@@ -191,10 +200,11 @@
       "enonce": "« En avant », dans la devise de L'Hotte, veut dire…",
       "choix": [
         "qu'il se porte franchement en avant aux jambes, de lui-même",
-        "que le cheval va le plus vite possible",
-        "que le cavalier se penche en avant",
-        "que le cheval porte sa tête en avant",
-        "que le cheval ne recule jamais"
+        "qu'il va le plus vite possible dès qu'on le touche des jambes",
+        "qu'il porte son poids sur les antérieurs",
+        "que le cavalier garde le buste en avant",
+        "qu'il se porte franchement en avant sous l'action des rênes",
+        "qu'il étend l'encolure en avant en permanence"
       ],
       "bonne_reponse": [
         0
@@ -209,10 +219,11 @@
       "enonce": "Sur un cercle à main gauche, le cheval doit être incurvé…",
       "choix": [
         "vers la gauche, de la nuque à la queue, selon la courbe",
-        "vers la droite",
-        "seulement de l'encolure vers la gauche",
-        "pas du tout, bien droit",
-        "vers l'extérieur du cercle"
+        "vers la gauche, l'encolure seulement, le corps restant droit",
+        "vers la droite, de la nuque à la queue, contre la courbe",
+        "vers la gauche, la nuque droite et le reste plié",
+        "pas du tout, bien droit de la nuque à la queue",
+        "vers la droite, l'encolure seulement"
       ],
       "bonne_reponse": [
         0
@@ -230,10 +241,11 @@
       "enonce": "Pour incurver le cheval sur un cercle, la jambe intérieure…",
       "choix": [
         "agit à la sangle : le cheval s'incurve autour d'elle",
-        "agit très en arrière pour pousser les hanches",
-        "ne fait rien",
-        "tire le cheval vers l'intérieur",
-        "remonte vers la selle"
+        "agit en arrière de la sangle pour déplacer les hanches",
+        "reste passive, seule la jambe extérieure agit",
+        "agit en avant de la sangle pour ouvrir l'épaule",
+        "se décolle pour laisser le cheval tourner",
+        "agit très en arrière pour retenir la croupe"
       ],
       "bonne_reponse": [
         0
@@ -247,11 +259,12 @@
       "type": "qcm",
       "enonce": "Un cheval « cassé » à l'encolure sur un cercle…",
       "choix": [
-        "plie seulement l'encolure et laisse partir ses épaules ou ses hanches",
-        "est blessé à l'encolure",
-        "a l'encolure parfaitement droite",
-        "est bien incurvé",
-        "galope à faux"
+        "plie seulement l'encolure et laisse fuir épaules ou hanches",
+        "plie tout le corps, sauf l'encolure, sur la courbe",
+        "garde l'encolure droite et plie seulement les hanches vers l'intérieur",
+        "est incurvé régulièrement de la nuque à la queue",
+        "s'est blessé à l'encolure en tournant trop court",
+        "porte la tête trop haut et creuse le dos dans le tournant"
       ],
       "bonne_reponse": [
         0
@@ -265,11 +278,12 @@
       "type": "qcm",
       "enonce": "Dans une cession à la jambe, le cheval…",
       "choix": [
-        "avance et se déplace de côté, presque droit, avec un léger pli opposé au déplacement",
-        "est incurvé dans la direction du déplacement",
-        "se déplace de côté sans avancer",
-        "tourne sur ses épaules",
-        "recule en biais"
+        "avance et se déplace de côté, presque droit, léger pli opposé",
+        "avance et se déplace de côté, incurvé vers le déplacement",
+        "se déplace de côté sans avancer, presque droit",
+        "avance droit, sans se déplacer de côté",
+        "recule et se déplace de côté, presque droit",
+        "pivote sur ses antérieurs, les hanches autour"
       ],
       "bonne_reponse": [
         0
@@ -288,9 +302,10 @@
       "choix": [
         "vers la droite",
         "vers la gauche",
-        "en arrière",
+        "vers la gauche, en reculant",
         "en cercle à gauche",
-        "vers l'avant seulement"
+        "vers la droite, en reculant",
+        "en avant seulement"
       ],
       "bonne_reponse": [
         0
@@ -304,11 +319,12 @@
       "type": "qcm",
       "enonce": "Un changement de pied par le trot consiste à…",
       "choix": [
-        "repasser quelques foulées au trot puis repartir au galop sur l'autre pied",
-        "changer de pied pendant la suspension",
-        "s'arrêter puis repartir au galop",
-        "galoper à faux jusqu'au coin",
-        "passer au pas quelques foulées"
+        "repasser quelques foulées au trot, puis repartir sur l'autre pied",
+        "repasser quelques foulées au pas, puis repartir sur l'autre pied",
+        "changer de pied pendant la suspension, sans trotter",
+        "repasser au trot, puis repartir sur le même pied",
+        "s'arrêter, puis repartir au galop sur l'autre pied",
+        "galoper à faux jusqu'au coin, puis trotter"
       ],
       "bonne_reponse": [
         0
@@ -327,9 +343,10 @@
       "choix": [
         "quelques foulées de pas",
         "quelques foulées de trot",
-        "un arrêt prolongé",
-        "un temps de suspension",
-        "une volte au galop"
+        "un arrêt de quelques secondes",
+        "le temps de suspension du galop",
+        "une volte au galop",
+        "quelques pas de reculer"
       ],
       "bonne_reponse": [
         0
@@ -344,10 +361,11 @@
       "enonce": "Allonger le trot, c'est…",
       "choix": [
         "agrandir les foulées sans accélérer le rythme",
-        "faire des foulées plus rapides et plus courtes",
-        "passer au galop",
-        "trotter plus vite en levant la tête",
-        "trotter assis"
+        "accélérer le rythme sans agrandir les foulées",
+        "agrandir les foulées en accélérant le rythme",
+        "raccourcir les foulées en gardant le rythme",
+        "étendre l'encolure en gardant les mêmes foulées",
+        "passer du trot assis au trot enlevé"
       ],
       "bonne_reponse": [
         0
@@ -364,11 +382,12 @@
       "type": "qcm",
       "enonce": "Un cheval qui « court » quand on lui demande d'allonger…",
       "choix": [
-        "accélère ses foulées au lieu de les agrandir et tombe sur les épaules",
-        "allonge parfaitement",
-        "passe au rassembler",
-        "se met au contre-galop",
-        "s'arrête"
+        "accélère ses foulées au lieu de les agrandir",
+        "agrandit ses foulées sans accélérer",
+        "ralentit ses foulées en les agrandissant",
+        "passe au galop au lieu d'allonger",
+        "raccourcit ses foulées et se rassemble",
+        "part au contre-galop dans le coin"
       ],
       "bonne_reponse": [
         0
@@ -383,10 +402,11 @@
       "enonce": "Une détente sert d'abord à…",
       "choix": [
         "échauffer et décontracter le cheval avant le travail",
-        "fatiguer le cheval pour qu'il soit calme",
-        "faire sauter les plus gros obstacles",
-        "travailler les exercices les plus difficiles",
-        "rien, c'est facultatif"
+        "fatiguer le cheval pour qu'il soit calme ensuite",
+        "travailler d'abord les exercices les plus difficiles",
+        "faire sauter les obstacles les plus hauts du jour",
+        "échauffer le cavalier seulement",
+        "refroidir le cheval après le travail"
       ],
       "bonne_reponse": [
         0
@@ -401,10 +421,11 @@
       "enonce": "Au galop de parcours, une foulée de cheval mesure environ…",
       "choix": [
         "3,50 m",
-        "2 m",
+        "2,50 m",
+        "4,50 m",
+        "3 m",
         "5 m",
-        "1,50 m",
-        "7 m"
+        "2 m"
       ],
       "bonne_reponse": [
         0
@@ -424,7 +445,8 @@
         "7 m",
         "3,50 m",
         "10,50 m",
-        "5 m",
+        "5,50 m",
+        "8,50 m",
         "14 m"
       ],
       "bonne_reponse": [
@@ -446,7 +468,8 @@
         "1 foulée",
         "3 foulées",
         "4 foulées",
-        "Aucune, c'est un saut de puce"
+        "1 foulée et demie",
+        "5 foulées"
       ],
       "bonne_reponse": [
         0
@@ -461,10 +484,11 @@
       "enonce": "En marchant une distance à pied, une foulée de cheval correspond à environ…",
       "choix": [
         "4 pas d'homme",
-        "1 pas d'homme",
         "2 pas d'homme",
-        "8 pas d'homme",
-        "10 pas d'homme"
+        "3 pas d'homme",
+        "6 pas d'homme",
+        "5 pas d'homme",
+        "8 pas d'homme"
       ],
       "bonne_reponse": [
         0
@@ -479,10 +503,11 @@
       "enonce": "Pendant le saut, les mains du cavalier…",
       "choix": [
         "avancent le long de l'encolure pour laisser le cheval s'étendre",
-        "restent fixes sur le garrot, rênes tendues",
-        "remontent vers le visage",
-        "tirent pour soulever l'avant-main",
-        "lâchent complètement les rênes"
+        "restent fixes au garrot, rênes tendues, pour soutenir",
+        "remontent vers le visage pour aider le cheval à monter",
+        "reculent vers les hanches pour soulever l'avant-main",
+        "avancent en lâchant complètement les rênes sur l'encolure",
+        "s'écartent largement de l'encolure pour équilibrer le cheval"
       ],
       "bonne_reponse": [
         0
@@ -497,10 +522,11 @@
       "enonce": "« Partir avant son cheval » à l'obstacle, c'est…",
       "choix": [
         "jeter le buste en avant avant que le cheval ne décolle",
-        "arriver trop tôt dans la ligne",
-        "anticiper le parcours en regardant loin",
-        "partir au galop avant le signal",
-        "allonger les foulées dans la ligne"
+        "jeter le buste en arrière avant que le cheval ne décolle",
+        "rester assis jusqu'à ce que le cheval retombe",
+        "arriver trop tôt dans la ligne, au galop",
+        "jeter le buste en avant après la réception",
+        "regarder l'obstacle suivant avant d'avoir sauté"
       ],
       "bonne_reponse": [
         0
@@ -515,10 +541,11 @@
       "enonce": "Quelle plaie demande l'avis rapide d'un vétérinaire ?",
       "choix": [
         "Une plaie profonde près d'une articulation ou d'un tendon",
-        "Une petite écorchure superficielle sur la croupe",
-        "Une piqûre d'insecte isolée",
-        "Quelques poils arrachés",
-        "Une égratignure déjà sèche"
+        "Une écorchure superficielle sur la croupe",
+        "Une piqûre d'insecte isolée qui gonfle un peu et démange",
+        "Une égratignure déjà sèche sur le haut de l'encolure",
+        "Quelques poils arrachés au passage de sangle",
+        "Une petite coupure superficielle sur le dos"
       ],
       "bonne_reponse": [
         0
@@ -532,11 +559,12 @@
       "type": "qcm",
       "enonce": "Premiers soins sur une petite plaie superficielle :",
       "choix": [
-        "nettoyer à l'eau propre puis désinfecter avec un produit adapté",
-        "appliquer de la graisse à sabots",
-        "frotter avec l'étrille",
-        "laisser sale pour qu'elle croûte",
-        "couvrir de foin"
+        "nettoyer à l'eau propre, puis désinfecter avec un produit adapté",
+        "désinfecter à l'alcool pur, sans nettoyer la plaie avant",
+        "nettoyer à l'eau propre, puis couvrir de graisse à sabots",
+        "laisser la plaie sale pour qu'une croûte se forme plus vite",
+        "frotter à l'étrille pour enlever la terre autour de la plaie",
+        "nettoyer à l'eau savonneuse et laisser sécher le savon dessus"
       ],
       "bonne_reponse": [
         0
@@ -551,10 +579,11 @@
       "enonce": "Pouls d'un cheval adulte au repos ?",
       "choix": [
         "Environ 28 à 40 battements par minute",
-        "Environ 60 à 80",
-        "Environ 10 à 15",
-        "Environ 100 à 120",
-        "Environ 45 à 55"
+        "Environ 50 à 60 battements par minute",
+        "Environ 60 à 80 battements par minute",
+        "Environ 15 à 20 battements par minute",
+        "Environ 90 à 110 battements par minute",
+        "Environ 45 à 55 battements par minute"
       ],
       "bonne_reponse": [
         0
@@ -572,10 +601,11 @@
       "enonce": "Fréquence respiratoire d'un cheval adulte au repos ?",
       "choix": [
         "Environ 8 à 16 mouvements par minute",
-        "Environ 30 à 40",
-        "Environ 2 à 4",
-        "Environ 50 à 60",
-        "Environ 20 à 30"
+        "Environ 20 à 30 mouvements par minute",
+        "Environ 30 à 40 mouvements par minute",
+        "Environ 2 à 4 mouvements par minute",
+        "Environ 4 à 6 mouvements par minute",
+        "Environ 50 à 60 mouvements par minute"
       ],
       "bonne_reponse": [
         0
@@ -593,10 +623,11 @@
       "enonce": "Pour prendre la température d'un cheval, on se place…",
       "choix": [
         "sur le côté, près de la croupe, jamais juste derrière",
-        "juste derrière lui, face à la queue",
-        "devant sa tête",
-        "sous le ventre",
-        "à genoux derrière les postérieurs"
+        "juste derrière lui, bien dans l'axe de la queue",
+        "accroupi derrière les postérieurs, pour bien voir",
+        "sur le côté, accroupi sous le ventre du cheval",
+        "juste derrière lui, en tenant la queue bien haute",
+        "à côté de la tête, en tendant le bras vers la queue"
       ],
       "bonne_reponse": [
         0
@@ -611,10 +642,11 @@
       "enonce": "Lequel de ces facteurs augmente les besoins alimentaires d'un cheval ?",
       "choix": [
         "Un travail plus long et plus intense",
-        "Une semaine de repos au box",
-        "Un temps doux et sec",
-        "Une baisse du travail",
-        "Un box plus grand"
+        "Une semaine de repos complet au box",
+        "Un temps doux, sec et sans vent",
+        "Une baisse du travail pendant l'hiver",
+        "Un box plus grand et mieux aéré",
+        "Une tonte complète en plein été"
       ],
       "bonne_reponse": [
         0
@@ -628,11 +660,12 @@
       "type": "qcm",
       "enonce": "Pour savoir si la ration convient, on surveille…",
       "choix": [
-        "l'état corporel : ni côtes saillantes, ni dépôts de graisse",
-        "la couleur des crins",
-        "la longueur des sabots",
-        "la vitesse à laquelle il boit",
-        "le nombre de hennissements"
+        "l'état corporel : ni côtes saillantes, ni graisse",
+        "la couleur des crins et l'éclat du poil au soleil",
+        "la longueur des sabots et la pousse des crins",
+        "la vitesse à laquelle il boit et mange sa ration",
+        "le poids de ses crottins chaque matin et chaque soir",
+        "son humeur au moment du repas et pendant le travail"
       ],
       "bonne_reponse": [
         0
@@ -647,10 +680,11 @@
       "enonce": "Pour transporter un cheval en van, on protège surtout…",
       "choix": [
         "ses membres (guêtres ou bandes de transport) et sa queue",
-        "ses yeux avec des œillères",
-        "son dos avec une selle",
-        "ses oreilles avec un bonnet",
-        "ses dents avec un protège-dents"
+        "ses yeux (œillères) et ses oreilles (bonnet)",
+        "son dos (selle) et son garrot (tapis)",
+        "ses membres (cloches aux antérieurs) et ses yeux (œillères)",
+        "sa tête (bonnet) et son dos (couverture)",
+        "sa queue seulement, les membres restent libres pour s'équilibrer"
       ],
       "bonne_reponse": [
         0
@@ -666,9 +700,10 @@
       "choix": [
         "ferme la barre arrière d'abord, puis on attache la tête",
         "attache la tête d'abord, puis on ferme la barre arrière",
-        "laisse le cheval libre dans le van",
-        "monte derrière le cheval pour le pousser",
-        "attache la tête très court au plancher"
+        "attache la tête très court, puis on ferme le pont",
+        "ferme le pont d'abord, puis on attache la tête",
+        "laisse le cheval libre, sans l'attacher",
+        "passe derrière le cheval pour fermer la barre seul"
       ],
       "bonne_reponse": [
         0
@@ -685,11 +720,12 @@
       "type": "qcm",
       "enonce": "Sur un long trajet en van, on prévoit…",
       "choix": [
-        "des pauses régulières avec de l'eau à proposer",
-        "de ne jamais s'arrêter pour arriver vite",
-        "un gros repas de céréales au départ",
-        "de fermer toutes les aérations",
-        "de rouler le plus vite possible"
+        "des pauses régulières, avec de l'eau à proposer",
+        "un trajet sans arrêt, pour arriver plus vite",
+        "un gros repas de céréales juste avant le départ",
+        "des aérations fermées contre les courants d'air",
+        "de rouler vite sur l'autoroute pour abréger",
+        "un seau d'eau laissé devant lui pendant le trajet"
       ],
       "bonne_reponse": [
         0
@@ -714,11 +750,12 @@
       "type": "qcm",
       "enonce": "Sur le terrain de détente d'un concours, on…",
       "choix": [
-        "respecte le sens de circulation et ne saute que les obstacles prévus, dans le bon sens",
-        "saute tous les obstacles dans les deux sens",
-        "traverse librement en diagonale au galop",
-        "s'arrête au milieu pour discuter",
-        "fait sauter son cheval le plus possible"
+        "respecte la circulation et ne saute que les obstacles prévus, dans le bon sens",
+        "saute tous les obstacles du terrain, dans un sens ou dans l'autre",
+        "respecte le sens de circulation, mais saute les obstacles dans les deux sens",
+        "traverse en diagonale au galop entre les obstacles des autres",
+        "s'arrête au milieu du terrain pour régler son matériel tranquillement",
+        "saute les obstacles prévus, mais à contresens de la circulation"
       ],
       "bonne_reponse": [
         0
@@ -735,8 +772,9 @@
         "à droite du cavalier",
         "à gauche du cavalier",
         "au milieu de la barre",
-        "derrière l'obstacle",
-        "n'importe où"
+        "à gauche, le blanc étant à droite",
+        "de n'importe quel côté",
+        "à droite pour les verticaux seulement"
       ],
       "bonne_reponse": [
         0

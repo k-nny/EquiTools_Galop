@@ -1,0 +1,356 @@
+{
+ "g1-allures-pas": {
+  "pieges": [
+   "sautée, à 4 temps",
+   "marchée, à 2 temps",
+   "marchée, à 3 temps",
+   "sautée, à 3 temps",
+   "sautée, à 2 temps"
+  ]
+ },
+ "g1-allures-trot": {
+  "pieges": [
+   "marchée, à 2 temps, par diagonaux",
+   "sautée, à 2 temps, par latéraux",
+   "sautée, à 4 temps, par diagonaux",
+   "marchée, à 4 temps, par latéraux",
+   "sautée, à 3 temps, par diagonaux"
+  ]
+ },
+ "g1-allures-galop": {
+  "bonne": "sautée, à 3 temps, avec une suspension",
+  "pieges": [
+   "sautée, à 2 temps, avec une suspension",
+   "marchée, à 3 temps, sans suspension",
+   "sautée, à 4 temps, sans suspension",
+   "sautée, à 3 temps, sans suspension",
+   "marchée, à 4 temps, avec une suspension"
+  ]
+ },
+ "g1-allure-marchee": {
+  "bonne": "Le cheval a toujours au moins un pied au sol",
+  "pieges": [
+   "Le cheval pose ses membres deux par deux",
+   "Le cheval a toujours ses quatre pieds au sol",
+   "Le cheval n'a qu'un seul pied au sol à la fois",
+   "Le cheval avance sans balancer l'encolure",
+   "Les deux membres d'un diagonal se posent ensemble"
+  ]
+ },
+ "g1-robe-alezan": {
+  "pieges": [
+   "Bai",
+   "Bai clair",
+   "Isabelle",
+   "Louvet",
+   "Rouan"
+  ]
+ },
+ "g1-robe-bai": {
+  "pieges": [
+   "Alezan brûlé",
+   "Alezan",
+   "Isabelle",
+   "Noir pangaré",
+   "Louvet"
+  ]
+ },
+ "g1-robe-gris": {
+  "bonne": "naît foncé et blanchit avec l'âge",
+  "pieges": [
+   "naît blanc et fonce avec l'âge",
+   "garde la même couleur toute sa vie",
+   "naît blanc et le reste toute sa vie",
+   "naît gris et devient noir en vieillissant",
+   "naît pie et devient uni avec l'âge"
+  ]
+ },
+ "g1-robe-noir": {
+  "bonne": "Le noir n'a aucun reflet roux, même au bout du nez",
+  "pieges": [
+   "Le noir a les crins plus clairs que le corps",
+   "Le bai foncé n'a jamais les membres noirs",
+   "Le noir a toujours au moins une balzane",
+   "Le bai foncé a toujours une liste en tête",
+   "On les distingue seulement à la couleur des sabots"
+  ]
+ },
+ "g1-herbivore": {
+  "pieges": [
+   "Ruminant : il remâche l'herbe avalée",
+   "Granivore : il mange surtout des grains",
+   "Omnivore : il mange un peu de tout",
+   "Frugivore : il mange surtout des fruits",
+   "Foliovore : il mange surtout des feuilles"
+  ]
+ },
+ "g1-estomac": {
+  "pieges": [
+   "Il a quatre estomacs comme la vache",
+   "Son intestin est court pour sa taille",
+   "Il ne digère que lorsqu'il bouge",
+   "Son estomac ne travaille que la nuit",
+   "Il ne mâche pas, il avale tout rond"
+  ]
+ },
+ "g1-oreilles-couchees": {
+  "pieges": [
+   "de l'attention à ce qui se passe derrière",
+   "de la détente ou de la somnolence",
+   "de la curiosité ou de l'intérêt",
+   "de la peur juste avant de s'enfuir",
+   "de la douleur au dos uniquement"
+  ]
+ },
+ "g1-proie": {
+  "pieges": [
+   "se figer puis attaquer",
+   "s'approcher pour sentir",
+   "ruer sur place",
+   "se coucher pour se cacher",
+   "hennir pour appeler les autres"
+  ]
+ },
+ "g1-vision": {
+  "bonne": "Juste derrière lui et juste devant son nez",
+  "pieges": [
+   "Sur ses deux côtés, au niveau des épaules",
+   "Juste au-dessus de sa tête et sous son ventre",
+   "Devant lui, au-delà de quelques mètres",
+   "Derrière lui seulement, jamais devant",
+   "Devant son nez seulement, jamais derrière"
+  ]
+ },
+ "g1-garrot": {
+  "bonne": "la saillie entre l'encolure et le dos",
+  "pieges": [
+   "le haut de la croupe, au-dessus des hanches",
+   "la pointe de l'épaule, devant le poitrail",
+   "la saillie entre le dos et la croupe",
+   "le dessus de la nuque, derrière les oreilles",
+   "le creux du dos, sous la selle"
+  ]
+ },
+ "g1-chanfrein": {
+  "pieges": [
+   "Le front",
+   "La ganache",
+   "Le bout du nez",
+   "La nuque",
+   "Le toupet"
+  ]
+ },
+ "g1-anterieurs": {
+  "pieges": [
+   "les membres de derrière",
+   "les membres du côté gauche",
+   "les membres du côté droit",
+   "les deux membres d'un diagonal",
+   "les membres du côté montoir"
+  ]
+ },
+ "g1-crins": {
+  "pieges": [
+   "La crinière et la queue seulement",
+   "La crinière, les fanons et la barbe",
+   "La queue, les poils des oreilles et la barbe",
+   "Tous les poils longs, y compris les cils",
+   "La crinière seule, de la nuque au garrot"
+  ]
+ },
+ "g1-etrille": {
+  "pieges": [
+   "Les parties osseuses : tête, membres, garrot",
+   "Tout le corps, en insistant sur la tête et les membres",
+   "L'encolure et la tête, puis les membres",
+   "Les membres d'abord, puis le dos et la croupe",
+   "Le dos et la croupe seulement, là où passe la selle"
+  ]
+ },
+ "g1-cure-pied": {
+  "pieges": [
+   "De la pince vers le talon",
+   "De la paroi vers la fourchette",
+   "En tournant autour de la fourchette",
+   "Du talon vers la fourchette",
+   "D'un talon à l'autre, en travers"
+  ]
+ },
+ "g1-noeud-attache": {
+  "bonne": "Pour le libérer d'un geste s'il panique",
+  "pieges": [
+   "Pour qu'il serre plus fort si le cheval tire",
+   "Pour que le cheval ne puisse pas le défaire",
+   "Pour qu'il se défasse seul si le cheval tire",
+   "Pour attacher le cheval sans longe",
+   "Pour attacher deux chevaux au même anneau"
+  ]
+ },
+ "g1-hauteur-attache": {
+  "bonne": "À hauteur du garrot environ, longe assez courte",
+  "pieges": [
+   "À hauteur du genou environ, longe assez longue",
+   "Au ras du sol, pour qu'il puisse brouter",
+   "À hauteur du garrot, longe très longue",
+   "Le plus haut possible, longe courte et bien tendue",
+   "À hauteur du poitrail, longe jusqu'au sol"
+  ]
+ },
+ "g1-eau": {
+  "pieges": [
+   "Un seau d'eau propre par jour",
+   "De l'eau propre après chaque repas",
+   "De l'eau seulement après le travail",
+   "Deux seaux le matin, deux le soir",
+   "De l'eau tiède, en hiver seulement"
+  ]
+ },
+ "g1-foin": {
+  "bonne": "De l'herbe fauchée puis séchée",
+  "pieges": [
+   "Des tiges de céréales séchées",
+   "De l'herbe fauchée et ensilée humide",
+   "Des granulés d'herbe compressée",
+   "De l'herbe fraîche coupée le matin",
+   "Des tiges de céréales après battage"
+  ]
+ },
+ "g1-mener-cote": {
+  "bonne": "à gauche, au niveau de son épaule",
+  "pieges": [
+   "à gauche, devant sa tête, face à lui",
+   "à droite, au niveau de sa croupe",
+   "à gauche, au niveau de sa croupe",
+   "devant lui, la longe bien tendue",
+   "à gauche, en arrière de la selle"
+  ]
+ },
+ "g1-filet": {
+  "pieges": [
+   "À faire avancer et accélérer le cheval",
+   "À maintenir la tête du cheval haute",
+   "À diriger le cheval, mais pas à freiner",
+   "À ralentir le cheval, mais pas à tourner",
+   "À attacher le cheval à l'anneau"
+  ]
+ },
+ "g1-sangle": {
+  "pieges": [
+   "À régler la longueur des étriers",
+   "À tenir le mors dans la bouche",
+   "À fixer les étrivières à la selle",
+   "À relier la selle à la croupière",
+   "À protéger le ventre du cheval"
+  ]
+ },
+ "g1-etriers": {
+  "bonne": "Du bout des doigts à l'aisselle, bras tendu",
+  "pieges": [
+   "Du coude au bout des doigts, bras plié",
+   "Du poignet à l'aisselle, bras tendu",
+   "De l'épaule au bout des doigts, bras levé",
+   "Du bout des doigts au coude, bras tendu",
+   "De la hanche au genou du cavalier"
+  ]
+ },
+ "g1-monter-cote": {
+  "pieges": [
+   "Du côté droit",
+   "Du côté du mur",
+   "Du côté où le cheval regarde",
+   "Du côté hors montoir",
+   "Du côté opposé à la longe"
+  ]
+ },
+ "g1-monter": {
+  "pieges": [
+   "La muserolle",
+   "Le tapis de selle",
+   "La têtière",
+   "La croupière",
+   "Les fers"
+  ]
+ },
+ "g1-avancer": {
+  "pieges": [
+   "ses rênes",
+   "sa voix",
+   "son buste",
+   "sa cravache",
+   "ses talons tournés en dehors"
+  ]
+ },
+ "g1-arreter": {
+  "pieges": [
+   "se penche en avant et tire sur les rênes",
+   "se grandit et ouvre les doigts sur les rênes",
+   "se penche en arrière et lâche les rênes",
+   "serre les jambes et ferme les doigts",
+   "baisse les mains et arrondit le dos"
+  ]
+ },
+ "g1-tourner": {
+  "pieges": [
+   "regarde à droite et ouvre la rêne gauche",
+   "regarde à gauche et ouvre la rêne droite",
+   "regarde devant et tire la rêne droite",
+   "regarde à droite et serre la jambe droite",
+   "regarde à droite et lâche la rêne droite"
+  ]
+ },
+ "g1-position": {
+  "pieges": [
+   "L'oreille, le coude, le genou et le talon",
+   "Le nez, l'épaule, le genou et la pointe du pied",
+   "L'oreille, la main, la hanche et le genou",
+   "L'épaule, le coude, la main et le genou",
+   "Le menton, la main, le genou et la pointe du pied"
+  ]
+ },
+ "g1-talons": {
+  "pieges": [
+   "Un peu plus haut que la pointe des pieds",
+   "À la même hauteur que la pointe des pieds",
+   "Nettement plus haut, pointes vers le bas",
+   "Collés au cheval, pointes en dehors",
+   "Enfoncés au fond des étriers"
+  ]
+ },
+ "g1-main-gauche": {
+  "bonne": "avoir l'intérieur du manège à sa gauche",
+  "pieges": [
+   "avoir le mur du manège à sa gauche",
+   "tourner dans le sens des aiguilles d'une montre",
+   "tenir les deux rênes dans la main gauche",
+   "avoir la lice à sa gauche",
+   "être sur le grand côté de gauche"
+  ]
+ },
+ "g1-distance": {
+  "pieges": [
+   "Au moins une demi-longueur de cheval",
+   "Au moins un mètre",
+   "Au moins cinq longueurs de cheval",
+   "Exactement deux mètres",
+   "La longueur d'un grand côté"
+  ]
+ },
+ "g1-ffe": {
+  "pieges": [
+   "La Fédération équestre internationale (FEI)",
+   "L'Institut français du cheval et de l'équitation (IFCE)",
+   "La Société hippique française (SHF)",
+   "Le ministère chargé des Sports",
+   "L'École nationale d'équitation (ENE)"
+  ]
+ },
+ "g1-tenue": {
+  "pieges": [
+   "Des baskets avec une semelle épaisse",
+   "Des boots ou des bottes souples, sans aucun talon",
+   "Des chaussures de randonnée crantées",
+   "Des bottes de pluie larges, à semelle crantée",
+   "Des chaussures de ville à talon haut"
+  ]
+ }
+}

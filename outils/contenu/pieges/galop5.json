@@ -1,0 +1,352 @@
+{
+ "g5-cervicales": {
+  "pieges": [
+   "6",
+   "8",
+   "5",
+   "12",
+   "18"
+  ]
+ },
+ "g5-dorsales": {
+  "pieges": [
+   "15",
+   "12",
+   "20",
+   "24",
+   "7"
+  ]
+ },
+ "g5-lombaires": {
+  "pieges": [
+   "au garrot",
+   "à la croupe",
+   "au flanc",
+   "au sacrum",
+   "au dos"
+  ]
+ },
+ "g5-os-nombre": {
+  "pieges": [
+   "Environ 150",
+   "Environ 250",
+   "Environ 300",
+   "Environ 180",
+   "Environ 120"
+  ]
+ },
+ "g5-moteur": {
+  "pieges": [
+   "Des antérieurs, qui tirent la masse vers l'avant",
+   "De l'encolure, qui balance la masse vers l'avant",
+   "Des postérieurs, qui retiennent la masse vers l'arrière",
+   "Du dos, qui ondule et pousse la masse",
+   "Des antérieurs, qui soulèvent la masse vers le haut"
+  ]
+ },
+ "g5-repartition": {
+  "pieges": [
+   "Sur les postérieurs",
+   "À parts égales sur les quatre membres",
+   "Sur les membres du côté gauche",
+   "Sur les deux membres d'un diagonal",
+   "Sur le dos et la croupe"
+  ]
+ },
+ "g5-tendons": {
+  "pieges": [
+   "les os entre eux",
+   "les muscles entre eux",
+   "la peau aux muscles",
+   "les os au sabot",
+   "les nerfs aux muscles"
+  ]
+ },
+ "g5-dos-travail": {
+  "pieges": [
+   "relâche les muscles de son dos et porte moins bien le cavalier",
+   "renforce les muscles de son encolure seulement",
+   "creuse le dos et porte mieux la tête",
+   "fatigue son dos et charge ses antérieurs",
+   "renforce les muscles de son dos mais perd toute impulsion"
+  ]
+ },
+ "g5-lhotte": {
+  "pieges": [
+   "« Calme, léger et droit »",
+   "« Calme, en avant et léger »",
+   "« En avant, rond et léger »",
+   "« Rassembler, céder, rendre »",
+   "« Calme, droit et rassemblé »"
+  ]
+ },
+ "g5-en-avant": {
+  "pieges": [
+   "qu'il va le plus vite possible dès qu'on le touche des jambes",
+   "qu'il porte son poids sur les antérieurs",
+   "que le cavalier garde le buste en avant",
+   "qu'il se porte franchement en avant sous l'action des rênes",
+   "qu'il étend l'encolure en avant en permanence"
+  ]
+ },
+ "g5-incurvation": {
+  "pieges": [
+   "vers la gauche, l'encolure seulement, le corps restant droit",
+   "vers la droite, de la nuque à la queue, contre la courbe",
+   "vers la gauche, la nuque droite et le reste plié",
+   "pas du tout, bien droit de la nuque à la queue",
+   "vers la droite, l'encolure seulement"
+  ]
+ },
+ "g5-incurvation-jambes": {
+  "pieges": [
+   "agit en arrière de la sangle pour déplacer les hanches",
+   "reste passive, seule la jambe extérieure agit",
+   "agit en avant de la sangle pour ouvrir l'épaule",
+   "se décolle pour laisser le cheval tourner",
+   "agit très en arrière pour retenir la croupe"
+  ]
+ },
+ "g5-casse": {
+  "bonne": "plie seulement l'encolure et laisse fuir épaules ou hanches",
+  "pieges": [
+   "plie tout le corps, sauf l'encolure, sur la courbe",
+   "garde l'encolure droite et plie seulement les hanches vers l'intérieur",
+   "est incurvé régulièrement de la nuque à la queue",
+   "s'est blessé à l'encolure en tournant trop court",
+   "porte la tête trop haut et creuse le dos dans le tournant"
+  ]
+ },
+ "g5-cession": {
+  "bonne": "avance et se déplace de côté, presque droit, léger pli opposé",
+  "pieges": [
+   "avance et se déplace de côté, incurvé vers le déplacement",
+   "se déplace de côté sans avancer, presque droit",
+   "avance droit, sans se déplacer de côté",
+   "recule et se déplace de côté, presque droit",
+   "pivote sur ses antérieurs, les hanches autour"
+  ]
+ },
+ "g5-cession-jambe": {
+  "pieges": [
+   "vers la gauche",
+   "vers la gauche, en reculant",
+   "en cercle à gauche",
+   "vers la droite, en reculant",
+   "en avant seulement"
+  ]
+ },
+ "g5-changement-trot": {
+  "bonne": "repasser quelques foulées au trot, puis repartir sur l'autre pied",
+  "pieges": [
+   "repasser quelques foulées au pas, puis repartir sur l'autre pied",
+   "changer de pied pendant la suspension, sans trotter",
+   "repasser au trot, puis repartir sur le même pied",
+   "s'arrêter, puis repartir au galop sur l'autre pied",
+   "galoper à faux jusqu'au coin, puis trotter"
+  ]
+ },
+ "g5-changement-simple": {
+  "pieges": [
+   "quelques foulées de trot",
+   "un arrêt de quelques secondes",
+   "le temps de suspension du galop",
+   "une volte au galop",
+   "quelques pas de reculer"
+  ]
+ },
+ "g5-allonger": {
+  "pieges": [
+   "accélérer le rythme sans agrandir les foulées",
+   "agrandir les foulées en accélérant le rythme",
+   "raccourcir les foulées en gardant le rythme",
+   "étendre l'encolure en gardant les mêmes foulées",
+   "passer du trot assis au trot enlevé"
+  ]
+ },
+ "g5-courir": {
+  "bonne": "accélère ses foulées au lieu de les agrandir",
+  "pieges": [
+   "agrandit ses foulées sans accélérer",
+   "ralentit ses foulées en les agrandissant",
+   "passe au galop au lieu d'allonger",
+   "raccourcit ses foulées et se rassemble",
+   "part au contre-galop dans le coin"
+  ]
+ },
+ "g5-detente": {
+  "pieges": [
+   "fatiguer le cheval pour qu'il soit calme ensuite",
+   "travailler d'abord les exercices les plus difficiles",
+   "faire sauter les obstacles les plus hauts du jour",
+   "échauffer le cavalier seulement",
+   "refroidir le cheval après le travail"
+  ]
+ },
+ "g5-foulee": {
+  "pieges": [
+   "2,50 m",
+   "4,50 m",
+   "3 m",
+   "5 m",
+   "2 m"
+  ]
+ },
+ "g5-distance-1f": {
+  "pieges": [
+   "3,50 m",
+   "10,50 m",
+   "5,50 m",
+   "8,50 m",
+   "14 m"
+  ]
+ },
+ "g5-distance-2f": {
+  "pieges": [
+   "1 foulée",
+   "3 foulées",
+   "4 foulées",
+   "1 foulée et demie",
+   "5 foulées"
+  ]
+ },
+ "g5-pas-homme": {
+  "pieges": [
+   "2 pas d'homme",
+   "3 pas d'homme",
+   "6 pas d'homme",
+   "5 pas d'homme",
+   "8 pas d'homme"
+  ]
+ },
+ "g5-saut-mains": {
+  "pieges": [
+   "restent fixes au garrot, rênes tendues, pour soutenir",
+   "remontent vers le visage pour aider le cheval à monter",
+   "reculent vers les hanches pour soulever l'avant-main",
+   "avancent en lâchant complètement les rênes sur l'encolure",
+   "s'écartent largement de l'encolure pour équilibrer le cheval"
+  ]
+ },
+ "g5-partir-avant": {
+  "pieges": [
+   "jeter le buste en arrière avant que le cheval ne décolle",
+   "rester assis jusqu'à ce que le cheval retombe",
+   "arriver trop tôt dans la ligne, au galop",
+   "jeter le buste en avant après la réception",
+   "regarder l'obstacle suivant avant d'avoir sauté"
+  ]
+ },
+ "g5-plaie": {
+  "pieges": [
+   "Une écorchure superficielle sur la croupe",
+   "Une piqûre d'insecte isolée qui gonfle un peu et démange",
+   "Une égratignure déjà sèche sur le haut de l'encolure",
+   "Quelques poils arrachés au passage de sangle",
+   "Une petite coupure superficielle sur le dos"
+  ]
+ },
+ "g5-premiers-soins": {
+  "bonne": "nettoyer à l'eau propre, puis désinfecter avec un produit adapté",
+  "pieges": [
+   "désinfecter à l'alcool pur, sans nettoyer la plaie avant",
+   "nettoyer à l'eau propre, puis couvrir de graisse à sabots",
+   "laisser la plaie sale pour qu'une croûte se forme plus vite",
+   "frotter à l'étrille pour enlever la terre autour de la plaie",
+   "nettoyer à l'eau savonneuse et laisser sécher le savon dessus"
+  ]
+ },
+ "g5-pouls": {
+  "pieges": [
+   "Environ 50 à 60 battements par minute",
+   "Environ 60 à 80 battements par minute",
+   "Environ 15 à 20 battements par minute",
+   "Environ 90 à 110 battements par minute",
+   "Environ 45 à 55 battements par minute"
+  ]
+ },
+ "g5-respiration": {
+  "pieges": [
+   "Environ 20 à 30 mouvements par minute",
+   "Environ 30 à 40 mouvements par minute",
+   "Environ 2 à 4 mouvements par minute",
+   "Environ 4 à 6 mouvements par minute",
+   "Environ 50 à 60 mouvements par minute"
+  ]
+ },
+ "g5-temperature-prise": {
+  "pieges": [
+   "juste derrière lui, bien dans l'axe de la queue",
+   "accroupi derrière les postérieurs, pour bien voir",
+   "sur le côté, accroupi sous le ventre du cheval",
+   "juste derrière lui, en tenant la queue bien haute",
+   "à côté de la tête, en tendant le bras vers la queue"
+  ]
+ },
+ "g5-besoins": {
+  "pieges": [
+   "Une semaine de repos complet au box",
+   "Un temps doux, sec et sans vent",
+   "Une baisse du travail pendant l'hiver",
+   "Un box plus grand et mieux aéré",
+   "Une tonte complète en plein été"
+  ]
+ },
+ "g5-etat": {
+  "pieges": [
+   "la couleur des crins et l'éclat du poil au soleil",
+   "la longueur des sabots et la pousse des crins",
+   "la vitesse à laquelle il boit et mange sa ration",
+   "le poids de ses crottins chaque matin et chaque soir",
+   "son humeur au moment du repas et pendant le travail"
+  ],
+  "bonne": "l'état corporel : ni côtes saillantes, ni graisse"
+ },
+ "g5-transport": {
+  "pieges": [
+   "ses yeux (œillères) et ses oreilles (bonnet)",
+   "son dos (selle) et son garrot (tapis)",
+   "ses membres (cloches aux antérieurs) et ses yeux (œillères)",
+   "sa tête (bonnet) et son dos (couverture)",
+   "sa queue seulement, les membres restent libres pour s'équilibrer"
+  ]
+ },
+ "g5-embarquer": {
+  "pieges": [
+   "attache la tête d'abord, puis on ferme la barre arrière",
+   "attache la tête très court, puis on ferme le pont",
+   "ferme le pont d'abord, puis on attache la tête",
+   "laisse le cheval libre, sans l'attacher",
+   "passe derrière le cheval pour fermer la barre seul"
+  ]
+ },
+ "g5-trajet": {
+  "bonne": "des pauses régulières, avec de l'eau à proposer",
+  "pieges": [
+   "un trajet sans arrêt, pour arriver plus vite",
+   "un gros repas de céréales juste avant le départ",
+   "des aérations fermées contre les courants d'air",
+   "de rouler vite sur l'autoroute pour abréger",
+   "un seau d'eau laissé devant lui pendant le trajet"
+  ]
+ },
+ "g5-detente-concours": {
+  "bonne": "respecte la circulation et ne saute que les obstacles prévus, dans le bon sens",
+  "pieges": [
+   "saute tous les obstacles du terrain, dans un sens ou dans l'autre",
+   "respecte le sens de circulation, mais saute les obstacles dans les deux sens",
+   "traverse en diagonale au galop entre les obstacles des autres",
+   "s'arrête au milieu du terrain pour régler son matériel tranquillement",
+   "saute les obstacles prévus, mais à contresens de la circulation"
+  ]
+ },
+ "g5-drapeaux": {
+  "pieges": [
+   "à gauche du cavalier",
+   "au milieu de la barre",
+   "à gauche, le blanc étant à droite",
+   "de n'importe quel côté",
+   "à droite pour les verticaux seulement"
+  ]
+ }
+}

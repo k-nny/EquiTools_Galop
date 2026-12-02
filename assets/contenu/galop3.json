@@ -8,11 +8,12 @@
       "type": "qcm",
       "enonce": "La ganache est…",
       "choix": [
-        "la partie arrondie à l'arrière de la mâchoire inférieure",
-        "le creux au-dessus de l'œil",
-        "le dessous de l'encolure",
-        "la base des oreilles",
-        "le bord de la lèvre inférieure"
+        "l'arrière arrondi de la mâchoire inférieure",
+        "l'avant arrondi de la mâchoire inférieure",
+        "le creux situé au-dessus de l'œil",
+        "le dessous de la gorge, sous l'encolure",
+        "le haut de la tête, entre les oreilles",
+        "le bord épais de la lèvre inférieure"
       ],
       "bonne_reponse": [
         0
@@ -30,10 +31,11 @@
       "enonce": "Où se trouve la nuque du cheval ?",
       "choix": [
         "Juste derrière les oreilles, là où passe la têtière",
+        "Juste devant les oreilles, là où passe le frontal",
         "À la base de l'encolure, devant le garrot",
-        "Sous la gorge",
-        "Entre les naseaux",
-        "Au milieu du chanfrein"
+        "Sous la gorge, là où passe la sous-gorge",
+        "Au milieu de l'encolure, sous la crinière",
+        "Au-dessus des yeux, là où tombe le toupet"
       ],
       "bonne_reponse": [
         0
@@ -50,8 +52,9 @@
         "du postérieur, entre la jambe et le canon",
         "de l'antérieur, entre l'avant-bras et le canon",
         "du postérieur, entre la cuisse et la jambe",
-        "de l'antérieur, au-dessus du boulet",
-        "de la colonne vertébrale"
+        "du postérieur, entre le canon et le paturon",
+        "de l'antérieur, entre l'épaule et le bras",
+        "du postérieur, entre la croupe et la cuisse"
       ],
       "bonne_reponse": [
         0
@@ -68,11 +71,12 @@
       "type": "qcm",
       "enonce": "Le grasset se situe…",
       "choix": [
-        "à l'avant de la cuisse, près du ventre, sur le postérieur",
-        "à l'arrière du genou de l'antérieur",
-        "entre le canon et le paturon",
-        "au sommet de la croupe",
-        "sous le garrot"
+        "sur le postérieur, à l'avant de la cuisse, près du ventre",
+        "sur l'antérieur, à l'arrière du genou",
+        "sur le postérieur, à l'arrière de la cuisse, sous la fesse",
+        "sur le postérieur, entre le canon et le paturon",
+        "sur l'antérieur, à la pointe du coude",
+        "sur le postérieur, au sommet de la croupe"
       ],
       "bonne_reponse": [
         0
@@ -90,6 +94,7 @@
         "Le genou",
         "La couronne",
         "Le jarret",
+        "Le grasset",
         "Le coude"
       ],
       "bonne_reponse": [
@@ -127,6 +132,7 @@
         "le grasset",
         "la pointe de la fesse",
         "le rein",
+        "le sacrum",
         "le flanc"
       ],
       "bonne_reponse": [
@@ -142,10 +148,11 @@
       "enonce": "Où observe-t-on le mieux les mouvements respiratoires ?",
       "choix": [
         "Au flanc, entre les côtes et la hanche",
-        "Au garrot",
-        "À l'encolure",
-        "Aux naseaux uniquement",
-        "Au poitrail"
+        "Au poitrail, entre les deux épaules",
+        "À l'encolure, sous la crinière",
+        "Au ventre, juste derrière le coude",
+        "Au passage de sangle, sous les côtes",
+        "Au garrot, entre les omoplates"
       ],
       "bonne_reponse": [
         0
@@ -162,8 +169,9 @@
         "la fourchette",
         "la sole",
         "la ligne blanche",
-        "la pince",
-        "la barre"
+        "la barre",
+        "la paroi",
+        "le glome"
       ],
       "bonne_reponse": [
         0
@@ -180,11 +188,12 @@
       "type": "qcm",
       "enonce": "La ligne blanche est…",
       "choix": [
-        "la jonction entre la paroi et la sole, où le maréchal plante les clous",
-        "le bord de la couronne",
-        "la marque blanche d'un principe de balzane",
-        "le centre de la fourchette",
-        "une fissure de la paroi"
+        "la jonction entre la paroi et la sole",
+        "la jonction entre la paroi et la couronne",
+        "la jonction entre la sole et la fourchette",
+        "la bordure claire en haut de la paroi",
+        "le sillon au centre de la fourchette",
+        "la jonction entre la barre et la fourchette"
       ],
       "bonne_reponse": [
         0
@@ -201,8 +210,9 @@
         "un centimètre par mois",
         "un centimètre par an",
         "un centimètre par semaine",
-        "elle ne pousse pas",
-        "dix centimètres par mois"
+        "un millimètre par mois",
+        "cinq centimètres par mois",
+        "trois centimètres par an"
       ],
       "bonne_reponse": [
         0
@@ -223,7 +233,8 @@
         "l'arrière du sabot",
         "le côté du sabot",
         "le dessous du sabot",
-        "le haut du sabot"
+        "le haut du sabot, sous la couronne",
+        "le milieu de la fourchette"
       ],
       "bonne_reponse": [
         0
@@ -238,10 +249,11 @@
       "enonce": "Température normale d'un cheval adulte au repos ?",
       "choix": [
         "Environ 37,5 à 38,5 °C",
-        "Environ 36 à 37 °C",
-        "Environ 39 à 40 °C",
-        "Environ 35 °C",
-        "Environ 40,5 °C"
+        "Environ 36,5 à 37,5 °C",
+        "Environ 38,5 à 39,5 °C",
+        "Environ 39,5 à 40,5 °C",
+        "Environ 35,5 à 36,5 °C",
+        "Environ 40 à 41 °C"
       ],
       "bonne_reponse": [
         0
@@ -259,10 +271,11 @@
       "enonce": "Lequel de ces signes est celui d'un cheval en bonne santé ?",
       "choix": [
         "Œil vif, poil brillant, il mange et boit normalement",
-        "Poil terne et piqué, œil mi-clos",
-        "Il reste couché et regarde son flanc",
-        "Il ne fait plus de crottins",
-        "Il transpire au repos"
+        "Œil vif, poil piqué, il mange peu mais boit bien",
+        "Œil mi-clos, poil brillant, il boit beaucoup plus que d'habitude",
+        "Poil terne et piqué, il mange mais maigrit",
+        "Il gratte le sol, se couche et regarde son flanc",
+        "Il transpire au repos et respire vite"
       ],
       "bonne_reponse": [
         0
@@ -276,11 +289,12 @@
       "type": "qcm",
       "enonce": "Après un travail soutenu, un cheval en sueur doit d'abord…",
       "choix": [
-        "marcher au pas, rênes longues, jusqu'à retrouver une respiration calme",
-        "être rentré au box tout de suite",
-        "boire un seau d'eau glacée d'un coup",
-        "être douché à l'eau froide sur le dos immédiatement",
-        "recevoir un repas de céréales"
+        "marcher au pas, rênes longues, jusqu'à respirer calmement",
+        "rentrer au box tout de suite, sous une couverture épaisse",
+        "boire un grand seau d'eau froide d'un coup",
+        "être douché à l'eau froide sur le dos aussitôt",
+        "recevoir sa ration de céréales aussitôt",
+        "trotter encore quelques minutes, rênes courtes, pour sécher"
       ],
       "bonne_reponse": [
         0
@@ -294,11 +308,12 @@
       "type": "qcm",
       "enonce": "Par temps froid, un cheval mouillé de sueur…",
       "choix": [
-        "doit être séché (paille, couverture séchante) avant d'être laissé au repos",
-        "peut rester mouillé, il sèche seul",
-        "doit être douché pour enlever la sueur",
-        "doit être tondu tout de suite",
-        "doit être mis au pré immédiatement"
+        "doit être séché (paille, couverture séchante) avant le repos",
+        "peut rester mouillé, il sèche mieux seul au box",
+        "doit être douché à l'eau chaude puis laissé ainsi",
+        "doit être tondu pour sécher plus vite",
+        "doit être mis au pré pour sécher au vent",
+        "doit être couvert d'une couverture imperméable aussitôt"
       ],
       "bonne_reponse": [
         0
@@ -313,10 +328,11 @@
       "enonce": "Le foin et l'herbe sont…",
       "choix": [
         "des fourrages, base de la ration",
-        "des concentrés",
-        "des compléments minéraux",
-        "des aliments réservés aux poulains",
-        "des friandises"
+        "des concentrés, base de la ration",
+        "des fourrages, complément de la ration",
+        "des compléments, à donner en petite quantité",
+        "des concentrés, à donner après le travail",
+        "des fibres réservées aux poulains"
       ],
       "bonne_reponse": [
         0
@@ -334,10 +350,11 @@
       "enonce": "Un excès de céréales peut provoquer…",
       "choix": [
         "des coliques ou une fourbure",
-        "une pousse plus rapide des crins",
-        "une meilleure santé des pieds",
-        "un poil plus clair",
-        "rien, le cheval régule seul"
+        "une gourme ou une toux",
+        "des crevasses ou de la gale",
+        "une conjonctivite ou un larmoiement",
+        "des vers ou des poux",
+        "une tendinite ou une suros"
       ],
       "bonne_reponse": [
         0
@@ -365,8 +382,9 @@
         "à gauche, l'antérieur gauche plus en avant",
         "à droite, l'antérieur droit plus en avant",
         "à gauche, l'antérieur droit plus en avant",
-        "sur n'importe quel pied",
-        "au contre-galop"
+        "à droite, l'antérieur gauche plus en avant",
+        "à gauche, le postérieur gauche plus en arrière",
+        "à gauche, les deux antérieurs ensemble"
       ],
       "bonne_reponse": [
         0
@@ -383,11 +401,12 @@
       "type": "qcm",
       "enonce": "Comment vérifier discrètement sur quel pied galope le cheval ?",
       "choix": [
-        "En jetant un œil à l'épaule : l'intérieure avance plus que l'autre",
-        "En se penchant pour regarder les postérieurs",
-        "En écoutant le bruit des sabots",
-        "En regardant la queue",
-        "En comptant jusqu'à trois"
+        "En jetant un œil à l'épaule : l'intérieure avance plus",
+        "En jetant un œil à l'épaule : l'extérieure avance plus",
+        "En se penchant pour voir les postérieurs",
+        "En regardant l'encolure : elle penche vers l'intérieur",
+        "En écoutant le rythme des sabots",
+        "En sentant de quel côté la selle bascule"
       ],
       "bonne_reponse": [
         0
@@ -402,10 +421,11 @@
       "enonce": "Pour le départ au galop à gauche, les jambes du cavalier sont…",
       "choix": [
         "jambe gauche à la sangle, jambe droite un peu en arrière",
-        "jambe gauche en arrière, jambe droite à la sangle",
-        "les deux jambes en arrière",
-        "les deux jambes écartées du cheval",
-        "jambe gauche en avant de la sangle"
+        "jambe droite à la sangle, jambe gauche un peu en arrière",
+        "jambe gauche en arrière, jambe droite en avant de la sangle",
+        "les deux jambes à la sangle, sans différence",
+        "jambe gauche en avant de la sangle, jambe droite à la sangle",
+        "les deux jambes un peu en arrière de la sangle"
       ],
       "bonne_reponse": [
         0
@@ -423,10 +443,11 @@
       "enonce": "Le départ au galop se prépare de préférence…",
       "choix": [
         "au trot assis, dans un tournant",
-        "au trot enlevé, en ligne droite, en accélérant",
-        "à l'arrêt, rênes longues",
-        "au pas, en reculant",
-        "en tirant sur les rênes"
+        "au trot enlevé, en ligne droite",
+        "au trot assis, en ligne droite, en accélérant",
+        "au trot enlevé, dans un tournant",
+        "au pas, rênes longues, en ligne droite",
+        "au trot enlevé, en accélérant le trot"
       ],
       "bonne_reponse": [
         0
@@ -441,10 +462,11 @@
       "enonce": "Lesquelles sont toutes des aides naturelles ?",
       "choix": [
         "Jambes, mains, assiette, voix",
-        "Cravache, éperons, voix",
-        "Jambes, cravache, mains",
-        "Martingale, mains, voix",
-        "Éperons, assiette, jambes"
+        "Jambes, mains, cravache, voix",
+        "Éperons, mains, assiette, voix",
+        "Jambes, rênes, assiette, cravache",
+        "Jambes, mains, martingale, voix",
+        "Assiette, éperons, jambes, voix"
       ],
       "bonne_reponse": [
         0
@@ -461,11 +483,12 @@
       "type": "qcm",
       "enonce": "Avec une rêne d'ouverture, la main…",
       "choix": [
-        "s'écarte du côté où l'on tourne, sans tirer vers l'arrière",
-        "tire vers la hanche du même côté",
-        "passe au-dessus de l'encolure",
-        "remonte vers le menton du cavalier",
-        "reste immobile au garrot"
+        "s'écarte du côté où l'on tourne, sans tirer en arrière",
+        "s'écarte du côté opposé au tournant, sans tirer",
+        "tire vers la hanche, du côté où l'on tourne",
+        "s'écarte du côté où l'on tourne en tirant en arrière",
+        "se rapproche de l'encolure, du côté où l'on tourne",
+        "remonte vers le menton du cavalier"
       ],
       "bonne_reponse": [
         0
@@ -482,11 +505,12 @@
       "type": "qcm",
       "enonce": "Avec une rêne d'appui, la main extérieure…",
       "choix": [
-        "se rapproche de l'encolure sans la franchir, pour pousser les épaules",
-        "s'écarte vers l'extérieur",
-        "tire vers l'arrière",
-        "passe de l'autre côté du garrot",
-        "lâche complètement le contact"
+        "s'appuie contre l'encolure sans la franchir",
+        "s'écarte de l'encolure vers l'extérieur",
+        "passe par-dessus l'encolure, de l'autre côté",
+        "tire vers l'arrière, vers la hanche extérieure",
+        "lâche le contact pour libérer l'épaule",
+        "descend sous l'encolure, vers le poitrail"
       ],
       "bonne_reponse": [
         0
@@ -511,11 +535,12 @@
       "type": "qcm",
       "enonce": "Dans une serpentine, à chaque passage sur la ligne du milieu…",
       "choix": [
-        "on redresse le cheval puis on change d'incurvation et de main",
-        "on s'arrête",
-        "on passe au galop",
-        "on garde la même incurvation",
-        "on fait une volte"
+        "on redresse le cheval, puis on change d'incurvation et de main",
+        "on garde la même incurvation et la même main jusqu'au bout",
+        "on change de main, mais on garde la même incurvation",
+        "on change d'incurvation, mais on garde la même main",
+        "on fait une volte avant de changer d'incurvation et de main",
+        "on marque un arrêt, puis on change d'incurvation et de main"
       ],
       "bonne_reponse": [
         0
@@ -533,10 +558,11 @@
       "enonce": "Une boucle sur le grand côté…",
       "choix": [
         "s'écarte de la piste puis y revient, sans changer de main",
-        "change de main",
-        "traverse toute la carrière",
-        "se fait uniquement au galop",
-        "est un cercle de 20 m"
+        "s'écarte de la piste puis y revient, en changeant de main",
+        "traverse jusqu'à la ligne du milieu et change de main",
+        "s'écarte de la piste et revient par une volte",
+        "se fait sur toute la largeur, sans changer de main",
+        "s'écarte de la piste par une demi-volte"
       ],
       "bonne_reponse": [
         0
@@ -550,11 +576,12 @@
       "type": "qcm",
       "enonce": "Un cercle est bien tracé quand…",
       "choix": [
-        "il est rond, sans ligne droite, le cheval incurvé dans sa direction",
+        "il est rond, le cheval incurvé selon la courbe",
+        "il est rond, le cheval incurvé vers l'extérieur",
+        "il longe la piste quelques mètres à chaque tour",
         "il touche les quatre côtés de la carrière",
-        "le cheval regarde vers l'extérieur",
-        "il se fait plus petit à chaque tour",
-        "on longe le mur le plus possible"
+        "il rétrécit un peu à chaque tour",
+        "il est rond, le cheval droit comme sur une ligne"
       ],
       "bonne_reponse": [
         0
@@ -568,11 +595,12 @@
       "type": "qcm",
       "enonce": "Entre deux obstacles d'un enchaînement, le plus important est…",
       "choix": [
-        "une cadence régulière et le regard porté vers l'obstacle suivant",
-        "d'aller le plus vite possible",
-        "de s'asseoir au fond de la selle",
-        "de regarder le sol devant le cheval",
-        "de raccourcir au maximum les rênes"
+        "une cadence régulière et le regard vers l'obstacle suivant",
+        "une cadence rapide et le regard vers l'obstacle suivant",
+        "une cadence régulière et le regard sur la barre",
+        "une cadence de plus en plus lente avant chaque saut",
+        "de s'asseoir au fond de la selle entre les sauts",
+        "de raccourcir les rênes au maximum entre les sauts"
       ],
       "bonne_reponse": [
         0
@@ -587,10 +615,11 @@
       "enonce": "Après un refus, le cavalier…",
       "choix": [
         "reste calme, fait un cercle et revient avec plus d'impulsion",
-        "punit le cheval devant l'obstacle",
-        "repart immédiatement de très près",
-        "change d'obstacle",
-        "descend de cheval"
+        "reste calme et repart aussitôt de très près, sans élan",
+        "fait un cercle et revient beaucoup plus vite, en tapant fort",
+        "punit le cheval devant l'obstacle avant de repartir",
+        "change d'obstacle pour éviter un nouveau refus",
+        "fait reculer le cheval devant l'obstacle"
       ],
       "bonne_reponse": [
         0
@@ -605,10 +634,11 @@
       "enonce": "Pour présenter un cheval au trot en main, on…",
       "choix": [
         "trotte à hauteur de son épaule, en ligne droite, longe détendue",
-        "court devant lui en le tirant",
-        "le pousse par derrière",
-        "le fait trotter en cercle autour de soi",
-        "le tient très court sous le menton"
+        "trotte devant sa tête, en ligne droite, longe courte et tendue",
+        "trotte à hauteur de sa croupe, en le poussant",
+        "trotte à hauteur de son épaule, en cercle autour de soi",
+        "trotte à hauteur de son épaule, longe très courte sous le menton",
+        "marche à côté de lui pendant qu'il trotte en longe"
       ],
       "bonne_reponse": [
         0
@@ -626,10 +656,11 @@
       "enonce": "Pour faire demi-tour avec un cheval en main, on tourne…",
       "choix": [
         "en s'éloignant de lui, en le poussant devant soi",
-        "en le tirant vers soi",
-        "en passant derrière lui",
-        "en se plaçant devant sa tête",
-        "sur place sans bouger les pieds"
+        "en le tirant vers soi, de son côté",
+        "en passant derrière lui pour le faire tourner",
+        "en se plaçant devant sa tête et en reculant",
+        "en le faisant pivoter sur ses antérieurs",
+        "en s'arrêtant puis en tirant la longe"
       ],
       "bonne_reponse": [
         0
@@ -644,10 +675,11 @@
       "enonce": "Pour faire reculer un cheval à pied, on…",
       "choix": [
         "se place face à lui et appuie doucement la longe vers son poitrail",
-        "tire la longe vers le bas",
-        "le pousse au niveau de la croupe",
-        "le frappe sur le chanfrein",
-        "tire la queue"
+        "se place à côté de son épaule et tire la longe vers le bas",
+        "se place derrière lui et le pousse à la croupe",
+        "se place face à lui et tire doucement la longe vers soi, en reculant",
+        "se place à côté de lui et pousse son encolure",
+        "se place face à lui et secoue la longe vers le haut"
       ],
       "bonne_reponse": [
         0
@@ -662,10 +694,11 @@
       "enonce": "En promenade en groupe, que fait-on à l'approche d'un piéton ou d'un cycliste ?",
       "choix": [
         "On ralentit au pas, on prévient le groupe et on salue",
-        "On accélère pour passer vite",
-        "On s'arrête au milieu du chemin",
-        "On continue sans changer d'allure",
-        "On fait demi-tour"
+        "On accélère pour passer vite, puis on salue",
+        "On passe au trot en s'écartant largement",
+        "On s'arrête au milieu du chemin pour le laisser passer",
+        "On continue à la même allure, bien groupés",
+        "On ralentit au pas et on passe en file sans rien dire"
       ],
       "bonne_reponse": [
         0
@@ -681,9 +714,10 @@
       "choix": [
         "la referme derrière soi",
         "la laisse ouverte pour le retour",
-        "la laisse à moitié ouverte",
-        "l'enlève",
-        "demande au guide de la laisser"
+        "la referme seulement s'il y a des animaux",
+        "la laisse ouverte si le pré est vide",
+        "la laisse ouverte si le guide passe en dernier",
+        "la signale au propriétaire en rentrant"
       ],
       "bonne_reponse": [
         0

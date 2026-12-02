@@ -1,0 +1,304 @@
+{
+ "g7-bride-mors": {
+  "bonne": "d'un bridon et d'un mors de bride avec gourmette, soit quatre rênes",
+  "pieges": [
+   "d'un bridon et d'un mors de bride sans gourmette, soit deux rênes",
+   "d'un seul mors à branches avec gourmette, soit deux rênes",
+   "d'un filet et d'un mors de bride, soit trois rênes",
+   "d'un bridon et d'un hackamore, soit quatre rênes",
+   "d'un mors de bride avec gourmette et d'une martingale"
+  ]
+ },
+ "g7-gourmette": {
+  "pieges": [
+   "Sous la gorge, près de la ganache, sous la sous-gorge",
+   "Sur le chanfrein, sous la muserolle",
+   "Derrière la nuque, sous la têtière",
+   "Entre les incisives et les crochets",
+   "Sur les barres, sous le mors"
+  ]
+ },
+ "g7-gourmette-reglage": {
+  "pieges": [
+   "former un angle d'environ 90° quand on tend les rênes",
+   "rester parallèles à la bouche quand on tend les rênes",
+   "former un angle d'environ 15° quand on tend les rênes",
+   "former un angle d'environ 45° sans tension des rênes",
+   "toucher l'encolure quand on tend les rênes"
+  ]
+ },
+ "g7-bride-effet": {
+  "bonne": "par levier sur la bouche, la barbe et la nuque",
+  "pieges": [
+   "sans levier, sur les barres seulement, comme un filet",
+   "par levier sur le chanfrein seulement, sans toucher la bouche",
+   "par levier sur la bouche seulement, sans agir sur la nuque",
+   "directement sur les commissures, comme un filet",
+   "par levier sur la nuque seulement, en relevant l'encolure"
+  ]
+ },
+ "g7-epaule-dedans": {
+  "bonne": "est incurvé autour de la jambe intérieure, épaules vers l'intérieur",
+  "pieges": [
+   "est incurvé autour de la jambe extérieure, hanches vers l'intérieur",
+   "est incurvé vers son déplacement, épaules vers l'intérieur",
+   "est droit, épaules vers l'intérieur, hanches sur la piste",
+   "est incurvé autour de la jambe intérieure, hanches vers l'intérieur",
+   "est incurvé vers le mur et se déplace vers l'intérieur"
+  ]
+ },
+ "g7-epaule-pistes": {
+  "pieges": [
+   "trois pistes, l'antérieur intérieur et le postérieur extérieur alignés",
+   "quatre pistes, aucun membre aligné avec un autre, vu de face",
+   "deux pistes, les deux antérieurs alignés",
+   "trois pistes, les deux antérieurs alignés",
+   "une seule piste, comme en ligne droite"
+  ]
+ },
+ "g7-gueriniere": {
+  "pieges": [
+   "François Baucher",
+   "Le général Alexis L'Hotte",
+   "Antoine de Pluvinel de La Baume, écuyer d'Henri IV",
+   "Le comte Antoine d'Aure",
+   "Gaspard de Saunier"
+  ]
+ },
+ "g7-appuyer": {
+  "pieges": [
+   "à l'opposé de son déplacement",
+   "dans la direction de son déplacement, l'encolure seulement",
+   "vers le mur, quel que soit le déplacement",
+   "pas du tout, il reste droit",
+   "à l'opposé, comme en cession à la jambe"
+  ]
+ },
+ "g7-appuyer-epaules": {
+  "pieges": [
+   "suivre légèrement les hanches",
+   "rester exactement à hauteur des hanches",
+   "rester sur la piste pendant que les hanches se déplacent",
+   "précéder les hanches de toute une longueur",
+   "être en retard sur les hanches, pour les pousser"
+  ]
+ },
+ "g7-rassembler": {
+  "pieges": [
+   "engage ses postérieurs, relève ses hanches et charge son avant-main",
+   "allonge ses postérieurs, abaisse ses hanches et charge son avant-main",
+   "engage ses antérieurs, abaisse son encolure et allège ses hanches",
+   "raccourcit son encolure, accélère et allège son avant-main",
+   "étend ses postérieurs en arrière et allège son avant-main"
+  ]
+ },
+ "g7-faux-rassembler": {
+  "pieges": [
+   "est rassemblé, puisqu'il ralentit",
+   "est en extension, l'encolure raccourcie",
+   "est droit et en équilibre sur les hanches",
+   "est rassemblé, s'il reste calme",
+   "est rassemblé, s'il garde la cadence"
+  ]
+ },
+ "g7-changement-air": {
+  "pieges": [
+   "au moment où l'antérieur de tête se pose",
+   "au moment où le postérieur extérieur se pose",
+   "pendant le temps du diagonal, à l'appui",
+   "pendant une foulée de trot intercalée",
+   "juste après un arrêt, au départ"
+  ]
+ },
+ "g7-changement-prerequis": {
+  "pieges": [
+   "des départs au galop précis et le piaffer",
+   "le passage, le piaffer et le reculer",
+   "un contre-galop établi et des sauts d'un mètre",
+   "un galop allongé rapide et des transitions au trot",
+   "la pirouette au galop et l'appuyer au galop"
+  ]
+ },
+ "g7-changement-retard": {
+  "pieges": [
+   "le cheval change derrière, puis devant une foulée plus tard",
+   "le cheval change devant et derrière en même temps, sans suspension",
+   "le cheval change derrière seulement, jamais devant",
+   "le cheval change de pied deux fois de suite",
+   "le cheval passe au trot avant de changer"
+  ]
+ },
+ "g7-desuni": {
+  "pieges": [
+   "à gauche devant et à gauche derrière",
+   "au contre-galop, à droite devant et derrière",
+   "à gauche devant, puis à droite devant la foulée suivante",
+   "sur le bon pied, mais en quatre temps",
+   "sur deux pistes, les hanches en dedans"
+  ]
+ },
+ "g7-rectitude": {
+  "pieges": [
+   "dont les postérieurs suivent les antérieurs, en ligne droite seulement",
+   "dont l'encolure reste toujours droite, même sur un cercle",
+   "qui garde la tête haute et bien dans l'axe de son corps",
+   "dont les hanches restent toujours un peu vers l'intérieur",
+   "qui ne s'incurve jamais, ni en ligne droite ni en courbe"
+  ],
+  "bonne": "dont les postérieurs suivent les antérieurs, en ligne droite comme en courbe"
+ },
+ "g7-redresser": {
+  "pieges": [
+   "place les hanches devant les épaules, par exemple en croupe en dedans",
+   "pousse les hanches vers le mur avec la cravache, à chaque foulée",
+   "travaille uniquement son côté facile, pour ne pas le gêner",
+   "raccourcit fortement la rêne du côté creux pendant tout le travail",
+   "le laisse aller de travers le long du mur, sans intervenir"
+  ]
+ },
+ "g7-cadre-noir": {
+  "pieges": [
+   "L'École espagnole de Vienne",
+   "L'École royale andalouse de Jerez",
+   "La Garde républicaine",
+   "Le Haras national du Pin",
+   "L'École portugaise d'art équestre"
+  ]
+ },
+ "g7-panard": {
+  "pieges": [
+   "les pinces tournées vers l'intérieur",
+   "les membres trop écartés, pinces droites",
+   "les membres trop serrés, pinces droites",
+   "les genoux tournés vers l'intérieur",
+   "les paturons trop longs et couchés"
+  ]
+ },
+ "g7-cagneux": {
+  "pieges": [
+   "les pinces tournées vers l'extérieur",
+   "les membres trop écartés, pinces droites",
+   "les membres trop serrés, pinces droites",
+   "les genoux portés en avant de la verticale",
+   "les jarrets écartés, pinces rapprochées"
+  ]
+ },
+ "g7-campe": {
+  "pieges": [
+   "placé en arrière de la verticale, sous le corps",
+   "parfaitement vertical, mais trop écarté",
+   "tourné vers l'extérieur, pince en dehors",
+   "plus court que l'autre antérieur",
+   "placé en arrière, le genou en avant"
+  ]
+ },
+ "g7-sous-lui": {
+  "pieges": [
+   "placé en avant de la verticale, loin du corps",
+   "parfaitement vertical, sous l'épaule",
+   "tourné vers l'intérieur, pince en dedans",
+   "placé en arrière, le genou creusé vers l'arrière",
+   "plus long que l'autre antérieur"
+  ]
+ },
+ "g7-clos": {
+  "pieges": [
+   "jarrets écartés et pieds rapprochés",
+   "jarrets et pieds trop rapprochés",
+   "jarrets et pieds trop écartés",
+   "postérieurs en avant de la verticale",
+   "postérieurs en arrière de la verticale"
+  ]
+ },
+ "g7-aplomb-anterieur": {
+  "pieges": [
+   "du milieu de l'avant-bras et tombe juste sur la pince",
+   "du coude et tombe au milieu du sabot",
+   "de la pointe du garrot et tombe juste derrière le talon",
+   "du milieu du genou et tombe devant la pince",
+   "de la pointe du coude et tombe sur la couronne"
+  ]
+ },
+ "g7-document": {
+  "pieges": [
+   "Le signalement correspond au cheval et la ferrure est récente",
+   "Le propriétaire est présent et les vaccinations sont toutes à jour",
+   "Les résultats des concours précédents sont notés",
+   "Le signalement correspond à la licence du cavalier",
+   "Le prix et la date d'achat du cheval sont indiqués"
+  ]
+ },
+ "g7-releve": {
+  "pieges": [
+   "liste par écrit la robe, sans aucun dessin",
+   "dessine les cicatrices et la ferrure du cheval sur des silhouettes",
+   "trace l'arbre généalogique sur trois générations",
+   "indique le poids et la taille du cheval chaque année",
+   "dessine les marques blanches seulement, sans les épis ni les cicatrices"
+  ]
+ },
+ "g7-plan-sanitaire": {
+  "pieges": [
+   "les horaires des reprises et des soins",
+   "vaccins et vermifuges, pour les chevaux malades seulement",
+   "le calendrier des concours et des transports",
+   "les achats de foin, de paille et de granulés pour chaque cheval de l'écurie",
+   "vaccins et ferrures, pour les chevaux de concours seulement"
+  ]
+ },
+ "g7-quarantaine": {
+  "pieges": [
+   "Pour qu'il s'habitue au calme et au silence avant de travailler",
+   "Parce que le règlement FFE interdit tout contact",
+   "Pour qu'il oublie son ancienne écurie",
+   "Pour adapter sa ration avant de le mettre au pré",
+   "Pour le faire maigrir avant le travail"
+  ]
+ },
+ "g7-debourrage": {
+  "pieges": [
+   "Vers 1 an",
+   "Vers 2 ans",
+   "Vers 5 ans",
+   "Vers 6 mois",
+   "Vers 7 ans"
+  ]
+ },
+ "g7-jeune": {
+  "pieges": [
+   "la confiance, le calme et le rassembler, en séances longues et répétées",
+   "le mouvement en avant et les sauts, en séances longues et fréquentes",
+   "la compétition au plus tôt, pour l'habituer",
+   "le rassembler et les airs relevés, en séances courtes",
+   "la soumission, en séances longues et répétées"
+  ]
+ },
+ "g7-marechal-concours": {
+  "pieges": [
+   "La veille au soir, pour des fers neufs",
+   "Le matin même, juste avant le départ",
+   "Juste après le concours seulement",
+   "Un mois et demi avant, pour être tranquille",
+   "Quelques heures avant l'épreuve"
+  ]
+ },
+ "g7-detente-concours": {
+  "pieges": [
+   "la plus longue possible, pour fatiguer le cheval avant l'épreuve",
+   "supprimée, pour garder toute l'énergie du cheval pour l'épreuve",
+   "identique pour tous les chevaux, quel que soit leur caractère",
+   "faite uniquement au galop rapide, avec quelques sauts",
+   "courte et intense, avec les plus gros sauts possibles"
+  ]
+ },
+ "g7-apres-galop7": {
+  "bonne": "accéder à des épreuves de niveau supérieur et à des formations",
+  "pieges": [
+   "juger seul les Galops des autres cavaliers, sans formation",
+   "enseigner contre rémunération, sans aucun autre diplôme",
+   "monter en compétition officielle sans licence fédérale",
+   "encadrer seul un club, sans diplôme d'enseignant d'équitation",
+   "obtenir automatiquement un diplôme d'enseignant d'équitation"
+  ]
+ }
+}

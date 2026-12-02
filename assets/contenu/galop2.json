@@ -9,9 +9,10 @@
       "enonce": "Grandes plaques blanches nettes sur une robe noire : comment nomme-t-on cette robe ?",
       "choix": [
         "Pie noir",
-        "Gris pommelé",
-        "Rouan",
+        "Pie bai",
+        "Pie alezan",
         "Noir pangaré",
+        "Rouan",
         "Aubère"
       ],
       "bonne_reponse": [
@@ -31,9 +32,10 @@
       "choix": [
         "Isabelle",
         "Palomino",
-        "Alezan clair",
         "Bai clair",
-        "Souris"
+        "Souris",
+        "Alezan clair",
+        "Louvet"
       ],
       "bonne_reponse": [
         0
@@ -53,8 +55,9 @@
         "Palomino",
         "Isabelle",
         "Alezan crins lavés",
-        "Gris truité",
-        "Bai doré"
+        "Café au lait",
+        "Alezan clair",
+        "Crème"
       ],
       "bonne_reponse": [
         0
@@ -70,9 +73,10 @@
       "choix": [
         "un rouan",
         "un gris",
+        "un gris truité",
+        "un gris pommelé",
         "un pie",
-        "un isabelle",
-        "un aubère pangaré"
+        "un louvet"
       ],
       "bonne_reponse": [
         0
@@ -89,8 +93,9 @@
         "une liste",
         "une étoile",
         "une belle face",
-        "une balzane",
-        "un ladre"
+        "une pelote",
+        "un ladre",
+        "une trace"
       ],
       "bonne_reponse": [
         0
@@ -108,10 +113,11 @@
       "enonce": "Une grande marque blanche qui couvre le chanfrein et déborde sur les côtés de la tête est…",
       "choix": [
         "une belle face",
-        "une liste large",
+        "une liste interrompue",
         "une étoile prolongée",
-        "un ladre",
-        "une balzane de tête"
+        "un ladre étendu",
+        "une pelote en tête",
+        "une liste bordée"
       ],
       "bonne_reponse": [
         0
@@ -128,8 +134,9 @@
         "du ladre",
         "une liste",
         "une belle face",
-        "un épi",
-        "une étoile"
+        "une pelote",
+        "une étoile",
+        "un épi"
       ],
       "bonne_reponse": [
         0
@@ -144,10 +151,11 @@
       "enonce": "Le blanc d'un membre monte jusqu'au milieu du canon : c'est…",
       "choix": [
         "une balzane",
+        "une trace de balzane",
         "un principe de balzane",
         "une balzane haut chaussée",
-        "une trace de balzane",
-        "un ladre"
+        "une chaussette",
+        "une pelote"
       ],
       "bonne_reponse": [
         0
@@ -164,11 +172,12 @@
       "type": "qcm",
       "enonce": "Les deux oreilles pointées vers l'avant, le cheval est le plus souvent…",
       "choix": [
-        "attentif, curieux de ce qu'il voit devant lui",
-        "mécontent",
-        "endormi",
-        "malade",
-        "prêt à ruer"
+        "attentif à ce qu'il voit devant lui",
+        "inquiet de ce qu'il entend derrière lui",
+        "mécontent de ce qu'il voit devant lui",
+        "détendu, sur le point de s'endormir",
+        "agressif envers ce qui est devant lui",
+        "fatigué après le travail"
       ],
       "bonne_reponse": [
         0
@@ -184,9 +193,10 @@
       "choix": [
         "se repose",
         "menace de ruer",
-        "boite gravement",
+        "boite de ce postérieur",
         "a des coliques",
-        "a peur"
+        "s'ennuie et va tiquer",
+        "a froid"
       ],
       "bonne_reponse": [
         0
@@ -211,11 +221,12 @@
       "type": "qcm",
       "enonce": "À quoi servent les longs poils autour de la bouche, les vibrisses ?",
       "choix": [
-        "À explorer au toucher ce qui est près du nez, dans l'angle mort",
-        "À chasser les mouches",
-        "À protéger du froid",
-        "À filtrer l'eau en buvant",
-        "Ils n'ont aucun rôle"
+        "À explorer au toucher ce qui est près du nez",
+        "À chasser les mouches autour de la bouche",
+        "À protéger les lèvres du froid",
+        "À filtrer l'eau quand il boit",
+        "À sentir les odeurs près du nez",
+        "À trier l'herbe d'après son goût"
       ],
       "bonne_reponse": [
         0
@@ -229,11 +240,12 @@
       "type": "qcm",
       "enonce": "Pourquoi un cheval hésite-t-il souvent à entrer dans un manège sombre par grand soleil ?",
       "choix": [
-        "Ses yeux s'adaptent plus lentement que les nôtres aux changements de lumière",
-        "Il n'aime pas le sable",
-        "Il ne voit pas les couleurs",
-        "Il a peur des murs",
-        "Il entend un écho"
+        "Ses yeux s'adaptent lentement aux changements de lumière",
+        "Ses yeux supportent mal les couleurs trop vives du sable au soleil",
+        "Ses yeux voient mal de près quand il passe à l'ombre",
+        "Il entend sous le toit un écho qui l'inquiète beaucoup",
+        "Il ne voit plus du tout en relief à l'ombre",
+        "Le sable du manège change d'odeur à l'ombre"
       ],
       "bonne_reponse": [
         0
@@ -262,10 +274,11 @@
       "enonce": "Pour lever un antérieur en sécurité, on se place…",
       "choix": [
         "à côté de l'épaule, face à l'arrière du cheval",
+        "à côté de l'épaule, face à l'avant du cheval",
         "devant le membre, face au cheval",
-        "à genoux à côté du sabot",
-        "derrière le cheval",
-        "sous l'encolure"
+        "à genoux, à côté du sabot",
+        "du côté opposé, en passant sous l'encolure",
+        "à côté du coude, face au cheval"
       ],
       "bonne_reponse": [
         0
@@ -283,10 +296,11 @@
       "enonce": "En curant, tu trouves une fourchette noire, humide, qui sent mauvais. C'est sans doute…",
       "choix": [
         "un début d'infection à signaler",
-        "normal pour un cheval ferré",
+        "normal chez un cheval ferré",
         "le signe d'un fer trop serré",
-        "une fourchette en très bonne santé",
-        "de la terre qu'on peut laisser"
+        "de la terre humide qu'on peut laisser",
+        "une fourchette qui pousse vite",
+        "le signe d'une ration trop riche"
       ],
       "bonne_reponse": [
         0
@@ -300,11 +314,12 @@
       "type": "qcm",
       "enonce": "En plus de nettoyer, le pansage permet surtout…",
       "choix": [
-        "de vérifier l'absence de blessure, de chaleur ou de gonflement",
-        "de faire maigrir le cheval",
-        "d'user les poils trop longs",
-        "de calmer un cheval qui a des coliques",
-        "de remplacer le travail"
+        "de vérifier qu'il n'a ni blessure, ni chaleur, ni gonflement",
+        "de détendre ses muscles avant le travail et la mise en selle",
+        "de faire briller le poil pour la reprise du jour",
+        "de réchauffer ses muscles avant de le seller et de le monter",
+        "d'habituer le cheval à rester attaché sans bouger",
+        "de remplacer la douche après l'effort par temps froid"
       ],
       "bonne_reponse": [
         0
@@ -322,7 +337,8 @@
         "La sous-gorge",
         "Le frontal",
         "Le montant",
-        "La têtière"
+        "La têtière",
+        "La gourmette"
       ],
       "bonne_reponse": [
         0
@@ -339,11 +355,12 @@
       "type": "qcm",
       "enonce": "Comment règle-t-on la sous-gorge ?",
       "choix": [
-        "On doit pouvoir passer la largeur d'une main entre elle et la ganache",
-        "Serrée au contact de la gorge",
-        "On passe un seul doigt",
-        "Le plus lâche possible, sans limite",
-        "Elle n'a pas besoin d'être attachée"
+        "On passe la largeur d'une main entre elle et la ganache",
+        "On passe un seul doigt à plat entre elle et la ganache",
+        "On passe deux doigts entre elle et le chanfrein",
+        "On la serre au contact de la gorge",
+        "On passe un poing fermé entre elle et le dessous de l'encolure",
+        "On la laisse pendre, détachée, sous la ganache"
       ],
       "bonne_reponse": [
         0
@@ -361,10 +378,11 @@
       "enonce": "Un mors de filet bien réglé…",
       "choix": [
         "forme un ou deux petits plis au coin des lèvres",
-        "touche les incisives",
-        "pend sans toucher les commissures",
-        "tire la bouche en formant quatre plis",
-        "se place sur les molaires"
+        "touche les incisives sans plisser les lèvres",
+        "pend sans toucher le coin des lèvres",
+        "forme trois ou quatre plis bien marqués",
+        "repose sur les molaires du fond",
+        "tire les lèvres jusqu'aux dents"
       ],
       "bonne_reponse": [
         0
@@ -385,7 +403,8 @@
         "Le troussequin",
         "Le quartier",
         "Le panneau",
-        "Le siège"
+        "Le siège",
+        "La batte"
       ],
       "bonne_reponse": [
         0
@@ -403,10 +422,11 @@
       "enonce": "Les panneaux de la selle sont…",
       "choix": [
         "le dessous rembourré, en contact avec le dos",
-        "les côtés sous les jambes du cavalier",
-        "l'arrière relevé",
-        "les attaches de la sangle",
-        "les étrivières"
+        "les côtés en cuir, sous les jambes du cavalier",
+        "le dessus rembourré, où s'assoit le cavalier",
+        "l'arrière relevé de la selle",
+        "les rabats qui couvrent les contre-sanglons",
+        "l'avant relevé, au-dessus du garrot"
       ],
       "bonne_reponse": [
         0
@@ -421,10 +441,11 @@
       "enonce": "Une selle bien posée…",
       "choix": [
         "ne touche pas le garrot et laisse l'épaule libre",
-        "est posée sur le garrot pour tenir",
+        "repose sur le garrot pour ne pas glisser",
         "recouvre l'épaule pour la protéger",
-        "est placée sur les reins",
-        "touche la colonne vertébrale"
+        "est posée en arrière, sur les reins",
+        "touche le garrot mais laisse l'épaule libre",
+        "laisse le garrot libre mais couvre l'épaule"
       ],
       "bonne_reponse": [
         0
@@ -442,6 +463,7 @@
         "montante",
         "latérale",
         "rassemblée",
+        "intermédiaire",
         "allongée"
       ],
       "bonne_reponse": [
@@ -457,10 +479,11 @@
       "enonce": "Quel est le diamètre d'une volte ?",
       "choix": [
         "Entre 6 et 10 mètres",
-        "20 mètres",
-        "Entre 12 et 15 mètres",
-        "La longueur de la carrière",
-        "3 mètres"
+        "Entre 10 et 15 mètres",
+        "Entre 3 et 5 mètres",
+        "Exactement 12 mètres",
+        "Entre 15 et 20 mètres",
+        "Exactement 20 mètres"
       ],
       "bonne_reponse": [
         0
@@ -479,9 +502,10 @@
       "choix": [
         "20 mètres de diamètre",
         "10 mètres de diamètre",
-        "40 mètres de diamètre",
-        "6 mètres de diamètre",
-        "toute la longueur de la carrière"
+        "20 mètres de rayon",
+        "15 mètres de diamètre",
+        "12 mètres de diamètre",
+        "30 mètres de diamètre"
       ],
       "bonne_reponse": [
         0
@@ -495,11 +519,12 @@
       "type": "qcm",
       "enonce": "La demi-volte se compose…",
       "choix": [
-        "d'un demi-cercle puis d'une oblique qui ramène à la piste à l'autre main",
-        "d'une oblique puis d'un demi-cercle",
-        "d'un cercle complet",
-        "d'une ligne droite de E à B",
-        "de deux voltes enchaînées"
+        "d'un demi-cercle, puis d'une oblique vers la piste",
+        "d'une oblique, puis d'un demi-cercle vers la piste",
+        "d'un demi-cercle, puis d'une ligne droite à la même main",
+        "d'un quart de cercle, puis d'une oblique vers la piste",
+        "d'un cercle entier, puis d'une oblique vers la piste",
+        "de deux demi-cercles, de part et d'autre de X"
       ],
       "bonne_reponse": [
         0
@@ -518,9 +543,10 @@
       "choix": [
         "d'abord l'oblique, puis le demi-cercle",
         "d'abord le demi-cercle, puis l'oblique",
-        "un cercle entier en reculant",
-        "une serpentine",
-        "un arrêt puis un demi-tour"
+        "d'abord l'oblique, puis un cercle entier",
+        "d'abord un quart de cercle, puis l'oblique",
+        "d'abord l'oblique, puis un arrêt et un demi-tour",
+        "d'abord le demi-cercle, puis un second demi-cercle"
       ],
       "bonne_reponse": [
         0
@@ -534,11 +560,12 @@
       "type": "qcm",
       "enonce": "Doubler dans la largeur, c'est…",
       "choix": [
-        "traverser la carrière d'un grand côté à l'autre et reprendre la piste à la même main",
-        "traverser en diagonale et changer de main",
-        "faire un demi-cercle",
-        "suivre la ligne du milieu de A à C",
-        "repasser deux fois au même endroit"
+        "traverser la largeur et reprendre la piste à la même main",
+        "traverser la largeur et reprendre la piste à l'autre main",
+        "traverser en diagonale et reprendre la piste à l'autre main",
+        "suivre la ligne du milieu de A à C, à la même main",
+        "traverser la largeur en décrivant un demi-cercle",
+        "faire un cercle de 20 m sur toute la largeur"
       ],
       "bonne_reponse": [
         0
@@ -557,9 +584,10 @@
       "choix": [
         "l'antérieur extérieur se pose",
         "l'antérieur intérieur se pose",
-        "les deux postérieurs se posent",
-        "le cheval est en suspension",
-        "la tête du cheval monte"
+        "le postérieur extérieur se pose",
+        "l'antérieur extérieur se lève",
+        "les deux antérieurs se posent",
+        "le postérieur intérieur se lève"
       ],
       "bonne_reponse": [
         0
@@ -577,10 +605,11 @@
       "enonce": "Comment change-t-on de diagonal au trot enlevé ?",
       "choix": [
         "En restant assis un temps de plus",
-        "En se levant deux fois de suite",
-        "En passant au pas",
+        "En passant au pas, puis en repartant",
         "En changeant de main avec les rênes",
-        "En s'arrêtant"
+        "En accélérant le trot une foulée",
+        "En se levant plus haut pendant un temps",
+        "En déplaçant ses mains vers l'intérieur"
       ],
       "bonne_reponse": [
         0
@@ -598,10 +627,11 @@
       "enonce": "En position d'équilibre (pour sauter), le cavalier…",
       "choix": [
         "quitte la selle, buste incliné, talons bas, mains avancées",
-        "s'assoit au fond de la selle, buste droit",
-        "se penche en arrière, jambes en avant",
-        "se met debout, jambes tendues",
-        "garde les mains collées au ventre"
+        "reste assis, buste incliné, talons bas, mains avancées",
+        "quitte la selle, buste droit, talons hauts, mains basses",
+        "quitte la selle, buste incliné, talons hauts, mains au ventre",
+        "reste assis, buste en arrière, jambes en avant",
+        "se met debout, buste droit, jambes tendues"
       ],
       "bonne_reponse": [
         0
@@ -619,10 +649,11 @@
       "enonce": "Pour aborder un petit obstacle, le cavalier…",
       "choix": [
         "arrive droit, au centre, en regardant au-delà de l'obstacle",
-        "arrive en biais pour gagner du temps",
-        "regarde la barre jusqu'au saut",
-        "accélère au dernier moment",
-        "lâche le contact avant l'abord"
+        "arrive droit, au centre, en regardant la barre",
+        "arrive en biais, sur un côté, en regardant au-delà de l'obstacle",
+        "arrive droit, sur un côté, en regardant le sol",
+        "accélère au dernier moment en regardant la barre",
+        "arrive droit, au centre, en lâchant le contact juste avant"
       ],
       "bonne_reponse": [
         0
@@ -659,10 +690,11 @@
       "enonce": "Un cavalier au pas croise un cavalier au trot sur la piste. Qui laisse la piste ?",
       "choix": [
         "Le cavalier le plus lent se met à l'intérieur",
-        "Le cavalier le plus rapide",
-        "Celui qui est à main droite",
-        "Celui qui est arrivé en dernier",
-        "Personne, ils se croisent sur la piste"
+        "Le cavalier le plus rapide passe à l'intérieur",
+        "Le cavalier le plus lent s'arrête sur la piste",
+        "Le cavalier le plus lent sort de la carrière",
+        "Le premier arrivé garde la piste, l'autre attend",
+        "Les deux restent sur la piste, l'un derrière l'autre"
       ],
       "bonne_reponse": [
         0
