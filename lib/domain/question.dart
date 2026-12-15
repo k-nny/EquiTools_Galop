@@ -118,7 +118,7 @@ class FigureCarriere {
   }
 }
 
-/// Image d'un schéma (assets/schemas/<schema>.png) qui accompagne une
+/// Image d'un schéma (`assets/schemas/<schema>.png`) qui accompagne une
 /// question. [repere] : point à nommer, marqué « ? » sur le schéma
 /// (coordonnées de 0 à 1 dans l'image).
 class Illustration {

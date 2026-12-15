@@ -51,7 +51,7 @@ List<BlocFiche> decouperFiche(String contenu) {
       if (type == null || courant.isEmpty) return;
       blocs.add(type == TypeBloc.paragraphe
           ? BlocFiche(TypeBloc.paragraphe, [courant.join('\n')])
-          : BlocFiche(type!, courant));
+          : BlocFiche(type, courant));
       courant = <String>[];
     }
 

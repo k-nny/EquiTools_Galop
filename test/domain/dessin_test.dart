@@ -1,5 +1,4 @@
 import 'dart:math';
-import 'dart:ui' show Offset;
 
 import 'package:equitools_galop/domain/figures/comparaison.dart';
 import 'package:equitools_galop/domain/figures/figure_reprise.dart';

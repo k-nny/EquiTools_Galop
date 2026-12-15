@@ -127,9 +127,9 @@ void main() {
   });
 
   test('DonneesLocales : nouvelles données v12, aller-retour', () {
-    final d = DonneesLocales(
-      cartes: const {'lex:Garrot': EtatCarte(boite: 2, prochainJour: '2026-12-18', erreurs: 1)},
-      badgesVus: const {'serie-7'},
+    const d = DonneesLocales(
+      cartes: {'lex:Garrot': EtatCarte(boite: 2, prochainJour: '2026-12-18', erreurs: 1)},
+      badgesVus: {'serie-7'},
       accueilVu: true,
       rappelActif: true,
       rappelHeure: 19,

@@ -171,7 +171,7 @@ class _PanneauGalop extends ConsumerWidget {
     // reprend avec les questions de sa période, même si une nouvelle série
     // est sortie depuis.
     final enCours = ref.watch(quizEnCoursProvider).valueOrNull?[galopId];
-    final reprise = enCours == null ? null : enCours.restaurer(_questionsDeLaPeriode(contenu, ecrites, enCours.periode));
+    final reprise = enCours?.restaurer(_questionsDeLaPeriode(contenu, ecrites, enCours.periode));
 
     final examenPossible = offre != NiveauOffre.gratuit;
     void lancer(SessionQuiz session) => Navigator.of(context).push(
@@ -253,7 +253,7 @@ class _PanneauGalop extends ConsumerWidget {
                           ))
                       : null,
                   icon: Icon(examenPossible ? Icons.assignment_outlined : Icons.lock_outline),
-                  label: Text('Examen blanc (${ExamenBlanc.taille} questions)'),
+                  label: const Text('Examen blanc (${ExamenBlanc.taille} questions)'),
                 ),
                 const SizedBox(height: 4),
                 Text(
@@ -270,7 +270,7 @@ class _PanneauGalop extends ConsumerWidget {
                           ))
                       : null,
                   icon: const Icon(Icons.timer_outlined),
-                  label: Text('Défi chrono (${DefiChrono.taille} questions)'),
+                  label: const Text('Défi chrono (${DefiChrono.taille} questions)'),
                 ),
               ],
               if (reprise == null && profil != null && !peutLancer) ...[

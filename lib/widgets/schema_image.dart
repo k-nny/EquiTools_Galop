@@ -81,11 +81,12 @@ class SchemaImage extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final photo = estPhoto(schema);
-    final proportions = (photo
-            ? ref.watch(proportionsPhotosProvider).valueOrNull?[schema]
-            : ref.watch(proportionsSchemasProvider).valueOrNull?[schema]) ??
-        4 / 3;
-    final credit = photo ? ref.watch(creditsPhotosProvider).valueOrNull?[schema] : null;
+    // Variables séparées : « a ? b?[c] : d » se lirait comme une liste.
+    final Map<String, double>? proportionsConnues =
+        photo ? ref.watch(proportionsPhotosProvider).valueOrNull : ref.watch(proportionsSchemasProvider).valueOrNull;
+    final proportions = proportionsConnues?[schema] ?? 4 / 3;
+    final Map<String, String>? credits = photo ? ref.watch(creditsPhotosProvider).valueOrNull : null;
+    final credit = credits?[schema];
     final image = AspectRatio(
       aspectRatio: proportions,
       child: LayoutBuilder(

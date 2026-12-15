@@ -78,10 +78,12 @@ class _OngletQuestionsRateesState extends ConsumerState<OngletQuestionsRatees> {
         _erreur = null;
       });
     } on ErreurAdmin catch (e) {
-      if (mounted) setState(() {
-        _questions = const [];
-        _erreur = e.message;
-      });
+      if (mounted) {
+        setState(() {
+          _questions = const [];
+          _erreur = e.message;
+        });
+      }
     }
   }
 
@@ -169,15 +171,19 @@ class _OngletRelectureState extends ConsumerState<OngletRelecture> {
           // statut inconnu : ignoré
         }
       }
-      if (mounted) setState(() {
-        _enLigne = statuts;
-        _erreur = null;
-      });
+      if (mounted) {
+        setState(() {
+          _enLigne = statuts;
+          _erreur = null;
+        });
+      }
     } on ErreurAdmin catch (e) {
-      if (mounted) setState(() {
-        _enLigne = const {};
-        _erreur = e.message;
-      });
+      if (mounted) {
+        setState(() {
+          _enLigne = const {};
+          _erreur = e.message;
+        });
+      }
     }
   }
 
@@ -449,7 +455,7 @@ class _EditeurQuestionState extends State<_EditeurQuestion> {
                 ),
                 const SizedBox(height: 8),
                 DropdownButtonFormField<String>(
-                  value: _domaine,
+                  initialValue: _domaine,
                   decoration: const InputDecoration(labelText: 'Domaine'),
                   items: const [
                     DropdownMenuItem(value: 'connaissances_generales', child: Text('Connaissances générales')),
@@ -461,7 +467,7 @@ class _EditeurQuestionState extends State<_EditeurQuestion> {
                   onChanged: (v) => setState(() => _domaine = v ?? _domaine),
                 ),
                 DropdownButtonFormField<int>(
-                  value: _difficulte,
+                  initialValue: _difficulte,
                   decoration: const InputDecoration(labelText: 'Difficulté'),
                   items: const [
                     DropdownMenuItem(value: 1, child: Text('1 : facile')),

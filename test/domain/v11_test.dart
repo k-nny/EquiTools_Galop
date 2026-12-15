@@ -116,17 +116,17 @@ void main() {
   });
 
   group('Questions de zone', () {
-    final q = Question(
+    const q = Question(
       id: 'g1-sch-zone-garrot',
       galopId: 'cavalier-1',
       domaine: Domaine.connaissanceCheval,
       type: TypeQuestion.zone,
       enonce: 'Touche le garrot.',
-      choix: const ['Garrot', 'Croupe'],
-      bonneReponse: const [0],
+      choix: ['Garrot', 'Croupe'],
+      bonneReponse: [0],
       explication: '…',
-      illustration: const Illustration(schema: 'cheval'),
-      zones: const [ZoneSchema(0.4, 0.34, 0.05), ZoneSchema(0.67, 0.35, 0.05)],
+      illustration: Illustration(schema: 'cheval'),
+      zones: [ZoneSchema(0.4, 0.34, 0.05), ZoneSchema(0.67, 0.35, 0.05)],
     );
     test('la zone la plus proche du doigt l’emporte', () {
       expect(q.zoneTouchee(0.41, 0.35), 0);

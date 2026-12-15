@@ -519,9 +519,9 @@ class _ReponseOrdreState extends State<_ReponseOrdre> {
           shrinkWrap: true,
           physics: const NeverScrollableScrollPhysics(),
           buildDefaultDragHandles: false,
-          onReorder: (ancien, nouveau) {
+          // onReorderItem donne déjà la position finale de l'élément déplacé.
+          onReorderItem: (ancien, nouveau) {
             setState(() {
-              if (nouveau > ancien) nouveau -= 1;
               final element = _ordre.removeAt(ancien);
               _ordre.insert(nouveau, element);
             });

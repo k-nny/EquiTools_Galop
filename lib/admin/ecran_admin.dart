@@ -132,19 +132,23 @@ class _OngletResumeState extends ConsumerState<_OngletResume> {
   Future<void> _charger() async {
     try {
       final d = await ref.read(serviceAdminProvider).appeler({'action': 'resume'});
-      if (mounted) setState(() {
-        _resume = d;
-        _erreur = null;
-      });
+      if (mounted) {
+        setState(() {
+          _resume = d;
+          _erreur = null;
+        });
+      }
     } on ErreurAdmin catch (e) {
       if (mounted) setState(() => _erreur = e.message);
     }
     try {
       final d = await ref.read(serviceAdminProvider).appeler({'action': 'revenus'});
-      if (mounted) setState(() {
-        _revenus = d;
-        _erreurRevenus = null;
-      });
+      if (mounted) {
+        setState(() {
+          _revenus = d;
+          _erreurRevenus = null;
+        });
+      }
     } on ErreurAdmin catch (e) {
       if (mounted) setState(() => _erreurRevenus = e.message);
     }
@@ -276,10 +280,12 @@ class _OngletPromosState extends ConsumerState<_OngletPromos> {
             for (final x in (d['codes'] as List? ?? const [])) Map<String, dynamic>.from(x as Map),
           ]);
     } on ErreurAdmin catch (e) {
-      if (mounted) setState(() {
-        _codes = const [];
-        _erreur = e.message;
-      });
+      if (mounted) {
+        setState(() {
+          _codes = const [];
+          _erreur = e.message;
+        });
+      }
     }
   }
 
@@ -648,10 +654,12 @@ class _OngletJournalState extends ConsumerState<_OngletJournal> {
         _erreur = null;
       });
     } on ErreurAdmin catch (e) {
-      if (mounted) setState(() {
-        _entrees = const [];
-        _erreur = e.message;
-      });
+      if (mounted) {
+        setState(() {
+          _entrees = const [];
+          _erreur = e.message;
+        });
+      }
     }
   }
 
