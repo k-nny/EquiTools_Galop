@@ -337,7 +337,7 @@ def page_a_propos():
 <li>Des quiz de 20 questions par Galop, plus difficiles d'un Galop à l'autre, avec une correction expliquée à chaque réponse.</li>
 <li>Des questions variées : choix multiples, vrai ou faux, étapes à remettre dans l'ordre, questions sur une carrière avec toutes ses lettres, et figures de manège à dessiner au doigt.</li>
 <li>Des questions qui changent chaque semaine, pour ne jamais refaire deux fois le même quiz.</li>
-<li>Plus de 130 fiches de révision rédigées pour pouvoir réviser sans les livres.</li>
+<li>Près de 150 fiches de révision complètes et plus de 550 questions écrites, pour pouvoir réviser sans les livres.</li>
 <li>Une progression par domaine (connaissance du cheval, soins, pratique à pied, pratique à cheval, connaissances générales).</li>
 </ul>
 <h2>Notre approche</h2>
@@ -404,7 +404,7 @@ def page_guide():
 <p>La précision compare ton trait au tracé attendu, point par point, du début à la fin : partir de la mauvaise lettre ou tourner à l'autre main donne donc un mauvais score, même si la forme est juste. À 1 m d'écart moyen ou moins, c'est 100 % ; la figure est réussie jusqu'à 2,5 m d'écart moyen (70 %) ; au-delà de 6 m, c'est 0 %. Un trait de moins d'un tiers de la longueur de la figure n'est pas noté. Les figures sont expliquées une par une dans <a href="figures.html">les figures de manège</a>.</p>
 
 <h2 id="fiches">Les fiches de révision</h2>
-<p>Chaque Galop a environ 19 fiches, classées par domaine. Les fiches marquées d'un cadenas s'ouvrent avec une offre supérieure (5 fiches en Gratuit, 12 en Medium, toutes en Premium). Le sommaire de chaque Galop est sur la page <a href="galops.html">Les Galops</a>.</p>
+<p>Chaque Galop a 21 ou 22 fiches, classées par domaine. Les fiches marquées d'un cadenas s'ouvrent avec une offre supérieure (5 fiches en Gratuit, 12 en Medium, toutes en Premium). Le sommaire de chaque Galop est sur la page <a href="galops.html">Les Galops</a>.</p>
 <p>Chaque fiche est organisée en parties, avec les mots importants en gras, les procédures en étapes numérotées, un encadré <strong>« À retenir »</strong> qui résume l'essentiel pour l'examen et, quand c'est utile, un encadré <strong>« Sécurité »</strong>. Les fiches reprennent tout ce que demandent les quiz : si tu te trompes à une question, la fiche du même sujet t'explique pourquoi.</p>
 
 <h2 id="progression">Ta progression</h2>

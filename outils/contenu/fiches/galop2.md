@@ -584,3 +584,66 @@ Le cheval cherche aussi des **repères** avec nous. Un geste **calme, clair et c
 > - La hiérarchie limite les bagarres : on menace plus qu'on ne frappe.
 > - Toilettage mutuel au garrot : signe d'affinité.
 > - Au pré : jamais de seau au milieu du groupe.
+
+@@ g2-fiche-couverture | soins_cheval | Mettre et enlever une couverture
+Une **couverture** protège un cheval **tondu**, âgé ou frileux du **froid** et de la **pluie**. Bien posée, elle le protège ; mal posée, elle le blesse ou le fait paniquer.
+
+## Les principales couvertures
+- **Couverture d'écurie** : pour le box, chaude, pas imperméable.
+- **Couverture d'extérieur** (imperméable) : pour le pré, contre la pluie et le vent.
+- **Couverture séchante** (polaire) : après le travail ou la douche, pour sécher sans refroidir.
+- **Chemise anti-mouches** : légère, en été, contre les insectes.
+
+## La mettre
+1. Le cheval est **attaché**.
+2. On plie la couverture en deux et on la pose **un peu en avant du garrot**, doucement.
+3. On la déplie vers l'arrière et on la fait **glisser dans le sens du poil**.
+4. On attache **d'abord le devant** (le poitrail).
+5. Puis les **sangles du ventre** (croisées sous le ventre) et les **sangles de cuisses**.
+
+## L'enlever
+On fait **l'inverse** : on détache **d'abord les cuisses et le ventre**, **puis le devant**, et on la fait glisser vers l'arrière.
+
+! Si l'on attache l'arrière avant le devant, ou si l'on détache le devant en premier, la couverture peut glisser sous le ventre : le cheval s'y prend les membres et panique.
+
+## Bien régler
+- On passe **une main** entre les sangles du ventre et le cheval.
+- La couverture ne frotte pas aux **épaules** ni au **garrot**.
+- On vérifie chaque jour qu'elle n'a pas tourné et qu'elle ne blesse pas.
+
+## Quand la mettre ?
+Un cheval **non tondu** au pré n'en a souvent pas besoin : son poil d'hiver le protège. Trop couvrir lui donne chaud. On suit l'avis de l'adulte responsable.
+
+> - On attache d'abord le devant, on le détache en dernier.
+> - Une main entre les sangles et le ventre.
+> - Couverture séchante après le travail, imperméable au pré.
+
+@@ g2-fiche-balade | pratique_a_cheval | Les premières sorties en extérieur
+Sortir en **extérieur** avec un groupe et un guide est une étape importante du Galop 2. Le cheval y est souvent plus **vif** qu'en carrière : le cavalier doit rester **attentif**.
+
+## Avant de partir
+- Vérifier la **sangle** et les **étriers**.
+- Écouter les **consignes du guide** : ordre des cavaliers, allures, signaux.
+- Le casque est attaché, la tenue adaptée à la météo.
+
+## Pendant la sortie
+- On reste **dans l'ordre** prévu, à **une longueur** du cheval de devant.
+- On ne dépasse **jamais le guide**.
+- On change d'allure **seulement au signal** du guide.
+- On garde les **rênes ajustées** : en extérieur, un cheval peut faire un écart.
+- On **prévient** le groupe d'un danger : trou, branche basse, chien.
+
+## Les réactions du cheval
+- Il peut **avoir peur** d'un objet inhabituel : on lui laisse le temps de regarder, on lui parle, on le fait suivre un autre cheval.
+- Il peut vouloir **rentrer plus vite** vers l'écurie : on garde l'allure demandée.
+- Il peut vouloir **brouter** : on ne le laisse pas faire, on garde la tête haute avec les rênes.
+
+## Les montées et descentes
+- En **montée**, on se penche **en avant** et on peut tenir la crinière.
+- En **descente**, on reste **au pas**, le buste un peu **redressé**, et on laisse le cheval baisser la tête.
+
+! On ne part jamais au galop vers un groupe arrêté : les autres chevaux partiraient aussi.
+
+> - On ne dépasse jamais le guide.
+> - Une longueur de distance, allures au signal.
+> - Montée : penché en avant ; descente : au pas, redressé.

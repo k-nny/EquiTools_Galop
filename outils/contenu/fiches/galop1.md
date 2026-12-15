@@ -613,3 +613,66 @@ Les seuils exacts et les catégories sont fixés par le règlement FFE en vigueu
 > - Poney ou cheval : c'est la taille au garrot qui compte.
 > - Poney : jusqu'à environ 1,48 m.
 > - Catégories de poneys : de A (petits) à D (grands).
+
+@@ g1-fiche-box-pre | soins_cheval | Où vit le cheval : le box et le pré
+Un cheval de club vit au **box**, au **pré**, ou un peu des deux. Chaque lieu a ses règles de sécurité, et dans chacun le cheval a les mêmes besoins : **manger longtemps**, **bouger** et **voir d'autres chevaux**.
+
+## Le box
+- C'est une **stalle fermée** (environ 3 × 3 m pour un cheval), avec une **litière** au sol : paille, copeaux…
+- Il doit y avoir de l'**eau propre** (abreuvoir automatique ou seau) et du **foin**.
+- La **litière** est **curée chaque jour** : on retire le crottin et la paille mouillée.
+- La **porte** est toujours bien fermée, verrou mis.
+
+## Le pré
+- Une **clôture solide et visible** (lisses en bois, rubans électriques). Jamais de **fil barbelé**.
+- Un **abri** contre le soleil, le vent et la pluie : haie, arbres ou cabane.
+- De l'**eau** vérifiée chaque jour.
+- Les chevaux y vivent souvent **en groupe** : ils jouent, se grattent, se reposent ensemble.
+
+## Aller chercher un cheval au pré
+1. On prend un **licol** et une **longe**, et on prévient un adulte.
+2. On **s'annonce à la voix** et on marche calmement vers l'épaule du cheval.
+3. On passe la longe autour de l'encolure, puis on met le licol.
+4. On sort en **refermant la barrière**, sans laisser passer les autres chevaux.
+
+! On n'entre jamais au milieu d'un groupe de chevaux avec un seau de nourriture.
+! Au pré, on ne court pas et on ne se met jamais derrière un cheval.
+
+## Le paddock
+C'est un **petit enclos**, souvent sans herbe, où le cheval peut se détendre quelques heures quand il ne va pas au pré.
+
+> - Box : eau, foin, litière curée chaque jour, porte fermée.
+> - Pré : clôture sans barbelé, abri, eau.
+> - On referme toujours la barrière derrière soi.
+
+@@ g1-fiche-club | connaissances_generales | Les règles de vie au club
+Un club, c'est un lieu partagé par des **cavaliers**, des **chevaux** et des **professionnels**. Quelques règles simples permettent à tout le monde de monter en **sécurité** et de garder les chevaux **en forme**.
+
+## Avant la séance
+- On arrive **en avance** pour préparer son cheval sans se presser : un quart d'heure à une demi-heure.
+- On consulte le **tableau** des chevaux et des reprises.
+- On prépare son cheval **calmement**, à l'endroit prévu.
+- On met son **casque** dès qu'on monte, et on l'attache.
+
+## Pendant la séance
+- On **écoute l'enseignant** et on attend sa consigne avant d'agir.
+- On garde ses **distances** avec les autres chevaux.
+- On signale **tout de suite** un problème : sangle qui glisse, cheval qui boite, peur.
+- On ne quitte pas la reprise sans prévenir.
+
+## Après la séance
+- On soigne son cheval : **desseller**, **curer**, **brosser**, vérifier l'eau.
+- On **range le matériel** à sa place et on **signale** tout ce qui est abîmé.
+- On **balaye** l'allée si on l'a salie.
+
+## Le respect
+- Des **chevaux** : on ne les frappe pas, on ne crie pas, on les récompense.
+- Des **autres** : on dit bonjour, on aide à porter, on ne se moque pas d'un cavalier qui tombe.
+- Du **lieu** : on ne laisse ni papiers, ni restes de friandises.
+
+## La licence et les Galops
+Pour monter dans un club affilié et passer ses Galops, on prend une **licence FFE**. Elle comprend une **assurance**. Les Galops se passent au club, auprès d'un **enseignant diplômé**.
+
+> - Arriver en avance, casque attaché à cheval.
+> - Écouter l'enseignant, signaler tout problème.
+> - Soigner son cheval et ranger avant de partir.

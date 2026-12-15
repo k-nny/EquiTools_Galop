@@ -578,3 +578,69 @@ Comme un **athlète**, le cheval se **prépare progressivement** à l'effort. Un
 > - Fond, renforcement, souplesse.
 > - On augmente d'abord la durée, puis l'intensité, jamais les deux ensemble.
 > - Retour au calme rapide du pouls et de la respiration = bonne condition.
+
+@@ g7-fiche-irregularites | connaissance_cheval | Les irrégularités d'allures
+Juger la **qualité des allures** fait partie des compétences du Galop 7. Une allure **irrégulière** peut venir d'un **défaut** du cheval, d'une **douleur** ou d'une **mauvaise équitation**.
+
+## Au pas
+- **Le pas amblé** (ou « latéral ») : les deux membres d'un même côté avancent presque ensemble, le pas devient à **deux temps**. C'est une **faute grave** en dressage. Souvent causé par une main qui retient ou un cheval tendu.
+- **Le pas précipité** : foulées courtes et rapides, sans amplitude.
+- **Le pas qui trottine** (« fait des pas de trot ») : signe d'excitation.
+
+## Au trot
+- **Le trot irrégulier** : un diagonal plus court que l'autre. C'est souvent une **boiterie** : on arrête et on cherche la cause.
+- **Le trot traîné** : les postérieurs ne s'engagent pas, le cheval pousse peu.
+- **Le trot « spectaculaire » déséquilibré** : les antérieurs lancent haut, les postérieurs ne suivent pas.
+
+## Au galop
+- **Le galop à quatre temps** : le diagonal se dissocie, le galop perd sa suspension. Souvent quand on « rassemble » en retenant au lieu d'engager.
+- **Le galop désuni** : un pied devant, l'autre derrière.
+- **Le galop qui croise** derrière, ou le cheval **de travers** au galop (hanches en dedans).
+
+## Les « défauts » de mouvement
+- **Forger** : la pince du postérieur touche le fer de l'antérieur (bruit de clac).
+- **S'atteindre** : un membre en blesse un autre.
+- **Billarder** : lancer les pieds vers l'extérieur.
+- **Se croiser** : poser les pieds l'un devant l'autre.
+
+## Ce qu'il faut faire
+- Une irrégularité **nouvelle** ou un trot irrégulier : on **arrête** et on fait examiner le cheval (vétérinaire).
+- Une irrégularité **de travail** (pas amblé, galop à quatre temps) : on revient à la **décontraction** et au **mouvement en avant**, mains plus légères.
+
+> - Pas amblé : deux temps, faute grave, souvent main qui retient.
+> - Trot irrégulier : penser à une boiterie.
+> - Galop à quatre temps : perte de la suspension, cheval retenu.
+
+@@ g7-fiche-achat | connaissances_generales | Juger un cheval et préparer un achat
+Un cavalier de Galop 7 peut être amené à **choisir** un cheval, pour lui ou pour son club. Un achat réussi repose sur un cheval **adapté au projet**, **sain**, et des **papiers** en règle.
+
+## Définir son projet
+- La **discipline** et le **niveau** visés.
+- Le **niveau du cavalier** : un cavalier qui progresse a besoin d'un cheval **expérimenté** et **franc**, pas d'un jeune cheval.
+- Le **budget**, qui comprend aussi la **pension**, le **maréchal**, le **vétérinaire** et l'**équipement**.
+
+## Voir le cheval
+- **Au box** : comportement, tics, attitude.
+- **En main** : aplombs, modèle, régularité au pas et au trot en ligne droite.
+- **Monté** par son cavalier habituel, puis par soi-même, sur le plat et à l'obstacle selon le projet.
+- **En extérieur** si possible, et au **van**, au **maréchal**, si l'on a des doutes.
+- On revient le voir **une seconde fois**.
+
+## La visite d'achat
+- Faite par un **vétérinaire** choisi par l'acheteur.
+- Examen **clinique** (cœur, respiration, yeux), **locomoteur** (flexions, trot sur sol dur et en cercle), souvent des **radiographies**.
+- Le vétérinaire donne un **avis** par rapport au **projet** : un petit défaut peut être acceptable pour de la balade, pas pour du sport de haut niveau.
+
+## Les papiers
+- **Document d'identification** : signalement conforme, **puce** lue, **vaccins** à jour, statut abattage.
+- **Carte d'immatriculation** : changement de propriétaire à déclarer à l'IFCE.
+- Un **contrat de vente** écrit, avec le prix et les conditions.
+
+## Les erreurs à éviter
+- Acheter un cheval « **coup de cœur** » sans rapport avec son niveau.
+- Se passer de **visite d'achat**.
+- Acheter **sans essayer** soi-même.
+
+> - Un cheval adapté au projet et au niveau du cavalier.
+> - Visite d'achat par un vétérinaire choisi par l'acheteur.
+> - Document conforme et changement de propriétaire déclaré.

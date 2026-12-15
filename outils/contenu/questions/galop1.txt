@@ -1,0 +1,302 @@
+qcm | g1-angle-mort-avant | connaissance_cheval | 1 | Où se trouve l'un des deux angles morts du cheval ?
++ Juste devant et sous son nez
+- Sur le côté, au niveau de l'épaule
+- Au-dessus de sa tête, vers le ciel
+- Sur le côté, au niveau du flanc
+- À quelques mètres devant lui
+- Le long de son encolure
+= Ses yeux sur les côtés lui donnent une vue très large, sauf juste derrière la croupe et juste devant et sous le nez.
+
+qcm | g1-passer-derriere | soins_cheval | 2 | Tu dois passer derrière un cheval attaché. Que fais-tu ?
++ Je le préviens et je passe tout près, la main sur la croupe
+- Je passe à un mètre de lui, en marchant vite
+- Je passe en silence pour ne pas le déranger
+- Je passe tout près sans le toucher, en courant
+- Je passe à deux mètres, juste dans l'axe de ses postérieurs
+- Je passe sous la longe, devant sa tête
+= Tout près et la main sur la croupe, un coup de pied pousse au lieu de frapper. Sinon, on passe très loin, hors de portée.
+
+qcm | g1-oreilles-couchees-box | soins_cheval | 1 | Un cheval tourne sa croupe vers la porte du box et couche les oreilles. Tu…
++ n'entres pas et préviens un adulte
+- entres vite pour le rassurer
+- entres en lui parlant fort
+- entres par le côté de la croupe
+- lui tapotes la croupe pour qu'il se tourne
+- attends à l'intérieur qu'il se calme
+= C'est une menace : il peut ruer. On n'entre pas et on demande de l'aide.
+
+qcm | g1-pas-temps | connaissance_cheval | 1 | Combien de battues entend-on à chaque foulée de pas ?
++ Quatre
+- Deux
+- Trois
+- Une
+- Cinq
+- Six
+= Le pas est une allure marchée à 4 temps : les membres se posent l'un après l'autre.
+
+qcm | g1-transition-montante | pratique_a_cheval | 1 | Laquelle de ces transitions est montante ?
++ Du pas au trot
+- Du trot au pas
+- Du galop au trot
+- Du pas à l'arrêt
+- Du trot à l'arrêt
+- Du galop au pas
+= Une transition montante passe à une allure plus vive.
+
+qcm | g1-galop-gauche | connaissance_cheval | 2 | Au galop « à gauche », quel membre va le plus loin devant ?
++ L'antérieur gauche
+- L'antérieur droit
+- Le postérieur gauche
+- Le postérieur droit
+- Les deux antérieurs ensemble
+- Le diagonal gauche
+= On nomme le galop d'après l'antérieur qui mène : à gauche, c'est l'antérieur gauche.
+
+qcm | g1-lettres-ordre | pratique_a_cheval | 2 | En entrant par A dans une carrière de 20 × 60, quelles lettres trouve-t-on sur ta gauche ?
++ K, V, E, S, H
+- F, P, B, R, M
+- K, E, H, M, C
+- K, V, B, S, H
+- F, V, E, R, H
+- D, L, X, I, G
+= À gauche : K, V, E, S, H. À droite : F, P, B, R, M. D, L, X, I, G sont sur la ligne du milieu.
+
+qcm | g1-lettre-face-e | pratique_a_cheval | 1 | Quelle lettre est en face de E ?
++ B
+- C
+- A
+- X
+- M
+- F
+= E et B sont face à face, au milieu des grands côtés. X est entre les deux, au centre.
+
+qcm | g1-centre | pratique_a_cheval | 1 | Comment s'appelle le centre de la carrière ?
++ X
+- C
+- E
+- G
+- D
+- L
+= X est le centre, au niveau de E et B, sur la ligne du milieu.
+
+qcm | g1-etrille-ou | soins_cheval | 1 | Où ne passe-t-on pas l'étrille ?
++ Sur la tête et les membres
+- Sur l'encolure et les épaules
+- Sur le dos et les flancs
+- Sur la croupe et les cuisses
+- Sur le passage de sangle et le ventre
+- Sur l'encolure et la croupe
+= L'étrille est réservée aux parties charnues : sur la tête et les membres, l'os est juste sous la peau.
+
+qcm | g1-brosse-tete | soins_cheval | 1 | Quel outil utilise-t-on pour brosser la tête ?
++ La brosse douce
+- L'étrille
+- Le bouchon
+- Le cure-pied
+- Le peigne à crins
+- Le couteau de chaleur
+= La brosse douce est la seule assez douce pour la tête, avec des gestes calmes.
+
+qcm | g1-crins | soins_cheval | 2 | Pour démêler la queue sans arracher les crins, on…
++ part du bas, en tenant la mèche
+- part du haut, à grands coups de brosse
+- brosse fort à l'étrille, mèche par mèche
+- coupe les nœuds aux ciseaux
+- tire sur la queue pour la tendre
+- mouille la queue puis brosse du haut
+= On démêle en partant du bas, en tenant les crins : un crin arraché met très longtemps à repousser.
+
+qcm | g1-sous-gorge | pratique_a_pied | 2 | Entre la sous-gorge du filet et la ganache, on doit pouvoir passer…
++ la largeur d'une main
+- un doigt seulement
+- rien du tout
+- deux doigts serrés
+- un poing fermé
+- le pouce seulement
+= Serrée, la sous-gorge gênerait la respiration. On passe la largeur d'une main.
+
+qcm | g1-mors-place | connaissance_cheval | 2 | Le mors repose dans la bouche sur…
++ les barres, un espace sans dents
+- les incisives, à l'avant de la bouche
+- les molaires, au fond de la bouche
+- la langue seulement, sans toucher les gencives
+- le palais, en haut de la bouche
+- les crochets, entre incisives et molaires
+= Les barres sont l'espace de gencive sans dents entre les incisives et les molaires.
+
+qcm | g1-robe-gris-age | connaissance_cheval | 2 | Un vieux cheval paraît tout blanc. Sa robe est le plus souvent…
++ grise
+- blanche
+- alezane
+- isabelle
+- palomino
+- pie
+= Presque tous les chevaux qui paraissent blancs sont des gris âgés : leur peau est noire.
+
+qcm | g1-garrot-mesure | connaissance_cheval | 1 | Où mesure-t-on la taille d'un cheval ?
++ Au garrot
+- Au sommet de la tête
+- À la croupe
+- Aux oreilles
+- À la hanche
+- Au milieu du dos
+= On mesure au garrot, avec une toise, sur un sol plat.
+
+qcm | g1-poney-taille | connaissances_generales | 2 | Pour la FFE, un poney mesure au garrot jusqu'à environ…
++ 1,48 m
+- 1,20 m
+- 1,30 m
+- 1,38 m
+- 1,58 m
+- 1,65 m
+= Au-delà d'environ 1,48 m (non ferré), c'est un cheval pour la FFE.
+
+qcm | g1-noeud-rapide | pratique_a_pied | 1 | Comment défait-on un nœud d'attache rapide ?
++ En tirant sur le bout libre
+- En tirant sur la partie reliée au cheval
+- Avec un couteau
+- En poussant le cheval en arrière
+- En dévissant le mousqueton
+- En tirant la longe vers le haut
+= C'est tout son intérêt : il tient quand le cheval tire, et se défait d'un geste sur le bout libre.
+
+qcm | g1-attacher-renes | pratique_a_pied | 2 | Pourquoi n'attache-t-on jamais un cheval par les rênes ?
++ Le mors blesserait sa bouche s'il tirait
+- Les rênes sont trop courtes pour un nœud
+- Cela abîme le cuir des rênes
+- Le cheval ne pourrait plus baisser la tête
+- C'est interdit par le Code de la route
+- Le filet glisserait sur ses yeux
+= S'il tire au renard, le mors lui arrache la bouche. On attache toujours au licol.
+
+qcm | g1-mener-tourner | pratique_a_pied | 2 | Tu mènes un cheval à sa gauche. Pour faire demi-tour, tu tournes…
++ vers la droite, en le poussant devant toi
+- vers la gauche, en le tirant vers toi
+- vers la gauche, en marchant à reculons
+- sur place, en tirant la longe vers le bas
+- vers la droite, en passant derrière lui
+- dans un sens ou l'autre, au trot
+= On tourne en s'éloignant de lui : il ne nous marche pas sur les pieds.
+
+qcm | g1-etriers-monter | pratique_a_cheval | 2 | Pour mettre le pied à l'étrier en montant, la pointe du pied gauche est dirigée…
++ vers la sangle, pour ne pas piquer le cheval
+- vers le flanc, pour mieux prendre appui
+- vers l'arrière du cheval, comme sa tête
+- vers le haut, le talon bien descendu
+- vers le sol, le talon relevé en arrière
+- vers la croupe, pour garder l'équilibre
+= Pointe vers la sangle : on évite de planter la pointe du pied dans le flanc en montant.
+
+qcm | g1-descendre | pratique_a_cheval | 1 | Avant de passer la jambe par-dessus la croupe pour descendre, on…
++ déchausse les deux étriers
+- garde le pied gauche dans l'étrier
+- lâche complètement les rênes
+- desserre la sangle
+- se met debout dans les étriers
+- retire son casque
+= Avec un pied resté à l'étrier, on serait traîné si le cheval bougeait.
+
+qcm | g1-aide-relacher | pratique_a_cheval | 1 | Le cheval vient de répondre à ta jambe et avance. Tu…
++ relâches la jambe
+- serres encore plus fort
+- tapes avec les talons
+- tires sur les rênes
+- continues de serrer pour qu'il garde l'allure
+- te penches en avant
+= C'est l'arrêt de la demande qui lui dit qu'il a bien répondu. Serrer en continu l'endort.
+
+qcm | g1-renes-longues | pratique_a_cheval | 1 | « Rênes longues » veut dire…
++ laisser le cheval étendre l'encolure, au pas
+- garder un contact ferme dans la bouche
+- prendre les rênes dans une seule main
+- raccourcir les rênes pour trotter
+- lâcher complètement les rênes sur l'encolure
+- croiser les rênes au-dessus du garrot
+= Le cheval étire son encolure pour se détendre, le cavalier garde le bout des rênes.
+
+qcm | g1-casque-chute | connaissances_generales | 2 | Après une chute violente, ton casque paraît intact. Il faut…
++ le remplacer, il peut être abîmé à l'intérieur
+- le garder, puisqu'aucune fissure ne se voit
+- le laver et le désinfecter avant de le remettre
+- seulement changer la jugulaire, qui a pu s'étirer
+- le faire contrôler en le tapant contre le sol
+- le garder pour l'écurie, mais plus pour sauter
+= La coque peut cacher des dégâts dans la mousse : après un choc violent, on le remplace.
+
+qcm | g1-chaussures | connaissances_generales | 2 | Pourquoi monte-t-on avec un petit talon ?
++ Le pied ne glisse pas à travers l'étrier
+- Pour être plus grand à cheval
+- Pour mieux serrer le cheval
+- Pour piquer le cheval comme un éperon
+- Pour tenir chaud aux pieds
+- Pour monter plus vite en selle
+= Un pied passé à travers l'étrier peut faire traîner le cavalier en cas de chute.
+
+qcm | g1-ecurie-feu | connaissances_generales | 1 | Pourquoi ne fume-t-on jamais à l'écurie ?
++ La paille et le foin brûlent très vite
+- La fumée rend les chevaux agressifs
+- Les chevaux mangeraient les mégots
+- Cela salit la litière
+- C'est mauvais pour le cuir
+- La fumée fait tomber les crins
+= Un incendie se propage en quelques minutes dans la paille et le foin.
+
+qcm | g1-cheval-echappe | connaissances_generales | 2 | Un cheval s'est échappé dans la cour. Tu…
++ fermes les portails et préviens un adulte
+- cours derrière lui pour l'attraper
+- cries pour l'arrêter
+- l'attires avec un seau en courant
+- ouvres les barrières pour qu'il sorte
+- te places devant lui les bras écartés
+= Courir ou crier l'affole. On limite l'espace et on laisse un adulte le récupérer calmement.
+
+qcm | g1-eau-litres | soins_cheval | 2 | Combien d'eau boit en général un cheval par jour ?
++ De 20 à 50 litres
+- De 2 à 5 litres
+- Environ 10 litres
+- De 100 à 150 litres
+- Environ 200 litres
+- Moins d'un litre
+= Davantage quand il fait chaud ou qu'il travaille. L'eau propre doit être à volonté.
+
+qcm | g1-repas-travail | soins_cheval | 2 | Après un repas de granulés, on attend avant un travail intense environ…
++ une heure
+- cinq minutes
+- dix minutes
+- une journée
+- une semaine
+- un quart d'heure
+= Le travail juste après un repas de concentrés expose aux coliques.
+
+qcm | g1-retour-calme | soins_cheval | 1 | À la fin de la séance, on termine…
++ au pas, rênes longues, plusieurs minutes
+- par un galop pour le fatiguer
+- par un arrêt brusque à la porte
+- au trot assis, rênes courtes
+- directement par la douche
+- par un saut pour finir sur une réussite
+= Le pas rênes longues ramène la respiration au calme avant de rentrer.
+
+vf | g1-attache-haut | pratique_a_pied | 2 | On attache un cheval assez long pour qu'il puisse brouter par terre. | F
+= Faux. Trop long, il peut passer un membre par-dessus la longe et paniquer. On attache à hauteur du garrot, longe assez courte.
+
+vf | g1-monter-gauche | pratique_a_cheval | 1 | En général, on monte à cheval par la gauche. | V
+= Vrai. C'est la tradition, mais un cheval bien éduqué accepte qu'on monte des deux côtés.
+
+vf | g1-doubler-main | pratique_a_cheval | 2 | En doublant, on change de main. | F
+= Faux. On traverse la carrière et on reprend la piste à la même main.
+
+ordre | g1-desseller-ordre | pratique_a_pied | 2 | Remets dans l'ordre les étapes pour desseller.
++ Remonter les étriers
++ Défaire la sangle
++ Retirer la selle et le tapis
++ Retirer le filet
+= On peut aussi commencer par le filet après avoir mis le licol, mais les étriers se remontent toujours en premier.
+
+ordre | g1-monter-ordre | pratique_a_cheval | 2 | Remets dans l'ordre les étapes pour monter à cheval.
++ Vérifier la sangle
++ Régler la longueur des étriers
++ Mettre le pied gauche à l'étrier
++ Passer la jambe droite au-dessus de la croupe
++ S'asseoir doucement dans la selle
+= On vérifie le matériel avant de monter, puis on s'assoit sans se laisser tomber.

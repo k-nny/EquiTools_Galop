@@ -705,6 +705,886 @@
       ],
       "explication": "Le Galop 7 clôt le cursus fédéral ; les exigences des formations se vérifient dans leurs règlements.",
       "difficulte": 2
+    },
+    {
+      "id": "g7-branches-levier",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Sur un mors de bride, des branches plus longues…",
+      "choix": [
+        "augmentent l'effet de levier",
+        "diminuent l'effet de levier",
+        "n'ont aucun effet sur l'action",
+        "agissent seulement sur la langue",
+        "remplacent la gourmette",
+        "servent seulement à l'esthétique"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Plus le bras de levier est long, plus l'action sur la bouche, la barbe et la nuque est forte.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-gourmette-serree",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Une gourmette trop serrée…",
+      "choix": [
+        "agit dès le moindre contact",
+        "laisse les branches basculer à l'horizontale",
+        "n'a plus aucun effet",
+        "fait glisser le bridon",
+        "relève l'encolure",
+        "protège les barres"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Trop lâche, les branches basculent ; trop serrée, l'action est immédiate et dure.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-bride-place-mors",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Dans la bouche, le mors de bride se place…",
+      "choix": [
+        "juste en dessous du bridon",
+        "au-dessus du bridon",
+        "au même niveau que le bridon",
+        "sur les incisives",
+        "contre les molaires",
+        "sous le menton"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le bridon forme un petit pli ; le mors de bride est juste en dessous, sans toucher les crochets.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-bride-introduire",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "On introduit la bride chez un cheval…",
+      "choix": [
+        "progressivement, d'abord au pas",
+        "d'un coup, en concours",
+        "pour corriger un cheval qui tire",
+        "dès le débourrage",
+        "seulement à l'obstacle",
+        "à la place du filet au pré"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Elle affine des aides déjà acquises : on y va par courtes séances.",
+      "difficulte": 2
+    },
+    {
+      "id": "g7-epaule-angle",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Dans l'épaule en dedans, l'angle avec la piste est d'environ…",
+      "choix": [
+        "30°",
+        "5°",
+        "45°",
+        "60°",
+        "90°",
+        "10°"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un angle plus marqué donne une épaule en dedans à quatre pistes, plus difficile.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-epaule-amorcer",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Comment amorce-t-on souvent une épaule en dedans ?",
+      "choix": [
+        "À la sortie d'un coin ou d'une volte",
+        "Depuis l'arrêt, en reculant",
+        "En plein milieu de la diagonale",
+        "En sortant de la piste par l'extérieur",
+        "Au galop allongé",
+        "Après un saut"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On garde l'incurvation de la courbe et on continue le long de la piste, épaules en dedans.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-epaule-direction",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "En épaule en dedans à main droite, le cheval se déplace…",
+      "choix": [
+        "vers la gauche et vers l'avant",
+        "vers la droite et vers l'avant",
+        "en reculant vers la gauche",
+        "en ligne droite sans déplacement de côté",
+        "vers la droite et vers l'arrière",
+        "en tournant autour de ses hanches"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Incurvé à droite, il s'éloigne de la jambe droite, dans la direction opposée à son pli.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-appuyer-faute",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Dans un appuyer, quelle est la faute la plus grave ?",
+      "choix": [
+        "Les hanches qui passent devant les épaules",
+        "Les épaules légèrement en avance",
+        "Un pli léger vers le déplacement",
+        "Une cadence identique à la ligne droite",
+        "Le cavalier qui regarde le point d'arrivée",
+        "Un cheval presque parallèle au grand côté"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les épaules doivent précéder légèrement les hanches.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-appuyer-poids",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "En appuyer à gauche, le poids du cavalier est légèrement…",
+      "choix": [
+        "sur la fesse gauche",
+        "sur la fesse droite",
+        "en arrière sur le troussequin",
+        "en avant sur l'encolure",
+        "debout dans les étriers",
+        "penché à droite"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Du côté du déplacement, sans se pencher.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-zigzag",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Des appuyers successifs vers la gauche puis vers la droite s'appellent…",
+      "choix": [
+        "des contre-changements de main",
+        "des changements de pied en l'air",
+        "des cessions alternées",
+        "une serpentine",
+        "des voltes en huit",
+        "des pirouettes"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "C'est un exercice de haut niveau, en zigzag de part et d'autre de la ligne du milieu.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-travers-signe",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Le long du mur, les hanches de ton cheval rentrent toujours à droite. Pour le redresser, tu…",
+      "choix": [
+        "ramènes les épaules devant les hanches",
+        "pousses fort les hanches vers le mur",
+        "tires sur la rêne gauche",
+        "travailles seulement à main gauche",
+        "le fais galoper plus vite",
+        "serres les genoux"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On redresse en plaçant l'avant-main dans l'axe de l'arrière-main, par exemple en épaule en dedans.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-ligne-quart",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pourquoi travailler sur la ligne du quart ou du milieu pour la rectitude ?",
+      "choix": [
+        "Le mur ne guide plus le cheval",
+        "C'est plus court que la piste",
+        "Le sol y est plus souple",
+        "Le cheval y voit mieux les lettres",
+        "On y galope plus vite",
+        "Le juge y regarde moins"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Loin du mur, le cheval de travers se trahit ; on corrige plus honnêtement.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-aplomb-face",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Vu de face, la verticale de l'antérieur part…",
+      "choix": [
+        "de la pointe de l'épaule",
+        "du sommet du garrot",
+        "de la pointe du coude",
+        "du milieu de l'encolure",
+        "du centre du poitrail",
+        "de la pointe de la hanche"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Elle partage l'avant-bras, le genou, le canon, le boulet et le pied en deux.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-axe-paturon",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Un bon aplomb de profil montre l'axe du pied…",
+      "choix": [
+        "dans le prolongement du paturon",
+        "plus vertical que le paturon",
+        "plus couché que le paturon",
+        "perpendiculaire au paturon",
+        "parallèle au canon",
+        "sans rapport avec le paturon"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un axe « cassé » surcharge les tendons ou les articulations.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-genou-creux",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Un genou placé en arrière de la verticale, de profil, est dit…",
+      "choix": [
+        "creux (ou effacé)",
+        "arqué",
+        "bouleté",
+        "clos",
+        "cagneux",
+        "panard"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Il fatigue les tendons ; arqué, c'est l'inverse (en avant de la verticale).",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-long-jointe",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval long-jointé a…",
+      "choix": [
+        "des paturons trop longs, qui fatiguent les tendons",
+        "des paturons trop courts, qui encaissent les chocs",
+        "des jarrets trop fermés",
+        "des genoux en arrière de la verticale",
+        "les pinces tournées en dedans",
+        "le boulet porté en avant"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Court-jointé : chocs plus forts sur les articulations ; long-jointé : tendons plus sollicités.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-billarder",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval qui lance ses pieds vers l'extérieur en se déplaçant…",
+      "choix": [
+        "billarde",
+        "se croise",
+        "s'atteint",
+        "forge",
+        "se désunit",
+        "se campe"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Souvent lié à un aplomb cagneux.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-lecteur-cote",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Pour lire la puce, on passe le lecteur…",
+      "choix": [
+        "sur le côté gauche de l'encolure",
+        "sur le côté droit de l'encolure",
+        "sur le front, entre les yeux",
+        "sous le ventre, près de la sangle",
+        "sur la croupe, côté gauche",
+        "le long du dos, sous la selle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le transpondeur est posé dans le tiers moyen de l'encolure, côté gauche.",
+      "difficulte": 2
+    },
+    {
+      "id": "g7-non-exclu-traitement",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Pour un cheval non exclu de la consommation humaine, certains médicaments…",
+      "choix": [
+        "ne peuvent pas être donnés",
+        "sont obligatoires chaque année",
+        "se donnent sans ordonnance",
+        "sont remboursés",
+        "se donnent seulement en concours",
+        "sont donnés à double dose"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le statut conditionne les traitements possibles ; l'exclusion, elle, est définitive.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-descente-main",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "La « descente de main » vérifie…",
+      "choix": [
+        "que le cheval garde seul son attitude et son équilibre",
+        "que le cavalier sait lâcher les rênes au galop",
+        "que le cheval s'arrête quand on rend les rênes",
+        "que le mors est bien réglé",
+        "que le cheval baisse la tête jusqu'au sol",
+        "que le cavalier peut monter sans selle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un cheval vraiment rassemblé ne s'effondre pas ni n'accélère quand le cavalier rend.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-rassembler-age",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pourquoi ne demande-t-on pas de rassembler à un très jeune cheval ?",
+      "choix": [
+        "C'est un gros effort pour son dos et ses postérieurs",
+        "Il ne comprend pas encore les aides de jambe",
+        "Les règlements l'interdisent avant ses 10 ans",
+        "Il n'a pas encore toutes ses dents d'adulte",
+        "Il ne sait pas encore galoper sur les deux pieds",
+        "Il risque de prendre peur dans un manège fermé"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le rassembler demande un cheval musclé et assez âgé, par courtes périodes.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-portee-poussee",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Dans l'échelle de progression, les dernières étapes développent…",
+      "choix": [
+        "la portée : le cheval porte davantage",
+        "la familiarisation du cheval avec le cavalier",
+        "la vitesse pure, au galop allongé",
+        "la détente, rênes longues et encolure basse",
+        "l'obéissance à la voix, comme à la longe",
+        "la force pour sauter plus haut"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Familiarisation, puis poussée, puis portée, avec la rectitude et le rassembler.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-baucher",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Quel écuyer a inventé les changements de pied au temps ?",
+      "choix": [
+        "François Baucher",
+        "Antoine de Pluvinel",
+        "Xénophon",
+        "François Robichon de La Guérinière",
+        "Le général L'Hotte",
+        "Le comte d'Aure"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Baucher cherchait la légèreté et décomposait les difficultés.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-pluvinel",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Antoine de Pluvinel a été…",
+      "choix": [
+        "l'écuyer et professeur de Louis XIII",
+        "l'auteur d'« École de cavalerie »",
+        "le fondateur de la FFE",
+        "un général grec",
+        "l'auteur de « calme, en avant et droit »",
+        "le premier écuyer en chef du Cadre noir"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Il prônait la patience, la douceur et l'usage des piliers.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-xenophon",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Xénophon a vécu…",
+      "choix": [
+        "en Grèce antique, au IVe siècle av. J.-C.",
+        "en France, au XVIIIe siècle, sous Louis XV",
+        "à Saumur, au XIXe siècle, au Cadre noir",
+        "en Espagne, au XVIe siècle, à la cour",
+        "à Vienne, au XXe siècle, à l'École espagnole",
+        "à Rome, au Ier siècle, sous l'Empire"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Son traité d'équitation prône déjà la douceur et la compréhension du cheval.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-comte-aure",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Le comte d'Aure défendait une équitation…",
+      "choix": [
+        "d'extérieur, en avant, plus sportive",
+        "de manège, très rassemblée et lente",
+        "uniquement à la longe, sans cavalier",
+        "sans selle ni filet, en liberté",
+        "de spectacle, entre les piliers",
+        "de course au trot, monté ou attelé"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Elle complétait la recherche de légèreté de Baucher ; L'Hotte fut leur élève.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-sauts-ecole",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Courbette, croupade et cabriole sont…",
+      "choix": [
+        "des sauts d'école du Cadre noir",
+        "des défauts d'aplombs",
+        "des maladies de peau",
+        "des obstacles de cross",
+        "des figures de reprise Club",
+        "des races de poneys"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le Cadre noir les présente dans ses galas.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-fei-lieu",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Où est le siège de la FEI ?",
+      "choix": [
+        "À Lausanne",
+        "À Saumur",
+        "À Paris",
+        "À Lamotte-Beuvron",
+        "À Vienne",
+        "À Londres"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La FEI fixe les règles internationales et olympiques.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-lamotte",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Lamotte-Beuvron accueille…",
+      "choix": [
+        "le Parc équestre fédéral de la FFE",
+        "le Cadre noir et ses écuyers",
+        "le siège de la Fédération internationale",
+        "l'École espagnole d'équitation",
+        "le haras national du Pin",
+        "le siège de l'IFCE et le SIRE"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On y court notamment les championnats de France.",
+      "difficulte": 2
+    },
+    {
+      "id": "g7-shf",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "La SHF organise…",
+      "choix": [
+        "les épreuves des jeunes chevaux",
+        "les courses au trot",
+        "les Galops de cavalier",
+        "les compétitions olympiques",
+        "l'identification des équidés",
+        "les diplômes d'enseignant"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Cycles classiques pour les chevaux de 4 à 6 ans.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-marechal-veille",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pourquoi ne pas faire ferrer la veille d'un concours ?",
+      "choix": [
+        "On n'aurait pas le temps de corriger une gêne",
+        "Les fers neufs sont interdits en concours",
+        "Le cheval serait trop fatigué",
+        "Le maréchal ne travaille pas le week-end",
+        "Les crampons ne tiennent pas sur des fers neufs",
+        "Les vaccins doivent être faits avant"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un clou mal placé se révèle souvent après un ou deux jours.",
+      "difficulte": 2
+    },
+    {
+      "id": "g7-condition-tendons",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pendant la remise en condition, ce qui s'adapte le plus lentement, ce sont…",
+      "choix": [
+        "les tendons et les os",
+        "le cœur et les poumons",
+        "les muscles du dos",
+        "la motivation du cheval",
+        "l'appétit",
+        "la respiration"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un cheval qui paraît en forme peut encore avoir des tendons fragiles.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-fractionne",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Le travail « fractionné » consiste à…",
+      "choix": [
+        "alterner efforts intenses et récupérations",
+        "travailler une minute par jour",
+        "ne monter qu'une fois par semaine",
+        "sauter un obstacle à chaque foulée",
+        "faire uniquement du pas",
+        "diviser la ration en petits repas"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Pour le complet et les courses, sous contrôle, après un bon travail de fond.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-battue-defaut",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "La barre tombe avec les antérieurs. Une cause possible est…",
+      "choix": [
+        "une battue trop près de l'obstacle",
+        "un cheval qui bascule trop bien",
+        "un cavalier qui rend trop la main",
+        "un abord trop régulier",
+        "un oxer trop montant",
+        "un cheval trop en arrière de la main"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Trop près, le cheval n'a pas le temps de replier ses antérieurs.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-barre-arriere",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "La barre tombe avec les postérieurs. Une cause possible est…",
+      "choix": [
+        "un cavalier qui tire ou se rassoit trop tôt",
+        "une battue un peu loin de l'obstacle",
+        "un cheval qui a trop d'impulsion à l'abord",
+        "un abord parfaitement droit, au centre",
+        "un cavalier en équilibre au-dessus du cheval",
+        "une main qui suit bien l'encolure au saut"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Gêné, le cheval ne « bascule » pas et laisse traîner ses postérieurs.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-pas-amble",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "En cherchant à trop rassembler le pas, on risque…",
+      "choix": [
+        "de perdre les 4 temps du pas",
+        "de faire partir le cheval au galop",
+        "d'obtenir un pas plus régulier et plus ample",
+        "que le cheval se mette à reculer",
+        "de provoquer un changement de pied",
+        "que le cheval baisse la tête jusqu'au sol"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le pas est l'allure la plus fragile : son rythme doit rester à 4 temps purs.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-allonge-empreinte",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Au trot allongé, les postérieurs doivent…",
+      "choix": [
+        "dépasser l'empreinte des antérieurs",
+        "se poser derrière l'empreinte des antérieurs",
+        "rester immobiles",
+        "se poser exactement sur l'empreinte",
+        "se croiser",
+        "lever plus haut que les antérieurs"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "C'est le signe d'un vrai engagement.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-jeune-duree",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Une séance avec un jeune cheval dure en général…",
+      "choix": [
+        "20 à 30 minutes",
+        "2 heures",
+        "5 minutes",
+        "toute la matinée",
+        "1 h 30",
+        "le temps qu'il se fatigue"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Séances courtes, variées, qui finissent sur une réussite.",
+      "difficulte": 2
+    },
+    {
+      "id": "g7-jeune-couple",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Quel couple est à éviter ?",
+      "choix": [
+        "Jeune cheval et cavalier inexpérimenté",
+        "Cheval âgé et cavalier débutant",
+        "Cheval de club et cavalier de Galop 3",
+        "Jeune cheval et professionnel",
+        "Cheval confirmé et cavalier confirmé",
+        "Poney et enfant de Galop 2"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le jeune cheval a besoin d'un cavalier confirmé, encadré par un professionnel.",
+      "difficulte": 2
+    },
+    {
+      "id": "g7-croissance",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Le squelette d'un cheval de selle finit sa croissance vers…",
+      "choix": [
+        "5 à 6 ans",
+        "1 an",
+        "2 ans",
+        "10 ans",
+        "15 ans",
+        "6 mois"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "D'où la prudence avec les jeunes : pas de sauts hauts ni de travail long.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-quarantaine-duree",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Une quarantaine dure en général…",
+      "choix": [
+        "une à trois semaines",
+        "deux heures",
+        "une journée",
+        "six mois",
+        "un an",
+        "le temps du transport"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On isole, on vérifie vaccins et état, avec un matériel dédié.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-soins-malade",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Dans une écurie, on soigne les chevaux malades…",
+      "choix": [
+        "en dernier",
+        "en premier",
+        "en même temps que les autres",
+        "avec les brosses communes",
+        "sans se laver les mains",
+        "uniquement la nuit"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On évite ainsi de transporter les germes vers les chevaux sains.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-bpjeps",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Le BPJEPS est…",
+      "choix": [
+        "un diplôme d'enseignant d'équitation",
+        "un Galop de spécialité",
+        "un vaccin obligatoire",
+        "une épreuve de jeunes chevaux",
+        "un niveau de compétition Amateur",
+        "le livret d'un cheval"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Il se prépare après des conditions d'entrée, dont un niveau technique (souvent le Galop 7).",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-bride-tirer",
+      "domaine": "pratique_a_cheval",
+      "type": "vrai_faux",
+      "enonce": "La bride permet de mieux contrôler un cheval qui tire.",
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Faux. Elle affine des aides acquises ; un cheval qui tire en filet tirera, ou se cachera, en bride.",
+      "difficulte": 2
+    },
+    {
+      "id": "g7-epis-gris",
+      "domaine": "connaissances_generales",
+      "type": "vrai_faux",
+      "enonce": "Chez un cheval gris qui a blanchi, les épis restent un repère d'identification sûr.",
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Vrai. Les épis ne changent pas avec l'âge, contrairement à la couleur du gris.",
+      "difficulte": 2
+    },
+    {
+      "id": "g7-unesco",
+      "domaine": "connaissances_generales",
+      "type": "vrai_faux",
+      "enonce": "L'équitation de tradition française est inscrite au patrimoine immatériel de l'UNESCO.",
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Vrai, depuis 2011. Le Cadre noir de Saumur la transmet.",
+      "difficulte": 2
+    },
+    {
+      "id": "g7-saut-phases-ordre",
+      "domaine": "pratique_a_cheval",
+      "type": "ordre",
+      "enonce": "Remets dans l'ordre les phases du saut.",
+      "choix": [
+        "Abord",
+        "Battue",
+        "Planer",
+        "Réception",
+        "Foulée de reprise"
+      ],
+      "explication": "La battue dépend de l'abord ; la réception est la phase la plus dure pour les antérieurs.",
+      "difficulte": 3
+    },
+    {
+      "id": "g7-verif-document",
+      "domaine": "connaissances_generales",
+      "type": "ordre",
+      "enonce": "Remets dans l'ordre la vérification d'un document d'identification.",
+      "choix": [
+        "Lire l'identité du cheval",
+        "Comparer robe et marques blanches",
+        "Retrouver les épis du relevé graphique",
+        "Lire la puce et comparer le numéro",
+        "Vérifier les vaccinations"
+      ],
+      "explication": "Les épis et la puce sont les repères les plus sûrs.",
+      "difficulte": 3
     }
   ],
   "fiches": [
@@ -840,6 +1720,20 @@
       "titre": "La préparation physique du cheval",
       "rang": 19,
       "contenu": "Comme un **athlète**, le cheval se **prépare progressivement** à l'effort. Une bonne **condition physique** lui permet de **performer**, de **récupérer vite** et surtout d'**éviter les blessures**. Au Galop 7, le cavalier sait **planifier** cette préparation.\n\n## Les bases\n- **Le fond** (l'endurance) : un **travail long et modéré** (pas, trot, galop calme en extérieur) **développe le cœur, les poumons** et la résistance des tendons. C'est la base de tout.\n- **Le renforcement** (la force) : les **côtes** (montées au pas et au trot), les **transitions** et le **travail en terrain varié** **musclent** le dos et l'arrière-main.\n- **La vitesse** et l'**intensité** : des galops plus rapides, par fractions (« fractionné ») pour les chevaux de complet et de course, sous contrôle.\n- **La souplesse** : **courbes**, **mouvements latéraux**, **étirements** (encolure vers le bas en fin de séance).\n- **La technique** : le dressage et l'obstacle travaillent la coordination.\n\n## Le principe de progression\n- On **augmente d'abord la durée**, **puis l'intensité**, **jamais les deux en même temps**.\n- On prévoit des **jours plus légers** et du **repos** : c'est pendant la récupération que l'organisme se renforce.\n- Les **tendons** et les **os** s'adaptent bien plus lentement que les muscles et le cœur : un cheval qui paraît en forme peut encore avoir des tendons fragiles. Il faut **plusieurs mois** pour préparer un cheval de complet.\n\n## Mesurer la condition\n- **Le temps de retour au calme** du **pouls** et de la **respiration** après un effort donné : plus il est court, meilleure est la condition. Un cardiofréquencemètre aide à le suivre.\n- **L'état corporel** et le **muscle** (dos, croupe, encolure).\n- **L'envie** du cheval au travail, sa **récupération** le lendemain (raideurs, appétit).\n- Les **performances** : temps pour un même parcours, régularité des allures.\n\n## Avant et après une saison\n- **Une reprise progressive** après une période de repos (plusieurs semaines de pas et de trot avant de galoper et sauter).\n- **Une coupure** et **un contrôle** (**vétérinaire**, **dentiste**, **maréchal**) **après la saison**, pour repartir sur de bonnes bases.\n- On adapte selon l'**âge** : un cheval âgé met plus de temps à se remettre en condition et à récupérer.\n\n> - Fond, renforcement, souplesse.\n> - On augmente d'abord la durée, puis l'intensité, jamais les deux ensemble.\n> - Retour au calme rapide du pouls et de la respiration = bonne condition."
+    },
+    {
+      "id": "g7-fiche-irregularites",
+      "domaine": "connaissance_cheval",
+      "titre": "Les irrégularités d'allures",
+      "rang": 20,
+      "contenu": "Juger la **qualité des allures** fait partie des compétences du Galop 7. Une allure **irrégulière** peut venir d'un **défaut** du cheval, d'une **douleur** ou d'une **mauvaise équitation**.\n\n## Au pas\n- **Le pas amblé** (ou « latéral ») : les deux membres d'un même côté avancent presque ensemble, le pas devient à **deux temps**. C'est une **faute grave** en dressage. Souvent causé par une main qui retient ou un cheval tendu.\n- **Le pas précipité** : foulées courtes et rapides, sans amplitude.\n- **Le pas qui trottine** (« fait des pas de trot ») : signe d'excitation.\n\n## Au trot\n- **Le trot irrégulier** : un diagonal plus court que l'autre. C'est souvent une **boiterie** : on arrête et on cherche la cause.\n- **Le trot traîné** : les postérieurs ne s'engagent pas, le cheval pousse peu.\n- **Le trot « spectaculaire » déséquilibré** : les antérieurs lancent haut, les postérieurs ne suivent pas.\n\n## Au galop\n- **Le galop à quatre temps** : le diagonal se dissocie, le galop perd sa suspension. Souvent quand on « rassemble » en retenant au lieu d'engager.\n- **Le galop désuni** : un pied devant, l'autre derrière.\n- **Le galop qui croise** derrière, ou le cheval **de travers** au galop (hanches en dedans).\n\n## Les « défauts » de mouvement\n- **Forger** : la pince du postérieur touche le fer de l'antérieur (bruit de clac).\n- **S'atteindre** : un membre en blesse un autre.\n- **Billarder** : lancer les pieds vers l'extérieur.\n- **Se croiser** : poser les pieds l'un devant l'autre.\n\n## Ce qu'il faut faire\n- Une irrégularité **nouvelle** ou un trot irrégulier : on **arrête** et on fait examiner le cheval (vétérinaire).\n- Une irrégularité **de travail** (pas amblé, galop à quatre temps) : on revient à la **décontraction** et au **mouvement en avant**, mains plus légères.\n\n> - Pas amblé : deux temps, faute grave, souvent main qui retient.\n> - Trot irrégulier : penser à une boiterie.\n> - Galop à quatre temps : perte de la suspension, cheval retenu."
+    },
+    {
+      "id": "g7-fiche-achat",
+      "domaine": "connaissances_generales",
+      "titre": "Juger un cheval et préparer un achat",
+      "rang": 21,
+      "contenu": "Un cavalier de Galop 7 peut être amené à **choisir** un cheval, pour lui ou pour son club. Un achat réussi repose sur un cheval **adapté au projet**, **sain**, et des **papiers** en règle.\n\n## Définir son projet\n- La **discipline** et le **niveau** visés.\n- Le **niveau du cavalier** : un cavalier qui progresse a besoin d'un cheval **expérimenté** et **franc**, pas d'un jeune cheval.\n- Le **budget**, qui comprend aussi la **pension**, le **maréchal**, le **vétérinaire** et l'**équipement**.\n\n## Voir le cheval\n- **Au box** : comportement, tics, attitude.\n- **En main** : aplombs, modèle, régularité au pas et au trot en ligne droite.\n- **Monté** par son cavalier habituel, puis par soi-même, sur le plat et à l'obstacle selon le projet.\n- **En extérieur** si possible, et au **van**, au **maréchal**, si l'on a des doutes.\n- On revient le voir **une seconde fois**.\n\n## La visite d'achat\n- Faite par un **vétérinaire** choisi par l'acheteur.\n- Examen **clinique** (cœur, respiration, yeux), **locomoteur** (flexions, trot sur sol dur et en cercle), souvent des **radiographies**.\n- Le vétérinaire donne un **avis** par rapport au **projet** : un petit défaut peut être acceptable pour de la balade, pas pour du sport de haut niveau.\n\n## Les papiers\n- **Document d'identification** : signalement conforme, **puce** lue, **vaccins** à jour, statut abattage.\n- **Carte d'immatriculation** : changement de propriétaire à déclarer à l'IFCE.\n- Un **contrat de vente** écrit, avec le prix et les conditions.\n\n## Les erreurs à éviter\n- Acheter un cheval « **coup de cœur** » sans rapport avec son niveau.\n- Se passer de **visite d'achat**.\n- Acheter **sans essayer** soi-même.\n\n> - Un cheval adapté au projet et au niveau du cavalier.\n> - Visite d'achat par un vétérinaire choisi par l'acheteur.\n> - Document conforme et changement de propriétaire déclaré."
     }
   ]
 }

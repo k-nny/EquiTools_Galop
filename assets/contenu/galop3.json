@@ -724,6 +724,753 @@
       ],
       "explication": "Une barrière ouverte peut laisser s'échapper un troupeau.",
       "difficulte": 1
+    },
+    {
+      "id": "g3-chanfrein-limites",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Le chanfrein s'étend…",
+      "choix": [
+        "du front jusqu'aux naseaux",
+        "des oreilles jusqu'aux yeux",
+        "de la nuque jusqu'au garrot",
+        "des yeux jusqu'à la ganache",
+        "de la bouche jusqu'au menton",
+        "des naseaux jusqu'au menton"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "C'est le devant de la tête, sous le front, jusqu'aux naseaux.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-coude",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Le coude se trouve…",
+      "choix": [
+        "en haut de l'antérieur, contre le corps",
+        "au milieu du postérieur, à l'arrière",
+        "entre le canon et le paturon",
+        "en haut du postérieur, près du ventre",
+        "juste au-dessus du sabot",
+        "à l'arrière du genou"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le coude est près du passage de sangle : une sangle trop en avant le blesse.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-genou-equivalent",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur le postérieur, quelle articulation correspond à notre genou ?",
+      "choix": [
+        "Le grasset",
+        "Le jarret",
+        "Le boulet",
+        "La hanche",
+        "Le genou du postérieur",
+        "La couronne"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le grasset, avec sa rotule, correspond à notre genou. Le « genou » du cheval, à l'antérieur, correspond à notre poignet.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-ordre-posterieur",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur le postérieur, de haut en bas, on trouve…",
+      "choix": [
+        "cuisse, jambe, jarret, canon, boulet",
+        "cuisse, genou, jarret, boulet, canon",
+        "jambe, cuisse, canon, jarret, boulet",
+        "hanche, jarret, jambe, canon, boulet",
+        "cuisse, jarret, jambe, boulet, canon",
+        "avant-bras, genou, canon, boulet, paturon"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Cuisse, jambe, jarret, canon, boulet, paturon, couronne, sabot.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-rein-fragile",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Pourquoi le rein est-il la partie la plus fragile du dos ?",
+      "choix": [
+        "Aucune côte ne soutient ses vertèbres",
+        "Il n'a presque pas de muscles autour",
+        "C'est exactement là que passe la sangle",
+        "Ses vertèbres sont creuses et légères",
+        "Il porte tout le poids des antérieurs",
+        "La selle y appuie de tout son poids"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les vertèbres lombaires ne portent pas de côtes : un cavalier assis trop en arrière y fait mal.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-couronne-pousse",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "D'où pousse la paroi du sabot ?",
+      "choix": [
+        "De la couronne, vers le bas",
+        "De la sole, vers l'extérieur",
+        "De la pince, vers l'arrière",
+        "Des talons, vers l'avant",
+        "De la fourchette, vers les côtés",
+        "De la ligne blanche, vers le haut"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La paroi pousse depuis la couronne : une blessure à la couronne peut laisser une marque sur tout le sabot.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-renouvellement",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Combien de temps faut-il environ pour que la paroi se renouvelle entièrement ?",
+      "choix": [
+        "Près d'un an",
+        "Une semaine",
+        "Un mois",
+        "Trois ans",
+        "Six semaines",
+        "Cinq ans"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Elle pousse d'environ un centimètre par mois ; il faut donc près d'un an pour qu'elle descende de la couronne jusqu'au sol.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-fourchette-role",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "En s'écrasant à chaque foulée, la fourchette…",
+      "choix": [
+        "amortit et aide le sang à remonter",
+        "use la paroi pour qu'elle reste courte",
+        "fixe le fer à la sole",
+        "évite que le cheval glisse sur la route",
+        "nettoie la sole de la boue",
+        "protège la couronne des coups"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Elle sert d'amortisseur et de pompe à sang.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-clou-piqure",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un clou planté trop à l'intérieur de la ligne blanche…",
+      "choix": [
+        "blesse les tissus vivants du pied",
+        "fait tomber le fer plus vite",
+        "n'a aucune conséquence",
+        "use la corne trop vite",
+        "empêche la fourchette de toucher le sol",
+        "fend la paroi vers le haut"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "C'est une « piqûre » : le clou touche la partie sensible et le cheval boite.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-muqueuses",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Chez un cheval en bonne santé, les gencives sont…",
+      "choix": [
+        "roses et humides",
+        "blanches et sèches",
+        "rouge vif et chaudes",
+        "violacées",
+        "jaunes et collantes",
+        "grises et froides"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Des muqueuses pâles, très rouges, jaunes ou violacées sont des signes d'alerte.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-pli-peau",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "On pince la peau de l'encolure : elle reste plissée. Le cheval est sans doute…",
+      "choix": [
+        "déshydraté",
+        "en très bonne forme",
+        "trop gras",
+        "en train de muer",
+        "allergique",
+        "fiévreux et en sueur"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une peau souple reprend tout de suite sa place ; un pli qui reste montre un manque d'eau.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-pouls-ou",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Où prend-on facilement le pouls du cheval ?",
+      "choix": [
+        "Sous la ganache",
+        "Sur le garrot",
+        "Sur le chanfrein",
+        "Au milieu du dos",
+        "Sur la croupe",
+        "Au bout de la queue"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L'artère faciale passe sous la ganache ; on la sent rouler sous les doigts.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-respiration-compter",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pour compter la respiration, on observe…",
+      "choix": [
+        "les mouvements du flanc",
+        "les battements des oreilles",
+        "les mouvements de la queue",
+        "le garrot qui monte et descend",
+        "les battements des paupières",
+        "les veines de l'encolure"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une inspiration et une expiration font un mouvement de flanc.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-couteau-chaleur",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Après la douche d'un cheval en sueur, on passe le couteau de chaleur pour…",
+      "choix": [
+        "enlever l'eau qui garde la chaleur",
+        "décoller les poils morts du dos",
+        "démêler la crinière mouillée",
+        "lisser le poil dans le sens de pousse",
+        "répartir le shampooing sur le corps",
+        "faire briller le poil avant le concours"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L'eau tiède restée sur la peau garde la chaleur : on l'enlève pour que le cheval refroidisse.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-foin-qualite",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un bon foin…",
+      "choix": [
+        "sent bon, sans poussière ni moisissure",
+        "est très vert et encore humide",
+        "est jaune foncé et sent le moisi",
+        "fait de la poussière quand on le secoue",
+        "est brun et cassant comme de la paille",
+        "est chaud au cœur de la botte"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La poussière et les moisissures font tousser ; un foin chaud a fermenté.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-foin-quantite",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "On donne au moins environ combien de foin par jour à un cheval de 500 kg ?",
+      "choix": [
+        "7 à 8 kg",
+        "500 g",
+        "2 kg",
+        "30 kg",
+        "50 kg",
+        "1 kg"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Au moins 1,5 kg de foin pour 100 kg de poids : environ 7 à 8 kg pour 500 kg.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-estomac-taille",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Pour sa taille, l'estomac du cheval est…",
+      "choix": [
+        "petit : il digère mal les gros repas",
+        "très grand : il peut manger une fois par jour",
+        "divisé en quatre poches comme celui de la vache",
+        "capable de vomir le trop-plein",
+        "vide en permanence, sans acide",
+        "le principal lieu de digestion du foin"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Petit et qui se vide vite : d'où les repas fractionnés. Il ne peut pas vomir.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-cecum",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Où sont fermentées les fibres du foin ?",
+      "choix": [
+        "Dans le cæcum et le côlon",
+        "Dans l'estomac",
+        "Dans l'intestin grêle",
+        "Dans la bouche",
+        "Dans l'œsophage",
+        "Dans le foie"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Des micro-organismes du gros intestin fermentent les fibres et en tirent l'énergie.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-crottins-frequence",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Combien de fois par jour un cheval fait-il en général des crottins ?",
+      "choix": [
+        "Environ 8 à 12 fois",
+        "Une fois",
+        "Deux fois",
+        "30 à 40 fois",
+        "Une fois tous les deux jours",
+        "3 fois exactement"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Des crottins réguliers, bien formés, montrent un intestin qui fonctionne.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-urine-trouble",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "L'urine d'un cheval est trouble. C'est…",
+      "choix": [
+        "normal chez le cheval",
+        "le signe d'une grave maladie",
+        "un signe de coliques",
+        "le signe d'un manque de sel",
+        "le signe d'un excès d'eau",
+        "le signe d'une fourbure"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Elle contient du calcium qui la trouble. Une urine très foncée ou rare, elle, se signale.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-magasin",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval laisse tomber des boules de foin mâchées. On pense d'abord…",
+      "choix": [
+        "à un problème de dents",
+        "à une colique",
+        "à une fourbure",
+        "à un manque d'eau",
+        "à un excès de concentrés",
+        "à un foin trop sec"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On dit qu'il « fait magasin » : souvent des pointes dentaires qui le gênent pour mâcher.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-faux-pied",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "À main droite, ton cheval galope à gauche. Il est…",
+      "choix": [
+        "à faux pied",
+        "à juste pied",
+        "désuni",
+        "au contre-galop demandé",
+        "au galop rassemblé",
+        "en changement de pied"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "À main droite, il doit galoper à droite. Ici, il est à faux pied (sauf si le cavalier a demandé un contre-galop).",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-desuni",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval galope à gauche devant et à droite derrière. Il est…",
+      "choix": [
+        "désuni",
+        "à faux pied",
+        "au contre-galop",
+        "à juste pied",
+        "au galop rassemblé",
+        "en train de trotter"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le désuni est inconfortable et déséquilibré : on repasse au trot et on repart.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-voix-reprise",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "En reprise de dressage, la voix du cavalier est…",
+      "choix": [
+        "pénalisée",
+        "obligatoire",
+        "conseillée dans les transitions",
+        "autorisée seulement au galop",
+        "autorisée pour saluer le juge",
+        "notée en bonus"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La voix est une aide naturelle, mais elle n'est pas autorisée en reprise de dressage.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-cravache-usage",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "On utilise la cravache…",
+      "choix": [
+        "juste derrière la jambe, en renfort",
+        "sur l'encolure, pour faire tourner",
+        "sur la tête, quand le cheval tire",
+        "pour punir après une faute",
+        "en continu, à chaque foulée",
+        "sur les antérieurs, pour qu'il lève les pieds"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Elle complète la jambe quand le cheval n'y répond pas, jamais pour punir.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-independance",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "L'indépendance des aides, c'est…",
+      "choix": [
+        "agir d'une main sans bouger le reste",
+        "utiliser les jambes et les mains en même temps",
+        "laisser le cheval décider seul",
+        "monter sans étriers",
+        "tenir les rênes dans une seule main",
+        "changer d'aides à chaque foulée"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Elle demande une bonne position : sinon, une action de main entraîne une action de jambe non voulue.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-jambe-exterieure",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Sur un cercle, la jambe extérieure du cavalier, un peu en arrière de la sangle, sert surtout à…",
+      "choix": [
+        "empêcher les hanches de partir vers l'extérieur",
+        "demander l'incurvation autour d'elle",
+        "ralentir le cheval dans la courbe",
+        "donner l'impulsion à chaque foulée",
+        "pousser les épaules vers l'intérieur",
+        "faire baisser la tête du cheval"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La jambe intérieure crée l'impulsion et l'incurvation ; l'extérieure contrôle les hanches.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-boucle-5m",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Une boucle de 5 m sur le grand côté d'un 20 × 40 part après K. Où le cheval est-il le plus loin de la piste ?",
+      "choix": [
+        "Au niveau de E",
+        "En K",
+        "En H",
+        "En X",
+        "En C",
+        "Au niveau de B"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On quitte la piste après K, on s'en écarte au plus en face de E, et on la reprend avant H.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-oxer-montant",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pourquoi l'oxer montant est-il plus facile que l'oxer carré ?",
+      "choix": [
+        "Sa forme suit l'arrondi du saut du cheval",
+        "Il est toujours plus bas que l'oxer carré",
+        "Il n'a qu'un seul plan de barres",
+        "Le cheval ne voit pas la barre arrière",
+        "Il se saute toujours au trot, plus lentement",
+        "Il est moins large et moins haut"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La barre arrière plus haute suit la courbe du saut : le cheval voit et passe mieux.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-triple-barre",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Un triple barre (ou spa) a…",
+      "choix": [
+        "trois plans de hauteur croissante",
+        "trois barres sur le même plan",
+        "deux plans de même hauteur",
+        "trois obstacles à une foulée",
+        "une barre au sol et deux croisées",
+        "trois plans de hauteur décroissante"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "C'est un obstacle large qui demande beaucoup d'impulsion.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-cce-epreuves",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Le concours complet réunit…",
+      "choix": [
+        "dressage, cross et saut d'obstacles",
+        "dressage, endurance et voltige",
+        "cross, TREC et attelage",
+        "saut d'obstacles, polo et horse-ball",
+        "dressage, attelage et saut d'obstacles",
+        "endurance, cross et TREC"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le même cheval enchaîne les trois tests ; c'est une discipline olympique.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-endurance",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Ce qui caractérise l'endurance, ce sont…",
+      "choix": [
+        "de longues distances et des contrôles vétérinaires",
+        "des obstacles fixes à sauter en terrain varié",
+        "des figures imposées, notées par des juges",
+        "un parcours d'orientation avec carte et boussole",
+        "une course de vitesse au galop sur hippodrome",
+        "un sport d'équipe avec un ballon à attraper"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le cheval doit récupérer vite : son pouls est contrôlé aux étapes.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-cadence-def",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "La cadence, c'est…",
+      "choix": [
+        "la régularité et l'énergie du rythme",
+        "la vitesse en kilomètres par heure",
+        "le nombre de temps d'une allure",
+        "la longueur d'une foulée",
+        "la position de la tête du cheval",
+        "le nombre de foulées entre deux obstacles"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le rythme est la succession des battues ; la cadence, sa régularité et son énergie.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-impulsion-vitesse",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval qui va vite en tirant sur la main, les postérieurs traînant derrière…",
+      "choix": [
+        "manque d'impulsion : il court",
+        "a beaucoup d'impulsion",
+        "est bien rassemblé",
+        "est bien décontracté",
+        "est parfaitement droit",
+        "est bien mis en main"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L'impulsion vient des postérieurs ; la vitesse seule n'en est pas.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-presenter-trot",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Pourquoi garde-t-on la longe détendue en présentant un cheval au trot ?",
+      "choix": [
+        "C'est la tête qui montre une boiterie",
+        "Pour qu'il puisse brouter en trottant",
+        "Pour aller plus vite",
+        "Pour qu'il ne voie pas la personne",
+        "Parce qu'une longe tendue l'arrête",
+        "Pour pouvoir le lâcher au bout de la piste"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une tête qui hoche révèle une boiterie d'antérieur ; une longe tendue la cache.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-barriere-ouverte",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "En promenade, tu trouves une barrière de pâture ouverte. Tu…",
+      "choix": [
+        "la laisses ouverte",
+        "la fermes derrière toi",
+        "la fermes et l'attaches",
+        "l'ouvres davantage",
+        "la démontes pour passer plus vite",
+        "la fermes à moitié"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On laisse une barrière comme on l'a trouvée : ouverte, elle l'est peut-être pour un troupeau qui passe.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-grasset-hanche",
+      "domaine": "connaissance_cheval",
+      "type": "vrai_faux",
+      "enonce": "Le grasset est la pointe osseuse en haut de la croupe.",
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Faux. Cette pointe est la hanche. Le grasset est une articulation à l'avant de la cuisse, près du ventre.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-coliques-vomir",
+      "domaine": "connaissance_cheval",
+      "type": "vrai_faux",
+      "enonce": "Le cheval ne peut pas vomir.",
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Vrai. C'est pourquoi un estomac trop rempli de grain est dangereux.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-trot-assis-genoux",
+      "domaine": "pratique_a_cheval",
+      "type": "vrai_faux",
+      "enonce": "Au trot assis, serrer les genoux aide à ne pas rebondir.",
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Faux. Serrer les genoux fait rebondir. On laisse les jambes descendre et le bassin souple.",
+      "difficulte": 2
+    },
+    {
+      "id": "g3-digestion-ordre",
+      "domaine": "connaissance_cheval",
+      "type": "ordre",
+      "enonce": "Remets dans l'ordre le parcours des aliments.",
+      "choix": [
+        "Bouche",
+        "Œsophage",
+        "Estomac",
+        "Intestin grêle",
+        "Cæcum et côlon"
+      ],
+      "explication": "L'estomac est petit ; les fibres sont fermentées à la fin, dans le gros intestin.",
+      "difficulte": 3
+    },
+    {
+      "id": "g3-saut-abord-ordre",
+      "domaine": "pratique_a_cheval",
+      "type": "ordre",
+      "enonce": "Remets dans l'ordre ce que fait le cavalier sur un enchaînement.",
+      "choix": [
+        "Mémoriser le parcours",
+        "Partir au galop sur le bon pied",
+        "Arriver droit au centre du premier obstacle",
+        "Regarder l'obstacle suivant dès la réception",
+        "Revenir au pas et féliciter le cheval"
+      ],
+      "explication": "Le regard vers l'obstacle suivant dès la réception est la clé d'un bon enchaînement.",
+      "difficulte": 3
     }
   ],
   "fiches": [
@@ -739,7 +1486,7 @@
       "domaine": "connaissance_cheval",
       "titre": "L'extérieur : corps et arrière-main",
       "rang": 2,
-      "contenu": "Après l'avant-main, on décrit le **corps** et l'**arrière-main**. L'arrière-main est le **« moteur »** du cheval : c'est elle qui le **pousse vers l'avant**. Une bonne arrière-main, musclée, permet d'avoir de l'impulsion et de sauter.\n\n## Le corps\n- Le **garrot** : la saillie entre l'encolure et le dos. On y mesure le cheval.\n- Le **dos**, puis le **rein** : la zone qui porte la selle et le cavalier. Le rein est la partie la plus fragile : on ne s'assoit jamais trop en arrière.\n- Les **côtes** sur les côtés, le **passage de sangle** juste derrière les coudes.\n- Le **flanc** : sur le côté, **entre les dernières côtes et la hanche**. C'est là qu'on **voit le mieux la respiration**.\n- Le **ventre** : dessous, là où passe la sangle.\n\n## L'arrière-main\n- La **croupe** : au-dessus de la queue, entre les hanches.\n- La **hanche** : la **pointe osseuse à l'avant de la croupe**, de chaque côté.\n- La **pointe de la fesse**, à l'arrière, et la **fesse**.\n- La **cuisse**, très musclée.\n- Le **grasset** : une articulation située **sur le postérieur, à l'avant de la cuisse, près du ventre**. Il correspond à notre genou.\n\n## Le postérieur, de haut en bas\n1. La **cuisse**, avec le **grasset** à l'avant.\n2. La **jambe**, jusqu'au jarret.\n3. Le **jarret** : la grande articulation **entre la jambe et le canon**, en forme d'angle. Il travaille énormément à chaque foulée et au saut.\n4. Le **canon**, un peu plus long que celui de l'antérieur.\n5. Le **boulet**, le **paturon**, la **couronne**.\n6. Le **sabot**, souvent un peu plus étroit que celui de l'antérieur.\n\n## Ne pas confondre\n- **Genou** (antérieur) et **jarret** (postérieur).\n- **Grasset** (à l'avant de la cuisse, près du ventre) et **hanche** (pointe osseuse en haut de la croupe).\n- **Rein** (arrière du dos) et **croupe** (au-dessus de la queue).\n\n> - L'arrière-main est le moteur du cheval.\n> - Hanche : pointe osseuse à l'avant de la croupe.\n> - Grasset : avant de la cuisse, près du ventre.\n> - Jarret : entre la jambe et le canon.\n> - La respiration se voit au flanc."
+      "contenu": "Après l'avant-main, on décrit le **corps** et l'**arrière-main**. L'arrière-main est le **« moteur »** du cheval : c'est elle qui le **pousse vers l'avant**. Une bonne arrière-main, musclée, permet d'avoir de l'impulsion et de sauter.\n\n## Le corps\n- Le **garrot** : la saillie entre l'encolure et le dos. On y mesure le cheval.\n- Le **dos**, puis le **rein** : la zone qui porte la selle et le cavalier. Le rein est la partie la plus fragile : **aucune côte ne soutient ses vertèbres** (les lombaires). On ne s'assoit jamais trop en arrière.\n- Les **côtes** sur les côtés, le **passage de sangle** juste derrière les coudes.\n- Le **flanc** : sur le côté, **entre les dernières côtes et la hanche**. C'est là qu'on **voit le mieux la respiration**.\n- Le **ventre** : dessous, là où passe la sangle.\n\n## L'arrière-main\n- La **croupe** : au-dessus de la queue, entre les hanches.\n- La **hanche** : la **pointe osseuse à l'avant de la croupe**, de chaque côté.\n- La **pointe de la fesse**, à l'arrière, et la **fesse**.\n- La **cuisse**, très musclée.\n- Le **grasset** : une articulation située **sur le postérieur, à l'avant de la cuisse, près du ventre**. Il correspond à notre genou.\n\n## Le postérieur, de haut en bas\n1. La **cuisse**, avec le **grasset** à l'avant.\n2. La **jambe**, jusqu'au jarret.\n3. Le **jarret** : la grande articulation **entre la jambe et le canon**, en forme d'angle. Il travaille énormément à chaque foulée et au saut.\n4. Le **canon**, un peu plus long que celui de l'antérieur.\n5. Le **boulet**, le **paturon**, la **couronne**.\n6. Le **sabot**, souvent un peu plus étroit que celui de l'antérieur.\n\n## Ne pas confondre\n- **Genou** (antérieur) et **jarret** (postérieur).\n- **Grasset** (à l'avant de la cuisse, près du ventre) et **hanche** (pointe osseuse en haut de la croupe).\n- **Rein** (arrière du dos) et **croupe** (au-dessus de la queue).\n\n> - L'arrière-main est le moteur du cheval.\n> - Hanche : pointe osseuse à l'avant de la croupe.\n> - Grasset : avant de la cuisse, près du ventre.\n> - Jarret : entre la jambe et le canon.\n> - La respiration se voit au flanc."
     },
     {
       "id": "g3-fiche-pied",
@@ -753,7 +1500,7 @@
       "domaine": "soins_cheval",
       "titre": "Reconnaître un cheval en bonne santé",
       "rang": 4,
-      "contenu": "Savoir reconnaître un **cheval en forme** permet de repérer **vite** ce qui ne va pas. Au Galop 3, on observe le cheval chaque jour, et on connaît ses **constantes** au repos.\n\n## Les signes de bonne santé\n- L'**œil vif**, les **oreilles mobiles**, le cheval **attentif** à ce qui l'entoure.\n- Le **poil brillant**, la **peau souple** : pincée, elle reprend tout de suite sa place.\n- Il **mange et boit normalement**, et termine sa ration.\n- Ses **crottins** sont bien formés et réguliers, son urine normale.\n- Il se tient en appui sur ses **quatre membres**, ou se repose sur un postérieur.\n- Ses **muqueuses** (gencives, intérieur de la paupière) sont **roses** et humides.\n- Il est en bon état : ni trop maigre (côtes saillantes), ni trop gras.\n\n## Les constantes au repos\nChez un cheval adulte, au calme, les valeurs habituelles sont :\n- **Température** : environ **37,5 à 38,5 °C**. On la prend avec un thermomètre, par voie rectale, sur le côté et en sécurité.\n- **Pouls** : environ **28 à 40 battements par minute**. On le prend sous la ganache (artère faciale) ou derrière le boulet.\n- **Respiration** : environ **8 à 16 mouvements par minute**. On compte les mouvements du **flanc**.\nAprès un effort, ou par forte chaleur, ces chiffres montent : on les mesure au repos.\n\n## Les signes d'alerte\n- **Tête basse**, **œil terne**, isolement du reste du groupe.\n- **Refus de manger** ou de boire.\n- **Boiterie**, membre chaud ou gonflé.\n- **Grattage du sol**, cheval qui **regarde son flanc**, **se couche et se roule** souvent : signes possibles de **coliques**.\n- Toux, jetage (écoulement) au nez, fièvre.\n- Sueur sans effort, respiration rapide au repos.\n\n## Le bon réflexe\nOn prévient **tout de suite** un adulte responsable, qui jugera s'il faut appeler le vétérinaire. On ne donne **aucun médicament** de sa propre initiative.\n\n> - Bonne santé : œil vif, poil brillant, mange et boit, crottins normaux.\n> - Température : 37,5 à 38,5 °C.\n> - Pouls : 28 à 40 ; respiration : 8 à 16 par minute."
+      "contenu": "Savoir reconnaître un **cheval en forme** permet de repérer **vite** ce qui ne va pas. Au Galop 3, on observe le cheval chaque jour, et on connaît ses **constantes** au repos.\n\n## Les signes de bonne santé\n- L'**œil vif**, les **oreilles mobiles**, le cheval **attentif** à ce qui l'entoure.\n- Le **poil brillant**, la **peau souple** : pincée sur l'encolure, elle reprend tout de suite sa place. Si le pli reste, le cheval est sans doute **déshydraté**.\n- Il **mange et boit normalement**, et termine sa ration.\n- Ses **crottins** sont bien formés et réguliers, son urine normale.\n- Il se tient en appui sur ses **quatre membres**, ou se repose sur un postérieur.\n- Ses **muqueuses** (gencives, intérieur de la paupière) sont **roses** et humides.\n- Il est en bon état : ni trop maigre (côtes saillantes), ni trop gras.\n\n## Les constantes au repos\nChez un cheval adulte, au calme, les valeurs habituelles sont :\n- **Température** : environ **37,5 à 38,5 °C**. On la prend avec un thermomètre, par voie rectale, sur le côté et en sécurité.\n- **Pouls** : environ **28 à 40 battements par minute**. On le prend sous la ganache (artère faciale) ou derrière le boulet.\n- **Respiration** : environ **8 à 16 mouvements par minute**. On compte les mouvements du **flanc**.\nAprès un effort, ou par forte chaleur, ces chiffres montent : on les mesure au repos.\n\n## Les signes d'alerte\n- **Tête basse**, **œil terne**, isolement du reste du groupe.\n- **Refus de manger** ou de boire.\n- **Boiterie**, membre chaud ou gonflé.\n- **Grattage du sol**, cheval qui **regarde son flanc**, **se couche et se roule** souvent : signes possibles de **coliques**.\n- Toux, jetage (écoulement) au nez, fièvre.\n- Sueur sans effort, respiration rapide au repos.\n\n## Le bon réflexe\nOn prévient **tout de suite** un adulte responsable, qui jugera s'il faut appeler le vétérinaire. On ne donne **aucun médicament** de sa propre initiative.\n\n> - Bonne santé : œil vif, poil brillant, mange et boit, crottins normaux.\n> - Température : 37,5 à 38,5 °C.\n> - Pouls : 28 à 40 ; respiration : 8 à 16 par minute."
     },
     {
       "id": "g3-fiche-apres-travail",
@@ -859,6 +1606,20 @@
       "titre": "Le vocabulaire du travail",
       "rang": 19,
       "contenu": "Au Galop 3, l'enseignant utilise des mots **techniques** pour décrire la qualité du travail. Ils reviennent dans tous les Galops suivants et dans les protocoles de dressage.\n\n## Rythme et cadence\n- Le **rythme**, c'est la **succession régulière des battues** d'une allure : **4 temps au pas**, **2 au trot**, **3 au galop**. Un pas qui devient irrégulier (2 temps, « amblé ») est une faute grave.\n- La **cadence**, c'est la **régularité et l'énergie** de ce rythme. Un cheval **cadencé** garde la même allure sans accélérer ni ralentir, avec un mouvement bien marqué.\n- La **vitesse**, c'est la distance parcourue par minute : on peut aller plus vite sans changer de rythme.\n\n## L'impulsion\nC'est l'**énergie qui vient des postérieurs**, transmise **vers l'avant** à travers un dos souple. Un cheval **impulsé** répond **tout de suite aux jambes**. L'impulsion n'est pas la vitesse : un cheval peut être lent et impulsé, ou rapide et sans impulsion (il « court »).\n\n## Le contact\nC'est la **liaison souple et constante** entre la **main** du cavalier et la **bouche** du cheval, par les rênes. Ni rênes flottantes, ni main dure. Le cheval doit **chercher** le contact, pas le subir.\n\n## La décontraction\nUn cheval **décontracté** a les **muscles relâchés**, **mâche son mors**, **souffle par les naseaux**, porte la queue détendue. Elle est **indispensable** avant de demander plus : un cheval tendu n'apprend rien. La détente, au début de la séance, sert à l'obtenir.\n\n## La mise en main\nLe cheval **accepte le contact** et **cède dans la nuque et la mâchoire**, sans résister, le chanfrein proche de la verticale. Elle se demande avec les jambes vers la main, jamais en tirant.\n\n## La rectitude\nLe cheval est **droit** quand ses postérieurs suivent la trace de ses antérieurs, sur les lignes droites comme sur les courbes.\n\n## L'incurvation\nLe cheval se **plie légèrement** de la nuque à la queue, selon la courbe qu'il suit.\n\n> - Rythme : la succession des battues ; cadence : sa régularité et son énergie.\n> - Impulsion : l'énergie des postérieurs vers l'avant.\n> - Contact : liaison souple main-bouche.\n> - Décontraction avant tout."
+    },
+    {
+      "id": "g3-fiche-barres-sol",
+      "domaine": "pratique_a_cheval",
+      "titre": "Le travail sur les barres au sol",
+      "rang": 20,
+      "contenu": "Les **barres au sol** sont un exercice simple et très efficace : elles apprennent au cheval à **regarder où il pose les pieds**, à **régulariser ses foulées** et à **assouplir son dos**, et au cavalier à garder son **équilibre** et sa **trajectoire**.\n\n## Les distances habituelles (cheval)\n- **Au pas** : environ **0,80 à 1 m** entre deux barres.\n- **Au trot** : environ **1,30 à 1,50 m**.\n- **Au galop** : environ **3 à 3,50 m** (une foulée).\nPour un poney, on raccourcit selon sa taille. L'enseignant ajuste en regardant le cheval.\n\n## Comment les aborder\n- Arriver **droit**, au **centre** des barres, en regardant **au loin**.\n- Garder une **allure régulière** : ni accélérer, ni ralentir.\n- Au trot, on peut passer en **trot enlevé** ou en **équilibre** pour libérer le dos.\n- Laisser le cheval **baisser la tête** pour regarder : les mains avancent un peu.\n\n## Ce qu'elles apportent\n- Un cheval plus **attentif** et plus **régulier**.\n- Des **foulées** plus actives, des postérieurs qui **s'engagent**.\n- Une bonne **préparation à l'obstacle** : barres de réglage, gymnastiques.\n\n## Les erreurs fréquentes\n- Arriver de **travers** : le cheval saute une barre ou en touche une.\n- **Accélérer** en voyant les barres.\n- **Regarder les barres** au lieu de regarder loin.\n\n! On ne laisse jamais une barre seule au sol à la mauvaise distance : le cheval peut buter. Une barre qui roule se remet en place avant de repasser.\n\n> - Pas : environ 0,80 à 1 m ; trot : environ 1,30 à 1,50 m ; galop : environ 3,50 m.\n> - Droit, au centre, allure régulière, regard au loin."
+    },
+    {
+      "id": "g3-fiche-tonte",
+      "domaine": "soins_cheval",
+      "titre": "La tonte et le poil d'hiver",
+      "rang": 21,
+      "contenu": "À l'automne, le cheval fait **pousser un poil d'hiver** épais qui le protège du froid. Un cheval qui travaille beaucoup en hiver transpire alors énormément et sèche mal : on peut le **tondre**.\n\n## Pourquoi tondre\n- Le cheval **transpire moins** pendant le travail.\n- Il **sèche plus vite** après, ce qui évite les refroidissements.\n- Il est plus facile à **panser**.\n\n## Les principales tontes\n- **Tonte complète** : tout le corps, pour les chevaux très sollicités.\n- **Tonte « chasse »** : tout le corps sauf les membres et la place de la selle.\n- **Tonte « irlandaise »** ou **partielle** : seulement l'encolure, le poitrail et le ventre, là où le cheval transpire le plus.\nPlus la tonte est importante, plus le cheval a besoin de **couvertures**.\n\n## Après la tonte\n- Le cheval tondu porte une **couverture** au box, et une couverture d'extérieur au pré.\n- On adapte l'épaisseur à la **météo**.\n- On le **sèche** bien après le travail (couverture séchante).\n\n## La mue\nAu **printemps**, le cheval perd son poil d'hiver : c'est la **mue**. On l'aide en l'étrillant beaucoup. Un cheval âgé qui ne perd pas son poil peut avoir un problème hormonal : on le signale.\n\n## La tondeuse\n- Certains chevaux en ont **peur** (bruit, vibration) : on les **habitue** progressivement.\n- La tonte se fait sur un cheval **propre et sec**, par une personne expérimentée.\n\n> - On tond un cheval qui travaille beaucoup en hiver.\n> - Cheval tondu = couverture.\n> - Mue au printemps : on étrille beaucoup."
     }
   ]
 }

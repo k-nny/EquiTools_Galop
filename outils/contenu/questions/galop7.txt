@@ -1,0 +1,411 @@
+qcm | g7-branches-levier | pratique_a_cheval | 3 | Sur un mors de bride, des branches plus longues…
++ augmentent l'effet de levier
+- diminuent l'effet de levier
+- n'ont aucun effet sur l'action
+- agissent seulement sur la langue
+- remplacent la gourmette
+- servent seulement à l'esthétique
+= Plus le bras de levier est long, plus l'action sur la bouche, la barbe et la nuque est forte.
+
+qcm | g7-gourmette-serree | pratique_a_cheval | 3 | Une gourmette trop serrée…
++ agit dès le moindre contact
+- laisse les branches basculer à l'horizontale
+- n'a plus aucun effet
+- fait glisser le bridon
+- relève l'encolure
+- protège les barres
+= Trop lâche, les branches basculent ; trop serrée, l'action est immédiate et dure.
+
+qcm | g7-bride-place-mors | pratique_a_cheval | 3 | Dans la bouche, le mors de bride se place…
++ juste en dessous du bridon
+- au-dessus du bridon
+- au même niveau que le bridon
+- sur les incisives
+- contre les molaires
+- sous le menton
+= Le bridon forme un petit pli ; le mors de bride est juste en dessous, sans toucher les crochets.
+
+qcm | g7-bride-introduire | pratique_a_cheval | 2 | On introduit la bride chez un cheval…
++ progressivement, d'abord au pas
+- d'un coup, en concours
+- pour corriger un cheval qui tire
+- dès le débourrage
+- seulement à l'obstacle
+- à la place du filet au pré
+= Elle affine des aides déjà acquises : on y va par courtes séances.
+
+qcm | g7-epaule-angle | pratique_a_cheval | 3 | Dans l'épaule en dedans, l'angle avec la piste est d'environ…
++ 30°
+- 5°
+- 45°
+- 60°
+- 90°
+- 10°
+= Un angle plus marqué donne une épaule en dedans à quatre pistes, plus difficile.
+
+qcm | g7-epaule-amorcer | pratique_a_cheval | 3 | Comment amorce-t-on souvent une épaule en dedans ?
++ À la sortie d'un coin ou d'une volte
+- Depuis l'arrêt, en reculant
+- En plein milieu de la diagonale
+- En sortant de la piste par l'extérieur
+- Au galop allongé
+- Après un saut
+= On garde l'incurvation de la courbe et on continue le long de la piste, épaules en dedans.
+
+qcm | g7-epaule-direction | pratique_a_cheval | 3 | En épaule en dedans à main droite, le cheval se déplace…
++ vers la gauche et vers l'avant
+- vers la droite et vers l'avant
+- en reculant vers la gauche
+- en ligne droite sans déplacement de côté
+- vers la droite et vers l'arrière
+- en tournant autour de ses hanches
+= Incurvé à droite, il s'éloigne de la jambe droite, dans la direction opposée à son pli.
+
+qcm | g7-appuyer-faute | pratique_a_cheval | 3 | Dans un appuyer, quelle est la faute la plus grave ?
++ Les hanches qui passent devant les épaules
+- Les épaules légèrement en avance
+- Un pli léger vers le déplacement
+- Une cadence identique à la ligne droite
+- Le cavalier qui regarde le point d'arrivée
+- Un cheval presque parallèle au grand côté
+= Les épaules doivent précéder légèrement les hanches.
+
+qcm | g7-appuyer-poids | pratique_a_cheval | 3 | En appuyer à gauche, le poids du cavalier est légèrement…
++ sur la fesse gauche
+- sur la fesse droite
+- en arrière sur le troussequin
+- en avant sur l'encolure
+- debout dans les étriers
+- penché à droite
+= Du côté du déplacement, sans se pencher.
+
+qcm | g7-zigzag | pratique_a_cheval | 3 | Des appuyers successifs vers la gauche puis vers la droite s'appellent…
++ des contre-changements de main
+- des changements de pied en l'air
+- des cessions alternées
+- une serpentine
+- des voltes en huit
+- des pirouettes
+= C'est un exercice de haut niveau, en zigzag de part et d'autre de la ligne du milieu.
+
+qcm | g7-travers-signe | pratique_a_cheval | 3 | Le long du mur, les hanches de ton cheval rentrent toujours à droite. Pour le redresser, tu…
++ ramènes les épaules devant les hanches
+- pousses fort les hanches vers le mur
+- tires sur la rêne gauche
+- travailles seulement à main gauche
+- le fais galoper plus vite
+- serres les genoux
+= On redresse en plaçant l'avant-main dans l'axe de l'arrière-main, par exemple en épaule en dedans.
+
+qcm | g7-ligne-quart | pratique_a_cheval | 3 | Pourquoi travailler sur la ligne du quart ou du milieu pour la rectitude ?
++ Le mur ne guide plus le cheval
+- C'est plus court que la piste
+- Le sol y est plus souple
+- Le cheval y voit mieux les lettres
+- On y galope plus vite
+- Le juge y regarde moins
+= Loin du mur, le cheval de travers se trahit ; on corrige plus honnêtement.
+
+qcm | g7-aplomb-face | connaissance_cheval | 3 | Vu de face, la verticale de l'antérieur part…
++ de la pointe de l'épaule
+- du sommet du garrot
+- de la pointe du coude
+- du milieu de l'encolure
+- du centre du poitrail
+- de la pointe de la hanche
+= Elle partage l'avant-bras, le genou, le canon, le boulet et le pied en deux.
+
+qcm | g7-axe-paturon | connaissance_cheval | 3 | Un bon aplomb de profil montre l'axe du pied…
++ dans le prolongement du paturon
+- plus vertical que le paturon
+- plus couché que le paturon
+- perpendiculaire au paturon
+- parallèle au canon
+- sans rapport avec le paturon
+= Un axe « cassé » surcharge les tendons ou les articulations.
+
+qcm | g7-genou-creux | connaissance_cheval | 3 | Un genou placé en arrière de la verticale, de profil, est dit…
++ creux (ou effacé)
+- arqué
+- bouleté
+- clos
+- cagneux
+- panard
+= Il fatigue les tendons ; arqué, c'est l'inverse (en avant de la verticale).
+
+qcm | g7-long-jointe | connaissance_cheval | 3 | Un cheval long-jointé a…
++ des paturons trop longs, qui fatiguent les tendons
+- des paturons trop courts, qui encaissent les chocs
+- des jarrets trop fermés
+- des genoux en arrière de la verticale
+- les pinces tournées en dedans
+- le boulet porté en avant
+= Court-jointé : chocs plus forts sur les articulations ; long-jointé : tendons plus sollicités.
+
+qcm | g7-billarder | connaissance_cheval | 3 | Un cheval qui lance ses pieds vers l'extérieur en se déplaçant…
++ billarde
+- se croise
+- s'atteint
+- forge
+- se désunit
+- se campe
+= Souvent lié à un aplomb cagneux.
+
+qcm | g7-lecteur-cote | connaissances_generales | 2 | Pour lire la puce, on passe le lecteur…
++ sur le côté gauche de l'encolure
+- sur le côté droit de l'encolure
+- sur le front, entre les yeux
+- sous le ventre, près de la sangle
+- sur la croupe, côté gauche
+- le long du dos, sous la selle
+= Le transpondeur est posé dans le tiers moyen de l'encolure, côté gauche.
+
+qcm | g7-non-exclu-traitement | connaissances_generales | 3 | Pour un cheval non exclu de la consommation humaine, certains médicaments…
++ ne peuvent pas être donnés
+- sont obligatoires chaque année
+- se donnent sans ordonnance
+- sont remboursés
+- se donnent seulement en concours
+- sont donnés à double dose
+= Le statut conditionne les traitements possibles ; l'exclusion, elle, est définitive.
+
+qcm | g7-descente-main | pratique_a_cheval | 3 | La « descente de main » vérifie…
++ que le cheval garde seul son attitude et son équilibre
+- que le cavalier sait lâcher les rênes au galop
+- que le cheval s'arrête quand on rend les rênes
+- que le mors est bien réglé
+- que le cheval baisse la tête jusqu'au sol
+- que le cavalier peut monter sans selle
+= Un cheval vraiment rassemblé ne s'effondre pas ni n'accélère quand le cavalier rend.
+
+qcm | g7-rassembler-age | pratique_a_cheval | 3 | Pourquoi ne demande-t-on pas de rassembler à un très jeune cheval ?
++ C'est un gros effort pour son dos et ses postérieurs
+- Il ne comprend pas encore les aides de jambe
+- Les règlements l'interdisent avant ses 10 ans
+- Il n'a pas encore toutes ses dents d'adulte
+- Il ne sait pas encore galoper sur les deux pieds
+- Il risque de prendre peur dans un manège fermé
+= Le rassembler demande un cheval musclé et assez âgé, par courtes périodes.
+
+qcm | g7-portee-poussee | pratique_a_cheval | 3 | Dans l'échelle de progression, les dernières étapes développent…
++ la portée : le cheval porte davantage
+- la familiarisation du cheval avec le cavalier
+- la vitesse pure, au galop allongé
+- la détente, rênes longues et encolure basse
+- l'obéissance à la voix, comme à la longe
+- la force pour sauter plus haut
+= Familiarisation, puis poussée, puis portée, avec la rectitude et le rassembler.
+
+qcm | g7-baucher | connaissances_generales | 3 | Quel écuyer a inventé les changements de pied au temps ?
++ François Baucher
+- Antoine de Pluvinel
+- Xénophon
+- François Robichon de La Guérinière
+- Le général L'Hotte
+- Le comte d'Aure
+= Baucher cherchait la légèreté et décomposait les difficultés.
+
+qcm | g7-pluvinel | connaissances_generales | 3 | Antoine de Pluvinel a été…
++ l'écuyer et professeur de Louis XIII
+- l'auteur d'« École de cavalerie »
+- le fondateur de la FFE
+- un général grec
+- l'auteur de « calme, en avant et droit »
+- le premier écuyer en chef du Cadre noir
+= Il prônait la patience, la douceur et l'usage des piliers.
+
+qcm | g7-xenophon | connaissances_generales | 3 | Xénophon a vécu…
++ en Grèce antique, au IVe siècle av. J.-C.
+- en France, au XVIIIe siècle, sous Louis XV
+- à Saumur, au XIXe siècle, au Cadre noir
+- en Espagne, au XVIe siècle, à la cour
+- à Vienne, au XXe siècle, à l'École espagnole
+- à Rome, au Ier siècle, sous l'Empire
+= Son traité d'équitation prône déjà la douceur et la compréhension du cheval.
+
+qcm | g7-comte-aure | connaissances_generales | 3 | Le comte d'Aure défendait une équitation…
++ d'extérieur, en avant, plus sportive
+- de manège, très rassemblée et lente
+- uniquement à la longe, sans cavalier
+- sans selle ni filet, en liberté
+- de spectacle, entre les piliers
+- de course au trot, monté ou attelé
+= Elle complétait la recherche de légèreté de Baucher ; L'Hotte fut leur élève.
+
+qcm | g7-sauts-ecole | connaissances_generales | 3 | Courbette, croupade et cabriole sont…
++ des sauts d'école du Cadre noir
+- des défauts d'aplombs
+- des maladies de peau
+- des obstacles de cross
+- des figures de reprise Club
+- des races de poneys
+= Le Cadre noir les présente dans ses galas.
+
+qcm | g7-fei-lieu | connaissances_generales | 3 | Où est le siège de la FEI ?
++ À Lausanne
+- À Saumur
+- À Paris
+- À Lamotte-Beuvron
+- À Vienne
+- À Londres
+= La FEI fixe les règles internationales et olympiques.
+
+qcm | g7-lamotte | connaissances_generales | 2 | Lamotte-Beuvron accueille…
++ le Parc équestre fédéral de la FFE
+- le Cadre noir et ses écuyers
+- le siège de la Fédération internationale
+- l'École espagnole d'équitation
+- le haras national du Pin
+- le siège de l'IFCE et le SIRE
+= On y court notamment les championnats de France.
+
+qcm | g7-shf | connaissances_generales | 3 | La SHF organise…
++ les épreuves des jeunes chevaux
+- les courses au trot
+- les Galops de cavalier
+- les compétitions olympiques
+- l'identification des équidés
+- les diplômes d'enseignant
+= Cycles classiques pour les chevaux de 4 à 6 ans.
+
+qcm | g7-marechal-veille | pratique_a_cheval | 2 | Pourquoi ne pas faire ferrer la veille d'un concours ?
++ On n'aurait pas le temps de corriger une gêne
+- Les fers neufs sont interdits en concours
+- Le cheval serait trop fatigué
+- Le maréchal ne travaille pas le week-end
+- Les crampons ne tiennent pas sur des fers neufs
+- Les vaccins doivent être faits avant
+= Un clou mal placé se révèle souvent après un ou deux jours.
+
+qcm | g7-condition-tendons | soins_cheval | 3 | Pendant la remise en condition, ce qui s'adapte le plus lentement, ce sont…
++ les tendons et les os
+- le cœur et les poumons
+- les muscles du dos
+- la motivation du cheval
+- l'appétit
+- la respiration
+= Un cheval qui paraît en forme peut encore avoir des tendons fragiles.
+
+qcm | g7-fractionne | pratique_a_cheval | 3 | Le travail « fractionné » consiste à…
++ alterner efforts intenses et récupérations
+- travailler une minute par jour
+- ne monter qu'une fois par semaine
+- sauter un obstacle à chaque foulée
+- faire uniquement du pas
+- diviser la ration en petits repas
+= Pour le complet et les courses, sous contrôle, après un bon travail de fond.
+
+qcm | g7-battue-defaut | pratique_a_cheval | 3 | La barre tombe avec les antérieurs. Une cause possible est…
++ une battue trop près de l'obstacle
+- un cheval qui bascule trop bien
+- un cavalier qui rend trop la main
+- un abord trop régulier
+- un oxer trop montant
+- un cheval trop en arrière de la main
+= Trop près, le cheval n'a pas le temps de replier ses antérieurs.
+
+qcm | g7-barre-arriere | pratique_a_cheval | 3 | La barre tombe avec les postérieurs. Une cause possible est…
++ un cavalier qui tire ou se rassoit trop tôt
+- une battue un peu loin de l'obstacle
+- un cheval qui a trop d'impulsion à l'abord
+- un abord parfaitement droit, au centre
+- un cavalier en équilibre au-dessus du cheval
+- une main qui suit bien l'encolure au saut
+= Gêné, le cheval ne « bascule » pas et laisse traîner ses postérieurs.
+
+qcm | g7-pas-amble | pratique_a_cheval | 3 | En cherchant à trop rassembler le pas, on risque…
++ de perdre les 4 temps du pas
+- de faire partir le cheval au galop
+- d'obtenir un pas plus régulier et plus ample
+- que le cheval se mette à reculer
+- de provoquer un changement de pied
+- que le cheval baisse la tête jusqu'au sol
+= Le pas est l'allure la plus fragile : son rythme doit rester à 4 temps purs.
+
+qcm | g7-allonge-empreinte | pratique_a_cheval | 3 | Au trot allongé, les postérieurs doivent…
++ dépasser l'empreinte des antérieurs
+- se poser derrière l'empreinte des antérieurs
+- rester immobiles
+- se poser exactement sur l'empreinte
+- se croiser
+- lever plus haut que les antérieurs
+= C'est le signe d'un vrai engagement.
+
+qcm | g7-jeune-duree | pratique_a_cheval | 2 | Une séance avec un jeune cheval dure en général…
++ 20 à 30 minutes
+- 2 heures
+- 5 minutes
+- toute la matinée
+- 1 h 30
+- le temps qu'il se fatigue
+= Séances courtes, variées, qui finissent sur une réussite.
+
+qcm | g7-jeune-couple | pratique_a_cheval | 2 | Quel couple est à éviter ?
++ Jeune cheval et cavalier inexpérimenté
+- Cheval âgé et cavalier débutant
+- Cheval de club et cavalier de Galop 3
+- Jeune cheval et professionnel
+- Cheval confirmé et cavalier confirmé
+- Poney et enfant de Galop 2
+= Le jeune cheval a besoin d'un cavalier confirmé, encadré par un professionnel.
+
+qcm | g7-croissance | connaissance_cheval | 3 | Le squelette d'un cheval de selle finit sa croissance vers…
++ 5 à 6 ans
+- 1 an
+- 2 ans
+- 10 ans
+- 15 ans
+- 6 mois
+= D'où la prudence avec les jeunes : pas de sauts hauts ni de travail long.
+
+qcm | g7-quarantaine-duree | soins_cheval | 3 | Une quarantaine dure en général…
++ une à trois semaines
+- deux heures
+- une journée
+- six mois
+- un an
+- le temps du transport
+= On isole, on vérifie vaccins et état, avec un matériel dédié.
+
+qcm | g7-soins-malade | soins_cheval | 3 | Dans une écurie, on soigne les chevaux malades…
++ en dernier
+- en premier
+- en même temps que les autres
+- avec les brosses communes
+- sans se laver les mains
+- uniquement la nuit
+= On évite ainsi de transporter les germes vers les chevaux sains.
+
+qcm | g7-bpjeps | connaissances_generales | 3 | Le BPJEPS est…
++ un diplôme d'enseignant d'équitation
+- un Galop de spécialité
+- un vaccin obligatoire
+- une épreuve de jeunes chevaux
+- un niveau de compétition Amateur
+- le livret d'un cheval
+= Il se prépare après des conditions d'entrée, dont un niveau technique (souvent le Galop 7).
+
+vf | g7-bride-tirer | pratique_a_cheval | 2 | La bride permet de mieux contrôler un cheval qui tire. | F
+= Faux. Elle affine des aides acquises ; un cheval qui tire en filet tirera, ou se cachera, en bride.
+
+vf | g7-epis-gris | connaissances_generales | 2 | Chez un cheval gris qui a blanchi, les épis restent un repère d'identification sûr. | V
+= Vrai. Les épis ne changent pas avec l'âge, contrairement à la couleur du gris.
+
+vf | g7-unesco | connaissances_generales | 2 | L'équitation de tradition française est inscrite au patrimoine immatériel de l'UNESCO. | V
+= Vrai, depuis 2011. Le Cadre noir de Saumur la transmet.
+
+ordre | g7-saut-phases-ordre | pratique_a_cheval | 3 | Remets dans l'ordre les phases du saut.
++ Abord
++ Battue
++ Planer
++ Réception
++ Foulée de reprise
+= La battue dépend de l'abord ; la réception est la phase la plus dure pour les antérieurs.
+
+ordre | g7-verif-document | connaissances_generales | 3 | Remets dans l'ordre la vérification d'un document d'identification.
++ Lire l'identité du cheval
++ Comparer robe et marques blanches
++ Retrouver les épis du relevé graphique
++ Lire la puce et comparer le numéro
++ Vérifier les vaccinations
+= Les épis et la puce sont les repères les plus sûrs.

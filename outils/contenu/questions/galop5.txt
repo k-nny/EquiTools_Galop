@@ -1,0 +1,394 @@
+qcm | g5-lombaires | connaissance_cheval | 2 | Combien de vertèbres lombaires a en général un cheval ?
++ 6
+- 4
+- 5
+- 7
+- 8
+- 18
+= Six lombaires forment le rein ; il y a 18 dorsales et 7 cervicales.
+
+qcm | g5-sacrum | connaissance_cheval | 3 | Le sacrum est formé de…
++ 5 vertèbres soudées
+- 7 vertèbres mobiles
+- 3 vertèbres soudées
+- 18 vertèbres portant les côtes
+- 6 vertèbres lombaires
+- 2 os du bassin
+= Les vertèbres sacrées soudées, sous la croupe, reçoivent la poussée du bassin.
+
+qcm | g5-garrot-os | connaissance_cheval | 3 | Le garrot est formé par…
++ les apophyses des premières dorsales
+- les vertèbres cervicales
+- le haut de l'omoplate seulement
+- les vertèbres lombaires
+- la clavicule et l'omoplate
+- les côtes flottantes
+= Les apophyses épineuses des dorsales, très hautes à cet endroit, forment la saillie du garrot.
+
+qcm | g5-genou-poignet | connaissance_cheval | 3 | Le genou du cheval correspond chez l'homme…
++ au poignet
+- au genou
+- à la cheville
+- au coude
+- à l'épaule
+- au talon
+= Le carpe est fait de petits os, comme notre poignet. Le grasset correspond à notre genou.
+
+qcm | g5-jarret-cheville | connaissance_cheval | 3 | Le jarret correspond chez l'homme…
++ à la cheville
+- au genou
+- au poignet
+- à la hanche
+- au coude
+- aux doigts
+= Le jarret (le tarse) est l'équivalent de notre cheville, le talon remonté très haut.
+
+qcm | g5-phalanges | connaissance_cheval | 3 | Où se trouve la troisième phalange ?
++ Dans le sabot
+- Dans le paturon
+- Dans la couronne
+- Dans le boulet
+- Dans le canon
+- Dans le genou
+= Première phalange dans le paturon, deuxième dans la couronne, troisième dans le sabot.
+
+qcm | g5-poids-anterieurs | connaissance_cheval | 2 | À l'arrêt, les antérieurs portent environ…
++ 60 % du poids
+- 20 % du poids
+- 40 % du poids
+- 80 % du poids
+- 100 % du poids
+- 50 % exactement
+= La tête et l'encolure chargent l'avant ; le dressage cherche à reporter du poids vers l'arrière.
+
+qcm | g5-ligaments | connaissance_cheval | 2 | Les ligaments relient…
++ les os entre eux
+- les muscles aux os
+- les muscles entre eux
+- la peau aux muscles
+- les nerfs aux muscles
+- le sabot à la peau
+= Les tendons relient les muscles aux os ; les ligaments, les os entre eux.
+
+qcm | g5-tendon-guerison | soins_cheval | 3 | Pourquoi une blessure de tendon guérit-elle lentement ?
++ Les tendons sont peu irrigués
+- Les tendons n'ont pas de cellules
+- Le cheval marche toujours dessus
+- Le froid empêche la cicatrisation
+- Les tendons sont en os
+- Ils sont trop proches de la peau
+= Peu de sang arrive dans le tendon : la réparation demande des mois.
+
+qcm | g5-lhotte-qui | connaissances_generales | 2 | Le général L'Hotte était…
++ écuyer en chef du Cadre noir
+- président de la FFE
+- auteur d'« École de cavalerie »
+- cavalier olympique de saut
+- maître de Louis XIII
+- éleveur de Selle Français
+= Écuyer en chef à Saumur au XIXe siècle, il est l'auteur de « calme, en avant et droit ».
+
+qcm | g5-ordre-principes | pratique_a_cheval | 3 | Dans quel ordre travaille-t-on les trois principes de L'Hotte ?
++ Calme, puis en avant, puis droit
+- Droit, puis en avant, puis calme
+- En avant, puis droit, puis calme
+- Les trois en même temps, dès le début
+- Droit, puis calme, puis en avant
+- En avant, puis calme, puis droit
+= On ne redresse pas un cheval qui n'est pas en avant, ni ne met en avant un cheval paniqué.
+
+qcm | g5-oeil-interieur | pratique_a_cheval | 2 | Sur une courbe à main droite, le cheval est bien plié quand le cavalier aperçoit…
++ le coin de l'œil droit
+- le coin de l'œil gauche
+- les deux yeux
+- la croupe du cheval
+- l'oreille gauche
+- le postérieur droit
+= On doit voir l'œil intérieur, sans tirer sur la rêne.
+
+qcm | g5-incurvation-rene-ext | pratique_a_cheval | 3 | Pendant l'incurvation, la rêne extérieure…
++ limite le pli et contrôle la vitesse
+- demande le pli vers l'intérieur
+- fait céder les hanches
+- est lâchée complètement
+- tire vers l'arrière en continu
+- croise au-dessus de l'encolure
+= Sans rêne extérieure, l'encolure se plie trop et l'épaule extérieure s'échappe.
+
+qcm | g5-cession-croisement | pratique_a_cheval | 3 | En cession à la jambe droite, quels membres passent devant les autres ?
++ Les membres droits
+- Les membres gauches
+- Les antérieurs seulement
+- Les postérieurs seulement
+- Aucun, ils ne se croisent pas
+- Le diagonal droit
+= Le cheval s'éloigne de la jambe droite : ses membres droits croisent devant les gauches.
+
+qcm | g5-cession-cavalier | pratique_a_cheval | 3 | En cession à la jambe, le cavalier…
++ reste assis droit, sans se tordre
+- se penche du côté du déplacement
+- se penche du côté de la jambe active
+- se met en équilibre au-dessus de la selle
+- regarde la croupe du cheval
+- tient les rênes dans une main
+= Un cavalier qui se penche déséquilibre le cheval et gêne le mouvement.
+
+qcm | g5-changement-trot-ou | pratique_a_cheval | 2 | Sur une diagonale, où place-t-on en général le changement de pied par le trot ?
++ Au passage de X
+- Dans le premier coin
+- Sur le petit côté suivant
+- Au milieu du grand côté de départ
+- Juste avant la diagonale
+- Dans le coin d'arrivée
+= On repasse au trot vers X et on repart au galop avant la nouvelle piste.
+
+qcm | g5-simple-difficulte | pratique_a_cheval | 3 | Le changement de pied simple est plus difficile que par le trot car…
++ il demande des transitions galop-pas et pas-galop
+- il se fait sans aucune foulée intermédiaire
+- il exige que le cheval soit désuni
+- il se fait toujours au contre-galop
+- il demande de sauter un obstacle
+- il impose de reculer avant de repartir
+= Le cheval doit passer directement du galop au pas, sans trottiner, puis repartir au galop.
+
+qcm | g5-allure-travail | pratique_a_cheval | 3 | Le trot « de travail », c'est…
++ le trot naturel d'un cheval bien en avant
+- le trot le plus lent possible, sans impulsion
+- le trot le plus allongé, à pleine amplitude
+- le trot rassemblé, aux foulées hautes et courtes
+- le trot de détente, rênes longues et encolure basse
+- le trot des chevaux de course, le plus rapide
+= Entre le rassemblé et le moyen, c'est l'allure de base.
+
+qcm | g5-raccourcir-ralentir | pratique_a_cheval | 3 | Raccourcir les foulées, c'est…
++ les rendre courtes en gardant l'activité
+- ralentir jusqu'à ce que le cheval se traîne
+- passer à l'allure inférieure, du trot au pas
+- accélérer la cadence pour faire des pas plus petits
+- diminuer l'impulsion des postérieurs
+- retenir le cheval avec les deux rênes
+= Un cheval qui se traîne n'est pas raccourci : les postérieurs restent actifs.
+
+qcm | g5-rendre-main-saut | pratique_a_cheval | 2 | Pourquoi le cheval a-t-il besoin de sa tête et de son encolure au saut ?
++ Il s'en sert pour s'équilibrer et arrondir son dos
+- Il en a besoin pour voir le sol à la réception
+- Il les relève pour décoller plus haut
+- Il les secoue pour chasser les mouches
+- Il ne s'en sert pas, c'est une habitude
+- Il les tourne pour regarder le cavalier
+= En baissant et en allongeant l'encolure, il arrondit son dos et passe mieux.
+
+qcm | g5-reception-assis | pratique_a_cheval | 3 | Pourquoi ne pas se rasseoir lourdement à la réception d'un saut ?
++ Cela fait mal au dos du cheval et le freine
+- Le cheval doit partir au trot
+- Le cavalier perdrait ses étriers
+- La selle glisserait vers l'avant
+- C'est interdit par le règlement
+- Le cheval changerait forcément de pied
+= On se redresse progressivement, en amortissant avec les chevilles et les genoux.
+
+qcm | g5-gymnastique | pratique_a_cheval | 3 | À quoi sert une gymnastique (enchaînement à distances fixes) ?
++ Le cheval trouve ses distances seul
+- À sauter le plus haut possible
+- À apprendre à refuser
+- À faire courir le cheval
+- À compter les foulées à pied
+- À fatiguer le cheval avant un concours
+= Le cheval s'organise, le cavalier travaille sa position.
+
+qcm | g5-distance-vertical | pratique_a_cheval | 3 | Vers un vertical, la distance d'une ligne est souvent…
++ un peu raccourcie
+- un peu allongée
+- doublée
+- la même qu'en extérieur
+- de 15 m pour une foulée
+- supprimée
+= Le vertical demande d'être abordé un peu plus près et plus équilibré ; on allonge un peu vers un oxer.
+
+qcm | g5-trois-foulees | pratique_a_cheval | 3 | Une distance d'environ 14 m entre deux obstacles correspond, pour un cheval, à…
++ 3 foulées
+- 1 foulée
+- 2 foulées
+- 4 foulées
+- 5 foulées
+- 6 foulées
+= 7 m pour une foulée, puis environ 3,50 m par foulée en plus : 10,50 m pour deux, 14 m pour trois.
+
+qcm | g5-compter-pas | pratique_a_cheval | 3 | Il reste 26 pas d'homme après avoir retiré la réception et la battue. Combien de foulées environ ?
++ 6 ou 7 foulées
+- 26 foulées
+- 3 foulées
+- 10 ou 11 foulées
+- 13 foulées
+- 4 ou 5 foulées
+= 26 pas restants, à 4 pas par foulée : environ 6 ou 7 foulées selon le galop.
+
+qcm | g5-plaie-alcool | soins_cheval | 2 | Pour désinfecter une plaie, on évite…
++ l'alcool pur
+- l'eau propre
+- un désinfectant conseillé par le vétérinaire
+- le sérum physiologique
+- une compresse stérile
+- une seringue sans aiguille
+= L'alcool pur brûle les tissus ; on utilise le produit conseillé par le vétérinaire.
+
+qcm | g5-clou-pied | soins_cheval | 3 | Tu trouves un clou planté dans la sole. Tu…
++ le laisses et appelles le vétérinaire
+- l'arraches et désinfectes aussitôt
+- le coupes au ras de la sole
+- le laisses et remets le cheval au travail
+- l'arraches et fais trotter le cheval
+- graisses le pied autour du clou
+= Le vétérinaire doit voir où et à quelle profondeur il est entré ; on note sa position s'il tombe.
+
+qcm | g5-temperature-fievre | soins_cheval | 2 | Au repos, un cheval adulte a 39,8 °C. Il a…
++ une forte fièvre
+- une température normale
+- une température un peu basse
+- froid
+- une hypothermie
+- la température d'un poulain normal
+= Normale : 37,5 à 38,5 °C. Au-dessus de 39,5 °C, c'est une forte fièvre.
+
+qcm | g5-remplissage | soins_cheval | 3 | On appuie sur la gencive : elle redevient rose en 1 seconde. C'est…
++ normal
+- un signe de déshydratation grave
+- un signe de colique
+- un signe de fièvre
+- trop lent
+- un signe de fourbure
+= Le temps de remplissage capillaire normal est inférieur à 2 secondes.
+
+qcm | g5-pouls-alerte | soins_cheval | 3 | Au repos, un pouls de 60 battements par minute est…
++ un signe d'alerte
+- normal
+- un peu bas
+- celui d'un cheval endormi
+- celui d'un cheval très en forme
+- normal par temps froid
+= Normal : 28 à 40. Au-delà de 50 au repos : douleur, fièvre, colique possible.
+
+qcm | g5-etat-corporel | soins_cheval | 2 | Un cheval en bon état…
++ a des côtes qu'on sent sans les voir
+- a des côtes bien visibles
+- a une crête de graisse sur l'encolure
+- a la croupe plus haute que le garrot
+- ne laisse pas sentir ses côtes
+- a les hanches saillantes
+= Ni maigre (côtes visibles) ni gras (crête, dépôts sur la croupe).
+
+qcm | g5-huile | soins_cheval | 3 | Pourquoi ajouter de l'huile à la ration d'un cheval nerveux qui travaille beaucoup ?
++ Elle apporte de l'énergie sans l'exciter
+- Elle remplace une partie du foin
+- Elle le fait dormir après le travail
+- Elle protège ses sabots de l'intérieur
+- Elle évite toutes les coliques
+- Elle calme sa toux pendant l'effort
+= Les matières grasses donnent une énergie « calme ».
+
+qcm | g5-debarquer | soins_cheval | 2 | Au débarquement d'un van, on…
++ détache d'abord la tête, puis on ouvre la barre
+- ouvre d'abord la barre, puis on détache la tête
+- ouvre la barre et la porte avant en même temps
+- fait reculer le cheval encore attaché
+- passe derrière le cheval pour le guider
+- détache la tête après que le cheval est sorti
+= Attaché pendant qu'il recule, il tirerait au renard et pourrait paniquer.
+
+qcm | g5-pauses-van | soins_cheval | 3 | Sur un long trajet en van, on fait une pause environ toutes…
++ les 3 à 4 heures
+- les 20 minutes
+- les 8 heures
+- les 12 heures
+- les 24 heures
+- les heures pleines exactement
+= On propose de l'eau et on vérifie l'état du cheval à chaque arrêt.
+
+qcm | g5-detente-commissaire | connaissances_generales | 3 | Sur le terrain de détente d'un concours, qui surveille les comportements ?
++ Un commissaire
+- Le chef de piste
+- Le président du jury
+- Le speaker
+- Le maréchal du concours
+- Les autres cavaliers
+= Le commissaire peut sanctionner un comportement dangereux ou brutal.
+
+qcm | g5-molettes | soins_cheval | 3 | Les molettes sont…
++ de petites poches molles de synovie au boulet
+- des déformations osseuses du canon
+- des fentes verticales de la paroi
+- des croûtes à l'arrière du paturon
+- des poches de synovie au creux du jarret
+- des inflammations du tendon
+= Souvent sans gravité, mais à surveiller. Au jarret, on parle de vessigons.
+
+qcm | g5-demi-arret-rene | pratique_a_cheval | 3 | Dans le demi-arrêt, quelle rêne agit le plus souvent ?
++ La rêne extérieure
+- La rêne intérieure
+- Les deux rênes tirées fort
+- Aucune, seules les jambes agissent
+- La rêne d'ouverture
+- La rêne gauche, à toutes les mains
+= Les doigts se ferment brièvement, surtout sur la rêne extérieure, les jambes restant présentes.
+
+qcm | g5-derriere-main | pratique_a_cheval | 3 | Un cheval dont le chanfrein passe en arrière de la verticale pour éviter le contact est…
++ derrière la main
+- sur la main
+- au-dessus de la main
+- bien mis en main
+- rassemblé
+- en extension
+= Il se dérobe au contact, souvent à cause de mains trop dures ou d'enrênements trop courts.
+
+qcm | g5-cuir-chaleur | pratique_a_pied | 2 | Pourquoi ne fait-on pas sécher le cuir près d'un radiateur ?
++ Il durcit et craquelle
+- Il prend une odeur de brûlé
+- Il change de couleur
+- Il devient trop gras
+- Il rétrécit de moitié
+- Il attire les insectes
+= Le cuir sèche à l'air, loin des sources de chaleur.
+
+qcm | g5-salut-main | pratique_a_cheval | 3 | Pour saluer le juge en dressage, le cavalier…
++ baisse la main droite, rênes dans la main gauche
+- lève la main droite au-dessus de la tête
+- retire son casque
+- s'incline en avant, les deux mains sur l'encolure
+- fait reculer le cheval d'un pas
+- salue de la cravache
+= Rênes dans la main gauche, la main droite descend le long du corps, et il incline la tête.
+
+qcm | g5-note-5 | connaissances_generales | 3 | Dans un protocole de dressage, la note 5 signifie…
++ suffisant
+- excellent
+- insuffisant
+- non exécuté
+- très bien
+- assez bien
+= De 0 (non exécuté) à 10 (excellent) : 5 est « suffisant », 6 « satisfaisant ».
+
+vf | g5-clavicule-vf | connaissance_cheval | 2 | Les antérieurs du cheval sont reliés au thorax par des muscles, sans os. | V
+= Vrai. Le cheval n'a pas de clavicule : le thorax est comme suspendu entre les épaules.
+
+vf | g5-allonger-accelerer | pratique_a_cheval | 2 | Allonger le trot, c'est trotter plus vite à petites foulées. | F
+= Faux. On agrandit les foulées sans accélérer le rythme ; accélérer, c'est « courir ».
+
+vf | g5-coefficient | connaissances_generales | 3 | Dans une reprise, certains mouvements comptent double. | V
+= Vrai. Ils ont un coefficient 2 sur le protocole.
+
+ordre | g5-plaie-ordre | soins_cheval | 3 | Remets dans l'ordre les premiers soins d'une petite plaie.
++ Mettre le cheval au calme
++ Nettoyer à l'eau propre
++ Désinfecter avec un produit adapté
++ Protéger avec une compresse et une bande
++ Surveiller les jours suivants
+= En cas de doute (profondeur, articulation, tendon, œil), on appelle le vétérinaire.
+
+ordre | g5-squelette-anterieur | connaissance_cheval | 3 | Remets dans l'ordre, de haut en bas, les os de l'antérieur.
++ Omoplate
++ Humérus
++ Radius
++ Carpe (genou)
++ Canon
++ Phalanges
+= L'omoplate n'est reliée au tronc que par des muscles.

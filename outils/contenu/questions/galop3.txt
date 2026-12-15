@@ -1,0 +1,348 @@
+qcm | g3-chanfrein-limites | connaissance_cheval | 2 | Le chanfrein s'étend…
++ du front jusqu'aux naseaux
+- des oreilles jusqu'aux yeux
+- de la nuque jusqu'au garrot
+- des yeux jusqu'à la ganache
+- de la bouche jusqu'au menton
+- des naseaux jusqu'au menton
+= C'est le devant de la tête, sous le front, jusqu'aux naseaux.
+
+qcm | g3-coude | connaissance_cheval | 2 | Le coude se trouve…
++ en haut de l'antérieur, contre le corps
+- au milieu du postérieur, à l'arrière
+- entre le canon et le paturon
+- en haut du postérieur, près du ventre
+- juste au-dessus du sabot
+- à l'arrière du genou
+= Le coude est près du passage de sangle : une sangle trop en avant le blesse.
+
+qcm | g3-genou-equivalent | connaissance_cheval | 3 | Sur le postérieur, quelle articulation correspond à notre genou ?
++ Le grasset
+- Le jarret
+- Le boulet
+- La hanche
+- Le genou du postérieur
+- La couronne
+= Le grasset, avec sa rotule, correspond à notre genou. Le « genou » du cheval, à l'antérieur, correspond à notre poignet.
+
+qcm | g3-ordre-posterieur | connaissance_cheval | 2 | Sur le postérieur, de haut en bas, on trouve…
++ cuisse, jambe, jarret, canon, boulet
+- cuisse, genou, jarret, boulet, canon
+- jambe, cuisse, canon, jarret, boulet
+- hanche, jarret, jambe, canon, boulet
+- cuisse, jarret, jambe, boulet, canon
+- avant-bras, genou, canon, boulet, paturon
+= Cuisse, jambe, jarret, canon, boulet, paturon, couronne, sabot.
+
+qcm | g3-rein-fragile | connaissance_cheval | 2 | Pourquoi le rein est-il la partie la plus fragile du dos ?
++ Aucune côte ne soutient ses vertèbres
+- Il n'a presque pas de muscles autour
+- C'est exactement là que passe la sangle
+- Ses vertèbres sont creuses et légères
+- Il porte tout le poids des antérieurs
+- La selle y appuie de tout son poids
+= Les vertèbres lombaires ne portent pas de côtes : un cavalier assis trop en arrière y fait mal.
+
+qcm | g3-couronne-pousse | soins_cheval | 3 | D'où pousse la paroi du sabot ?
++ De la couronne, vers le bas
+- De la sole, vers l'extérieur
+- De la pince, vers l'arrière
+- Des talons, vers l'avant
+- De la fourchette, vers les côtés
+- De la ligne blanche, vers le haut
+= La paroi pousse depuis la couronne : une blessure à la couronne peut laisser une marque sur tout le sabot.
+
+qcm | g3-renouvellement | soins_cheval | 3 | Combien de temps faut-il environ pour que la paroi se renouvelle entièrement ?
++ Près d'un an
+- Une semaine
+- Un mois
+- Trois ans
+- Six semaines
+- Cinq ans
+= Elle pousse d'environ un centimètre par mois ; il faut donc près d'un an pour qu'elle descende de la couronne jusqu'au sol.
+
+qcm | g3-fourchette-role | soins_cheval | 2 | En s'écrasant à chaque foulée, la fourchette…
++ amortit et aide le sang à remonter
+- use la paroi pour qu'elle reste courte
+- fixe le fer à la sole
+- évite que le cheval glisse sur la route
+- nettoie la sole de la boue
+- protège la couronne des coups
+= Elle sert d'amortisseur et de pompe à sang.
+
+qcm | g3-clou-piqure | soins_cheval | 3 | Un clou planté trop à l'intérieur de la ligne blanche…
++ blesse les tissus vivants du pied
+- fait tomber le fer plus vite
+- n'a aucune conséquence
+- use la corne trop vite
+- empêche la fourchette de toucher le sol
+- fend la paroi vers le haut
+= C'est une « piqûre » : le clou touche la partie sensible et le cheval boite.
+
+qcm | g3-muqueuses | soins_cheval | 3 | Chez un cheval en bonne santé, les gencives sont…
++ roses et humides
+- blanches et sèches
+- rouge vif et chaudes
+- violacées
+- jaunes et collantes
+- grises et froides
+= Des muqueuses pâles, très rouges, jaunes ou violacées sont des signes d'alerte.
+
+qcm | g3-pli-peau | soins_cheval | 3 | On pince la peau de l'encolure : elle reste plissée. Le cheval est sans doute…
++ déshydraté
+- en très bonne forme
+- trop gras
+- en train de muer
+- allergique
+- fiévreux et en sueur
+= Une peau souple reprend tout de suite sa place ; un pli qui reste montre un manque d'eau.
+
+qcm | g3-pouls-ou | soins_cheval | 2 | Où prend-on facilement le pouls du cheval ?
++ Sous la ganache
+- Sur le garrot
+- Sur le chanfrein
+- Au milieu du dos
+- Sur la croupe
+- Au bout de la queue
+= L'artère faciale passe sous la ganache ; on la sent rouler sous les doigts.
+
+qcm | g3-respiration-compter | soins_cheval | 2 | Pour compter la respiration, on observe…
++ les mouvements du flanc
+- les battements des oreilles
+- les mouvements de la queue
+- le garrot qui monte et descend
+- les battements des paupières
+- les veines de l'encolure
+= Une inspiration et une expiration font un mouvement de flanc.
+
+qcm | g3-couteau-chaleur | soins_cheval | 2 | Après la douche d'un cheval en sueur, on passe le couteau de chaleur pour…
++ enlever l'eau qui garde la chaleur
+- décoller les poils morts du dos
+- démêler la crinière mouillée
+- lisser le poil dans le sens de pousse
+- répartir le shampooing sur le corps
+- faire briller le poil avant le concours
+= L'eau tiède restée sur la peau garde la chaleur : on l'enlève pour que le cheval refroidisse.
+
+qcm | g3-foin-qualite | soins_cheval | 2 | Un bon foin…
++ sent bon, sans poussière ni moisissure
+- est très vert et encore humide
+- est jaune foncé et sent le moisi
+- fait de la poussière quand on le secoue
+- est brun et cassant comme de la paille
+- est chaud au cœur de la botte
+= La poussière et les moisissures font tousser ; un foin chaud a fermenté.
+
+qcm | g3-foin-quantite | soins_cheval | 3 | On donne au moins environ combien de foin par jour à un cheval de 500 kg ?
++ 7 à 8 kg
+- 500 g
+- 2 kg
+- 30 kg
+- 50 kg
+- 1 kg
+= Au moins 1,5 kg de foin pour 100 kg de poids : environ 7 à 8 kg pour 500 kg.
+
+qcm | g3-estomac-taille | connaissance_cheval | 2 | Pour sa taille, l'estomac du cheval est…
++ petit : il digère mal les gros repas
+- très grand : il peut manger une fois par jour
+- divisé en quatre poches comme celui de la vache
+- capable de vomir le trop-plein
+- vide en permanence, sans acide
+- le principal lieu de digestion du foin
+= Petit et qui se vide vite : d'où les repas fractionnés. Il ne peut pas vomir.
+
+qcm | g3-cecum | connaissance_cheval | 3 | Où sont fermentées les fibres du foin ?
++ Dans le cæcum et le côlon
+- Dans l'estomac
+- Dans l'intestin grêle
+- Dans la bouche
+- Dans l'œsophage
+- Dans le foie
+= Des micro-organismes du gros intestin fermentent les fibres et en tirent l'énergie.
+
+qcm | g3-crottins-frequence | soins_cheval | 3 | Combien de fois par jour un cheval fait-il en général des crottins ?
++ Environ 8 à 12 fois
+- Une fois
+- Deux fois
+- 30 à 40 fois
+- Une fois tous les deux jours
+- 3 fois exactement
+= Des crottins réguliers, bien formés, montrent un intestin qui fonctionne.
+
+qcm | g3-urine-trouble | soins_cheval | 2 | L'urine d'un cheval est trouble. C'est…
++ normal chez le cheval
+- le signe d'une grave maladie
+- un signe de coliques
+- le signe d'un manque de sel
+- le signe d'un excès d'eau
+- le signe d'une fourbure
+= Elle contient du calcium qui la trouble. Une urine très foncée ou rare, elle, se signale.
+
+qcm | g3-magasin | soins_cheval | 3 | Un cheval laisse tomber des boules de foin mâchées. On pense d'abord…
++ à un problème de dents
+- à une colique
+- à une fourbure
+- à un manque d'eau
+- à un excès de concentrés
+- à un foin trop sec
+= On dit qu'il « fait magasin » : souvent des pointes dentaires qui le gênent pour mâcher.
+
+qcm | g3-faux-pied | pratique_a_cheval | 2 | À main droite, ton cheval galope à gauche. Il est…
++ à faux pied
+- à juste pied
+- désuni
+- au contre-galop demandé
+- au galop rassemblé
+- en changement de pied
+= À main droite, il doit galoper à droite. Ici, il est à faux pied (sauf si le cavalier a demandé un contre-galop).
+
+qcm | g3-desuni | pratique_a_cheval | 3 | Un cheval galope à gauche devant et à droite derrière. Il est…
++ désuni
+- à faux pied
+- au contre-galop
+- à juste pied
+- au galop rassemblé
+- en train de trotter
+= Le désuni est inconfortable et déséquilibré : on repasse au trot et on repart.
+
+qcm | g3-voix-reprise | pratique_a_cheval | 3 | En reprise de dressage, la voix du cavalier est…
++ pénalisée
+- obligatoire
+- conseillée dans les transitions
+- autorisée seulement au galop
+- autorisée pour saluer le juge
+- notée en bonus
+= La voix est une aide naturelle, mais elle n'est pas autorisée en reprise de dressage.
+
+qcm | g3-cravache-usage | pratique_a_cheval | 2 | On utilise la cravache…
++ juste derrière la jambe, en renfort
+- sur l'encolure, pour faire tourner
+- sur la tête, quand le cheval tire
+- pour punir après une faute
+- en continu, à chaque foulée
+- sur les antérieurs, pour qu'il lève les pieds
+= Elle complète la jambe quand le cheval n'y répond pas, jamais pour punir.
+
+qcm | g3-independance | pratique_a_cheval | 3 | L'indépendance des aides, c'est…
++ agir d'une main sans bouger le reste
+- utiliser les jambes et les mains en même temps
+- laisser le cheval décider seul
+- monter sans étriers
+- tenir les rênes dans une seule main
+- changer d'aides à chaque foulée
+= Elle demande une bonne position : sinon, une action de main entraîne une action de jambe non voulue.
+
+qcm | g3-jambe-exterieure | pratique_a_cheval | 2 | Sur un cercle, la jambe extérieure du cavalier, un peu en arrière de la sangle, sert surtout à…
++ empêcher les hanches de partir vers l'extérieur
+- demander l'incurvation autour d'elle
+- ralentir le cheval dans la courbe
+- donner l'impulsion à chaque foulée
+- pousser les épaules vers l'intérieur
+- faire baisser la tête du cheval
+= La jambe intérieure crée l'impulsion et l'incurvation ; l'extérieure contrôle les hanches.
+
+qcm | g3-boucle-5m | pratique_a_cheval | 3 | Une boucle de 5 m sur le grand côté d'un 20 × 40 part après K. Où le cheval est-il le plus loin de la piste ?
++ Au niveau de E
+- En K
+- En H
+- En X
+- En C
+- Au niveau de B
+= On quitte la piste après K, on s'en écarte au plus en face de E, et on la reprend avant H.
+
+qcm | g3-oxer-montant | pratique_a_cheval | 2 | Pourquoi l'oxer montant est-il plus facile que l'oxer carré ?
++ Sa forme suit l'arrondi du saut du cheval
+- Il est toujours plus bas que l'oxer carré
+- Il n'a qu'un seul plan de barres
+- Le cheval ne voit pas la barre arrière
+- Il se saute toujours au trot, plus lentement
+- Il est moins large et moins haut
+= La barre arrière plus haute suit la courbe du saut : le cheval voit et passe mieux.
+
+qcm | g3-triple-barre | pratique_a_cheval | 2 | Un triple barre (ou spa) a…
++ trois plans de hauteur croissante
+- trois barres sur le même plan
+- deux plans de même hauteur
+- trois obstacles à une foulée
+- une barre au sol et deux croisées
+- trois plans de hauteur décroissante
+= C'est un obstacle large qui demande beaucoup d'impulsion.
+
+qcm | g3-cce-epreuves | connaissances_generales | 2 | Le concours complet réunit…
++ dressage, cross et saut d'obstacles
+- dressage, endurance et voltige
+- cross, TREC et attelage
+- saut d'obstacles, polo et horse-ball
+- dressage, attelage et saut d'obstacles
+- endurance, cross et TREC
+= Le même cheval enchaîne les trois tests ; c'est une discipline olympique.
+
+qcm | g3-endurance | connaissances_generales | 2 | Ce qui caractérise l'endurance, ce sont…
++ de longues distances et des contrôles vétérinaires
+- des obstacles fixes à sauter en terrain varié
+- des figures imposées, notées par des juges
+- un parcours d'orientation avec carte et boussole
+- une course de vitesse au galop sur hippodrome
+- un sport d'équipe avec un ballon à attraper
+= Le cheval doit récupérer vite : son pouls est contrôlé aux étapes.
+
+qcm | g3-cadence-def | pratique_a_cheval | 3 | La cadence, c'est…
++ la régularité et l'énergie du rythme
+- la vitesse en kilomètres par heure
+- le nombre de temps d'une allure
+- la longueur d'une foulée
+- la position de la tête du cheval
+- le nombre de foulées entre deux obstacles
+= Le rythme est la succession des battues ; la cadence, sa régularité et son énergie.
+
+qcm | g3-impulsion-vitesse | pratique_a_cheval | 3 | Un cheval qui va vite en tirant sur la main, les postérieurs traînant derrière…
++ manque d'impulsion : il court
+- a beaucoup d'impulsion
+- est bien rassemblé
+- est bien décontracté
+- est parfaitement droit
+- est bien mis en main
+= L'impulsion vient des postérieurs ; la vitesse seule n'en est pas.
+
+qcm | g3-presenter-trot | pratique_a_pied | 2 | Pourquoi garde-t-on la longe détendue en présentant un cheval au trot ?
++ C'est la tête qui montre une boiterie
+- Pour qu'il puisse brouter en trottant
+- Pour aller plus vite
+- Pour qu'il ne voie pas la personne
+- Parce qu'une longe tendue l'arrête
+- Pour pouvoir le lâcher au bout de la piste
+= Une tête qui hoche révèle une boiterie d'antérieur ; une longe tendue la cache.
+
+qcm | g3-barriere-ouverte | pratique_a_cheval | 2 | En promenade, tu trouves une barrière de pâture ouverte. Tu…
++ la laisses ouverte
+- la fermes derrière toi
+- la fermes et l'attaches
+- l'ouvres davantage
+- la démontes pour passer plus vite
+- la fermes à moitié
+= On laisse une barrière comme on l'a trouvée : ouverte, elle l'est peut-être pour un troupeau qui passe.
+
+vf | g3-grasset-hanche | connaissance_cheval | 2 | Le grasset est la pointe osseuse en haut de la croupe. | F
+= Faux. Cette pointe est la hanche. Le grasset est une articulation à l'avant de la cuisse, près du ventre.
+
+vf | g3-coliques-vomir | connaissance_cheval | 2 | Le cheval ne peut pas vomir. | V
+= Vrai. C'est pourquoi un estomac trop rempli de grain est dangereux.
+
+vf | g3-trot-assis-genoux | pratique_a_cheval | 2 | Au trot assis, serrer les genoux aide à ne pas rebondir. | F
+= Faux. Serrer les genoux fait rebondir. On laisse les jambes descendre et le bassin souple.
+
+ordre | g3-digestion-ordre | connaissance_cheval | 3 | Remets dans l'ordre le parcours des aliments.
++ Bouche
++ Œsophage
++ Estomac
++ Intestin grêle
++ Cæcum et côlon
+= L'estomac est petit ; les fibres sont fermentées à la fin, dans le gros intestin.
+
+ordre | g3-saut-abord-ordre | pratique_a_cheval | 3 | Remets dans l'ordre ce que fait le cavalier sur un enchaînement.
++ Mémoriser le parcours
++ Partir au galop sur le bon pied
++ Arriver droit au centre du premier obstacle
++ Regarder l'obstacle suivant dès la réception
++ Revenir au pas et féliciter le cheval
+= Le regard vers l'obstacle suivant dès la réception est la clé d'un bon enchaînement.

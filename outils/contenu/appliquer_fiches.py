@@ -3,8 +3,9 @@
 fichiers assets/contenu/galopN.json, et les vérifie.
 
 Format des sources : chaque fiche commence par une ligne « @@ <id> », suivie
-de son texte (syntaxe des fiches : ##, -, >, !, **gras**). Seul le champ
-`contenu` est remplacé ; titre, domaine et rang restent ceux du JSON.
+de son texte (syntaxe des fiches : ##, -, >, !, 1., **gras**). Pour une fiche
+existante, seul le champ `contenu` est remplacé. Une nouvelle fiche s'écrit
+« @@ <id> | <domaine> | <titre> » : elle est ajoutée à la fin, au rang suivant.
 
 Usage, depuis la racine du projet :
     python3 outils/contenu/appliquer_fiches.py          # applique et vérifie
@@ -19,6 +20,7 @@ RACINE = Path(__file__).resolve().parents[2]
 SOURCES = RACINE / 'outils' / 'contenu' / 'fiches'
 CONTENU = RACINE / 'assets' / 'contenu'
 
+ENTETES = {}  # nouvelles fiches : id -> domaine et titre
 LONGUEUR_MIN = 1300  # caractères, marques de gras retirées (environ le double des premières fiches)
 
 
@@ -28,7 +30,10 @@ def lire_sources(chemin):
         if ligne.startswith('@@ '):
             if courant:
                 fiches[courant] = '\n'.join(lignes).strip()
-            courant, lignes = ligne[3:].strip(), []
+            champs = [c.strip() for c in ligne[3:].split('|')]
+            courant, lignes = champs[0], []
+            if len(champs) == 3:
+                ENTETES[courant] = {'domaine': champs[1], 'titre': champs[2]}
             if courant in fiches:
                 raise SystemExit(f'{chemin.name} : fiche en double {courant}')
         else:
@@ -63,9 +68,19 @@ def main():
         source = SOURCES / (json_path.stem + '.md')
         nouvelles = lire_sources(source) if source.exists() else {}
         ids = {f['id'] for f in donnees['fiches']}
-        for inconnu in set(nouvelles) - ids:
-            print(f'{source.name} : fiche inconnue {inconnu}')
-            erreurs += 1
+        for nouvel_id in [i for i in nouvelles if i not in ids]:
+            if nouvel_id not in ENTETES:
+                print(f'{source.name} : fiche inconnue {nouvel_id} (domaine et titre manquants)')
+                erreurs += 1
+            elif not verif_seule:
+                donnees['fiches'].append({
+                    'id': nouvel_id,
+                    'domaine': ENTETES[nouvel_id]['domaine'],
+                    'titre': ENTETES[nouvel_id]['titre'],
+                    'rang': len(donnees['fiches']) + 1,
+                    'contenu': '',
+                })
+                ids.add(nouvel_id)
         if not verif_seule:
             for f in donnees['fiches']:
                 if f['id'] in nouvelles:

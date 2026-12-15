@@ -634,25 +634,22 @@
     },
     {
       "id": "g6-colostrum",
-      "domaine": "connaissance_cheval",
+      "domaine": "soins_cheval",
       "type": "qcm",
-      "enonce": "Pourquoi le poulain doit-il téter dans les premières heures ?",
+      "enonce": "Le colostrum est…",
       "choix": [
-        "Le premier lait lui apporte ses défenses immunitaires",
-        "Le premier lait l'aide surtout à se réchauffer",
-        "La jument n'a plus de lait après quelques heures",
-        "Téter l'aide surtout à apprendre à marcher",
-        "Le premier lait lui fait pousser ses dents de lait",
-        "Le premier lait lui apporte l'eau dont il manque"
+        "le premier lait de la jument",
+        "un vaccin du poulain",
+        "l'enveloppe du poulain à la naissance",
+        "le cordon ombilical",
+        "un aliment pour juments",
+        "le premier crottin du poulain"
       ],
       "bonne_reponse": [
         0
       ],
-      "explication": "Le poulain naît sans anticorps : le colostrum le protège.",
-      "difficulte": 2,
-      "variantes": [
-        "Quel est le rôle du colostrum pour le poulain ?"
-      ]
+      "explication": "Il apporte au poulain ses défenses immunitaires.",
+      "difficulte": 2
     },
     {
       "id": "g6-hongre",
@@ -754,6 +751,928 @@
       "variantes": [
         "Dans quel ordre construit-on une séance ?"
       ]
+    },
+    {
+      "id": "g6-molaires",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quel est le rôle des prémolaires et molaires ?",
+      "choix": [
+        "Broyer la nourriture",
+        "Couper l'herbe",
+        "Tenir le mors en place",
+        "Arracher les feuilles des arbres",
+        "Se défendre contre les autres chevaux",
+        "Trier les aliments avec les lèvres"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les dents de joue broient par un mouvement latéral de la mâchoire.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-dents-loup",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Les dents de loup sont…",
+      "choix": [
+        "de petites prémolaires, souvent retirées",
+        "les canines des étalons",
+        "les dents de lait des incisives",
+        "les molaires du fond de la bouche",
+        "des pointes dentaires sur les molaires",
+        "les incisives centrales"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Inconstantes, juste devant les molaires du haut, elles peuvent gêner le mors.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-pousse-dents",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Les dents du cheval sortent de la gencive d'environ…",
+      "choix": [
+        "2 à 3 mm par an",
+        "1 cm par mois",
+        "1 cm par an",
+        "5 mm par mois",
+        "elles ne poussent plus après 5 ans",
+        "1 mm par semaine"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Elles poussent toute la vie et s'usent en mâchant ; l'usure irrégulière crée des pointes.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-table-forme",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Avec l'âge, la table des incisives passe…",
+      "choix": [
+        "d'ovale à ronde, puis triangulaire",
+        "de triangulaire à ronde, puis ovale",
+        "de ronde à carrée",
+        "de carrée à ovale",
+        "elle ne change jamais de forme",
+        "d'ovale à plate, puis creuse"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "C'est l'un des repères pour estimer l'âge d'un cheval adulte.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-gourme",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "La gourme se reconnaît notamment à…",
+      "choix": [
+        "des abcès sous la ganache",
+        "des plaques sans poils rondes",
+        "des croûtes aux paturons",
+        "des démangeaisons de la crinière",
+        "une boiterie des antérieurs",
+        "un cheval campé sur ses postérieurs"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Maladie bactérienne très contagieuse : fièvre, jetage épais, ganglions qui abcèdent.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-asthme",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "L'asthme équin vient surtout…",
+      "choix": [
+        "des poussières du foin et de la litière",
+        "d'un virus transmis par la toux",
+        "d'une bactérie présente dans l'eau",
+        "des piqûres de moucherons",
+        "d'un excès de céréales",
+        "d'un manque de vermifuge"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Il n'est pas contagieux ; on limite les poussières.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-double-soufflet",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Une expiration en deux temps, visible au flanc, évoque…",
+      "choix": [
+        "un asthme équin",
+        "une boiterie",
+        "une fourbure",
+        "une teigne",
+        "une colique de gaz",
+        "une tendinite"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On parle de « double soufflet » : le cheval force pour vider ses poumons.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-quarantaine",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval arrive d'une autre écurie. Le mieux est…",
+      "choix": [
+        "de l'isoler quelques semaines",
+        "de le mettre tout de suite au pré avec les autres",
+        "de lui donner le seau d'eau des autres chevaux",
+        "de le panser avec les brosses communes",
+        "de le faire travailler avec tout le groupe dès le lendemain",
+        "de le mettre dans le box d'un cheval malade"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La quarantaine évite d'introduire une maladie contagieuse.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-dermite-prevention",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pour protéger un cheval sensible à la dermite estivale, on…",
+      "choix": [
+        "le rentre au crépuscule et le couvre",
+        "le douche trois fois par jour",
+        "lui coupe la crinière",
+        "le laisse au pré le soir",
+        "lui donne plus de céréales",
+        "le met près d'une mare"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les moucherons piquent surtout au lever et au coucher du soleil.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-fourbure-pouls",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "En cas de fourbure, à l'arrière du paturon, on sent…",
+      "choix": [
+        "un pouls fort",
+        "un tendon gonflé",
+        "une plaie qui saigne",
+        "un os cassé",
+        "aucun pouls",
+        "une poche molle de synovie"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le « pouls digité » bat fort, et le pied est chaud.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-fourbure-sol",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "En attendant le vétérinaire pour une fourbure, on met le cheval…",
+      "choix": [
+        "sur un sol mou et épais",
+        "au trot sur la route",
+        "au pré dans l'herbe riche",
+        "au marcheur pendant une heure",
+        "sur un sol en béton propre",
+        "à la longe pour l'échauffer"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On ne force pas à marcher ; un sol mou soulage les pieds.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-cushing",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Chez le cheval âgé, quelle maladie hormonale favorise la fourbure ?",
+      "choix": [
+        "La maladie de Cushing",
+        "La gourme",
+        "La teigne",
+        "La rhinopneumonie",
+        "L'asthme équin",
+        "La dermite estivale"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les troubles hormonaux et le surpoids sont des causes classiques de fourbure.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-flechisseurs",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Quel tendon est juste sous la peau, à l'arrière du canon ?",
+      "choix": [
+        "Le fléchisseur superficiel",
+        "Le fléchisseur profond",
+        "Le ligament suspenseur du boulet",
+        "Le tendon extenseur",
+        "Le ligament de la nuque",
+        "Le tendon d'Achille"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "En dessous : le fléchisseur profond, puis le ligament suspenseur, contre l'os.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-tendinite-arc",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un profil bombé à l'arrière du canon fait penser à…",
+      "choix": [
+        "une tendinite",
+        "une molette",
+        "une fourbure",
+        "une gale de boue",
+        "un vessigon",
+        "une atteinte au talon"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On parle de tendon « en arc » : chaleur, gonflement, douleur.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-tendinite-duree",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Une tendinite demande souvent un arrêt de…",
+      "choix": [
+        "plusieurs mois",
+        "deux jours",
+        "une semaine",
+        "dix jours",
+        "un week-end",
+        "quelques heures"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Repos puis reprise très progressive, contrôlée par échographie.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-contre-galop-poids",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Au contre-galop à gauche sur un cercle à main droite, le poids du cavalier est un peu plus…",
+      "choix": [
+        "sur la fesse gauche",
+        "sur la fesse droite",
+        "en avant, sur l'encolure",
+        "en arrière, sur le troussequin",
+        "debout dans les étriers",
+        "également réparti, sans nuance"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On garde les aides du galop à gauche : poids et pli du côté du pied du galop.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-contre-galop-erreur",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Au contre-galop, le cheval change de pied dans la courbe. La cause la plus probable ?",
+      "choix": [
+        "Une courbe trop serrée",
+        "Un galop trop régulier",
+        "Un cheval trop droit",
+        "Un sol trop souple",
+        "Des rênes trop longues au départ",
+        "Un tapis trop épais sous la selle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On revient à des courbes plus larges et on garde les aides du pied du galop.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-enrenement-court",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Le chanfrein passe derrière la verticale à cause de l'enrênement. On…",
+      "choix": [
+        "le rallonge",
+        "le raccourcit encore",
+        "le laisse, le cheval s'habituera",
+        "accélère le cheval",
+        "remplace le filet par une bride",
+        "tire sur les rênes"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un enrênement ne doit jamais contraindre : on le règle plus long.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-martingale",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Une martingale sert à…",
+      "choix": [
+        "empêcher la tête de monter trop haut",
+        "faire baisser la tête jusqu'au sol",
+        "tenir la selle pour qu'elle ne recule pas",
+        "relever l'encolure du cheval qui s'appuie",
+        "fixer le tapis sous la selle",
+        "protéger le poitrail des barres"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Elle limite la hauteur de la tête, surtout à l'obstacle.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-detente-pas",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Combien de temps de pas environ au début d'une détente ?",
+      "choix": [
+        "Une dizaine de minutes",
+        "Une minute",
+        "Une heure",
+        "Aucun, on part au trot",
+        "Trente secondes",
+        "Quarante-cinq minutes"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les muscles et les tendons se réchauffent avant de demander plus.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-detente-tendu",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Ton cheval est tendu à la détente. Le plus efficace est…",
+      "choix": [
+        "des courbes et des transitions",
+        "un long galop en ligne droite",
+        "le laisser à l'arrêt longtemps",
+        "sauter tout de suite",
+        "le pousser jusqu'à ce qu'il se fatigue",
+        "raccourcir les rênes au maximum"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Il doit se concentrer sur autre chose que sa peur ; courir l'excite davantage.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-detente-signes",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Lequel de ces signes montre une bonne détente ?",
+      "choix": [
+        "Il souffle et étire son encolure",
+        "Il tient la tête haute et fixe",
+        "Il trépigne à l'arrêt",
+        "Il serre la queue",
+        "Il ouvre la bouche",
+        "Il accélère seul"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Souffler, mâcher, étirer l'encolure : signes de décontraction.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-trace-vertical",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Avant un vertical abordé après un tournant, on garde…",
+      "choix": [
+        "plus de ligne droite",
+        "une courbe la plus serrée possible",
+        "un galop plus rapide",
+        "une trajectoire en biais",
+        "les rênes longues",
+        "moins de jambes"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le vertical demande un abord précis et équilibré.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-ligne-courbe",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Sur une ligne en courbe entre deux obstacles, plus on tourne large…",
+      "choix": [
+        "plus il y a de foulées",
+        "moins il y a de foulées",
+        "plus le cheval accélère",
+        "plus les obstacles sont hauts",
+        "plus on risque le faux pied",
+        "plus la distance diminue"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le cavalier choisit son nombre de foulées en choisissant l'arrondi.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-cross-etriers",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "En cross, par rapport au plat, les étriers sont…",
+      "choix": [
+        "raccourcis de plusieurs trous",
+        "allongés au maximum",
+        "retirés pour plus de sécurité",
+        "à la même longueur que sur le plat",
+        "allongés d'un ou deux trous",
+        "réglés à des longueurs différentes"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une position plus courte permet de rester en équilibre au galop entre les obstacles.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-gue",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "À l'entrée dans un gué, le cavalier se redresse parce que…",
+      "choix": [
+        "l'eau freine brusquement le cheval",
+        "le cheval va forcément sauter",
+        "l'eau éclabousse le cavalier",
+        "le cheval accélère dans l'eau",
+        "il faut voir le fond",
+        "c'est le règlement"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le freinage de l'eau projette le cavalier vers l'avant s'il est trop penché.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-cross-chute",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Après une chute en cross, le cavalier…",
+      "choix": [
+        "attend l'avis du service médical",
+        "remonte tout de suite pour finir",
+        "continue à pied jusqu'à l'arrivée",
+        "change de cheval et repart",
+        "enlève son gilet et repart",
+        "refait l'obstacle immédiatement"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La sécurité prime : on ne remonte pas sans avis médical.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-trotteur",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Le Trotteur Français court…",
+      "choix": [
+        "au trot, monté ou attelé",
+        "au galop, en plat",
+        "au galop, en obstacles",
+        "en endurance seulement",
+        "en dressage",
+        "au pas, attelé"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Après les courses, il devient souvent un bon cheval de loisir.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-camargue",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Le cheval de Camargue est souvent…",
+      "choix": [
+        "gris",
+        "noir",
+        "alezan",
+        "palomino",
+        "pie",
+        "isabelle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Rustique, il vit en semi-liberté dans les marais et travaille le bétail.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-merens",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Le Mérens est…",
+      "choix": [
+        "un petit cheval noir des Pyrénées",
+        "un trait du Nord de la France",
+        "un poney irlandais gris",
+        "un cheval de course au trot",
+        "un cheval espagnol de dressage",
+        "un poney des îles Shetland"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Rustique et sûr, il est apprécié en randonnée.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-studbook",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Le stud-book d'une race, c'est…",
+      "choix": [
+        "son livre généalogique",
+        "son règlement de compétition",
+        "le carnet de vaccins",
+        "la liste des concours",
+        "le diplôme de l'éleveur",
+        "la carte d'immatriculation"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Il fixe les règles d'inscription des chevaux dans la race.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-chaleurs",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "La jument a ses chaleurs surtout…",
+      "choix": [
+        "au printemps et en été",
+        "en hiver uniquement",
+        "une fois par an",
+        "tous les deux ans",
+        "à l'automne uniquement",
+        "toute l'année au même rythme"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les jours longs déclenchent le cycle, qui revient environ toutes les trois semaines.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-yearling",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Un yearling est…",
+      "choix": [
+        "un poulain d'un an",
+        "une jument de course",
+        "un étalon reproducteur",
+        "un cheval de cinq ans",
+        "un hongre de sport",
+        "une pouliche à la naissance"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On l'utilise surtout dans les ventes de jeunes chevaux.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-anniversaire",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Un cheval né en juin prend officiellement un an de plus…",
+      "choix": [
+        "le 1er janvier",
+        "le jour de sa naissance",
+        "le 1er juin",
+        "au sevrage",
+        "le 1er septembre",
+        "le jour de son identification"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Tous les chevaux prennent un an au 1er janvier, quel que soit leur mois de naissance.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-3f",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Les « 3 F » du bien-être signifient…",
+      "choix": [
+        "amis, fourrage, liberté",
+        "foin, fers, friandises",
+        "force, finesse, franchise",
+        "fourrage, fers, fréquence",
+        "fidélité, force, foin",
+        "fraîcheur, foin, fourbure"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "En anglais : Friends, Forage, Freedom. Congénères, fourrage à volonté, liberté de mouvement.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-defense-douleur",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval qui se met à se défendre au sanglage…",
+      "choix": [
+        "peut avoir mal au dos ou à l'estomac",
+        "a forcément un mauvais caractère",
+        "doit être puni aussitôt",
+        "veut simplement jouer",
+        "a trop mangé de foin",
+        "a besoin de plus de céréales"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Avant de parler de caractère, on cherche une douleur : dos, selle, ulcères.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-une-objectif",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Le travail principal d'une séance doit avoir…",
+      "choix": [
+        "un objectif précis",
+        "cinq exercices différents au moins",
+        "aucun objectif, pour varier",
+        "toujours des sauts",
+        "toujours le même exercice",
+        "la durée la plus longue possible"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un objectif clair permet de progresser et de finir sur une réussite.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-hanche-dedans",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Dans la hanche en dedans (le travers)…",
+      "choix": [
+        "les hanches quittent la piste vers l'intérieur",
+        "les épaules quittent la piste vers l'intérieur",
+        "le cheval recule de côté",
+        "le cheval avance droit sur la ligne du milieu",
+        "les hanches restent sur la piste, épaules dehors",
+        "le cheval tourne autour de ses antérieurs"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le cheval est incurvé dans le sens du déplacement, épaules sur la piste.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-respire-bouche",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval essoufflé peut-il respirer par la bouche ?",
+      "choix": [
+        "Non, uniquement par le nez",
+        "Oui, comme le chien",
+        "Oui, seulement au galop",
+        "Oui, s'il a la bouche ouverte",
+        "Oui, seulement à l'arrêt",
+        "Oui, s'il a un mors"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Son voile du palais ferme le passage : il respire uniquement par le nez.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-rate",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "À l'effort, la rate du cheval…",
+      "choix": [
+        "libère des globules rouges",
+        "stocke l'eau en réserve",
+        "digère les fibres",
+        "fabrique la sueur",
+        "ralentit le cœur",
+        "produit l'acide de l'estomac"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le sang transporte alors plus d'oxygène.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-cornage",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un sifflement à l'inspiration pendant l'effort s'appelle…",
+      "choix": [
+        "le cornage",
+        "l'ébrouement",
+        "le hennissement",
+        "le double soufflet",
+        "le jetage",
+        "le tic à l'appui"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "C'est un trouble du larynx, à signaler au vétérinaire.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-sensibilisation",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Un cheval qui a eu une mauvaise expérience avec la tondeuse réagit de plus en plus fort. C'est…",
+      "choix": [
+        "une sensibilisation",
+        "une habituation",
+        "un renforcement positif",
+        "un renforcement négatif réussi",
+        "une mise en main",
+        "un tic"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L'inverse de l'habituation : il devient plus réactif. On reprend très progressivement.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-negatif-sens",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Dans « renforcement négatif », le mot « négatif » veut dire…",
+      "choix": [
+        "qu'on retire quelque chose",
+        "qu'on punit le cheval",
+        "que la réponse est mauvaise",
+        "qu'on crie sur le cheval",
+        "qu'on ne récompense jamais",
+        "que le cheval refuse"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On retire la pression dès la bonne réponse : c'est ce retrait qui renforce.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-reculer-assiette",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pour demander le reculer, l'assiette du cavalier…",
+      "choix": [
+        "s'allège un peu",
+        "s'alourdit au fond de la selle",
+        "se soulève complètement",
+        "bascule vers l'arrière",
+        "reste en équilibre debout",
+        "pousse vers l'avant"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un dos libéré permet au cheval de reculer par diagonaux.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-crampons-box",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Après l'épreuve, les crampons…",
+      "choix": [
+        "se retirent",
+        "restent jusqu'au prochain concours",
+        "se laissent pour le pré",
+        "se resserrent",
+        "restent seulement aux postérieurs",
+        "se graissent et restent en place"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Gardés au box ou au pré, ils blessent le cheval et fatiguent ses articulations.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-pincons",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Les pinçons d'un fer sont…",
+      "choix": [
+        "de petites languettes relevées",
+        "les trous où l'on visse les crampons",
+        "les clous qui tiennent le fer",
+        "les bouts de clous rabattus sur la paroi",
+        "les talons du fer",
+        "les rainures sous le fer"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Ils empêchent le fer de glisser sur le pied.",
+      "difficulte": 3
+    },
+    {
+      "id": "g6-teigne-homme",
+      "domaine": "soins_cheval",
+      "type": "vrai_faux",
+      "enonce": "La teigne du cheval peut se transmettre à l'homme.",
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Vrai. On porte des gants et on utilise du matériel individuel.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-combinaison-refus",
+      "domaine": "pratique_a_cheval",
+      "type": "vrai_faux",
+      "enonce": "Après un refus au B d'une combinaison, on peut ressauter seulement le B.",
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Faux. On recommence la combinaison entièrement, depuis le premier élément.",
+      "difficulte": 2
+    },
+    {
+      "id": "g6-hongre-reproducteur",
+      "domaine": "connaissances_generales",
+      "type": "vrai_faux",
+      "enonce": "Un hongre peut être utilisé comme reproducteur.",
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Faux. Un hongre est un mâle castré ; le reproducteur est l'étalon.",
+      "difficulte": 1
+    },
+    {
+      "id": "g6-seance-ordre",
+      "domaine": "pratique_a_cheval",
+      "type": "ordre",
+      "enonce": "Remets dans l'ordre une séance bien construite.",
+      "choix": [
+        "Pas rênes longues",
+        "Trot et galop de détente",
+        "Travail principal avec un objectif",
+        "Exercice réussi pour finir",
+        "Retour au calme au pas"
+      ],
+      "explication": "On finit toujours sur une réussite, puis au pas.",
+      "difficulte": 2
     }
   ],
   "fiches": [
@@ -889,6 +1808,20 @@
       "titre": "La ferrure et le pied",
       "rang": 19,
       "contenu": "Au Galop 6, on connaît les **différents fers**, l'**utilité des crampons**, et on sait **quand** faire revenir le maréchal. La ferrure doit **protéger** le pied tout en respectant son **fonctionnement** et l'**équilibre** du cheval.\n\n## Les fers\n- **Fers classiques en acier** : les plus courants, **cloués** dans la paroi en partant de la **ligne blanche**.\n- **Fers en aluminium** : **plus légers**, pour les **courses** ou certaines **disciplines** ; ils s'usent plus vite.\n- **Fers orthopédiques** : **adaptés par le maréchal**, **sur conseil du vétérinaire**, à un **défaut d'aplomb** ou une **pathologie** (fer en œuf pour soutenir les talons, fer à planche, fer rolling…).\n- **Fers collés**, **fers en matière synthétique** : utilisés quand la paroi est trop abîmée pour clouer.\n- Le fer porte souvent des **pinçons** (petites languettes relevées) qui l'empêchent de glisser.\n\n## Les crampons\n- **Vissés dans les fers** (le fer a des trous taraudés), ils **améliorent l'adhérence sur sol glissant** (herbe mouillée, terrain gras) **en compétition**, surtout au CSO et au cross.\n- Leur taille s'adapte au terrain : petits et pointus sur sol dur, gros sur sol profond.\n- **On les retire après l'épreuve**, et on bouche les trous avec du coton : un cheval qui garde ses crampons au box ou au pré peut se blesser (en se couchant ou en s'atteignant) et ses articulations souffrent.\n\n## Les signes d'une ferrure à refaire\n- **Corne qui déborde du fer**, **fer qui bouge** ou « claque ».\n- **Clous** (rivets) **qui ressortent** sur la paroi.\n- **Pied qui se déforme**, **talons qui s'écrasent**, pince trop longue.\n- Fer **usé** (aminci à la pince).\n- Il s'est écoulé **6 à 8 semaines** depuis le dernier passage.\n\n## Pieds nus\n**Possible** si la **corne est solide** et le **sol adapté**. Cela demande un **parage régulier** et une **transition progressive** (le pied doit s'endurcir), parfois avec des **hipposandales** pour les sorties sur sol dur.\n\n## L'hygiène du pied\n- **Curage quotidien**, **litière sèche**.\n- **Graissage** de la paroi **seulement si nécessaire** et **sur conseil du maréchal** : ce n'est pas utile sur un pied sain.\n- Surveiller la **fourchette** (pourriture) et les **seimes** (fentes verticales de la paroi).\n\n> - Crampons : adhérence en compétition, retirés après l'épreuve.\n> - Ferrure orthopédique : sur conseil du vétérinaire.\n> - Corne qui déborde, fer qui bouge, rivets relevés : maréchal."
+    },
+    {
+      "id": "g6-fiche-dos-selle",
+      "domaine": "soins_cheval",
+      "titre": "Le dos du cheval et l'ajustement de la selle",
+      "rang": 20,
+      "contenu": "Le **dos** porte le cavalier à chaque foulée. Une **selle mal adaptée** est l'une des causes les plus fréquentes de **douleurs** et de **défenses** chez le cheval de club.\n\n## Une selle bien adaptée\n- Elle **ne touche pas le garrot**, même cavalier assis et cheval en mouvement : environ trois doigts sous le pommeau.\n- Elle **laisse l'épaule libre** : elle est posée en arrière de l'omoplate.\n- Elle **ne dépasse pas la dernière côte** vers l'arrière.\n- Ses **panneaux** portent **à plat** sur toute leur surface, de chaque côté de la colonne, sans pont (contact seulement devant et derrière) ni bascule.\n- La **gouttière** (l'espace entre les panneaux) laisse la colonne libre.\n- Elle est **adaptée au cavalier** aussi : taille du siège, quartiers.\n\n## Les signes d'une selle qui blesse\n- **Poils blancs** apparus sous la selle (traces d'anciennes blessures).\n- **Zones chaudes** ou **sèches** sur le tapis après le travail (pas de sueur là où la selle appuie trop).\n- **Gonflements**, dos **sensible** au pansage ou au sanglage.\n- Cheval qui **creuse le dos** au montoir, **refuse** d'avancer, **rue** au galop.\n\n## L'évolution du cheval\nLe dos **change** : un cheval qui se muscle, maigrit ou grossit n'a plus la même forme. La selle se **vérifie** régulièrement par un **saddle-fitter** ou un sellier, qui peut retoucher le rembourrage.\n\n## Les tapis et amortisseurs\nIls améliorent le confort, mais **ne corrigent pas** une selle inadaptée : un tapis trop épais peut même la faire serrer davantage.\n\n## Le cavalier aussi\nUn cavalier **déséquilibré**, assis de travers ou trop en arrière, fait mal au dos, même avec une bonne selle.\n\n> - Pas de contact au garrot, épaule libre, pas au-delà de la dernière côte.\n> - Panneaux à plat, colonne libre.\n> - Poils blancs, zones sèches, dos sensible : selle à vérifier."
+    },
+    {
+      "id": "g6-fiche-defenses",
+      "domaine": "pratique_a_cheval",
+      "titre": "Les défenses du cheval et comment réagir",
+      "rang": 21,
+      "contenu": "Un cheval qui **rue**, **se cabre**, **embarque**, **refuse** ou **se dérobe** se défend. Une défense n'est jamais « gratuite » : elle a une **cause** (peur, douleur, incompréhension, excès d'énergie) qu'il faut chercher.\n\n## Les principales défenses\n- **Ruer** : lancer les postérieurs vers l'arrière ou en l'air.\n- **Se cabrer** : se dresser sur les postérieurs. C'est la plus **dangereuse**.\n- **Embarquer** : partir vite sans répondre aux aides.\n- **Faire un écart** : sauter de côté devant un objet qui fait peur.\n- **Refuser** ou **se dérober** devant un obstacle.\n- **Se coller** aux autres chevaux, **refuser d'avancer**, **tourner sur place**.\n\n## Les bons réflexes\n- **Ruade** : on **relève la tête** du cheval (une tête haute ne peut pas ruer fort), on **le remet en avant**, on garde le buste droit.\n- **Cabrer** : on **rend les rênes**, on **se penche en avant**, on tient la crinière, **jamais tirer** (le cheval pourrait se renverser). Puis on remet en avant, en tournant.\n- **Embarquer** : on ne tire pas en continu ; on fait des **demi-arrêts** répétés et on cherche un **grand cercle** de plus en plus petit pour ralentir.\n- **Écart** : on garde l'assiette, on laisse regarder, on repasse calmement.\n\n## Chercher la cause\n- **Douleur** : dos, selle, dents, pieds, mors. Une défense nouvelle chez un cheval calme doit faire penser à la douleur.\n- **Peur** : on travaille l'**habituation**, progressivement.\n- **Incompréhension** : des aides contradictoires (pousser en tirant).\n- **Trop d'énergie** : pas assez de sorties, trop de céréales.\n\n! Après une défense, on ne punit pas après coup : le cheval ne fait pas le lien. On en parle à l'enseignant.\n\n> - Cabrer : rendre les rênes, se pencher en avant, jamais tirer.\n> - Ruer : relever la tête et remettre en avant.\n> - Toujours chercher la cause : douleur, peur, incompréhension, énergie."
     }
   ]
 }

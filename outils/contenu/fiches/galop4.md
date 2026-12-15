@@ -583,3 +583,59 @@ Certains chemins sont **interdits aux chevaux** (réserves naturelles, sentiers 
 > - Carte au 1/25 000 ; courbes rapprochées = pente forte.
 > - Balisage équestre : orange ; GR : blanc et rouge ; croix = mauvaise direction.
 > - Environ 6 à 8 km/h en alternant pas et trot.
+
+@@ g4-fiche-saisons | soins_cheval | Le cheval en été et en hiver
+Le cheval supporte bien le **froid sec**, beaucoup moins la **chaleur humide** et la **pluie glacée**. Ses soins changent avec les **saisons**.
+
+## En été
+- **L'eau** : il boit beaucoup plus, jusqu'à **50 litres** ou davantage. On vérifie les abreuvoirs plusieurs fois par jour.
+- **Les heures de travail** : tôt le matin ou le soir, jamais aux heures les plus chaudes.
+- **L'ombre** au pré : arbres, haies ou abri.
+- **Les insectes** : chemise et masque anti-mouches, produits répulsifs. Certains chevaux font une **dermite estivale**.
+- **Après le travail** : douche, couteau de chaleur, marche au pas jusqu'au retour au calme.
+- **Les coups de chaleur** : un cheval qui respire très vite, transpire beaucoup ou au contraire plus du tout, titube : on le met à l'ombre, on le **douche à l'eau fraîche** et on appelle le vétérinaire.
+
+## En hiver
+- **L'eau** : on vérifie qu'elle **n'est pas gelée** ; un cheval boit moins une eau glacée, ce qui expose aux coliques.
+- **Le foin** : on en donne plus, car digérer les fibres **réchauffe** le cheval de l'intérieur.
+- **Le sol** : boue et gel. On surveille la **gale de boue** aux paturons et les pieds (glissades, fers).
+- **Après le travail** : on **sèche** le cheval avant de le laisser au repos.
+- **Les couvertures** : pour les chevaux tondus, âgés ou maigres.
+
+## Au printemps
+L'**herbe jeune** est très riche : on remet les chevaux au pré **progressivement**, quelques heures par jour, pour éviter les **coliques** et la **fourbure**.
+
+## À l'automne
+Attention aux **glands** et aux graines d'**érable sycomore**, et à l'herbe qui repousse après les gelées.
+
+> - Été : eau à volonté, travail aux heures fraîches, ombre, anti-mouches.
+> - Hiver : eau non gelée, plus de foin, sécher après le travail.
+> - Printemps : herbe introduite progressivement.
+
+@@ g4-fiche-trec | connaissances_generales | Le TREC et la randonnée
+Le **TREC** (techniques de randonnée équestre de compétition) teste tout ce qu'il faut savoir pour **partir en randonnée** : s'orienter, maîtriser les allures, franchir les difficultés du terrain. C'est une discipline très formatrice pour le cavalier de Galop 4.
+
+## Les trois épreuves
+1. **Le POR** (parcours d'orientation et de régularité) : suivre un itinéraire sur une carte, à des vitesses imposées, en passant par des contrôles.
+2. **La maîtrise des allures** (MA) : dans un couloir, faire un **galop le plus lent possible**, puis un **pas le plus rapide possible**, sans changer d'allure.
+3. **Le PTV** (parcours en terrain varié) : une série de difficultés naturelles ou reconstituées, notées une par une.
+
+## Des exemples de difficultés du PTV
+- **Montée** et **descente** de talus.
+- **Gué** et passage d'eau.
+- **Fossé**, **tronc**, **haie** à sauter.
+- **Branches basses**, **passerelle**, **couloir de barres**.
+- **Montoir** (remonter seul à cheval), **immobilité**, **mener en main**.
+
+## Partir en randonnée
+- Un cheval **ferré** ou chaussé, **en forme**, habitué à l'extérieur.
+- Du matériel **adapté** : sacoches, licol sous le filet, longe, trousse de secours, carte.
+- Un itinéraire préparé avec les **points d'eau** et les **étapes** (gîtes équestres).
+- Des journées de 20 à 30 km pour un cheval entraîné, en alternant pas et trot.
+
+## Le Galop de pleine nature
+La FFE propose des **Galops de pleine nature**, centrés sur l'extérieur, la randonnée et l'orientation, en complément des Galops de cavalier.
+
+> - TREC : POR (orientation), maîtrise des allures, PTV (terrain varié).
+> - Maîtrise des allures : galop lent, pas rapide.
+> - En randonnée : cheval en forme, points d'eau, étapes préparées.

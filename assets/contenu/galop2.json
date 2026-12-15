@@ -538,21 +538,13 @@
     {
       "id": "g2-demi-volte-renversee",
       "domaine": "pratique_a_cheval",
-      "type": "qcm",
-      "enonce": "Dans une demi-volte renversée, on fait…",
-      "choix": [
-        "d'abord l'oblique, puis le demi-cercle",
-        "d'abord le demi-cercle, puis l'oblique",
-        "d'abord l'oblique, puis un cercle entier",
-        "d'abord un quart de cercle, puis l'oblique",
-        "d'abord l'oblique, puis un arrêt et un demi-tour",
-        "d'abord le demi-cercle, puis un second demi-cercle"
-      ],
+      "type": "vrai_faux",
+      "enonce": "La demi-volte renversée commence par l'oblique.",
       "bonne_reponse": [
         0
       ],
-      "explication": "Renversée : l'ordre est inversé par rapport à la demi-volte.",
-      "difficulte": 3
+      "explication": "Vrai. Oblique d'abord, puis demi-cercle pour revenir sur la piste à l'autre main.",
+      "difficulte": 2
     },
     {
       "id": "g2-doubler",
@@ -701,6 +693,765 @@
       ],
       "explication": "La piste revient à l'allure la plus rapide ; le cavalier plus lent se décale vers l'intérieur.",
       "difficulte": 2
+    },
+    {
+      "id": "g2-isabelle-palomino",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Isabelle ou palomino : qu'est-ce qui permet de les distinguer ?",
+      "choix": [
+        "La couleur des crins",
+        "La couleur des yeux",
+        "La taille du cheval",
+        "La couleur des sabots",
+        "La présence d'une liste",
+        "La forme des taches"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Crins noirs chez l'isabelle, crème chez le palomino. Les deux ont le corps clair.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-raie-mulet",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Une raie noire le long du dos se voit souvent chez…",
+      "choix": [
+        "l'isabelle",
+        "le palomino",
+        "l'alezan brûlé",
+        "le gris pommelé",
+        "le pie alezan",
+        "l'aubère"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La raie de mulet est fréquente chez l'isabelle et le souris, robes diluées à crins noirs.",
+      "difficulte": 3
+    },
+    {
+      "id": "g2-rouan-gris",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Qu'est-ce qui distingue un rouan d'un gris ?",
+      "choix": [
+        "Le rouan garde la tête foncée et ne blanchit pas avec l'âge",
+        "Le rouan blanchit plus vite que le gris, surtout à la tête",
+        "Le gris a toujours des crins roux, le rouan des crins noirs",
+        "Le rouan naît blanc et fonce en grandissant",
+        "Le gris a des taches nettes, le rouan des poils mélangés",
+        "Le gris n'a jamais de poils blancs sur la tête"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le gris blanchit partout avec l'âge, tête comprise. Le rouan a des poils blancs mêlés sur le corps, tête et membres restant foncés.",
+      "difficulte": 3
+    },
+    {
+      "id": "g2-aubere",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment appelle-t-on un rouan alezan ?",
+      "choix": [
+        "Un aubère",
+        "Un isabelle",
+        "Un palomino",
+        "Un souris",
+        "Un pie alezan",
+        "Un alezan brûlé"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L'aubère est un rouan sur base alezane : poils blancs mêlés à une robe rousse.",
+      "difficulte": 3
+    },
+    {
+      "id": "g2-pie-precision",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Grandes plaques blanches sur une robe alezane : on dit…",
+      "choix": [
+        "pie alezan",
+        "alezan pie",
+        "palomino",
+        "rouan alezan",
+        "aubère",
+        "alezan balzané"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Pour un pie, on précise toujours la couleur des taches : pie noir, pie alezan, pie bai.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-etoile",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Une petite tache blanche au milieu du front s'appelle…",
+      "choix": [
+        "une étoile",
+        "une liste",
+        "une belle face",
+        "un ladre",
+        "une balzane",
+        "un épi"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L'étoile (ou en-tête) est sur le front. La liste descend le long du chanfrein.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-balzane-haute",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Le blanc d'un postérieur monte jusqu'au jarret. C'est…",
+      "choix": [
+        "une balzane haut chaussée",
+        "un principe de balzane",
+        "une trace de balzane",
+        "une balzane simple",
+        "un ladre",
+        "une belle face"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Haut chaussée : le blanc monte jusqu'au genou ou au jarret, ou au-dessus.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-principe-balzane",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Un peu de blanc juste au-dessus du sabot, sur la couronne, c'est…",
+      "choix": [
+        "un principe de balzane",
+        "une balzane haut chaussée",
+        "une balzane simple",
+        "un ladre",
+        "une liste",
+        "une étoile"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le principe de balzane est la plus petite marque blanche au pied.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-peau-rose",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pourquoi surveille-t-on la peau rose sous les marques blanches ?",
+      "choix": [
+        "Elle craint davantage le soleil et les irritations",
+        "Elle saigne plus facilement au pansage",
+        "Elle fait tomber les poils voisins",
+        "Elle rend le cheval allergique au foin",
+        "Elle change de couleur avec l'âge du cheval",
+        "Elle attire les mouches plus que le reste"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Coups de soleil sur le nez, gale de boue sur les balzanes : la peau non pigmentée est plus fragile.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-angle-mort-dessous",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Le cheval explore ce qui est juste sous son nez surtout grâce…",
+      "choix": [
+        "aux vibrisses et à l'odorat",
+        "à sa vue binoculaire",
+        "à ses oreilles",
+        "à ses yeux, qui voient très bien de près",
+        "à son toupet",
+        "aux poils de son encolure"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "C'est un angle mort : il sent et touche avec ses vibrisses plutôt que de voir.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-objet-deux-yeux",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval passe calmement devant un objet, puis en a peur au retour. Pourquoi ?",
+      "choix": [
+        "Vu de l'autre œil, l'objet lui paraît nouveau",
+        "Il a oublié l'objet en quelques secondes",
+        "Il cherche à tester son cavalier",
+        "Il voit mal les objets immobiles",
+        "Il a vu l'objet bouger pendant son passage",
+        "Il entend mieux d'un côté que de l'autre"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Sur les côtés, chaque œil voit séparément : vu de l'autre œil, l'objet peut l'effrayer à nouveau.",
+      "difficulte": 3
+    },
+    {
+      "id": "g2-vent",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Par grand vent, les chevaux sont souvent plus nerveux, car…",
+      "choix": [
+        "le vent brouille les bruits et agite tout",
+        "le vent leur fait mal aux oreilles",
+        "ils ont froid et veulent rentrer",
+        "le vent les empêche de respirer",
+        "ils voient moins bien dans le vent",
+        "leurs crins leur tombent dans les yeux"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Sons brouillés et mouvements partout : un animal-proie se sent moins en sécurité.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-machonner",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval mâchonne et se lèche les lèvres après un moment de tension. Il…",
+      "choix": [
+        "se détend",
+        "a faim",
+        "a mal aux dents",
+        "va mordre",
+        "a soif",
+        "s'apprête à ruer"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "C'est un signe de détente, souvent après une situation qui l'a inquiété.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-gratte-couche",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval gratte le sol, se couche et se relève souvent. Tu…",
+      "choix": [
+        "préviens un adulte : il a peut-être des coliques",
+        "le laisses, il veut juste se rouler",
+        "lui donnes du foin pour l'occuper",
+        "le fais trotter pour le calmer",
+        "lui donnes de l'eau fraîche en grande quantité",
+        "attends le lendemain pour voir"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Ces signes peuvent indiquer une douleur au ventre (colique) : c'est à signaler tout de suite.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-hennir",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Le plus souvent, un cheval qui hennit…",
+      "choix": [
+        "appelle un autre cheval",
+        "a mal quelque part",
+        "va mordre",
+        "veut se coucher",
+        "dort debout",
+        "a trop chaud"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le hennissement est surtout un appel à ses congénères.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-lacunes",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "En curant, on nettoie bien les lacunes. Ce sont…",
+      "choix": [
+        "les sillons de chaque côté de la fourchette",
+        "les fentes verticales sur la paroi du sabot",
+        "les trous laissés par les clous de l'ancien fer",
+        "les creux de la sole, juste derrière la pince",
+        "les plis de peau à l'arrière du paturon",
+        "les bords de la sole, le long de la paroi"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les lacunes entourent la fourchette ; la boue et le fumier s'y logent.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-posterieur-lever",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pour lever un postérieur, on…",
+      "choix": [
+        "se place à côté de la hanche et glisse la main jusqu'au canon",
+        "passe le bras entre les deux postérieurs pour le saisir",
+        "s'accroupit à côté du jarret pour mieux voir le pied",
+        "se place derrière le cheval et tire le pied vers soi",
+        "appuie sur la croupe jusqu'à ce qu'il lève le pied",
+        "se met à genoux près du sabot et le soulève à deux mains"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On reste à côté, près du cheval, sans jamais passer le bras entre les postérieurs.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-muserolle",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Entre la muserolle et le chanfrein, on doit pouvoir passer…",
+      "choix": [
+        "un à deux doigts",
+        "la largeur d'une main",
+        "un poing fermé",
+        "rien du tout",
+        "trois doigts écartés",
+        "la moitié de la main"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Bien serrée sans gêner : un à deux doigts.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-frontal-role",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "À quoi sert le frontal du filet ?",
+      "choix": [
+        "Empêcher la têtière de glisser vers l'arrière",
+        "Tenir le mors à la bonne hauteur",
+        "Empêcher le filet de passer par-dessus les oreilles",
+        "Garder la bouche fermée",
+        "Relier les rênes au mors",
+        "Protéger les yeux de la poussière"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le frontal retient la têtière ; c'est la sous-gorge qui empêche le filet de passer par-dessus les oreilles.",
+      "difficulte": 3
+    },
+    {
+      "id": "g2-sous-gorge-role",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Quelle pièce empêche le filet de passer par-dessus les oreilles ?",
+      "choix": [
+        "La sous-gorge",
+        "Le frontal",
+        "La muserolle",
+        "Les montants",
+        "La têtière seule",
+        "Les rênes"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La sous-gorge, sous la gorge, retient le filet si le cheval se frotte ou tire en arrière.",
+      "difficulte": 3
+    },
+    {
+      "id": "g2-troussequin",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Comment s'appelle l'arrière relevé de la selle ?",
+      "choix": [
+        "Le troussequin",
+        "Le pommeau",
+        "Le quartier",
+        "Le panneau",
+        "L'arcade",
+        "Le taquet"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le pommeau est à l'avant, le troussequin à l'arrière.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-arcade",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Cavalier assis, combien de doigts doit-on passer sous le pommeau ?",
+      "choix": [
+        "Environ trois",
+        "Aucun, il doit toucher le garrot",
+        "Un seul, à peine",
+        "La main entière à plat",
+        "Le poing fermé, debout",
+        "Deux doigts sur le côté"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La selle ne doit jamais toucher le garrot : environ trois doigts sous le pommeau.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-sangle-place",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Où passe la sangle ?",
+      "choix": [
+        "À une main derrière les coudes",
+        "Juste contre les coudes",
+        "Au milieu du ventre",
+        "Devant les antérieurs",
+        "Sous les dernières côtes",
+        "Au niveau des flancs"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "À une main derrière les coudes : collée aux coudes, elle les blesse.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-tapis-arcade",
+      "domaine": "pratique_a_pied",
+      "type": "qcm",
+      "enonce": "Avant de sangler, on remonte le tapis dans l'arcade de la selle pour…",
+      "choix": [
+        "qu'il ne serre pas le garrot",
+        "qu'il absorbe mieux la sueur",
+        "que la selle glisse moins",
+        "cacher les étrivières",
+        "le faire sécher plus vite",
+        "que la sangle tienne mieux"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un tapis tendu sur le garrot le comprime et le blesse.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-cercle-a-touche",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Dans un 20 × 60, un cercle de 20 m en A touche les grands côtés…",
+      "choix": [
+        "entre K et V, et entre F et P",
+        "en K et en F, à 6 m des coins",
+        "en V et en P",
+        "en E et en B",
+        "au niveau de D sur la ligne du milieu",
+        "en H et en M"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le cercle de 20 m de diamètre touche les grands côtés à 10 m du petit côté, entre K et V (et F et P).",
+      "difficulte": 3
+    },
+    {
+      "id": "g2-cercle-x",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Un cercle de 20 m tracé en X touche les grands côtés…",
+      "choix": [
+        "en E et en B",
+        "en K et en M",
+        "en V et en R",
+        "en A et en C",
+        "en H et en F",
+        "nulle part"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Centré en X, il touche le milieu des grands côtés : E et B.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-demi-diagonale",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Laquelle de ces lignes est une demi-diagonale ?",
+      "choix": [
+        "De F à E",
+        "De F à H",
+        "De K à F",
+        "De E à B",
+        "De A à C",
+        "De H à M"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une demi-diagonale va d'une lettre de coin au milieu du grand côté opposé. F à H, c'est une grande diagonale ; E à B, doubler.",
+      "difficulte": 3
+    },
+    {
+      "id": "g2-volte-difficile",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Parmi ces voltes, laquelle est la plus difficile ?",
+      "choix": [
+        "La volte de 6 m",
+        "La volte de 10 m",
+        "La volte de 8 m",
+        "Le cercle de 20 m",
+        "Le demi-cercle de 20 m",
+        "Le cercle de 15 m"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Plus la courbe est petite, plus le cheval doit s'incurver et s'équilibrer.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-diagonal-regarder",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Au trot enlevé, pour vérifier son diagonal, on regarde…",
+      "choix": [
+        "l'épaule extérieure du cheval",
+        "l'antérieur intérieur",
+        "les postérieurs",
+        "la tête du cheval",
+        "ses propres mains",
+        "l'épaule intérieure"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On est assis quand l'épaule extérieure revient vers l'arrière, c'est-à-dire quand l'antérieur extérieur se pose.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-ruban-rouge",
+      "domaine": "connaissances_generales",
+      "type": "qcm",
+      "enonce": "Un ruban rouge dans la queue d'un cheval signale…",
+      "choix": [
+        "qu'il peut ruer",
+        "qu'il est jeune",
+        "qu'il est à vendre",
+        "qu'il a gagné un concours",
+        "qu'il est malade et contagieux",
+        "qu'il est en chaleur"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On garde encore plus de distance avec un cheval qui porte un ruban rouge.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-arret-piste",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Tu dois t'arrêter pour régler tes étriers pendant le travail en groupe. Tu…",
+      "choix": [
+        "quittes la piste et t'arrêtes au centre",
+        "t'arrêtes sur la piste, les autres te contourneront",
+        "t'arrêtes dans un coin de la piste",
+        "ralentis au pas sur la piste sans t'arrêter",
+        "descends de cheval sur la piste",
+        "t'arrêtes près de la porte"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On ne s'arrête jamais sur la piste : on se met au centre, loin des autres.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-guetres",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Les guêtres protègent surtout…",
+      "choix": [
+        "les canons et les tendons",
+        "les sabots et les talons",
+        "le dos et le garrot",
+        "les genoux et les coudes",
+        "le ventre et le passage de sangle",
+        "la queue pendant le transport"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les guêtres entourent le canon ; ce sont les cloches qui protègent les talons et les couronnes.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-cloches",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un cheval qui « s'atteint » touche ses antérieurs avec ses postérieurs. On lui met…",
+      "choix": [
+        "des cloches",
+        "une couverture",
+        "des rênes allemandes",
+        "une muserolle serrée",
+        "un tapis épais",
+        "des étriers de sécurité"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les cloches protègent talons et couronnes des antérieurs.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-protections-attaches",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Comment orienter les attaches des guêtres ?",
+      "choix": [
+        "Vers l'arrière, du côté extérieur",
+        "Vers l'avant, du côté intérieur",
+        "Vers l'avant, du côté extérieur",
+        "Vers l'arrière, du côté intérieur",
+        "Peu importe, si elles serrent bien",
+        "Vers le haut, au niveau du genou"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Vers l'arrière et à l'extérieur : elles ne s'ouvrent pas en frottant et ne blessent pas l'autre membre.",
+      "difficulte": 3
+    },
+    {
+      "id": "g2-obstacle-regard",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Au moment de sauter, on regarde…",
+      "choix": [
+        "au-delà de l'obstacle",
+        "la barre du haut",
+        "le pied de l'obstacle",
+        "l'encolure du cheval",
+        "ses mains",
+        "le sol devant le cheval"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Regarder au-delà aide le cheval à passer : il s'arrête souvent là où regarde le cavalier.",
+      "difficulte": 1
+    },
+    {
+      "id": "g2-galop-balancement",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Au galop assis, le bassin du cavalier…",
+      "choix": [
+        "suit le balancement d'avant en arrière",
+        "reste immobile et contracté",
+        "se soulève à chaque foulée",
+        "pousse vers le bas en continu",
+        "bascule de gauche à droite",
+        "se lève un temps sur deux"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le galop est une allure basculée : le bassin « essuie » la selle, sans subir le mouvement.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-hierarchie-seau",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pourquoi ne pas entrer au milieu d'un groupe au pré avec un seau ?",
+      "choix": [
+        "Les chevaux se bousculent pour la nourriture",
+        "Le seau fait peur à tous les chevaux",
+        "Les chevaux ne mangent jamais dans un seau",
+        "Le dominant mange le seau",
+        "Cela les empêche de brouter ensuite",
+        "Ils risquent de s'étouffer en mangeant vite"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La compétition pour la nourriture déclenche menaces et bousculades : on risque de prendre un coup.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-toilettage",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Deux chevaux se grattent mutuellement le garrot. Cela montre…",
+      "choix": [
+        "qu'ils ont des affinités",
+        "qu'ils se disputent la place",
+        "qu'ils ont des parasites",
+        "que l'un domine l'autre",
+        "qu'ils ont trop chaud",
+        "qu'ils s'ennuient au pré"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le toilettage mutuel est un signe d'entente entre deux chevaux.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-pie-balzanes",
+      "domaine": "connaissance_cheval",
+      "type": "vrai_faux",
+      "enonce": "Un cheval bai avec quatre balzanes est un pie.",
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Faux. Les balzanes sont des marques en bas des membres ; un pie a de grandes plaques blanches sur le corps.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-mors-change",
+      "domaine": "pratique_a_pied",
+      "type": "vrai_faux",
+      "enonce": "Si un cheval tire, le cavalier peut changer lui-même de mors.",
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Faux. C'est l'enseignant qui choisit le mors ; un mors plus dur ne règle pas un problème d'éducation.",
+      "difficulte": 2
+    },
+    {
+      "id": "g2-brider-ordre",
+      "domaine": "pratique_a_pied",
+      "type": "ordre",
+      "enonce": "Remets dans l'ordre les étapes pour brider.",
+      "choix": [
+        "Passer les rênes sur l'encolure",
+        "Retirer le licol ou le passer autour de l'encolure",
+        "Présenter le mors et le faire entrer",
+        "Passer la têtière derrière les oreilles",
+        "Attacher la sous-gorge et la muserolle"
+      ],
+      "explication": "Les rênes sur l'encolure permettent de garder le cheval pendant qu'on change de matériel.",
+      "difficulte": 3
     }
   ],
   "fiches": [
@@ -836,6 +1587,20 @@
       "titre": "La hiérarchie dans le troupeau",
       "rang": 19,
       "contenu": "Dans un groupe de chevaux, chacun a **sa place**. Cette **hiérarchie** n'est pas une guerre permanente : au contraire, elle **limite les bagarres**, car chacun sait à qui il doit céder.\n\n## Comment elle s'établit\n- Surtout **par des menaces** plus que par des coups : oreilles couchées, tête tendue en avant, menace de morsure, croupe tournée et postérieur levé.\n- Le cheval qui cède **s'écarte** : la question est réglée, sans se battre.\n- Les vrais combats sont rares, surtout quand le groupe est stable et a assez d'espace.\n- La place d'un cheval dépend de son âge, de son caractère, de son ancienneté dans le groupe… pas seulement de sa taille.\n\n## Ce que l'on observe au pré\n- Certains chevaux **mangent et boivent en premier** ; les autres attendent.\n- Les chevaux ont des **affinités** : ils se **grattent mutuellement le garrot** (le toilettage mutuel) et restent souvent ensemble.\n- Un **nouveau venu** est souvent mis à l'écart quelques jours, le temps de trouver sa place.\n- Les chevaux se **surveillent** : quand l'un dort couché, un autre reste souvent debout.\n\n## Ce que cela change pour nous\n- Au pré, on **n'entre pas au milieu d'un groupe avec un seau** de nourriture : cela déclenche des bousculades, et on peut prendre un coup destiné à un autre cheval.\n- On **ne se place jamais entre deux chevaux** qui se menacent.\n- À l'attache, on évite de mettre côte à côte deux chevaux qui ne s'entendent pas.\n- Pour aller chercher un cheval au pré, on y va calmement, on referme la barrière, et on ressort sans laisser passer les autres.\n\n## Et avec l'homme\nLe cheval cherche aussi des **repères** avec nous. Un geste **calme, clair et cohérent** le rassure ; une personne hésitante ou brusque l'inquiète. On ne le « domine » pas par la force : on se fait respecter par la constance.\n\n> - La hiérarchie limite les bagarres : on menace plus qu'on ne frappe.\n> - Toilettage mutuel au garrot : signe d'affinité.\n> - Au pré : jamais de seau au milieu du groupe."
+    },
+    {
+      "id": "g2-fiche-couverture",
+      "domaine": "soins_cheval",
+      "titre": "Mettre et enlever une couverture",
+      "rang": 20,
+      "contenu": "Une **couverture** protège un cheval **tondu**, âgé ou frileux du **froid** et de la **pluie**. Bien posée, elle le protège ; mal posée, elle le blesse ou le fait paniquer.\n\n## Les principales couvertures\n- **Couverture d'écurie** : pour le box, chaude, pas imperméable.\n- **Couverture d'extérieur** (imperméable) : pour le pré, contre la pluie et le vent.\n- **Couverture séchante** (polaire) : après le travail ou la douche, pour sécher sans refroidir.\n- **Chemise anti-mouches** : légère, en été, contre les insectes.\n\n## La mettre\n1. Le cheval est **attaché**.\n2. On plie la couverture en deux et on la pose **un peu en avant du garrot**, doucement.\n3. On la déplie vers l'arrière et on la fait **glisser dans le sens du poil**.\n4. On attache **d'abord le devant** (le poitrail).\n5. Puis les **sangles du ventre** (croisées sous le ventre) et les **sangles de cuisses**.\n\n## L'enlever\nOn fait **l'inverse** : on détache **d'abord les cuisses et le ventre**, **puis le devant**, et on la fait glisser vers l'arrière.\n\n! Si l'on attache l'arrière avant le devant, ou si l'on détache le devant en premier, la couverture peut glisser sous le ventre : le cheval s'y prend les membres et panique.\n\n## Bien régler\n- On passe **une main** entre les sangles du ventre et le cheval.\n- La couverture ne frotte pas aux **épaules** ni au **garrot**.\n- On vérifie chaque jour qu'elle n'a pas tourné et qu'elle ne blesse pas.\n\n## Quand la mettre ?\nUn cheval **non tondu** au pré n'en a souvent pas besoin : son poil d'hiver le protège. Trop couvrir lui donne chaud. On suit l'avis de l'adulte responsable.\n\n> - On attache d'abord le devant, on le détache en dernier.\n> - Une main entre les sangles et le ventre.\n> - Couverture séchante après le travail, imperméable au pré."
+    },
+    {
+      "id": "g2-fiche-balade",
+      "domaine": "pratique_a_cheval",
+      "titre": "Les premières sorties en extérieur",
+      "rang": 21,
+      "contenu": "Sortir en **extérieur** avec un groupe et un guide est une étape importante du Galop 2. Le cheval y est souvent plus **vif** qu'en carrière : le cavalier doit rester **attentif**.\n\n## Avant de partir\n- Vérifier la **sangle** et les **étriers**.\n- Écouter les **consignes du guide** : ordre des cavaliers, allures, signaux.\n- Le casque est attaché, la tenue adaptée à la météo.\n\n## Pendant la sortie\n- On reste **dans l'ordre** prévu, à **une longueur** du cheval de devant.\n- On ne dépasse **jamais le guide**.\n- On change d'allure **seulement au signal** du guide.\n- On garde les **rênes ajustées** : en extérieur, un cheval peut faire un écart.\n- On **prévient** le groupe d'un danger : trou, branche basse, chien.\n\n## Les réactions du cheval\n- Il peut **avoir peur** d'un objet inhabituel : on lui laisse le temps de regarder, on lui parle, on le fait suivre un autre cheval.\n- Il peut vouloir **rentrer plus vite** vers l'écurie : on garde l'allure demandée.\n- Il peut vouloir **brouter** : on ne le laisse pas faire, on garde la tête haute avec les rênes.\n\n## Les montées et descentes\n- En **montée**, on se penche **en avant** et on peut tenir la crinière.\n- En **descente**, on reste **au pas**, le buste un peu **redressé**, et on laisse le cheval baisser la tête.\n\n! On ne part jamais au galop vers un groupe arrêté : les autres chevaux partiraient aussi.\n\n> - On ne dépasse jamais le guide.\n> - Une longueur de distance, allures au signal.\n> - Montée : penché en avant ; descente : au pas, redressé."
     }
   ]
 }

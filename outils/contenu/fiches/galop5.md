@@ -601,3 +601,66 @@ Une **reprise de dressage** est un **enchaînement de figures imposées**, effec
 > - Chaque mouvement noté de 0 à 10.
 > - Notes d'ensemble : allures, impulsion, soumission, cavalier.
 > - Erreur de parcours pénalisée.
+
+@@ g5-fiche-mors | pratique_a_pied | Les mors et leurs actions
+Le **mors** transmet les indications de la **main** à la **bouche**. Il en existe beaucoup : chacun agit différemment. Le choix revient à l'**enseignant**, et le meilleur mors reste toujours **une main légère**.
+
+## Où agit le mors
+- Sur les **barres** (gencives sans dents) et la **langue**.
+- Sur les **commissures** (coins des lèvres).
+- Pour les mors à branches, aussi sur la **nuque** et la **barbe**.
+
+## Les mors de filet (sans levier)
+- **Canon brisé simple** : une articulation au milieu. Il agit surtout sur les commissures et les barres, avec un effet « casse-noix » s'il est tiré fort.
+- **Double brisure** (avec olive centrale) : plus doux sur le palais, il épouse la langue.
+- **Canon droit** (ou entier, souvent en caoutchouc) : doux, il répartit la pression sur la langue.
+- **Anneaux simples** (mobiles) : le mors bouge, le cheval le mâche.
+- **Olives** : le mors est plus fixe et ne pince pas les lèvres.
+- **Aiguilles** : elles aident à tourner en appuyant sur la joue.
+
+## Les mors à levier
+- **Pelham**, **mors de bride**, **releveur** (« 3 anneaux »), **hackamore** (sans mors, sur le nez).
+- Ils agissent **plus fort** : réservés aux cavaliers confirmés et aux besoins précis.
+
+## Choisir la taille
+Le mors doit **dépasser d'environ 0,5 cm** de chaque côté de la bouche. Trop étroit, il pince ; trop large, il glisse et tape les dents.
+
+## Les signes d'un mors inadapté
+- Cheval qui **ouvre la bouche**, **passe la langue** par-dessus le mors.
+- Tête qui **bat**, cheval qui **se cache** derrière la main.
+- **Blessures** aux commissures.
+On en parle à l'enseignant ; on vérifie aussi les **dents**.
+
+! Un mors plus dur ne règle jamais un problème d'éducation ou de main : il l'aggrave souvent.
+
+> - Filet : sans levier ; bride, pelham : avec levier, plus forts.
+> - Le mors dépasse d'environ 0,5 cm de chaque côté.
+> - La main compte plus que le mors.
+
+@@ g5-fiche-gymnastique | pratique_a_cheval | Les gymnastiques
+Une **gymnastique** est un **enchaînement d'obstacles** (et souvent de barres au sol) placés à des **distances fixes**. Le cheval y trouve ses foulées **tout seul** : il apprend à s'organiser, et le cavalier peut se concentrer sur sa **position**.
+
+## Comment elle est construite
+- On commence souvent par des **barres au sol au trot**, puis une **croix**, puis un ou deux obstacles à **une** ou **deux foulées**.
+- Les distances sont **réglées** pour le cheval (cheval ou poney, cheval long ou court).
+- On monte la difficulté **progressivement** : hauteur, puis largeur (oxer en sortie).
+
+## Exemple pour un cheval
+1. Trois barres au sol au trot, à environ **1,40 m**.
+2. Une **croix** à environ **2,50 à 3 m** de la dernière barre (le cheval arrive au trot).
+3. Un **vertical** à une foulée, environ **6,50 à 7 m** plus loin.
+4. Un **oxer** à une foulée, environ **7 m** plus loin.
+
+## Ce qu'elle apporte
+- Au **cheval** : un saut plus **rond** (il « bascule »), de la **rapidité** des antérieurs, de la **confiance**.
+- Au **cavalier** : l'**équilibre**, le **regard**, des **mains** qui suivent, sans avoir à chercher la distance.
+
+## Les règles de sécurité
+- Une gymnastique se **construit et se règle avec l'enseignant**.
+- On **ne change pas** une distance au hasard.
+- Les barres tombées sont **remises** avant de repasser.
+- On peut sauter **sans rênes** dans une gymnastique sûre, pour travailler l'indépendance des mains, seulement sur consigne.
+
+> - Distances fixes : le cheval trouve ses foulées seul.
+> - On progresse : barres, croix, vertical, oxer.
+> - Toujours réglée avec l'enseignant.

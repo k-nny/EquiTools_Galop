@@ -585,3 +585,62 @@ Au Galop 6, on connaît les **différents fers**, l'**utilité des crampons**, e
 > - Crampons : adhérence en compétition, retirés après l'épreuve.
 > - Ferrure orthopédique : sur conseil du vétérinaire.
 > - Corne qui déborde, fer qui bouge, rivets relevés : maréchal.
+
+@@ g6-fiche-dos-selle | soins_cheval | Le dos du cheval et l'ajustement de la selle
+Le **dos** porte le cavalier à chaque foulée. Une **selle mal adaptée** est l'une des causes les plus fréquentes de **douleurs** et de **défenses** chez le cheval de club.
+
+## Une selle bien adaptée
+- Elle **ne touche pas le garrot**, même cavalier assis et cheval en mouvement : environ trois doigts sous le pommeau.
+- Elle **laisse l'épaule libre** : elle est posée en arrière de l'omoplate.
+- Elle **ne dépasse pas la dernière côte** vers l'arrière.
+- Ses **panneaux** portent **à plat** sur toute leur surface, de chaque côté de la colonne, sans pont (contact seulement devant et derrière) ni bascule.
+- La **gouttière** (l'espace entre les panneaux) laisse la colonne libre.
+- Elle est **adaptée au cavalier** aussi : taille du siège, quartiers.
+
+## Les signes d'une selle qui blesse
+- **Poils blancs** apparus sous la selle (traces d'anciennes blessures).
+- **Zones chaudes** ou **sèches** sur le tapis après le travail (pas de sueur là où la selle appuie trop).
+- **Gonflements**, dos **sensible** au pansage ou au sanglage.
+- Cheval qui **creuse le dos** au montoir, **refuse** d'avancer, **rue** au galop.
+
+## L'évolution du cheval
+Le dos **change** : un cheval qui se muscle, maigrit ou grossit n'a plus la même forme. La selle se **vérifie** régulièrement par un **saddle-fitter** ou un sellier, qui peut retoucher le rembourrage.
+
+## Les tapis et amortisseurs
+Ils améliorent le confort, mais **ne corrigent pas** une selle inadaptée : un tapis trop épais peut même la faire serrer davantage.
+
+## Le cavalier aussi
+Un cavalier **déséquilibré**, assis de travers ou trop en arrière, fait mal au dos, même avec une bonne selle.
+
+> - Pas de contact au garrot, épaule libre, pas au-delà de la dernière côte.
+> - Panneaux à plat, colonne libre.
+> - Poils blancs, zones sèches, dos sensible : selle à vérifier.
+
+@@ g6-fiche-defenses | pratique_a_cheval | Les défenses du cheval et comment réagir
+Un cheval qui **rue**, **se cabre**, **embarque**, **refuse** ou **se dérobe** se défend. Une défense n'est jamais « gratuite » : elle a une **cause** (peur, douleur, incompréhension, excès d'énergie) qu'il faut chercher.
+
+## Les principales défenses
+- **Ruer** : lancer les postérieurs vers l'arrière ou en l'air.
+- **Se cabrer** : se dresser sur les postérieurs. C'est la plus **dangereuse**.
+- **Embarquer** : partir vite sans répondre aux aides.
+- **Faire un écart** : sauter de côté devant un objet qui fait peur.
+- **Refuser** ou **se dérober** devant un obstacle.
+- **Se coller** aux autres chevaux, **refuser d'avancer**, **tourner sur place**.
+
+## Les bons réflexes
+- **Ruade** : on **relève la tête** du cheval (une tête haute ne peut pas ruer fort), on **le remet en avant**, on garde le buste droit.
+- **Cabrer** : on **rend les rênes**, on **se penche en avant**, on tient la crinière, **jamais tirer** (le cheval pourrait se renverser). Puis on remet en avant, en tournant.
+- **Embarquer** : on ne tire pas en continu ; on fait des **demi-arrêts** répétés et on cherche un **grand cercle** de plus en plus petit pour ralentir.
+- **Écart** : on garde l'assiette, on laisse regarder, on repasse calmement.
+
+## Chercher la cause
+- **Douleur** : dos, selle, dents, pieds, mors. Une défense nouvelle chez un cheval calme doit faire penser à la douleur.
+- **Peur** : on travaille l'**habituation**, progressivement.
+- **Incompréhension** : des aides contradictoires (pousser en tirant).
+- **Trop d'énergie** : pas assez de sorties, trop de céréales.
+
+! Après une défense, on ne punit pas après coup : le cheval ne fait pas le lien. On en parle à l'enseignant.
+
+> - Cabrer : rendre les rênes, se pencher en avant, jamais tirer.
+> - Ruer : relever la tête et remettre en avant.
+> - Toujours chercher la cause : douleur, peur, incompréhension, énergie.

@@ -1,0 +1,358 @@
+qcm | g2-isabelle-palomino | connaissance_cheval | 2 | Isabelle ou palomino : qu'est-ce qui permet de les distinguer ?
++ La couleur des crins
+- La couleur des yeux
+- La taille du cheval
+- La couleur des sabots
+- La présence d'une liste
+- La forme des taches
+= Crins noirs chez l'isabelle, crème chez le palomino. Les deux ont le corps clair.
+
+qcm | g2-raie-mulet | connaissance_cheval | 3 | Une raie noire le long du dos se voit souvent chez…
++ l'isabelle
+- le palomino
+- l'alezan brûlé
+- le gris pommelé
+- le pie alezan
+- l'aubère
+= La raie de mulet est fréquente chez l'isabelle et le souris, robes diluées à crins noirs.
+
+qcm | g2-rouan-gris | connaissance_cheval | 3 | Qu'est-ce qui distingue un rouan d'un gris ?
++ Le rouan garde la tête foncée et ne blanchit pas avec l'âge
+- Le rouan blanchit plus vite que le gris, surtout à la tête
+- Le gris a toujours des crins roux, le rouan des crins noirs
+- Le rouan naît blanc et fonce en grandissant
+- Le gris a des taches nettes, le rouan des poils mélangés
+- Le gris n'a jamais de poils blancs sur la tête
+= Le gris blanchit partout avec l'âge, tête comprise. Le rouan a des poils blancs mêlés sur le corps, tête et membres restant foncés.
+
+qcm | g2-aubere | connaissance_cheval | 3 | Comment appelle-t-on un rouan alezan ?
++ Un aubère
+- Un isabelle
+- Un palomino
+- Un souris
+- Un pie alezan
+- Un alezan brûlé
+= L'aubère est un rouan sur base alezane : poils blancs mêlés à une robe rousse.
+
+qcm | g2-pie-precision | connaissance_cheval | 2 | Grandes plaques blanches sur une robe alezane : on dit…
++ pie alezan
+- alezan pie
+- palomino
+- rouan alezan
+- aubère
+- alezan balzané
+= Pour un pie, on précise toujours la couleur des taches : pie noir, pie alezan, pie bai.
+
+qcm | g2-etoile | connaissance_cheval | 1 | Une petite tache blanche au milieu du front s'appelle…
++ une étoile
+- une liste
+- une belle face
+- un ladre
+- une balzane
+- un épi
+= L'étoile (ou en-tête) est sur le front. La liste descend le long du chanfrein.
+
+qcm | g2-balzane-haute | connaissance_cheval | 2 | Le blanc d'un postérieur monte jusqu'au jarret. C'est…
++ une balzane haut chaussée
+- un principe de balzane
+- une trace de balzane
+- une balzane simple
+- un ladre
+- une belle face
+= Haut chaussée : le blanc monte jusqu'au genou ou au jarret, ou au-dessus.
+
+qcm | g2-principe-balzane | connaissance_cheval | 2 | Un peu de blanc juste au-dessus du sabot, sur la couronne, c'est…
++ un principe de balzane
+- une balzane haut chaussée
+- une balzane simple
+- un ladre
+- une liste
+- une étoile
+= Le principe de balzane est la plus petite marque blanche au pied.
+
+qcm | g2-peau-rose | soins_cheval | 2 | Pourquoi surveille-t-on la peau rose sous les marques blanches ?
++ Elle craint davantage le soleil et les irritations
+- Elle saigne plus facilement au pansage
+- Elle fait tomber les poils voisins
+- Elle rend le cheval allergique au foin
+- Elle change de couleur avec l'âge du cheval
+- Elle attire les mouches plus que le reste
+= Coups de soleil sur le nez, gale de boue sur les balzanes : la peau non pigmentée est plus fragile.
+
+qcm | g2-angle-mort-dessous | connaissance_cheval | 2 | Le cheval explore ce qui est juste sous son nez surtout grâce…
++ aux vibrisses et à l'odorat
+- à sa vue binoculaire
+- à ses oreilles
+- à ses yeux, qui voient très bien de près
+- à son toupet
+- aux poils de son encolure
+= C'est un angle mort : il sent et touche avec ses vibrisses plutôt que de voir.
+
+qcm | g2-objet-deux-yeux | connaissance_cheval | 3 | Un cheval passe calmement devant un objet, puis en a peur au retour. Pourquoi ?
++ Vu de l'autre œil, l'objet lui paraît nouveau
+- Il a oublié l'objet en quelques secondes
+- Il cherche à tester son cavalier
+- Il voit mal les objets immobiles
+- Il a vu l'objet bouger pendant son passage
+- Il entend mieux d'un côté que de l'autre
+= Sur les côtés, chaque œil voit séparément : vu de l'autre œil, l'objet peut l'effrayer à nouveau.
+
+qcm | g2-vent | connaissance_cheval | 2 | Par grand vent, les chevaux sont souvent plus nerveux, car…
++ le vent brouille les bruits et agite tout
+- le vent leur fait mal aux oreilles
+- ils ont froid et veulent rentrer
+- le vent les empêche de respirer
+- ils voient moins bien dans le vent
+- leurs crins leur tombent dans les yeux
+= Sons brouillés et mouvements partout : un animal-proie se sent moins en sécurité.
+
+qcm | g2-machonner | connaissance_cheval | 2 | Un cheval mâchonne et se lèche les lèvres après un moment de tension. Il…
++ se détend
+- a faim
+- a mal aux dents
+- va mordre
+- a soif
+- s'apprête à ruer
+= C'est un signe de détente, souvent après une situation qui l'a inquiété.
+
+qcm | g2-gratte-couche | soins_cheval | 2 | Un cheval gratte le sol, se couche et se relève souvent. Tu…
++ préviens un adulte : il a peut-être des coliques
+- le laisses, il veut juste se rouler
+- lui donnes du foin pour l'occuper
+- le fais trotter pour le calmer
+- lui donnes de l'eau fraîche en grande quantité
+- attends le lendemain pour voir
+= Ces signes peuvent indiquer une douleur au ventre (colique) : c'est à signaler tout de suite.
+
+qcm | g2-hennir | connaissance_cheval | 1 | Le plus souvent, un cheval qui hennit…
++ appelle un autre cheval
+- a mal quelque part
+- va mordre
+- veut se coucher
+- dort debout
+- a trop chaud
+= Le hennissement est surtout un appel à ses congénères.
+
+qcm | g2-lacunes | soins_cheval | 2 | En curant, on nettoie bien les lacunes. Ce sont…
++ les sillons de chaque côté de la fourchette
+- les fentes verticales sur la paroi du sabot
+- les trous laissés par les clous de l'ancien fer
+- les creux de la sole, juste derrière la pince
+- les plis de peau à l'arrière du paturon
+- les bords de la sole, le long de la paroi
+= Les lacunes entourent la fourchette ; la boue et le fumier s'y logent.
+
+qcm | g2-posterieur-lever | soins_cheval | 2 | Pour lever un postérieur, on…
++ se place à côté de la hanche et glisse la main jusqu'au canon
+- passe le bras entre les deux postérieurs pour le saisir
+- s'accroupit à côté du jarret pour mieux voir le pied
+- se place derrière le cheval et tire le pied vers soi
+- appuie sur la croupe jusqu'à ce qu'il lève le pied
+- se met à genoux près du sabot et le soulève à deux mains
+= On reste à côté, près du cheval, sans jamais passer le bras entre les postérieurs.
+
+qcm | g2-muserolle | pratique_a_pied | 2 | Entre la muserolle et le chanfrein, on doit pouvoir passer…
++ un à deux doigts
+- la largeur d'une main
+- un poing fermé
+- rien du tout
+- trois doigts écartés
+- la moitié de la main
+= Bien serrée sans gêner : un à deux doigts.
+
+qcm | g2-frontal-role | pratique_a_pied | 3 | À quoi sert le frontal du filet ?
++ Empêcher la têtière de glisser vers l'arrière
+- Tenir le mors à la bonne hauteur
+- Empêcher le filet de passer par-dessus les oreilles
+- Garder la bouche fermée
+- Relier les rênes au mors
+- Protéger les yeux de la poussière
+= Le frontal retient la têtière ; c'est la sous-gorge qui empêche le filet de passer par-dessus les oreilles.
+
+qcm | g2-sous-gorge-role | pratique_a_pied | 3 | Quelle pièce empêche le filet de passer par-dessus les oreilles ?
++ La sous-gorge
+- Le frontal
+- La muserolle
+- Les montants
+- La têtière seule
+- Les rênes
+= La sous-gorge, sous la gorge, retient le filet si le cheval se frotte ou tire en arrière.
+
+qcm | g2-troussequin | pratique_a_pied | 1 | Comment s'appelle l'arrière relevé de la selle ?
++ Le troussequin
+- Le pommeau
+- Le quartier
+- Le panneau
+- L'arcade
+- Le taquet
+= Le pommeau est à l'avant, le troussequin à l'arrière.
+
+qcm | g2-arcade | pratique_a_pied | 2 | Cavalier assis, combien de doigts doit-on passer sous le pommeau ?
++ Environ trois
+- Aucun, il doit toucher le garrot
+- Un seul, à peine
+- La main entière à plat
+- Le poing fermé, debout
+- Deux doigts sur le côté
+= La selle ne doit jamais toucher le garrot : environ trois doigts sous le pommeau.
+
+qcm | g2-sangle-place | pratique_a_pied | 2 | Où passe la sangle ?
++ À une main derrière les coudes
+- Juste contre les coudes
+- Au milieu du ventre
+- Devant les antérieurs
+- Sous les dernières côtes
+- Au niveau des flancs
+= À une main derrière les coudes : collée aux coudes, elle les blesse.
+
+qcm | g2-tapis-arcade | pratique_a_pied | 2 | Avant de sangler, on remonte le tapis dans l'arcade de la selle pour…
++ qu'il ne serre pas le garrot
+- qu'il absorbe mieux la sueur
+- que la selle glisse moins
+- cacher les étrivières
+- le faire sécher plus vite
+- que la sangle tienne mieux
+= Un tapis tendu sur le garrot le comprime et le blesse.
+
+qcm | g2-cercle-a-touche | pratique_a_cheval | 3 | Dans un 20 × 60, un cercle de 20 m en A touche les grands côtés…
++ entre K et V, et entre F et P
+- en K et en F, à 6 m des coins
+- en V et en P
+- en E et en B
+- au niveau de D sur la ligne du milieu
+- en H et en M
+= Le cercle de 20 m de diamètre touche les grands côtés à 10 m du petit côté, entre K et V (et F et P).
+
+qcm | g2-cercle-x | pratique_a_cheval | 2 | Un cercle de 20 m tracé en X touche les grands côtés…
++ en E et en B
+- en K et en M
+- en V et en R
+- en A et en C
+- en H et en F
+- nulle part
+= Centré en X, il touche le milieu des grands côtés : E et B.
+
+qcm | g2-demi-diagonale | pratique_a_cheval | 3 | Laquelle de ces lignes est une demi-diagonale ?
++ De F à E
+- De F à H
+- De K à F
+- De E à B
+- De A à C
+- De H à M
+= Une demi-diagonale va d'une lettre de coin au milieu du grand côté opposé. F à H, c'est une grande diagonale ; E à B, doubler.
+
+qcm | g2-volte-difficile | pratique_a_cheval | 2 | Parmi ces voltes, laquelle est la plus difficile ?
++ La volte de 6 m
+- La volte de 10 m
+- La volte de 8 m
+- Le cercle de 20 m
+- Le demi-cercle de 20 m
+- Le cercle de 15 m
+= Plus la courbe est petite, plus le cheval doit s'incurver et s'équilibrer.
+
+qcm | g2-diagonal-regarder | pratique_a_cheval | 2 | Au trot enlevé, pour vérifier son diagonal, on regarde…
++ l'épaule extérieure du cheval
+- l'antérieur intérieur
+- les postérieurs
+- la tête du cheval
+- ses propres mains
+- l'épaule intérieure
+= On est assis quand l'épaule extérieure revient vers l'arrière, c'est-à-dire quand l'antérieur extérieur se pose.
+
+qcm | g2-ruban-rouge | connaissances_generales | 1 | Un ruban rouge dans la queue d'un cheval signale…
++ qu'il peut ruer
+- qu'il est jeune
+- qu'il est à vendre
+- qu'il a gagné un concours
+- qu'il est malade et contagieux
+- qu'il est en chaleur
+= On garde encore plus de distance avec un cheval qui porte un ruban rouge.
+
+qcm | g2-arret-piste | pratique_a_cheval | 1 | Tu dois t'arrêter pour régler tes étriers pendant le travail en groupe. Tu…
++ quittes la piste et t'arrêtes au centre
+- t'arrêtes sur la piste, les autres te contourneront
+- t'arrêtes dans un coin de la piste
+- ralentis au pas sur la piste sans t'arrêter
+- descends de cheval sur la piste
+- t'arrêtes près de la porte
+= On ne s'arrête jamais sur la piste : on se met au centre, loin des autres.
+
+qcm | g2-guetres | soins_cheval | 2 | Les guêtres protègent surtout…
++ les canons et les tendons
+- les sabots et les talons
+- le dos et le garrot
+- les genoux et les coudes
+- le ventre et le passage de sangle
+- la queue pendant le transport
+= Les guêtres entourent le canon ; ce sont les cloches qui protègent les talons et les couronnes.
+
+qcm | g2-cloches | soins_cheval | 2 | Un cheval qui « s'atteint » touche ses antérieurs avec ses postérieurs. On lui met…
++ des cloches
+- une couverture
+- des rênes allemandes
+- une muserolle serrée
+- un tapis épais
+- des étriers de sécurité
+= Les cloches protègent talons et couronnes des antérieurs.
+
+qcm | g2-protections-attaches | soins_cheval | 3 | Comment orienter les attaches des guêtres ?
++ Vers l'arrière, du côté extérieur
+- Vers l'avant, du côté intérieur
+- Vers l'avant, du côté extérieur
+- Vers l'arrière, du côté intérieur
+- Peu importe, si elles serrent bien
+- Vers le haut, au niveau du genou
+= Vers l'arrière et à l'extérieur : elles ne s'ouvrent pas en frottant et ne blessent pas l'autre membre.
+
+qcm | g2-obstacle-regard | pratique_a_cheval | 1 | Au moment de sauter, on regarde…
++ au-delà de l'obstacle
+- la barre du haut
+- le pied de l'obstacle
+- l'encolure du cheval
+- ses mains
+- le sol devant le cheval
+= Regarder au-delà aide le cheval à passer : il s'arrête souvent là où regarde le cavalier.
+
+qcm | g2-galop-balancement | pratique_a_cheval | 2 | Au galop assis, le bassin du cavalier…
++ suit le balancement d'avant en arrière
+- reste immobile et contracté
+- se soulève à chaque foulée
+- pousse vers le bas en continu
+- bascule de gauche à droite
+- se lève un temps sur deux
+= Le galop est une allure basculée : le bassin « essuie » la selle, sans subir le mouvement.
+
+qcm | g2-hierarchie-seau | soins_cheval | 2 | Pourquoi ne pas entrer au milieu d'un groupe au pré avec un seau ?
++ Les chevaux se bousculent pour la nourriture
+- Le seau fait peur à tous les chevaux
+- Les chevaux ne mangent jamais dans un seau
+- Le dominant mange le seau
+- Cela les empêche de brouter ensuite
+- Ils risquent de s'étouffer en mangeant vite
+= La compétition pour la nourriture déclenche menaces et bousculades : on risque de prendre un coup.
+
+qcm | g2-toilettage | connaissance_cheval | 2 | Deux chevaux se grattent mutuellement le garrot. Cela montre…
++ qu'ils ont des affinités
+- qu'ils se disputent la place
+- qu'ils ont des parasites
+- que l'un domine l'autre
+- qu'ils ont trop chaud
+- qu'ils s'ennuient au pré
+= Le toilettage mutuel est un signe d'entente entre deux chevaux.
+
+vf | g2-pie-balzanes | connaissance_cheval | 2 | Un cheval bai avec quatre balzanes est un pie. | F
+= Faux. Les balzanes sont des marques en bas des membres ; un pie a de grandes plaques blanches sur le corps.
+
+vf | g2-mors-change | pratique_a_pied | 2 | Si un cheval tire, le cavalier peut changer lui-même de mors. | F
+= Faux. C'est l'enseignant qui choisit le mors ; un mors plus dur ne règle pas un problème d'éducation.
+
+vf | g2-demi-volte-renversee | pratique_a_cheval | 2 | La demi-volte renversée commence par l'oblique. | V
+= Vrai. Oblique d'abord, puis demi-cercle pour revenir sur la piste à l'autre main.
+
+ordre | g2-brider-ordre | pratique_a_pied | 3 | Remets dans l'ordre les étapes pour brider.
++ Passer les rênes sur l'encolure
++ Retirer le licol ou le passer autour de l'encolure
++ Présenter le mors et le faire entrer
++ Passer la têtière derrière les oreilles
++ Attacher la sous-gorge et la muserolle
+= Les rênes sur l'encolure permettent de garder le cheval pendant qu'on change de matériel.

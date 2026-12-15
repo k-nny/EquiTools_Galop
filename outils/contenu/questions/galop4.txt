@@ -1,0 +1,384 @@
+qcm | g4-sire-quoi | connaissances_generales | 2 | Que signifie SIRE ?
++ Système d'information relatif aux équidés
+- Service d'immatriculation des races équestres
+- Syndicat international des reproducteurs équins
+- Société d'identification des robes et épis
+- Système interfédéral de reprises équestres
+- Service d'inspection régionale de l'élevage
+= C'est la base nationale d'identification des équidés, gérée par l'IFCE.
+
+qcm | g4-puce-chiffres | connaissances_generales | 3 | Combien de chiffres compte le numéro d'un transpondeur ?
++ 15
+- 6
+- 8
+- 10
+- 12
+- 20
+= Le lecteur affiche un numéro à 15 chiffres, qu'on compare à celui du document.
+
+qcm | g4-vente-declaration | connaissances_generales | 2 | Après la vente d'un cheval, il faut…
++ déclarer le changement de propriétaire à l'IFCE
+- refaire poser une puce au nouveau propriétaire
+- changer le nom du cheval dans le document
+- refaire son signalement complet
+- le vacciner de nouveau contre la grippe
+- le faire réinscrire dans sa race
+= La carte d'immatriculation indique le propriétaire : on déclare le changement à l'IFCE.
+
+qcm | g4-exclusion-definitive | connaissances_generales | 3 | Un cheval a été déclaré exclu de la consommation humaine. Ce statut…
++ est définitif
+- peut être annulé après six mois
+- disparaît à la vente du cheval
+- se renouvelle chaque année
+- dépend de la discipline pratiquée
+- s'efface si le cheval n'est plus traité
+= L'exclusion est définitive ; elle permet certains traitements interdits aux chevaux non exclus.
+
+qcm | g4-registre | connaissances_generales | 3 | Le registre d'élevage d'une écurie note notamment…
++ les mouvements et les traitements des chevaux
+- les résultats des chevaux en compétition
+- les horaires de travail des palefreniers
+- les notes des cavaliers à leurs Galops
+- les dates de paiement des pensions
+- les heures de distribution du foin
+= Tout lieu qui détient des équidés tient ce registre sanitaire.
+
+qcm | g4-epis-ordre-description | connaissance_cheval | 3 | Pour décrire un cheval, on note les membres dans quel ordre ?
++ AG, AD, PG, PD
+- AD, AG, PD, PG
+- PG, PD, AG, AD
+- AG, PG, AD, PD
+- AD, PD, AG, PG
+- PD, PG, AD, AG
+= Antérieur gauche, antérieur droit, postérieur gauche, postérieur droit, après la tête et le corps.
+
+qcm | g4-tetanos-mortel | soins_cheval | 2 | Le tétanos chez le cheval est…
++ souvent mortel
+- toujours bénin
+- impossible chez un cheval ferré
+- contagieux par la toux
+- causé par une herbe trop riche
+- transmis par les moucherons
+= Une petite plaie suffit ; le vaccin le protège efficacement.
+
+qcm | g4-vermifuge-resistance | soins_cheval | 3 | Pourquoi ne vermifuge-t-on plus systématiquement tous les deux mois ?
++ Les vers deviennent résistants aux produits
+- Les vermifuges sont devenus interdits
+- Les chevaux n'ont plus de vers aujourd'hui
+- Cela fait grossir les chevaux
+- Cela abîme les dents du cheval
+- Les produits ne se vendent plus qu'au vétérinaire
+= On fait une coproscopie et on traite si besoin, avec le bon produit.
+
+qcm | g4-dents-signes | soins_cheval | 2 | Lequel de ces signes peut indiquer un problème de dents ?
++ Il mâche mal et refuse le mors
+- Il boit beaucoup après le travail
+- Il se roule au pré après la douche
+- Il hennit quand ses voisins sortent
+- Il se repose sur un postérieur
+- Il a le poil d'hiver en novembre
+= Pointes dentaires : mastication difficile, foin qui tombe, défenses au mors.
+
+qcm | g4-fer-chaud | soins_cheval | 2 | Le maréchal ajuste le fer à chaud sur le pied. Le cheval…
++ n'a pas mal : la corne n'a pas de nerfs
+- a mal, mais c'est inévitable
+- doit être endormi par le vétérinaire
+- ne sent rien car on lui a mis un anesthésiant
+- a mal seulement aux postérieurs
+- risque une fourbure à chaque ferrure
+= La paroi est de la corne insensible ; la fumée impressionne mais ne fait pas mal.
+
+qcm | g4-rivet | soins_cheval | 3 | Un rivet relevé sur la paroi est dangereux car…
++ il peut couper l'autre membre
+- il fait tomber le fer aussitôt
+- il fait pourrir la fourchette
+- il empêche le pied de pousser
+- il provoque une fourbure
+- il bloque le boulet
+= Le bout de clou relevé peut entailler le membre opposé ; on le signale au maréchal.
+
+qcm | g4-fer-perdu | soins_cheval | 2 | Ton cheval a perdu un fer au pré. Tu…
++ cherches le fer et évites le sol dur
+- le montes normalement jusqu'au maréchal
+- lui retires les trois autres fers
+- lui mets une bande sur le pied et sautes
+- graisses le pied et le remets au travail
+- attends qu'il le retrouve seul
+= Les clous du fer perdu sont dangereux pour les autres chevaux, et le pied nu s'abîme sur le dur.
+
+qcm | g4-boiterie-posterieur | soins_cheval | 3 | Comment se voit surtout une boiterie d'un postérieur au trot ?
++ La hanche douloureuse monte et descend davantage
+- La tête se relève sur le membre douloureux
+- La queue se tient sur le côté sain
+- Le cheval galope au lieu de trotter
+- Les oreilles se couchent à chaque foulée
+- Le cheval trotte plus vite
+= Pour les antérieurs, on regarde la tête ; pour les postérieurs, les hanches.
+
+qcm | g4-tete-baisse-sain | soins_cheval | 3 | Un cheval boite de l'antérieur droit. Au trot, sa tête s'abaisse quand se pose…
++ l'antérieur gauche
+- l'antérieur droit
+- le postérieur droit
+- les deux antérieurs
+- aucun membre en particulier
+- le postérieur gauche seul
+= La tête baisse sur le membre sain et se relève sur le membre douloureux.
+
+qcm | g4-boiterie-cause | soins_cheval | 2 | Où se trouve le plus souvent la cause d'une boiterie ?
++ Dans le pied
+- Dans l'épaule
+- Dans le dos
+- Dans la hanche
+- Dans l'encolure
+- Dans le genou
+= Caillou, bleime, abcès, clou mal posé : on regarde le pied en premier.
+
+qcm | g4-colique-medicament | soins_cheval | 2 | Pourquoi ne donne-t-on pas d'antidouleur à un cheval en colique sans avis du vétérinaire ?
++ Il peut masquer des signes graves
+- Les chevaux ne digèrent pas les comprimés
+- Cela provoque toujours une fourbure
+- C'est inutile, la douleur passe seule
+- Le cheval refuserait ensuite de manger
+- Cela fait gonfler l'intestin
+= Le vétérinaire doit voir la vraie douleur pour juger si une opération est nécessaire.
+
+qcm | g4-colique-sable | soins_cheval | 3 | Pourquoi éviter de donner le foin à même un sol sablonneux ?
++ Le sable avalé peut provoquer des coliques
+- Le foin perd toutes ses vitamines
+- Le cheval refuse le foin posé au sol
+- Le sable abîme ses sabots
+- Il mange alors trop vite
+- Cela fait tousser les autres chevaux
+= Le sable s'accumule dans l'intestin et peut le boucher.
+
+qcm | g4-concentres-repas | soins_cheval | 3 | Pour un cheval de selle, on évite de dépasser par repas environ…
++ 2 kg de concentrés
+- 200 g de concentrés
+- 500 g de foin
+- 10 kg de concentrés
+- 5 litres d'eau
+- 20 kg de foin
+= Au-delà, l'estomac est débordé et le grain mal digéré fermente dans le gros intestin.
+
+qcm | g4-peser | soins_cheval | 2 | Pourquoi peser les concentrés plutôt que remplir un seau ?
++ Un seau ne pèse pas pareil selon l'aliment
+- Les seaux sont tous de tailles différentes
+- La balance mélange les aliments
+- Le cheval mange plus vite un aliment pesé
+- C'est obligatoire pour les vaccins
+- Le seau abîme les granulés
+= Un seau de granulés pèse bien plus qu'un seau de floconnés.
+
+qcm | g4-route-file | connaissances_generales | 2 | En groupe sur une route étroite, les cavaliers circulent…
++ en file, sur la droite
+- côte à côte sur toute la largeur
+- sur le trottoir
+- sur la piste cyclable
+- au milieu de la chaussée
+- sur la gauche, face aux voitures
+= On respecte le Code de la route et on reste sur la droite, en file.
+
+qcm | g4-goudron | pratique_a_cheval | 2 | Sur le goudron, avec un cheval ferré, on circule…
++ au pas
+- au galop
+- au trot allongé
+- en sautant les bordures
+- au trot enlevé rapide
+- au galop rassemblé
+= Le goudron glisse, surtout avec des fers.
+
+qcm | g4-112 | connaissances_generales | 1 | Quel est le numéro d'urgence européen ?
++ 112
+- 911
+- 17
+- 114
+- 118
+- 999
+= Le 112 fonctionne dans toute l'Europe ; en France, il y a aussi le 15 (SAMU) et le 18 (pompiers).
+
+qcm | g4-blesse-casque | connaissances_generales | 2 | Un cavalier tombé a mal à la nuque. On…
++ ne le bouge pas et on laisse son casque
+- lui retire son casque pour qu'il respire
+- le relève doucement pour qu'il marche
+- le fait asseoir pour l'interroger
+- le remet à cheval pour rentrer
+- le tire à l'ombre par les bras
+= Un blessé du dos ou de la nuque ne se déplace pas ; on appelle les secours.
+
+qcm | g4-telephone | connaissances_generales | 3 | En sortie, où range-t-on son téléphone ?
++ Sur soi
+- Dans la sacoche de la selle
+- Accroché au filet
+- Dans une poche du tapis
+- Glissé sous la sangle
+- Dans le sac du guide
+= Si l'on tombe et que le cheval part, le téléphone part avec lui.
+
+qcm | g4-montee | pratique_a_cheval | 2 | Dans une montée raide, le cavalier…
++ se penche en avant, la main à la crinière
+- se penche en arrière pour aider
+- descend toujours de cheval
+- tire sur les rênes pour freiner
+- s'assoit lourdement au fond de la selle
+- passe au galop allongé
+= Le poids en avant libère l'arrière-main qui pousse.
+
+qcm | g4-longe-triangle | pratique_a_pied | 3 | À la longe, quel triangle forme-t-on ?
++ Longe vers la tête, chambrière vers les hanches
+- Longe vers les hanches, chambrière vers la tête
+- Longe et chambrière toutes deux vers la tête
+- Chambrière vers les antérieurs, longe au sol
+- Longe vers l'épaule, chambrière derrière soi
+- Longe sous le ventre, chambrière vers le garrot
+= La personne est au sommet du triangle, au centre du cercle.
+
+qcm | g4-voix-longe | pratique_a_pied | 3 | À la longe, pour faire ralentir, la voix…
++ descend et s'allonge
+- monte et s'accélère
+- crie fort et sec
+- reste muette
+- claque comme un fouet
+- répète le nom du cheval
+= Une voix qui monte encourage ; une voix grave et longue apaise et ralentit.
+
+qcm | g4-se-placer-longe | pratique_a_pied | 3 | Ton cheval à la longe ralentit trop. Tu te places…
++ un peu plus vers ses hanches
+- devant sa tête
+- au plus loin du cercle
+- derrière lui, dans son axe
+- au milieu, les bras croisés
+- à côté de son épaule, en reculant
+= Se placer vers l'arrière pousse en avant ; vers l'avant, on ralentit.
+
+qcm | g4-equilibre-deux-points | pratique_a_cheval | 3 | Le « deux points », c'est…
++ l'équilibre, seules les jambes en contact
+- la position assise, sur les deux fesses
+- les deux mains posées sur l'encolure
+- deux appuis au sol pour monter
+- tenir les rênes dans deux doigts
+- trotter en touchant la selle deux fois
+= En « trois points », le siège touche la selle ; en « deux points », il est soulevé.
+
+qcm | g4-foulee-metres | pratique_a_cheval | 2 | Une foulée de galop de parcours d'un cheval mesure environ…
++ 3,50 m
+- 1 m
+- 2 m
+- 5 m
+- 7 m
+- 10 m
+= On s'en sert pour compter les foulées entre deux obstacles.
+
+qcm | g4-sortie-piste | pratique_a_cheval | 3 | Pendant un parcours, sur un obstacle vers la sortie, le cheval a souvent tendance à…
++ accélérer
+- ralentir
+- s'arrêter net
+- partir au trot
+- tourner vers l'intérieur
+- reculer
+= Il est attiré vers la sortie : on garde l'équilibre et on régule.
+
+qcm | g4-tic-ours | soins_cheval | 2 | Le tic à l'ours, c'est…
++ se balancer d'un antérieur sur l'autre
+- mordre une surface en avalant de l'air
+- tourner sans arrêt dans le box
+- gratter le sol avec un antérieur
+- secouer la tête de haut en bas
+- ronger le bois de la porte
+= C'est un balancement répétitif ; le tic à l'appui, lui, consiste à mordre en avalant de l'air.
+
+qcm | g4-litiere-ammoniac | soins_cheval | 3 | Pourquoi une litière sale est-elle mauvaise pour le cheval ?
++ L'ammoniac abîme ses poumons et ses pieds
+- Elle refroidit trop le box
+- Elle fait pousser le poil d'hiver
+- Le cheval la mange au lieu du foin
+- Elle attire les chevaux voisins
+- Elle rend le sol trop dur
+= Respiration irritée et fourchette qui pourrit : on cure tous les jours.
+
+qcm | g4-nouveau-groupe | soins_cheval | 2 | Comment intègre-t-on un nouveau cheval dans un groupe au pré ?
++ Progressivement, d'abord voisin de clôture
+- D'un coup, au milieu du troupeau
+- La nuit, quand les autres dorment
+- Après avoir sorti le dominant du pré
+- En le laissant seul une semaine au box
+- Avec un seau de grain pour l'aider
+= Une introduction progressive limite les bagarres.
+
+qcm | g4-if | soins_cheval | 2 | Quelle plante peut tuer un cheval en quelques bouchées ?
++ L'if
+- Le trèfle
+- La luzerne
+- Le pissenlit
+- Le plantain
+- La fétuque
+= L'if, arbuste des haies et jardins, est mortel à très petite dose.
+
+qcm | g4-senecon | soins_cheval | 3 | Le séneçon jacobée est dangereux même…
++ séché dans le foin
+- seulement en fleur
+- s'il est brouté en hiver
+- s'il pousse loin des clôtures
+- seulement pour les poulains
+- seulement mélangé à l'herbe humide
+= Toxique pour le foie, il s'accumule sans signe pendant des mois.
+
+qcm | g4-sycomore | soins_cheval | 3 | Les graines d'érable sycomore sont liées à…
++ la myopathie atypique
+- la fourbure de printemps
+- la gale de boue
+- la dermite estivale
+- la teigne
+- la gourme
+= Une maladie musculaire souvent mortelle, surtout à l'automne et au printemps.
+
+qcm | g4-trousse-ciseaux | soins_cheval | 2 | Dans une trousse de secours, les ciseaux sont…
++ à bouts ronds
+- très pointus
+- dentelés
+- à ongles
+- de couture
+- remplacés par un cutter
+= Des bouts ronds évitent de blesser le cheval en coupant un pansement.
+
+qcm | g4-carte-courbes | connaissances_generales | 3 | Sur une carte, des courbes de niveau très rapprochées indiquent…
++ une pente forte
+- un terrain plat
+- une forêt dense
+- une route goudronnée
+- un cours d'eau
+- un chemin balisé
+= Les courbes relient les points de même altitude : rapprochées, le terrain monte vite.
+
+qcm | g4-carte-echelle | connaissances_generales | 3 | Sur une carte au 1/25 000, 1 cm représente…
++ 250 m
+- 25 m
+- 2,5 km
+- 25 km
+- 100 m
+- 1 km
+= 25 000 cm = 250 m.
+
+qcm | g4-balisage-gr | connaissances_generales | 2 | Le balisage blanc et rouge indique…
++ un sentier de grande randonnée à pied
+- un itinéraire de randonnée équestre
+- une piste cyclable de forêt
+- l'entrée d'une propriété privée
+- une promenade courte et facile
+- une zone de chasse en saison
+= Ces chemins ne sont pas toujours ouverts aux chevaux ; le balisage équestre est orange.
+
+vf | g4-puce-droite | connaissances_generales | 2 | Le transpondeur se pose du côté droit de l'encolure. | F
+= Faux. Il se pose côté gauche, dans le tiers moyen de l'encolure.
+
+vf | g4-pied-nu-parage | soins_cheval | 2 | Un cheval qui travaille pieds nus n'a plus besoin du maréchal. | F
+= Faux. Le parage reste indispensable toutes les 6 à 8 semaines environ.
+
+vf | g4-boiterie-repos | soins_cheval | 1 | Un cheval qui boite légèrement peut continuer à travailler doucement. | F
+= Faux. On ne travaille pas un cheval qui boite : on cherche la cause et on prévient.
+
+ordre | g4-route-traverser | connaissances_generales | 3 | Remets dans l'ordre la traversée d'une route par un groupe.
++ Le groupe s'arrête sur le bas-côté
++ Le responsable vérifie que la voie est libre
++ Tout le groupe traverse ensemble, au pas
++ Le groupe se reforme de l'autre côté
+= On ne laisse jamais un cavalier seul d'un côté de la route.

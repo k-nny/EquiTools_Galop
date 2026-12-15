@@ -40,7 +40,7 @@ Après l'avant-main, on décrit le **corps** et l'**arrière-main**. L'arrière-
 
 ## Le corps
 - Le **garrot** : la saillie entre l'encolure et le dos. On y mesure le cheval.
-- Le **dos**, puis le **rein** : la zone qui porte la selle et le cavalier. Le rein est la partie la plus fragile : on ne s'assoit jamais trop en arrière.
+- Le **dos**, puis le **rein** : la zone qui porte la selle et le cavalier. Le rein est la partie la plus fragile : **aucune côte ne soutient ses vertèbres** (les lombaires). On ne s'assoit jamais trop en arrière.
 - Les **côtes** sur les côtés, le **passage de sangle** juste derrière les coudes.
 - Le **flanc** : sur le côté, **entre les dernières côtes et la hanche**. C'est là qu'on **voit le mieux la respiration**.
 - Le **ventre** : dessous, là où passe la sangle.
@@ -107,7 +107,7 @@ Savoir reconnaître un **cheval en forme** permet de repérer **vite** ce qui ne
 
 ## Les signes de bonne santé
 - L'**œil vif**, les **oreilles mobiles**, le cheval **attentif** à ce qui l'entoure.
-- Le **poil brillant**, la **peau souple** : pincée, elle reprend tout de suite sa place.
+- Le **poil brillant**, la **peau souple** : pincée sur l'encolure, elle reprend tout de suite sa place. Si le pli reste, le cheval est sans doute **déshydraté**.
 - Il **mange et boit normalement**, et termine sa ration.
 - Ses **crottins** sont bien formés et réguliers, son urine normale.
 - Il se tient en appui sur ses **quatre membres**, ou se repose sur un postérieur.
@@ -586,3 +586,63 @@ Le cheval se **plie légèrement** de la nuque à la queue, selon la courbe qu'i
 > - Impulsion : l'énergie des postérieurs vers l'avant.
 > - Contact : liaison souple main-bouche.
 > - Décontraction avant tout.
+
+@@ g3-fiche-barres-sol | pratique_a_cheval | Le travail sur les barres au sol
+Les **barres au sol** sont un exercice simple et très efficace : elles apprennent au cheval à **regarder où il pose les pieds**, à **régulariser ses foulées** et à **assouplir son dos**, et au cavalier à garder son **équilibre** et sa **trajectoire**.
+
+## Les distances habituelles (cheval)
+- **Au pas** : environ **0,80 à 1 m** entre deux barres.
+- **Au trot** : environ **1,30 à 1,50 m**.
+- **Au galop** : environ **3 à 3,50 m** (une foulée).
+Pour un poney, on raccourcit selon sa taille. L'enseignant ajuste en regardant le cheval.
+
+## Comment les aborder
+- Arriver **droit**, au **centre** des barres, en regardant **au loin**.
+- Garder une **allure régulière** : ni accélérer, ni ralentir.
+- Au trot, on peut passer en **trot enlevé** ou en **équilibre** pour libérer le dos.
+- Laisser le cheval **baisser la tête** pour regarder : les mains avancent un peu.
+
+## Ce qu'elles apportent
+- Un cheval plus **attentif** et plus **régulier**.
+- Des **foulées** plus actives, des postérieurs qui **s'engagent**.
+- Une bonne **préparation à l'obstacle** : barres de réglage, gymnastiques.
+
+## Les erreurs fréquentes
+- Arriver de **travers** : le cheval saute une barre ou en touche une.
+- **Accélérer** en voyant les barres.
+- **Regarder les barres** au lieu de regarder loin.
+
+! On ne laisse jamais une barre seule au sol à la mauvaise distance : le cheval peut buter. Une barre qui roule se remet en place avant de repasser.
+
+> - Pas : environ 0,80 à 1 m ; trot : environ 1,30 à 1,50 m ; galop : environ 3,50 m.
+> - Droit, au centre, allure régulière, regard au loin.
+
+@@ g3-fiche-tonte | soins_cheval | La tonte et le poil d'hiver
+À l'automne, le cheval fait **pousser un poil d'hiver** épais qui le protège du froid. Un cheval qui travaille beaucoup en hiver transpire alors énormément et sèche mal : on peut le **tondre**.
+
+## Pourquoi tondre
+- Le cheval **transpire moins** pendant le travail.
+- Il **sèche plus vite** après, ce qui évite les refroidissements.
+- Il est plus facile à **panser**.
+
+## Les principales tontes
+- **Tonte complète** : tout le corps, pour les chevaux très sollicités.
+- **Tonte « chasse »** : tout le corps sauf les membres et la place de la selle.
+- **Tonte « irlandaise »** ou **partielle** : seulement l'encolure, le poitrail et le ventre, là où le cheval transpire le plus.
+Plus la tonte est importante, plus le cheval a besoin de **couvertures**.
+
+## Après la tonte
+- Le cheval tondu porte une **couverture** au box, et une couverture d'extérieur au pré.
+- On adapte l'épaisseur à la **météo**.
+- On le **sèche** bien après le travail (couverture séchante).
+
+## La mue
+Au **printemps**, le cheval perd son poil d'hiver : c'est la **mue**. On l'aide en l'étrillant beaucoup. Un cheval âgé qui ne perd pas son poil peut avoir un problème hormonal : on le signale.
+
+## La tondeuse
+- Certains chevaux en ont **peur** (bruit, vibration) : on les **habitue** progressivement.
+- La tonte se fait sur un cheval **propre et sec**, par une personne expérimentée.
+
+> - On tond un cheval qui travaille beaucoup en hiver.
+> - Cheval tondu = couverture.
+> - Mue au printemps : on étrille beaucoup.
