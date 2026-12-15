@@ -110,7 +110,7 @@ class SchemaImage extends ConsumerWidget {
                   fit: BoxFit.fill,
                   semanticLabel: legende ??
                       (surToucher != null
-                          ? 'Schéma à toucher. Avec un lecteur d’écran, les réponses sont aussi proposées en liste.'
+                          ? 'Schéma à toucher. Avec un lecteur d’écran, les réponses sont dans les actions du schéma.'
                           : repere != null
                               ? 'Schéma avec une partie marquée d’un point d’interrogation'
                               : photo
@@ -126,18 +126,26 @@ class SchemaImage extends ConsumerWidget {
         },
       ),
     );
+    // Jamais plus haute que la moitié de l'écran (420 px au plus) : la
+    // question et ses réponses restent visibles sans faire défiler.
+    final hauteurMax = (MediaQuery.sizeOf(context).height * 0.5).clamp(220.0, 420.0).toDouble();
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        ClipRRect(
-          borderRadius: BorderRadius.circular(14),
-          child: DecoratedBox(
-            decoration: BoxDecoration(
-              color: Palette.ivoire,
-              border: Border.all(color: Palette.traitFin),
+        Center(
+          child: ConstrainedBox(
+            constraints: BoxConstraints(maxHeight: hauteurMax),
+            child: ClipRRect(
               borderRadius: BorderRadius.circular(14),
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  color: Palette.ivoire,
+                  border: Border.all(color: Palette.traitFin),
+                  borderRadius: BorderRadius.circular(14),
+                ),
+                child: image,
+              ),
             ),
-            child: image,
           ),
         ),
         if (legende != null && legende!.isNotEmpty) ...[
@@ -196,7 +204,8 @@ class _Repere extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final centre = Offset(point.x * size.width, point.y * size.height);
-    final rayon = size.width * 0.03 + 6;
+    // Taille fixe à l'écran : assez grand pour être vu, sans cacher la partie.
+    final rayon = (size.shortestSide * 0.035).clamp(11.0, 16.0).toDouble();
     canvas.drawCircle(centre, rayon + 3, Paint()..color = Palette.ivoire);
     canvas.drawCircle(centre, rayon, Paint()..color = Palette.charbon);
     final texte = TextPainter(

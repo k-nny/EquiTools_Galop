@@ -217,7 +217,11 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
         ),
       ),
       body: SafeArea(
-        child: ListView(
+        child: Center(
+          child: ConstrainedBox(
+            // Lisible aussi sur ordinateur : colonne de 720 px au plus.
+            constraints: const BoxConstraints(maxWidth: 720),
+            child: ListView(
           // Pendant un dessin, la page ne défile pas sous le doigt.
           physics: dessinEnCours ? const NeverScrollableScrollPhysics() : null,
           padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
@@ -244,29 +248,20 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
               SchemaImage(schema: illustration.schema, repere: illustration.repere),
             ],
             const SizedBox(height: 20),
-            // Avec un lecteur d'écran, toucher un point précis du schéma est
-            // impossible : les zones sont proposées comme des réponses.
-            if (_question.estZone && MediaQuery.of(context).accessibleNavigation) ...[
-              for (var i = 0; i < _question.choix.length; i++)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: 10),
-                  child: _BoutonChoix(
-                    texte: _question.choix[i],
-                    etat: !repondue
-                        ? _EtatChoix.neutre
-                        : !corrige
-                            ? (_session.reponseA(_index)!.contains(i) ? _EtatChoix.choisi : _EtatChoix.neutre)
-                            : _question.bonneReponse.contains(i)
-                                ? _EtatChoix.juste
-                                : (_session.reponseA(_index)!.contains(i) ? _EtatChoix.faux : _EtatChoix.neutre),
-                    onTap: repondue || _verification ? null : () => _repondre([i]),
-                  ),
-                ),
-            ] else if (_question.estZone && illustration != null) ...[
+            if (_question.estZone && illustration != null) ...[
               if (!repondue)
                 Text('Touche le schéma au bon endroit.', style: textes.bodySmall),
               const SizedBox(height: 6),
-              SchemaImage(
+              // Avec un lecteur d'écran, toucher un point précis est impossible :
+              // chaque zone est aussi une action du schéma (« Choisir Garrot »).
+              Semantics(
+                customSemanticsActions: repondue || _verification
+                    ? null
+                    : {
+                        for (var i = 0; i < _question.choix.length; i++)
+                          CustomSemanticsAction(label: 'Choisir ${_question.choix[i]}'): () => _repondre([i]),
+                      },
+                child: SchemaImage(
                 key: ValueKey('zone-$_index'),
                 schema: illustration.schema,
                 agrandissable: false,
@@ -278,6 +273,7 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
                         juste: _session.estCorrecte(_index) == true,
                       )
                     : null,
+              ),
               ),
               if (repondue && !corrige)
                 Padding(
@@ -330,6 +326,8 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
               ),
             ],
           ],
+            ),
+          ),
         ),
       ),
     );

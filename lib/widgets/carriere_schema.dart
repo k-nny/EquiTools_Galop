@@ -14,7 +14,7 @@ class CarriereSchema extends StatelessWidget {
   const CarriereSchema({
     super.key,
     this.figure = const FigureCarriere(),
-    this.hauteur = 360,
+    this.hauteur = 440,
     this.dessin = const [],
     this.cible = const [],
   });
@@ -87,6 +87,12 @@ class PeintreCarriere extends CustomPainter {
     Offset versEcran(({double x, double y}) m) =>
         CarriereSchema.versEcran(Offset(m.x, m.y), size, figure.taille);
 
+    // Fond clair sous tout le schéma : les lettres, écrites en charbon autour
+    // de la piste, restent lisibles en mode sombre.
+    canvas.drawRRect(
+      RRect.fromRectAndRadius(Offset.zero & size, const Radius.circular(12)),
+      Paint()..color = Palette.ivoire,
+    );
     canvas.drawRect(zone, Paint()..color = Palette.orPale);
     canvas.drawRect(
       zone,
