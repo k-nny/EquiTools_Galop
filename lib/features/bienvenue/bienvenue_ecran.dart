@@ -23,7 +23,7 @@ class BienvenueEcran extends ConsumerWidget {
           children: [
             Center(
               child: Image.asset(
-                'assets/images/rosette.png',
+                'assets/images/logo.png',
                 width: 140,
                 height: 140,
                 semanticLabel: 'Logo EquiTools Galop',

@@ -34,7 +34,7 @@ class AccueilEcran extends ConsumerWidget {
         titleSpacing: 12,
         title: Row(
           children: [
-            Image.asset('assets/images/rosette.png', width: 36, height: 36, excludeFromSemantics: true),
+            Image.asset('assets/images/logo.png', width: 36, height: 36, excludeFromSemantics: true),
             const SizedBox(width: 10),
             const Flexible(child: Text('EquiTools Galop', overflow: TextOverflow.ellipsis)),
           ],

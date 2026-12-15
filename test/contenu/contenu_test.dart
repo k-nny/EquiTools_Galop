@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:equitools_galop/domain/bloc_fiche.dart';
 import 'package:equitools_galop/domain/contenu_galop.dart';
 import 'package:equitools_galop/domain/domaine.dart';
 import 'package:equitools_galop/domain/question.dart';
@@ -49,6 +50,21 @@ void main() {
           contenu.fiches.map((f) => f.rang).toList(),
           List.generate(contenu.fiches.length, (i) => i + 1),
         );
+      });
+
+      test('Les fiches sont riches : longueur, intertitres, encadré « À retenir »', () {
+        for (final f in contenu.fiches) {
+          final blocs = decouperFiche(f.contenu);
+          final texte = sansMarques(f.contenu);
+          expect(texte.length, greaterThanOrEqualTo(1300), reason: '${f.id} trop courte');
+          expect(
+            blocs.where((b) => b.type == TypeBloc.intertitre).length,
+            greaterThanOrEqualTo(2),
+            reason: '${f.id} : moins de 2 intertitres',
+          );
+          expect(blocs.any((b) => b.type == TypeBloc.retenir), isTrue, reason: '${f.id} : pas d\'encadré À retenir');
+          expect('**'.allMatches(f.contenu).length.isEven, isTrue, reason: '${f.id} : ** non fermé');
+        }
       });
 
       test('Les questions couvrent au moins trois domaines', () {

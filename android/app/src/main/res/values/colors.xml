@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fond de l'icône adaptative et des écrans de démarrage : sombre, comme le logo. -->
+    <color name="ic_launcher_background">#1D2225</color>
+</resources>
