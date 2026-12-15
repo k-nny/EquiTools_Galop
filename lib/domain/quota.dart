@@ -12,9 +12,11 @@ class QuizTermine {
     required this.termineLe,
     required this.bonnes,
     required this.total,
+    this.examen = false,
   });
 
   final String galopId;
+  final bool examen;
   final DateTime termineLe;
   final int bonnes;
   final int total;

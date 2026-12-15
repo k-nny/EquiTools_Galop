@@ -19,7 +19,7 @@
 <p>Cette page explique quelles informations sont utilisées lorsque tu visites equitoolsgalop.vercel.app ou utilises l'application EquiTools - Galop. En bref : pas de publicité, pas de mesure d'audience, et le compte est facultatif.</p>
 
 <h2>1. Sans compte : tout reste sur ton appareil</h2>
-<p>Ta tranche d'âge (moins de 15 ans ou 15 ans et plus), le Galop choisi, ta progression (réponses données, quiz terminés) et ton calendrier de révision sont enregistrés uniquement sur ton appareil (stockage local du navigateur ou de l'application). Ils ne sont pas envoyés à un serveur. Si tu effaces les données du navigateur ou désinstalles l'application, ils disparaissent.</p>
+<p>Ta tranche d'âge (moins de 15 ans ou 15 ans et plus), le Galop choisi, ta progression (réponses données, quiz terminés), ton calendrier de révision, les fiches lues et tes favoris, les jours où tu as révisé, la date de ton examen si tu l'indiques et tes réglages d'affichage sont enregistrés uniquement sur ton appareil (stockage local du navigateur ou de l'application). Ils ne sont pas envoyés à un serveur. Si tu effaces les données du navigateur ou désinstalles l'application, ils disparaissent.</p>
 
 <h2>2. Avec un compte (facultatif)</h2>
 <p>L'adresse e-mail et le mot de passe sont gérés par <strong>Google Firebase Authentication</strong> (Google Ireland Limited) : le mot de passe est chiffré et nous n'y avons pas accès. L'adresse sert à te connecter, à vérifier ton compte et à réinitialiser ton mot de passe.</p>
@@ -31,6 +31,8 @@
 <li>les quiz commencés et pas encore terminés (liste des questions et réponses déjà données), pour que tu puisses les reprendre sur un autre appareil.</li>
 </ul>
 <p>Ces données sont propres à EquiTools - Galop : elles ne sont pas partagées avec les autres applications EquiTools, qui ont leurs propres comptes.</p>
+
+<p><strong>Statistiques anonymes des questions.</strong> Quand tu termines un quiz avec un compte, l'application envoie, pour chaque question, seulement « réussie » ou « ratée ». Le serveur ajoute ces résultats à un compteur par question (nombre de fois vue, nombre de fois ratée), <strong>sans enregistrer qui a répondu</strong>. Ces totaux servent à repérer les questions mal formulées ou trop difficiles.</p>
 
 <h2>3. Paiement</h2>
 <p>Les abonnements sont payés sur la page sécurisée de <strong>Stripe Payments Europe, Ltd.</strong> Nous ne voyons ni ne conservons ton numéro de carte. Stripe nous transmet seulement l'état de ton abonnement. Voir la <a href="https://stripe.com/fr/privacy">politique de confidentialité de Stripe</a> et nos <a href="conditions-de-vente.html">conditions de vente</a>.</p>

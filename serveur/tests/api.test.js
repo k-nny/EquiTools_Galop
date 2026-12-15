@@ -6,9 +6,10 @@ import Stripe from 'stripe';
 
 import { planDepuisAbonnement } from '../abonnement.js';
 import { estAdmin, validerCodePromo, vuePromo } from '../admin.js';
-import { creerAdmin, creerCheckout, creerDebutQuiz, creerPortail, creerSuppressionCompte, creerWebhook } from '../handlers.js';
+import { plusRatees } from '../contenu.js';
+import { creerAdmin, creerCheckout, creerDebutQuiz, creerPortail, creerStatistiques, creerSuppressionCompte, creerWebhook } from '../handlers.js';
 import { niveauDepuisPrix, prixPour } from '../offres.js';
-import { decompter, moisDe } from '../quota.js';
+import { decompter, lireDebutQuiz, moisDe, nouveauQuizEnCours } from '../quota.js';
 
 const env = {
   STRIPE_PRICE_MEDIUM_MENSUEL: 'price_mm',
@@ -399,6 +400,16 @@ describe('Quota de quiz (/api/quiz-commence)', () => {
     assert.deepEqual(r.quotas, { '2026-12': { 'cavalier-1': 1 } });
   });
 
+  it('l’examen blanc est refusé en Gratuit, accepté en Medium et Premium à vie', () => {
+    const gratuit = decompter({ plan: 'gratuit' }, 'cavalier-1', '2026-12', { examen: true });
+    assert.equal(gratuit.autorise, false);
+    assert.equal(gratuit.offreInsuffisante, true);
+    assert.equal(decompter({ plan: 'medium' }, 'cavalier-1', '2026-12', { examen: true }).autorise, true);
+    assert.equal(decompter({ plan: 'gratuit', vie: true }, 'cavalier-1', '2026-12', { examen: true }).autorise, true);
+    // Un examen compte comme un quiz du mois.
+    assert.deepEqual(decompter({ plan: 'medium' }, 'cavalier-1', '2026-12', { examen: true }).quotas, { '2026-12': { 'cavalier-1': 1 } });
+  });
+
   it('un plan inconnu compte comme Gratuit', () => {
     const r = decompter({ plan: 'vip', quotas: { '2026-12': { 'cavalier-1': 1 } } }, 'cavalier-1', '2026-12');
     assert.equal(r.autorise, false);
@@ -611,5 +622,107 @@ describe('Administration (/api/admin)', () => {
     );
     const session = stripe.appels.find((a) => a.op === 'checkout.create');
     assert.equal(session.params.allow_promotion_codes, true);
+  });
+});
+
+// ---------------------------------------------------------------------------
+
+describe('Statistiques anonymes et relecture (v11)', () => {
+  function stockage() {
+    const docs = {};
+    return {
+      docs,
+      stats: {
+        ajouter: async (galopId, reponses) => {
+          const d = (docs[galopId] ??= {});
+          for (const { id, correcte } of reponses) {
+            const s = (d[id] ??= { vues: 0, ratees: 0 });
+            s.vues += 1;
+            if (!correcte) s.ratees += 1;
+          }
+        },
+        lire: async (galopId) => docs[galopId] ?? {},
+      },
+      statuts: {
+        valeurs: {},
+        definir: async function (galopId, v) {
+          this.valeurs[galopId] = { ...(this.valeurs[galopId] ?? {}), ...v };
+        },
+        lire: async function (galopId) {
+          return this.valeurs[galopId] ?? {};
+        },
+      },
+    };
+  }
+
+  async function statistiques(d, corps, jeton = 'jeton-valide') {
+    const res = reponse();
+    await creerStatistiques({ auth: fauxAuth(kenny), stats: d.stats })(requete({ jeton, corps }), res);
+    return res;
+  }
+
+  it('compte vues et erreurs, sans identifiant d’élève', async () => {
+    const d = stockage();
+    const corps = { galopId: 'cavalier-3', reponses: [{ id: 'g3-ganache', correcte: false }, { id: 'g3-jarret', correcte: true }] };
+    assert.equal((await statistiques(d, corps)).statusCode, 200);
+    await statistiques(d, corps);
+    assert.deepEqual(d.docs['cavalier-3']['g3-ganache'], { vues: 2, ratees: 2 });
+    assert.deepEqual(d.docs['cavalier-3']['g3-jarret'], { vues: 2, ratees: 0 });
+    assert.equal(JSON.stringify(d.docs).includes('u1'), false);
+  });
+
+  it('refuse les envois invalides ou anonymes', async () => {
+    const d = stockage();
+    assert.equal((await statistiques(d, { galopId: 'cavalier-3', reponses: [{ id: 'g3-x', correcte: true }] }, 'mauvais')).statusCode, 401);
+    assert.equal((await statistiques(d, { galopId: 'cavalier-3', reponses: [{ id: 'g4-autre-galop', correcte: true }] })).statusCode, 400);
+    assert.equal((await statistiques(d, { galopId: 'cavalier-3', reponses: [{ id: 'auto-carriere-1', correcte: true }] })).statusCode, 400);
+    assert.equal((await statistiques(d, { galopId: 'cavalier-3', reponses: [] })).statusCode, 400);
+    assert.equal((await statistiques(d, { galopId: 'cavalier-9', reponses: [{ id: 'g9-x', correcte: true }] })).statusCode, 400);
+  });
+
+  it('classe les questions les plus ratées (au moins 5 réponses)', () => {
+    const liste = plusRatees({ 'g1-a': { vues: 10, ratees: 8 }, 'g1-b': { vues: 4, ratees: 4 }, 'g1-c': { vues: 20, ratees: 2 } });
+    assert.deepEqual(liste.map((q) => q.id), ['g1-a', 'g1-c']);
+    assert.equal(liste[0].taux, 80);
+  });
+
+  it('administration : statistiques, statuts publiés et journal', async () => {
+    const d = stockage();
+    const entrees = [];
+    const admin = { id: 'admin1', email: 'k@g.fr' };
+    const deps = {
+      auth: fauxAuth(admin),
+      profils: fauxProfils(),
+      journal: { ajouter: async (e) => entrees.push(e), lister: async () => entrees },
+      stripe: {},
+      stats: d.stats,
+      statuts: d.statuts,
+      env: { ...env, ADMIN_UIDS: 'admin1' },
+    };
+    const appeler = async (corps) => {
+      const res = reponse();
+      await creerAdmin(deps)(requete({ jeton: 'jeton-valide', corps }), res);
+      return res;
+    };
+    for (let i = 0; i < 5; i++) {
+      await d.stats.ajouter('cavalier-1', [{ id: 'g1-pas', correcte: i > 2 }]);
+    }
+    const stats = await appeler({ action: 'statsQuestions', galopId: 'cavalier-1' });
+    assert.deepEqual(stats.corps.questions, [{ id: 'g1-pas', vues: 5, ratees: 3, taux: 60 }]);
+
+    const ok = await appeler({ action: 'statutsDefinir', galopId: 'cavalier-1', statuts: { 'g1-pas': 'publiee', 'g1-fiche-allures': 'relue' } });
+    assert.equal(ok.statusCode, 200);
+    assert.deepEqual((await appeler({ action: 'statutsLister', galopId: 'cavalier-1' })).corps.statuts, { 'g1-pas': 'publiee', 'g1-fiche-allures': 'relue' });
+    assert.equal(entrees.at(-1).action, 'statuts');
+    assert.equal((await appeler({ action: 'statutsDefinir', galopId: 'cavalier-1', statuts: { 'g1-pas': 'validee' } })).statusCode, 400);
+    assert.equal((await appeler({ action: 'statutsDefinir', galopId: 'cavalier-1', statuts: { 'g2-x': 'publiee' } })).statusCode, 400);
+  });
+
+  it('examen blanc : le quiz en cours garde le mode examen', () => {
+    const debut = lireDebutQuiz({ galopId: 'cavalier-2', periode: 3, questions: ['g2-a', 'g2-b'], examen: true });
+    assert.equal(debut.examen, true);
+    assert.equal(nouveauQuizEnCours(debut, new Date('2026-12-01T00:00:00Z')).examen, true);
+    const normal = lireDebutQuiz({ galopId: 'cavalier-2', periode: 3, questions: ['g2-a'] });
+    assert.equal('examen' in nouveauQuizEnCours(normal, new Date()), false);
   });
 });

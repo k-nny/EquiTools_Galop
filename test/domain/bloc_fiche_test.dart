@@ -36,6 +36,13 @@ void main() {
     expect(blocs[1].lignes, ['à chaque main ;', 'en extérieur.']);
   });
 
+  test('Schéma et carrière', () {
+    final blocs = decouperFiche('Voici :\n[[schema:pied-parties|Le pied vu de dessous]]\n\n[[carriere:20x40]]');
+    expect(blocs.map((b) => b.type).toList(), [TypeBloc.paragraphe, TypeBloc.schema, TypeBloc.carriere]);
+    expect(blocs[1].lignes, ['pied-parties', 'Le pied vu de dessous']);
+    expect(blocs[2].lignes, ['20x40', '']);
+  });
+
   test('Gras', () {
     final s = segmentsGras('a **b** c');
     expect(s.map((x) => x.texte).toList(), ['a ', 'b', ' c']);

@@ -13,7 +13,7 @@ void main() {
   final fichiers = Directory('assets/contenu')
       .listSync()
       .whereType<File>()
-      .where((f) => f.path.endsWith('.json'))
+      .where((f) => RegExp(r'galop\d\.json$').hasMatch(f.path))
       .toList()
     ..sort((a, b) => a.path.compareTo(b.path));
 
@@ -116,6 +116,41 @@ void main() {
         expect(plusLongue / qcm.length, lessThan(0.45));
       });
 
+      test('Les images citées existent (questions et fiches)', () {
+        bool existe(String nom) => nom.startsWith('photo-')
+            ? File('assets/photos/$nom.jpg').existsSync()
+            : File('assets/schemas/$nom.png').existsSync();
+        for (final q in contenu.questions) {
+          final ill = q.illustration;
+          if (ill != null) expect(existe(ill.schema), isTrue, reason: '${q.id} : ${ill.schema}');
+        }
+        for (final f in contenu.fiches) {
+          for (final b in decouperFiche(f.contenu).where((b) => b.type == TypeBloc.schema)) {
+            expect(existe(b.lignes[0]), isTrue, reason: '${f.id} : ${b.lignes[0]}');
+          }
+        }
+      });
+
+      test('Les questions de zone ont des zones dans le schéma', () {
+        for (final q in contenu.questions.where((q) => q.estZone)) {
+          expect(q.zones.length, q.choix.length, reason: q.id);
+          expect(q.bonneReponse.single, lessThan(q.zones.length), reason: q.id);
+          for (final z in q.zones) {
+            expect(z.x >= 0 && z.x <= 1 && z.y >= 0 && z.y <= 1 && z.rayon > 0, isTrue, reason: q.id);
+          }
+          // Le centre de la bonne zone est bien reconnu comme touché.
+          final bonne = q.zones[q.bonneReponse.single];
+          expect(q.zoneTouchee(bonne.x, bonne.y), q.bonneReponse.single, reason: q.id);
+        }
+      });
+
+      test('Chaque question liée à une fiche pointe vers une fiche du Galop', () {
+        final ids = {for (final f in contenu.fiches) f.id};
+        for (final q in contenu.questions.where((q) => q.ficheId != null)) {
+          expect(ids, contains(q.ficheId), reason: q.id);
+        }
+      });
+
       test('Identifiants sans accent ni espace', () {
         for (final q in contenu.questions) {
           expect(RegExp(r'^[a-z0-9-]+$').hasMatch(q.id), isTrue, reason: q.id);
@@ -129,4 +164,19 @@ void main() {
       });
     });
   }
+
+  test('Le lexique : mots uniques, fiches existantes', () {
+    final mots = (jsonDecode(File('assets/contenu/lexique.json').readAsStringSync()) as Map)['mots'] as List;
+    expect(mots.length, greaterThanOrEqualTo(100));
+    final fiches = <String>{
+      for (final f in fichiers)
+        for (final fiche in ((jsonDecode(f.readAsStringSync()) as Map)['fiches'] as List)) (fiche as Map)['id'] as String,
+    };
+    final vus = <String>{};
+    for (final m in mots.cast<Map<String, dynamic>>()) {
+      expect(vus.add(m['mot'] as String), isTrue, reason: '${m['mot']} en double');
+      expect((m['definition'] as String).length, greaterThan(10));
+      if (m['fiche'] != null) expect(fiches, contains(m['fiche']), reason: '${m['mot']}');
+    }
+  });
 }

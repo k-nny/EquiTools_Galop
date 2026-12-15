@@ -22,7 +22,9 @@
       "difficulte": 1,
       "variantes": [
         "Quelles sont les dents qui coupent l'herbe ?"
-      ]
+      ],
+      "fiche": "g6-fiche-dents",
+      "fiche_auto": true
     },
     {
       "id": "g6-barres",
@@ -44,7 +46,9 @@
       "difficulte": 2,
       "variantes": [
         "Sur quelle zone de la bouche le mors repose-t-il ?"
-      ]
+      ],
+      "fiche": "g6-fiche-dents",
+      "fiche_auto": true
     },
     {
       "id": "g6-dents-lait",
@@ -63,7 +67,9 @@
         0
       ],
       "explication": "Les dents de lait sont remplacées progressivement jusque vers 5 ans.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-dents",
+      "fiche_auto": true
     },
     {
       "id": "g6-age",
@@ -85,7 +91,9 @@
       "difficulte": 2,
       "variantes": [
         "Sur quoi se fonde l'estimation de l'âge d'un cheval ?"
-      ]
+      ],
+      "fiche": "g6-fiche-dents",
+      "fiche_auto": true
     },
     {
       "id": "g6-crochets",
@@ -104,7 +112,9 @@
         0
       ],
       "explication": "Entre les incisives et les barres ; rarement chez les juments.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-dents",
+      "fiche_auto": true
     },
     {
       "id": "g6-pointes",
@@ -123,7 +133,9 @@
         0
       ],
       "explication": "Le cheval mâche mal, laisse tomber de la nourriture, maigrit, se défend au mors.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-dents",
+      "fiche_auto": true
     },
     {
       "id": "g6-respiratoire-signes",
@@ -142,7 +154,9 @@
         0
       ],
       "explication": "On isole le cheval, on prévient le vétérinaire et on vérifie les vaccinations de l'écurie.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-maladies",
+      "fiche_auto": true
     },
     {
       "id": "g6-contagion",
@@ -153,7 +167,9 @@
         0
       ],
       "explication": "Vrai. D'où l'isolement des malades, le matériel individuel et la quarantaine des nouveaux arrivants.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g6-fiche-maladies",
+      "fiche_auto": true
     },
     {
       "id": "g6-gale-boue",
@@ -172,7 +188,9 @@
         0
       ],
       "explication": "La gale de boue touche surtout les membres aux poils longs, dans la boue.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-maladies",
+      "fiche_auto": true
     },
     {
       "id": "g6-teigne",
@@ -191,7 +209,9 @@
         0
       ],
       "explication": "Elle forme des plaques sans poils ; matériel séparé et gants s'imposent.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-maladies",
+      "fiche_auto": true
     },
     {
       "id": "g6-dermite",
@@ -210,7 +230,9 @@
         0
       ],
       "explication": "Démangeaisons intenses à la crinière et à la queue, en été.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-maladies",
+      "fiche_auto": true
     },
     {
       "id": "g6-fourbure",
@@ -232,7 +254,9 @@
       "difficulte": 2,
       "variantes": [
         "Qu'est-ce que la fourbure ?"
-      ]
+      ],
+      "fiche": "g6-fiche-fourbure",
+      "fiche_auto": true
     },
     {
       "id": "g6-fourbure-posture",
@@ -254,7 +278,9 @@
       "difficulte": 2,
       "variantes": [
         "Comment se tient un cheval atteint de fourbure des antérieurs ?"
-      ]
+      ],
+      "fiche": "g6-fiche-fourbure",
+      "fiche_auto": true
     },
     {
       "id": "g6-fourbure-cause",
@@ -273,7 +299,9 @@
         0
       ],
       "explication": "Le surpoids et certains troubles hormonaux augmentent aussi le risque.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-fourbure",
+      "fiche_auto": true
     },
     {
       "id": "g6-tendinite",
@@ -295,7 +323,9 @@
       "difficulte": 2,
       "variantes": [
         "Que suggèrent une chaleur et un gonflement à l'arrière du canon, avec une boiterie ?"
-      ]
+      ],
+      "fiche": "g6-fiche-tendons",
+      "fiche_auto": true
     },
     {
       "id": "g6-tendinite-prevention",
@@ -314,7 +344,9 @@
         0
       ],
       "explication": "Sol trop dur ou trop profond, fatigue et manque d'échauffement favorisent les lésions.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-tendons",
+      "fiche_auto": true
     },
     {
       "id": "g6-contre-galop",
@@ -336,7 +368,9 @@
       "difficulte": 2,
       "variantes": [
         "Que signifie « contre-galop » ?"
-      ]
+      ],
+      "fiche": "g6-fiche-contre-galop",
+      "fiche_auto": true
     },
     {
       "id": "g6-contre-galop-pli",
@@ -355,7 +389,9 @@
         0
       ],
       "explication": "Le pli suit le pied du galop, même dans la courbe inverse.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-contre-galop",
+      "fiche_auto": true
     },
     {
       "id": "g6-contre-galop-progression",
@@ -374,7 +410,9 @@
         0
       ],
       "explication": "On augmente la difficulté quand le cheval reste équilibré.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-contre-galop",
+      "fiche_auto": true
     },
     {
       "id": "g6-epaule-dedans-def",
@@ -396,7 +434,9 @@
       "difficulte": 2,
       "variantes": [
         "Dans l'épaule en dedans, quelle partie du cheval quitte la piste ?"
-      ]
+      ],
+      "fiche": "g6-fiche-deplacements",
+      "fiche_auto": true
     },
     {
       "id": "g6-appuyer-vs-cession",
@@ -415,7 +455,9 @@
         0
       ],
       "explication": "Cession : presque droit, pli opposé. Appuyer : incurvé vers où il va.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-deplacements",
+      "fiche_auto": true
     },
     {
       "id": "g6-impulsion-lateral",
@@ -434,7 +476,9 @@
         0
       ],
       "explication": "Le mouvement en avant prime toujours sur le mouvement latéral.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-deplacements",
+      "fiche_auto": true
     },
     {
       "id": "g6-enrenement",
@@ -453,7 +497,9 @@
         0
       ],
       "explication": "On le règle long au début, après une détente sans enrênement, et on l'enlève pour finir.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-enrenements",
+      "fiche_auto": true
     },
     {
       "id": "g6-enrenement-regle",
@@ -472,7 +518,9 @@
         0
       ],
       "explication": "Un cheval froid et contraint se blesse ou se défend.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-enrenements",
+      "fiche_auto": true
     },
     {
       "id": "g6-trace",
@@ -491,7 +539,9 @@
         0
       ],
       "explication": "Courbes rondes, ni coupées ni trop larges, et regard anticipé.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-trace",
+      "fiche_auto": true
     },
     {
       "id": "g6-cross-descente",
@@ -510,7 +560,9 @@
         0
       ],
       "explication": "Il reste au-dessus de son cheval pour l'aider à garder l'équilibre.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-cross",
+      "fiche_auto": true
     },
     {
       "id": "g6-fosse",
@@ -529,7 +581,9 @@
         0
       ],
       "explication": "Regarder au fond fait souvent s'arrêter le cheval.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g6-fiche-cross",
+      "fiche_auto": true
     },
     {
       "id": "g6-gilet",
@@ -548,7 +602,9 @@
         0
       ],
       "explication": "Le gilet protège le thorax et le dos en cas de chute sur des obstacles fixes.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-cross",
+      "fiche_auto": true
     },
     {
       "id": "g6-selle-francais",
@@ -567,7 +623,9 @@
         0
       ],
       "explication": "Le Selle Français est une référence en CSO ; le Trotteur Français court au trot.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g6-fiche-races",
+      "fiche_auto": true
     },
     {
       "id": "g6-trait",
@@ -586,7 +644,9 @@
         0
       ],
       "explication": "Chevaux lourds et puissants, utilisés pour la traction et l'attelage.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g6-fiche-races",
+      "fiche_auto": true
     },
     {
       "id": "g6-anglo-arabe",
@@ -608,7 +668,9 @@
       "difficulte": 2,
       "variantes": [
         "De quel croisement est issu l'Anglo-arabe ?"
-      ]
+      ],
+      "fiche": "g6-fiche-races",
+      "fiche_auto": true
     },
     {
       "id": "g6-gestation",
@@ -630,7 +692,9 @@
       "difficulte": 1,
       "variantes": [
         "Combien de temps dure la gestation d'une jument ?"
-      ]
+      ],
+      "fiche": "g6-fiche-reproduction",
+      "fiche_auto": true
     },
     {
       "id": "g6-colostrum",
@@ -671,7 +735,9 @@
       "difficulte": 1,
       "variantes": [
         "Qu'est-ce qu'un hongre ?"
-      ]
+      ],
+      "fiche": "g6-fiche-reproduction",
+      "fiche_auto": true
     },
     {
       "id": "g6-sevrage",
@@ -690,7 +756,9 @@
         0
       ],
       "explication": "Le sevrage se fait progressivement pour limiter le stress.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-reproduction",
+      "fiche_auto": true
     },
     {
       "id": "g6-besoins-fondamentaux",
@@ -709,7 +777,9 @@
         0
       ],
       "explication": "Ils fondent son bien-être ; leur manque favorise tics et troubles.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-bien-etre",
+      "fiche_auto": true
     },
     {
       "id": "g6-tic",
@@ -728,7 +798,9 @@
         0
       ],
       "explication": "Les stéréotypies signalent un mal-être ; on agit sur le mode de vie.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-bien-etre",
+      "fiche_auto": true
     },
     {
       "id": "g6-seance",
@@ -750,7 +822,9 @@
       "difficulte": 1,
       "variantes": [
         "Dans quel ordre construit-on une séance ?"
-      ]
+      ],
+      "fiche": "g6-fiche-entrainement",
+      "fiche_auto": true
     },
     {
       "id": "g6-molaires",
@@ -1800,7 +1874,7 @@
       "domaine": "pratique_a_cheval",
       "titre": "Les combinaisons d'obstacles",
       "rang": 18,
-      "contenu": "Une **combinaison** regroupe **deux** (**double**) ou **trois** (**triple**) obstacles **très proches**, séparés d'**une ou deux foulées**. Elle teste l'**équilibre**, l'**impulsion** et la **précision** du couple : une erreur au premier élément se répercute sur les suivants.\n\n## Les règles\n- Les éléments portent le **même numéro**, suivi de **A, B et C** (par exemple 7A, 7B, 7C).\n- **Un refus ou une dérobade** dans la combinaison **oblige à la recommencer entièrement**, depuis le premier élément, selon le règlement.\n- Les éléments sont comptés comme des **efforts** séparés pour les fautes (barre tombée).\n- Les distances sont calculées pour une **foulée normale** du galop de parcours ; le cavalier doit **arriver avec le bon galop**, ni trop court, ni trop long.\n\n## Bien les aborder\n- **Un galop actif et équilibré dès l'abord du premier élément** : il est trop tard pour corriger dans la combinaison.\n- **Arriver droit et au centre** : les **erreurs se cumulent** dans la ligne (un abord de travers devient de plus en plus de travers).\n- **Garder le regard au loin**, **vers le dernier élément**.\n- **Rester discret entre les éléments**, **jambes au contact**, le buste qui accompagne sans se jeter.\n- Aborder un premier élément **vertical** avec un galop plus équilibré ; un **oxer** en entrée demande un peu plus d'impulsion.\n\n## Les distances types (cheval)\n- Environ **7 à 8 m** pour **une foulée**.\n- **10 à 11 m** pour **deux foulées**.\n- À **adapter** selon la **hauteur**, le **type d'obstacle** (vertical ou oxer : on raccourcit un peu entre deux verticaux, on allonge un peu vers un oxer) et le **niveau** de l'épreuve.\n- Pour les poneys, les distances sont plus courtes et dépendent de leur catégorie.\n\n## À l'entraînement\nOn travaille d'abord avec des **barres au sol** et des **petits obstacles**, en **gymnastique**, à des distances confortables, puis on monte progressivement.\n\n> - Double ou triple, éléments A, B, C, à une ou deux foulées.\n> - Refus dans une combinaison : on la recommence entièrement.\n> - Une foulée : 7 à 8 m ; deux foulées : 10 à 11 m."
+      "contenu": "Une **combinaison** regroupe **deux** (**double**) ou **trois** (**triple**) obstacles **très proches**, séparés d'**une ou deux foulées**. Elle teste l'**équilibre**, l'**impulsion** et la **précision** du couple : une erreur au premier élément se répercute sur les suivants.\n\n## Les règles\n- Les éléments portent le **même numéro**, suivi de **A, B et C** (par exemple 7A, 7B, 7C).\n- **Un refus ou une dérobade** dans la combinaison **oblige à la recommencer entièrement**, depuis le premier élément, selon le règlement.\n- Les éléments sont comptés comme des **efforts** séparés pour les fautes (barre tombée).\n- Les distances sont calculées pour une **foulée normale** du galop de parcours ; le cavalier doit **arriver avec le bon galop**, ni trop court, ni trop long.\n\n## Bien les aborder\n- **Un galop actif et équilibré dès l'abord du premier élément** : il est trop tard pour corriger dans la combinaison.\n- **Arriver droit et au centre** : les **erreurs se cumulent** dans la ligne (un abord de travers devient de plus en plus de travers).\n- **Garder le regard au loin**, **vers le dernier élément**.\n- **Rester discret entre les éléments**, **jambes au contact**, le buste qui accompagne sans se jeter.\n- Aborder un premier élément **vertical** avec un galop plus équilibré ; un **oxer** en entrée demande un peu plus d'impulsion.\n\n## Les distances types (cheval)\n- Environ **7 à 8 m** pour **une foulée**.\n- **10 à 11 m** pour **deux foulées**.\n- À **adapter** selon la **hauteur**, le **type d'obstacle** (vertical ou oxer : on raccourcit un peu entre deux verticaux, on allonge un peu vers un oxer) et le **niveau** de l'épreuve.\n- Pour les poneys, les distances sont plus courtes et dépendent de leur catégorie.\n\n[[schema:distances|Une foulée, deux foulées : les distances types.]]\n\n## À l'entraînement\nOn travaille d'abord avec des **barres au sol** et des **petits obstacles**, en **gymnastique**, à des distances confortables, puis on monte progressivement.\n\n> - Double ou triple, éléments A, B, C, à une ou deux foulées.\n> - Refus dans une combinaison : on la recommence entièrement.\n> - Une foulée : 7 à 8 m ; deux foulées : 10 à 11 m."
     },
     {
       "id": "g6-fiche-ferrure",

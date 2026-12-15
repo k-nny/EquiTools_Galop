@@ -6,12 +6,14 @@
 /// - `1. `, `2. `… : étape numérotée ;
 /// - `> ` : ligne d'un encadré « À retenir » (`> - …` : puce dans l'encadré) ;
 /// - `! ` : ligne d'un encadré « Sécurité » ;
+/// - `[[schema:nom|légende]]` : schéma (assets/schemas/nom.png) ;
+/// - `[[carriere:20x60|légende]]` : carrière et ses lettres ;
 /// - sinon : texte d'un paragraphe.
 /// Les lignes consécutives de même nature forment un seul bloc.
 /// Dans le texte, `**mot**` est affiché en gras.
 library;
 
-enum TypeBloc { intertitre, paragraphe, liste, etapes, retenir, securite }
+enum TypeBloc { intertitre, paragraphe, liste, etapes, retenir, securite, schema, carriere }
 
 class BlocFiche {
   const BlocFiche(this.type, this.lignes);
@@ -54,6 +56,20 @@ List<BlocFiche> decouperFiche(String contenu) {
     }
 
     for (final ligne in lignes) {
+      final image = _image.firstMatch(ligne);
+      if (image != null) {
+        fermer();
+        type = null;
+        // [[photo:robe-bai|…]] : photo assets/photos/photo-robe-bai.jpg,
+        // affichée comme un schéma (avec son crédit).
+        final sorte = image.group(1)!;
+        final nom = image.group(2)!.trim();
+        blocs.add(BlocFiche(
+          sorte == 'carriere' ? TypeBloc.carriere : TypeBloc.schema,
+          [sorte == 'photo' && !nom.startsWith('photo-') ? 'photo-$nom' : nom, (image.group(3) ?? '').trim()],
+        ));
+        continue;
+      }
       if (ligne.startsWith('## ')) {
         fermer();
         type = null;
@@ -73,6 +89,7 @@ List<BlocFiche> decouperFiche(String contenu) {
 }
 
 final _numero = RegExp(r'^\d+\.\s+');
+final _image = RegExp(r'^\[\[(schema|carriere|photo):([^|\]]+)(?:\|([^\]]*))?\]\]$');
 
 (TypeBloc, String) _nature(String ligne) {
   if (ligne.startsWith('- ')) return (TypeBloc.liste, ligne.substring(2).trim());

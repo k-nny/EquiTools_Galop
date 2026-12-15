@@ -37,12 +37,16 @@ Le **signalement** est la **description précise** du cheval, qui permet de le *
 - **Les épis** : des **tourbillons de poils**, sur le front, l'encolure, le poitrail ou les flancs. Ils sont **stables toute la vie** : c'est un repère très sûr, même chez un cheval gris qui blanchit.
 - **Les particularités** : cicatrices, marques au feu, marques en tête, yeux vairons (de couleurs différentes), « coup de lance » (creux dans l'encolure), châtaignes…
 
+[[schema:marque-quatre|Liste, trois balzanes et une balzane haut-chaussée au postérieur gauche.]]
+
 ## Le relevé graphique
 Le document comporte des **silhouettes** du cheval (de face, des deux côtés, les membres vus de derrière). On y **dessine** les marques blanches au trait et les **épis** avec une petite croix ou un symbole. Le texte et le dessin doivent concorder.
 
 ## Comment décrire précisément
 - On décrit **de la tête vers la queue**, puis les membres dans l'ordre : antérieur gauche, antérieur droit, postérieur gauche, postérieur droit.
 - On utilise les termes officiels, sans approximation : « liste large, déviée à gauche » plutôt que « tache sur la tête ».
+
+[[schema:robe-aubere|Aubère : poils blancs mêlés à une robe alezane.]]
 
 ## Pourquoi c'est utile
 - En cas de **perte** ou de **vol**, pour prouver que le cheval est le sien.

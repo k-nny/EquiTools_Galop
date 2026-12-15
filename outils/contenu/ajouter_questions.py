@@ -107,7 +107,8 @@ def main():
             else:
                 donnees['questions'].append(q)
                 ajoutees += 1
-        enonces = [q['enonce'] for q in donnees['questions']]
+        # Les questions illustrées partagent leur énoncé : c'est l'image qui change.
+        enonces = [q['enonce'] for q in donnees['questions'] if 'illustration' not in q]
         for e in set(enonces):
             if enonces.count(e) > 1:
                 print(f'{chemin.name} : énoncé en double « {e[:60]} »')

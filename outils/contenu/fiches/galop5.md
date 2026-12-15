@@ -259,6 +259,8 @@ Un parcours est construit avec des **distances précises** entre les obstacles. 
 - **Trois foulées** : environ **14 m** ; chaque foulée en plus ajoute environ **3,50 m**.
 - **Pour les poneys**, les distances sont **plus courtes**, selon leur taille.
 
+[[schema:distances|Distances types entre deux obstacles.]]
+
 ## Ce qui fait varier les distances
 - Le **type d'obstacle** : on raccourcit un peu vers un **vertical** (qui demande d'être abordé plus près et plus équilibré), on allonge un peu vers un **oxer**.
 - La **hauteur** des obstacles.

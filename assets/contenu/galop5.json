@@ -11,7 +11,9 @@
         1
       ],
       "explication": "Faux. Il n'a pas de clavicule : l'antérieur est relié au tronc uniquement par des muscles et des tendons (sangle thoracique).",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-squelette",
+      "fiche_auto": true
     },
     {
       "id": "g5-cervicales",
@@ -33,7 +35,9 @@
       "difficulte": 2,
       "variantes": [
         "Combien l'encolure du cheval compte-t-elle de vertèbres ?"
-      ]
+      ],
+      "fiche": "g5-fiche-squelette",
+      "fiche_auto": true
     },
     {
       "id": "g5-dorsales",
@@ -52,7 +56,9 @@
         0
       ],
       "explication": "Les 18 dorsales portent les 18 paires de côtes ; leurs grandes apophyses forment le garrot.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-squelette",
+      "fiche_auto": true
     },
     {
       "id": "g5-lombaires",
@@ -90,7 +96,9 @@
         0
       ],
       "explication": "On retient environ 205 os ; le chiffre varie un peu selon les individus.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-squelette",
+      "fiche_auto": true
     },
     {
       "id": "g5-moteur",
@@ -112,7 +120,9 @@
       "difficulte": 2,
       "variantes": [
         "Quelle partie du corps fournit la propulsion du cheval ?"
-      ]
+      ],
+      "fiche": "g5-fiche-locomotion",
+      "fiche_auto": true
     },
     {
       "id": "g5-repartition",
@@ -131,7 +141,9 @@
         0
       ],
       "explication": "La tête et l'encolure, en avant, chargent les antérieurs (environ 60 % du poids).",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-locomotion",
+      "fiche_auto": true
     },
     {
       "id": "g5-tendons",
@@ -150,7 +162,9 @@
         0
       ],
       "explication": "Les ligaments relient les os entre eux ; les tendons, les muscles aux os.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-locomotion",
+      "fiche_auto": true
     },
     {
       "id": "g5-dos-travail",
@@ -169,7 +183,9 @@
         0
       ],
       "explication": "L'étirement de l'encolure tend et fait travailler les muscles du dos.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-locomotion",
+      "fiche_auto": true
     },
     {
       "id": "g5-lhotte",
@@ -191,7 +207,9 @@
       "difficulte": 2,
       "variantes": [
         "Quelle est la devise du général L'Hotte ?"
-      ]
+      ],
+      "fiche": "g5-fiche-principes",
+      "fiche_auto": true
     },
     {
       "id": "g5-en-avant",
@@ -210,7 +228,9 @@
         0
       ],
       "explication": "C'est l'impulsion, pas la vitesse : un cheval peut être en avant au pas.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-principes",
+      "fiche_auto": true
     },
     {
       "id": "g5-incurvation",
@@ -232,7 +252,9 @@
       "difficulte": 2,
       "variantes": [
         "Sur un cercle à main gauche, comment le cheval doit-il être incurvé ?"
-      ]
+      ],
+      "fiche": "g5-fiche-incurvation",
+      "fiche_auto": true
     },
     {
       "id": "g5-incurvation-jambes",
@@ -251,7 +273,9 @@
         0
       ],
       "explication": "La jambe extérieure, un peu en arrière, empêche les hanches de sortir.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-incurvation",
+      "fiche_auto": true
     },
     {
       "id": "g5-casse",
@@ -270,7 +294,9 @@
         0
       ],
       "explication": "L'incurvation doit être régulière de la nuque à la queue, pas seulement dans l'encolure.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-incurvation",
+      "fiche_auto": true
     },
     {
       "id": "g5-cession",
@@ -292,7 +318,9 @@
       "difficulte": 3,
       "variantes": [
         "Comment se déplace le cheval dans une cession à la jambe ?"
-      ]
+      ],
+      "fiche": "g5-fiche-cession",
+      "fiche_auto": true
     },
     {
       "id": "g5-cession-jambe",
@@ -311,7 +339,9 @@
         0
       ],
       "explication": "La jambe gauche pousse le cheval : il s'en éloigne, donc vers la droite.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-cession",
+      "fiche_auto": true
     },
     {
       "id": "g5-changement-trot",
@@ -333,7 +363,9 @@
       "difficulte": 2,
       "variantes": [
         "Comment réalise-t-on un changement de pied par le trot ?"
-      ]
+      ],
+      "fiche": "g5-fiche-galop",
+      "fiche_auto": true
     },
     {
       "id": "g5-changement-simple",
@@ -352,7 +384,9 @@
         0
       ],
       "explication": "Galop, quelques foulées de pas, départ sur l'autre pied : plus exigeant que par le trot.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-galop",
+      "fiche_auto": true
     },
     {
       "id": "g5-allonger",
@@ -374,7 +408,9 @@
       "difficulte": 2,
       "variantes": [
         "Que veut dire « allonger » le trot ?"
-      ]
+      ],
+      "fiche": "g5-fiche-allures-variations",
+      "fiche_auto": true
     },
     {
       "id": "g5-courir",
@@ -393,7 +429,9 @@
         0
       ],
       "explication": "C'est l'erreur classique : la cadence doit rester la même.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-allures-variations",
+      "fiche_auto": true
     },
     {
       "id": "g5-detente",
@@ -434,7 +472,9 @@
       "difficulte": 2,
       "variantes": [
         "Quelle est la longueur moyenne d'une foulée de galop de parcours, pour un cheval ?"
-      ]
+      ],
+      "fiche": "g5-fiche-distances",
+      "fiche_auto": true
     },
     {
       "id": "g5-distance-1f",
@@ -456,7 +496,9 @@
       "difficulte": 3,
       "variantes": [
         "Quelle distance pour une foulée entre deux obstacles, pour un cheval ?"
-      ]
+      ],
+      "fiche": "g5-fiche-distances",
+      "fiche_auto": true
     },
     {
       "id": "g5-distance-2f",
@@ -475,7 +517,9 @@
         0
       ],
       "explication": "7 m pour une foulée, puis environ 3,50 m par foulée supplémentaire.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-distances",
+      "fiche_auto": true
     },
     {
       "id": "g5-pas-homme",
@@ -494,7 +538,9 @@
         0
       ],
       "explication": "Un grand pas fait environ 90 cm : 4 pas ≈ 3,50 m.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-distances",
+      "fiche_auto": true
     },
     {
       "id": "g5-saut-mains",
@@ -513,7 +559,9 @@
         0
       ],
       "explication": "Le cheval a besoin de son encolure pour équilibrer son saut.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-equilibre-obstacle",
+      "fiche_auto": true
     },
     {
       "id": "g5-partir-avant",
@@ -532,7 +580,9 @@
         0
       ],
       "explication": "Le cavalier déséquilibre le cheval sur l'avant-main au moment de l'appel.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-equilibre-obstacle",
+      "fiche_auto": true
     },
     {
       "id": "g5-plaie",
@@ -551,7 +601,9 @@
         0
       ],
       "explication": "Profonde, qui saigne beaucoup, près d'une articulation, d'un tendon ou de l'œil, ou cheval non vacciné contre le tétanos : on appelle.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-plaies",
+      "fiche_auto": true
     },
     {
       "id": "g5-premiers-soins",
@@ -570,7 +622,9 @@
         0
       ],
       "explication": "Nettoyer doucement, désinfecter, protéger si besoin, surveiller.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g5-fiche-plaies",
+      "fiche_auto": true
     },
     {
       "id": "g5-pouls",
@@ -592,7 +646,9 @@
       "difficulte": 2,
       "variantes": [
         "Combien de battements par minute au repos chez un cheval adulte ?"
-      ]
+      ],
+      "fiche": "g5-fiche-constantes",
+      "fiche_auto": true
     },
     {
       "id": "g5-respiration",
@@ -614,7 +670,9 @@
       "difficulte": 2,
       "variantes": [
         "Combien de mouvements respiratoires par minute au repos ?"
-      ]
+      ],
+      "fiche": "g5-fiche-constantes",
+      "fiche_auto": true
     },
     {
       "id": "g5-temperature-prise",
@@ -633,7 +691,9 @@
         0
       ],
       "explication": "On reste sur le côté pour éviter un coup de pied ; le thermomètre se met dans le rectum.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-constantes",
+      "fiche_auto": true
     },
     {
       "id": "g5-besoins",
@@ -652,7 +712,9 @@
         0
       ],
       "explication": "Le travail, le froid, la croissance, la gestation et l'allaitement augmentent les besoins.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-alimentation-travail",
+      "fiche_auto": true
     },
     {
       "id": "g5-etat",
@@ -671,7 +733,9 @@
         0
       ],
       "explication": "L'état corporel s'observe aux côtes, à l'encolure, au dos et à la croupe.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-alimentation-travail",
+      "fiche_auto": true
     },
     {
       "id": "g5-transport",
@@ -690,7 +754,9 @@
         0
       ],
       "explication": "Les chocs contre les parois touchent surtout les membres et la queue.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g5-fiche-transport",
+      "fiche_auto": true
     },
     {
       "id": "g5-embarquer",
@@ -712,7 +778,9 @@
       "difficulte": 3,
       "variantes": [
         "Dans quel ordre ferme-t-on et attache-t-on à l'embarquement en van ?"
-      ]
+      ],
+      "fiche": "g5-fiche-transport",
+      "fiche_auto": true
     },
     {
       "id": "g5-trajet",
@@ -731,7 +799,9 @@
         0
       ],
       "explication": "Une conduite douce, de l'air sans courant d'air, et de l'eau proposée aux pauses.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-transport",
+      "fiche_auto": true
     },
     {
       "id": "g5-competition-tenue",
@@ -742,7 +812,9 @@
         0
       ],
       "explication": "Vrai. Chaque discipline a son règlement FFE ; un équipement non autorisé peut entraîner l'élimination.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-competition",
+      "fiche_auto": true
     },
     {
       "id": "g5-detente-concours",
@@ -761,7 +833,9 @@
         0
       ],
       "explication": "Les obstacles de détente sont signalés par des drapeaux rouge à droite, blanc à gauche.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-competition",
+      "fiche_auto": true
     },
     {
       "id": "g5-drapeaux",
@@ -783,7 +857,9 @@
       "difficulte": 2,
       "variantes": [
         "De quel côté doit se trouver le drapeau rouge pour sauter dans le bon sens ?"
-      ]
+      ],
+      "fiche": "g5-fiche-competition",
+      "fiche_auto": true
     },
     {
       "id": "g5-sacrum",
@@ -1672,7 +1748,7 @@
       "domaine": "pratique_a_cheval",
       "titre": "Les distances entre les obstacles",
       "rang": 9,
-      "contenu": "Un parcours est construit avec des **distances précises** entre les obstacles. Les connaître aide à **régler son galop** et à aborder une ligne avec le bon nombre de foulées.\n\n## Les repères (cheval, galop de parcours)\n- **Une foulée de galop** : environ **3,50 m**.\n- On compte environ **1,75 m** de **réception** après l'obstacle et autant de **battue** avant le suivant.\n- **Une foulée entre deux obstacles** : environ **7 m** (de 7 à 7,50 m selon les obstacles).\n- **Deux foulées** : environ **10,50 m** (de 10,50 à 11 m).\n- **Trois foulées** : environ **14 m** ; chaque foulée en plus ajoute environ **3,50 m**.\n- **Pour les poneys**, les distances sont **plus courtes**, selon leur taille.\n\n## Ce qui fait varier les distances\n- Le **type d'obstacle** : on raccourcit un peu vers un **vertical** (qui demande d'être abordé plus près et plus équilibré), on allonge un peu vers un **oxer**.\n- La **hauteur** des obstacles.\n- Le **terrain** : en montée, sur un sol lourd, en indoor, le cheval fait des foulées plus courtes.\n- La **taille et le modèle** du cheval.\n\n## Compter les foulées à pied\nOn **marche la distance** à grands pas réguliers : environ **4 pas d'homme** (un peu moins d'un mètre chacun) font **une foulée** de cheval. On compte depuis le pied du premier obstacle jusqu'au pied du second, on retire 2 pas pour la réception et 2 pas pour la battue, et on divise le reste par 4.\n\n## À cheval\n- Si la distance est **longue** pour son cheval (cheval petit ou peu actif), il faut **allonger** dès la réception.\n- Si elle est **courte** (cheval grand ou qui « tire »), il faut **raccourcir**.\n- Le plus important reste de garder une **cadence régulière dès l'abord** du premier obstacle : un abord trop lent ou trop rapide fausse toute la ligne.\n\n> - Une foulée de galop : environ 3,50 m.\n> - Un obstacle à une foulée : environ 7 m ; deux foulées : environ 10,50 m.\n> - Une foulée de cheval = environ 4 pas d'homme."
+      "contenu": "Un parcours est construit avec des **distances précises** entre les obstacles. Les connaître aide à **régler son galop** et à aborder une ligne avec le bon nombre de foulées.\n\n## Les repères (cheval, galop de parcours)\n- **Une foulée de galop** : environ **3,50 m**.\n- On compte environ **1,75 m** de **réception** après l'obstacle et autant de **battue** avant le suivant.\n- **Une foulée entre deux obstacles** : environ **7 m** (de 7 à 7,50 m selon les obstacles).\n- **Deux foulées** : environ **10,50 m** (de 10,50 à 11 m).\n- **Trois foulées** : environ **14 m** ; chaque foulée en plus ajoute environ **3,50 m**.\n- **Pour les poneys**, les distances sont **plus courtes**, selon leur taille.\n\n[[schema:distances|Distances types entre deux obstacles.]]\n\n## Ce qui fait varier les distances\n- Le **type d'obstacle** : on raccourcit un peu vers un **vertical** (qui demande d'être abordé plus près et plus équilibré), on allonge un peu vers un **oxer**.\n- La **hauteur** des obstacles.\n- Le **terrain** : en montée, sur un sol lourd, en indoor, le cheval fait des foulées plus courtes.\n- La **taille et le modèle** du cheval.\n\n## Compter les foulées à pied\nOn **marche la distance** à grands pas réguliers : environ **4 pas d'homme** (un peu moins d'un mètre chacun) font **une foulée** de cheval. On compte depuis le pied du premier obstacle jusqu'au pied du second, on retire 2 pas pour la réception et 2 pas pour la battue, et on divise le reste par 4.\n\n## À cheval\n- Si la distance est **longue** pour son cheval (cheval petit ou peu actif), il faut **allonger** dès la réception.\n- Si elle est **courte** (cheval grand ou qui « tire »), il faut **raccourcir**.\n- Le plus important reste de garder une **cadence régulière dès l'abord** du premier obstacle : un abord trop lent ou trop rapide fausse toute la ligne.\n\n> - Une foulée de galop : environ 3,50 m.\n> - Un obstacle à une foulée : environ 7 m ; deux foulées : environ 10,50 m.\n> - Une foulée de cheval = environ 4 pas d'homme."
     },
     {
       "id": "g5-fiche-plaies",

@@ -134,6 +134,8 @@ Les **aplombs** décrivent la **direction des membres** par rapport au **sol**, 
 - **Postérieur** : une **verticale** qui part **de la pointe de la fesse** **longe l'arrière du jarret et du canon** (la corde du jarret) et tombe un peu en arrière des talons.
 - L'**axe du pied** (l'angle de la paroi) doit être dans le **prolongement de l'axe du paturon** : un paturon cassé vers l'avant ou vers l'arrière surcharge les tendons ou les articulations.
 
+[[schema:aplombs|Aplombs de l’antérieur, de profil et de face.]]
+
 ## Vus de face (antérieurs)
 Une verticale partant de la **pointe de l'épaule** partage l'avant-bras, le genou, le canon, le boulet et le pied en deux. Les **membres** sont **parallèles**, les **sabots droits**, les **pinces dans l'axe** du membre.
 
@@ -164,6 +166,10 @@ Les **défauts d'aplombs** sont des **écarts** par rapport aux aplombs régulie
 - **Trop ouvert du derrière** (jarrets écartés, « en cerceau ») : jarrets écartés, pieds rapprochés.
 - **Genoux de bœuf** (rapprochés) ou **genoux cambrés** vers l'extérieur.
 
+[[schema:aplomb-face-panard|Panard : la pince tourne vers l’extérieur.]]
+
+[[schema:aplomb-face-cagneux|Cagneux : la pince tourne vers l’intérieur.]]
+
 ## Vus de profil
 - **Campé** : le **membre placé en avant de la verticale** (devant, il peut évoquer une fourbure s'il est soudain).
 - **Sous lui** : le **membre placé en arrière de la verticale**, **sous le corps** (devant : surcharge l'avant ; derrière : jarrets fermés).
@@ -173,6 +179,10 @@ Les **défauts d'aplombs** sont des **écarts** par rapport aux aplombs régulie
 - **Long-jointé** ou **court-jointé** : **paturons trop longs** (fatigue des tendons) ou **trop courts** (chocs plus forts sur les articulations).
 - **Droit-jointé** : paturon trop vertical.
 - **Jarret coudé** (trop fermé) ou **droit** (trop ouvert).
+
+[[schema:aplomb-profil-campe|Campé du devant.]]
+
+[[schema:aplomb-profil-sous-lui|Sous lui du devant.]]
 
 ## Les conséquences
 - Une **usure irrégulière des sabots** (un côté plus usé).

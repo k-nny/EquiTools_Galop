@@ -22,7 +22,9 @@
       "difficulte": 2,
       "variantes": [
         "Quelles pièces composent une bride complète ?"
-      ]
+      ],
+      "fiche": "g7-fiche-bride",
+      "fiche_auto": true
     },
     {
       "id": "g7-gourmette",
@@ -44,7 +46,9 @@
       "difficulte": 2,
       "variantes": [
         "Dans quelle zone se place la gourmette ?"
-      ]
+      ],
+      "fiche": "g7-fiche-bride",
+      "fiche_auto": true
     },
     {
       "id": "g7-gourmette-reglage",
@@ -63,7 +67,9 @@
         0
       ],
       "explication": "Trop serrée, elle agit trop fort ; trop lâche, les branches basculent sans effet mesuré.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-bride",
+      "fiche_auto": true
     },
     {
       "id": "g7-bride-effet",
@@ -82,7 +88,9 @@
         0
       ],
       "explication": "Il invite à fléchir à la nuque et à céder dans la mâchoire ; il demande une main fixe et fine.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-bride",
+      "fiche_auto": true
     },
     {
       "id": "g7-bride-tenir",
@@ -93,7 +101,9 @@
         1
       ],
       "explication": "Faux. Elle affine des aides déjà acquises par un cavalier à la main indépendante ; elle ne règle pas un problème d'éducation.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-bride",
+      "fiche_auto": true
     },
     {
       "id": "g7-epaule-dedans",
@@ -115,7 +125,9 @@
       "difficulte": 2,
       "variantes": [
         "Comment décrire l'épaule en dedans ?"
-      ]
+      ],
+      "fiche": "g7-fiche-epaule-dedans",
+      "fiche_auto": true
     },
     {
       "id": "g7-epaule-pistes",
@@ -134,7 +146,9 @@
         0
       ],
       "explication": "C'est l'angle classique d'environ 30°.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-epaule-dedans",
+      "fiche_auto": true
     },
     {
       "id": "g7-gueriniere",
@@ -153,7 +167,9 @@
         0
       ],
       "explication": "La Guérinière, dans « École de cavalerie », en fait l'exercice d'assouplissement de base.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-ecuyers",
+      "fiche_auto": true
     },
     {
       "id": "g7-appuyer",
@@ -175,7 +191,9 @@
       "difficulte": 2,
       "variantes": [
         "Dans quel sens le cheval est-il incurvé en appuyer ?"
-      ]
+      ],
+      "fiche": "g7-fiche-appuyer",
+      "fiche_auto": true
     },
     {
       "id": "g7-appuyer-epaules",
@@ -194,7 +212,9 @@
         0
       ],
       "explication": "Si les hanches mènent, le cheval perd son équilibre et son impulsion.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-appuyer",
+      "fiche_auto": true
     },
     {
       "id": "g7-rassembler",
@@ -216,7 +236,9 @@
       "difficulte": 2,
       "variantes": [
         "Que fait le cheval quand il se rassemble ?"
-      ]
+      ],
+      "fiche": "g7-fiche-rassembler",
+      "fiche_auto": true
     },
     {
       "id": "g7-faux-rassembler",
@@ -235,7 +257,9 @@
         0
       ],
       "explication": "Sans engagement des postérieurs, il n'y a pas de rassembler.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-rassembler",
+      "fiche_auto": true
     },
     {
       "id": "g7-changement-air",
@@ -257,7 +281,9 @@
       "difficulte": 2,
       "variantes": [
         "À quel moment de la foulée se fait le changement de pied en l'air ?"
-      ]
+      ],
+      "fiche": "g7-fiche-changements-air",
+      "fiche_auto": true
     },
     {
       "id": "g7-changement-prerequis",
@@ -276,7 +302,9 @@
         0
       ],
       "explication": "Le cheval doit répondre précisément aux aides de chaque pied.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-changements-air",
+      "fiche_auto": true
     },
     {
       "id": "g7-changement-retard",
@@ -295,7 +323,9 @@
         0
       ],
       "explication": "Le cheval se retrouve désuni pendant une foulée.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-changements-air",
+      "fiche_auto": true
     },
     {
       "id": "g7-desuni",
@@ -317,7 +347,9 @@
       "difficulte": 3,
       "variantes": [
         "Que veut dire « galoper désuni » ?"
-      ]
+      ],
+      "fiche": "g7-fiche-changements-air",
+      "fiche_auto": true
     },
     {
       "id": "g7-rectitude",
@@ -339,7 +371,9 @@
       "difficulte": 2,
       "variantes": [
         "Qu'est-ce qu'un cheval droit ?"
-      ]
+      ],
+      "fiche": "g7-fiche-rectitude",
+      "fiche_auto": true
     },
     {
       "id": "g7-redresser",
@@ -358,7 +392,9 @@
         0
       ],
       "explication": "On travaille les deux mains, un peu plus le côté raide.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-rectitude",
+      "fiche_auto": true
     },
     {
       "id": "g7-progression",
@@ -374,7 +410,9 @@
         "Rassembler"
       ],
       "explication": "Chaque étape repose sur la précédente : sans décontraction, pas de vrai contact ; sans rectitude, pas de rassembler.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-progression",
+      "fiche_auto": true
     },
     {
       "id": "g7-cadre-noir",
@@ -393,7 +431,9 @@
         0
       ],
       "explication": "L'équitation de tradition française est inscrite au patrimoine culturel immatériel de l'UNESCO.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-ecuyers",
+      "fiche_auto": true
     },
     {
       "id": "g7-panard",
@@ -415,7 +455,9 @@
       "difficulte": 2,
       "variantes": [
         "Que signifie « panard » ?"
-      ]
+      ],
+      "fiche": "g7-fiche-defauts",
+      "fiche_auto": true
     },
     {
       "id": "g7-cagneux",
@@ -437,7 +479,9 @@
       "difficulte": 2,
       "variantes": [
         "Que signifie « cagneux » ?"
-      ]
+      ],
+      "fiche": "g7-fiche-defauts",
+      "fiche_auto": true
     },
     {
       "id": "g7-campe",
@@ -459,7 +503,9 @@
       "difficulte": 3,
       "variantes": [
         "Vu de profil, où est placé un antérieur « campé » ?"
-      ]
+      ],
+      "fiche": "g7-fiche-defauts",
+      "fiche_auto": true
     },
     {
       "id": "g7-sous-lui",
@@ -478,7 +524,9 @@
         0
       ],
       "explication": "Il charge davantage les antérieurs et peut faire buter le cheval.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-aplombs",
+      "fiche_auto": true
     },
     {
       "id": "g7-clos",
@@ -497,7 +545,9 @@
         0
       ],
       "explication": "Vu de derrière, les jarrets se rapprochent et les pieds s'écartent.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-defauts",
+      "fiche_auto": true
     },
     {
       "id": "g7-aplomb-anterieur",
@@ -516,7 +566,9 @@
         0
       ],
       "explication": "Elle partage l'avant-bras, le genou, le canon et le boulet, et tombe juste en arrière des talons.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-aplombs",
+      "fiche_auto": true
     },
     {
       "id": "g7-document",
@@ -535,7 +587,9 @@
         0
       ],
       "explication": "On compare robe, marques et épis, on lit la puce si besoin, et on vérifie les vaccins exigés.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-document",
+      "fiche_auto": true
     },
     {
       "id": "g7-epis",
@@ -546,7 +600,9 @@
         1
       ],
       "explication": "Faux. Les épis sont stables toute la vie : c'est pour cela qu'ils servent à l'identification.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-document",
+      "fiche_auto": true
     },
     {
       "id": "g7-releve",
@@ -565,7 +621,9 @@
         0
       ],
       "explication": "Les silhouettes de face et de profil permettent de comparer rapidement avec le cheval.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-document",
+      "fiche_auto": true
     },
     {
       "id": "g7-plan-sanitaire",
@@ -587,7 +645,9 @@
       "difficulte": 2,
       "variantes": [
         "Que contient un plan sanitaire annuel ?"
-      ]
+      ],
+      "fiche": "g7-fiche-plan-sanitaire",
+      "fiche_auto": true
     },
     {
       "id": "g7-quarantaine",
@@ -606,7 +666,9 @@
         0
       ],
       "explication": "La quarantaine permet de surveiller température, toux et jetage avant le contact avec les autres.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-plan-sanitaire",
+      "fiche_auto": true
     },
     {
       "id": "g7-debourrage",
@@ -628,7 +690,9 @@
       "difficulte": 2,
       "variantes": [
         "À quel âge débourre-t-on habituellement un cheval de selle ?"
-      ]
+      ],
+      "fiche": "g7-fiche-jeune-cheval",
+      "fiche_auto": true
     },
     {
       "id": "g7-jeune",
@@ -647,7 +711,9 @@
         0
       ],
       "explication": "Une seule nouveauté à la fois, toujours terminer sur une réussite.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-jeune-cheval",
+      "fiche_auto": true
     },
     {
       "id": "g7-marechal-concours",
@@ -666,7 +732,9 @@
         0
       ],
       "explication": "Le cheval doit avoir le temps de s'habituer à ses nouveaux fers.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-concours",
+      "fiche_auto": true
     },
     {
       "id": "g7-detente-concours",
@@ -685,7 +753,9 @@
         0
       ],
       "explication": "Elle dépend du cheval, de la discipline et de la météo.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-concours",
+      "fiche_auto": true
     },
     {
       "id": "g7-apres-galop7",
@@ -704,7 +774,9 @@
         0
       ],
       "explication": "Le Galop 7 clôt le cursus fédéral ; les exigences des formations se vérifient dans leurs règlements.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-apres-galop7",
+      "fiche_auto": true
     },
     {
       "id": "g7-branches-levier",
@@ -1585,6 +1657,144 @@
       ],
       "explication": "Les épis et la puce sont les repères les plus sûrs.",
       "difficulte": 3
+    },
+    {
+      "id": "g7-sch-aplomb-profil-regulier",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Cet antérieur est vu de profil. Comment est son aplomb ?",
+      "choix": [
+        "Régulier",
+        "Campé du devant",
+        "Sous lui du devant",
+        "Panard",
+        "Arqué",
+        "Brassicourt"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "De profil, la verticale tombant du milieu de l’avant-bras partage le genou, le canon et le boulet et touche le sol juste derrière les talons : l’aplomb est régulier.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "aplomb-profil-regulier"
+      },
+      "fiche": "g7-fiche-defauts"
+    },
+    {
+      "id": "g7-sch-aplomb-profil-campe",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Cet antérieur est vu de profil. Comment est son aplomb ?",
+      "choix": [
+        "Campé du devant",
+        "Sous lui du devant",
+        "Régulier",
+        "Arqué",
+        "Brassicourt",
+        "Cagneux"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le membre part vers l’avant par rapport à la verticale : le cheval est campé du devant.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "aplomb-profil-campe"
+      },
+      "fiche": "g7-fiche-defauts"
+    },
+    {
+      "id": "g7-sch-aplomb-profil-sous-lui",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Cet antérieur est vu de profil. Comment est son aplomb ?",
+      "choix": [
+        "Sous lui du devant",
+        "Campé du devant",
+        "Régulier",
+        "Brassicourt",
+        "Panard",
+        "Arqué"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le membre part vers l’arrière, sous le corps : le cheval est sous lui du devant.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "aplomb-profil-sous-lui"
+      },
+      "fiche": "g7-fiche-defauts"
+    },
+    {
+      "id": "g7-sch-aplomb-face-regulier",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Cet antérieur est vu de face. Comment est son aplomb ?",
+      "choix": [
+        "Régulier",
+        "Panard",
+        "Cagneux",
+        "Serré du devant",
+        "Ouvert du devant",
+        "Campé du devant"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "De face, la verticale partage le membre en deux et la pince pointe droit devant : l’aplomb est régulier.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "aplomb-face-regulier"
+      },
+      "fiche": "g7-fiche-defauts"
+    },
+    {
+      "id": "g7-sch-aplomb-face-panard",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Cet antérieur est vu de face. Comment est son aplomb ?",
+      "choix": [
+        "Panard",
+        "Cagneux",
+        "Régulier",
+        "Serré du devant",
+        "Ouvert du devant",
+        "Sous lui du devant"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La pince tourne vers l’extérieur : le cheval est panard. Le cagneux, lui, a la pince tournée vers l’intérieur.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "aplomb-face-panard"
+      },
+      "fiche": "g7-fiche-defauts"
+    },
+    {
+      "id": "g7-sch-aplomb-face-cagneux",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Cet antérieur est vu de face. Comment est son aplomb ?",
+      "choix": [
+        "Cagneux",
+        "Panard",
+        "Régulier",
+        "Ouvert du devant",
+        "Serré du devant",
+        "Campé du devant"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La pince tourne vers l’intérieur : le cheval est cagneux. Le panard, lui, a la pince tournée vers l’extérieur.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "aplomb-face-cagneux"
+      },
+      "fiche": "g7-fiche-defauts"
     }
   ],
   "fiches": [
@@ -1621,14 +1831,14 @@
       "domaine": "connaissance_cheval",
       "titre": "Les aplombs",
       "rang": 5,
-      "contenu": "Les **aplombs** décrivent la **direction des membres** par rapport au **sol**, **vus de face**, **de derrière** et **de profil**. De **bons aplombs** répartissent bien les **efforts** sur les os, les **tendons** et les **articulations**, et **protègent** le cheval. On les juge sur un cheval **arrêté d'aplomb**, sur un **sol plat et dur**.\n\n## Vus de profil\n- **Antérieur** : une **verticale** qui part **du milieu de l'avant-bras** (ou de la pointe de l'épaule pour le haut du membre) **partage le genou, le canon et le boulet** en deux parties égales et **tombe juste derrière le talon**.\n- **Postérieur** : une **verticale** qui part **de la pointe de la fesse** **longe l'arrière du jarret et du canon** (la corde du jarret) et tombe un peu en arrière des talons.\n- L'**axe du pied** (l'angle de la paroi) doit être dans le **prolongement de l'axe du paturon** : un paturon cassé vers l'avant ou vers l'arrière surcharge les tendons ou les articulations.\n\n## Vus de face (antérieurs)\nUne verticale partant de la **pointe de l'épaule** partage l'avant-bras, le genou, le canon, le boulet et le pied en deux. Les **membres** sont **parallèles**, les **sabots droits**, les **pinces dans l'axe** du membre.\n\n## Vus de derrière (postérieurs)\nUne verticale partant de la **pointe de la fesse** partage le jarret, le canon, le boulet et le pied. Les membres sont **parallèles**, les jarrets ni rapprochés ni écartés.\n\n## Observer\n- On regarde le cheval **arrêté** sur un **sol plat**, **bien d'aplomb** (les quatre membres bien posés, la tête dans l'axe), de face, de derrière et des deux profils, à quelques mètres.\n- Puis **au pas et au trot**, en ligne droite, pour voir **comment ses membres se déplacent** : un cheval aux aplombs défectueux peut « billarder » (lancer les pieds vers l'extérieur), « se croiser », se toucher (atteintes).\n- On compare avec les **défauts d'aplombs** classiques.\n\n## Pourquoi c'est important\nLes aplombs sont pris en compte à l'**achat** d'un cheval, dans les **concours d'élevage**, et pour la **ferrure** : le maréchal en tient compte pour **équilibrer** le pied.\n\n> - Profil antérieur : verticale du milieu de l'avant-bras, tombe juste derrière le talon.\n> - Profil postérieur : verticale de la pointe de la fesse, le long du jarret et du canon.\n> - On observe arrêté sur sol plat, puis au pas et au trot."
+      "contenu": "Les **aplombs** décrivent la **direction des membres** par rapport au **sol**, **vus de face**, **de derrière** et **de profil**. De **bons aplombs** répartissent bien les **efforts** sur les os, les **tendons** et les **articulations**, et **protègent** le cheval. On les juge sur un cheval **arrêté d'aplomb**, sur un **sol plat et dur**.\n\n## Vus de profil\n- **Antérieur** : une **verticale** qui part **du milieu de l'avant-bras** (ou de la pointe de l'épaule pour le haut du membre) **partage le genou, le canon et le boulet** en deux parties égales et **tombe juste derrière le talon**.\n- **Postérieur** : une **verticale** qui part **de la pointe de la fesse** **longe l'arrière du jarret et du canon** (la corde du jarret) et tombe un peu en arrière des talons.\n- L'**axe du pied** (l'angle de la paroi) doit être dans le **prolongement de l'axe du paturon** : un paturon cassé vers l'avant ou vers l'arrière surcharge les tendons ou les articulations.\n\n[[schema:aplombs|Aplombs de l’antérieur, de profil et de face.]]\n\n## Vus de face (antérieurs)\nUne verticale partant de la **pointe de l'épaule** partage l'avant-bras, le genou, le canon, le boulet et le pied en deux. Les **membres** sont **parallèles**, les **sabots droits**, les **pinces dans l'axe** du membre.\n\n## Vus de derrière (postérieurs)\nUne verticale partant de la **pointe de la fesse** partage le jarret, le canon, le boulet et le pied. Les membres sont **parallèles**, les jarrets ni rapprochés ni écartés.\n\n## Observer\n- On regarde le cheval **arrêté** sur un **sol plat**, **bien d'aplomb** (les quatre membres bien posés, la tête dans l'axe), de face, de derrière et des deux profils, à quelques mètres.\n- Puis **au pas et au trot**, en ligne droite, pour voir **comment ses membres se déplacent** : un cheval aux aplombs défectueux peut « billarder » (lancer les pieds vers l'extérieur), « se croiser », se toucher (atteintes).\n- On compare avec les **défauts d'aplombs** classiques.\n\n## Pourquoi c'est important\nLes aplombs sont pris en compte à l'**achat** d'un cheval, dans les **concours d'élevage**, et pour la **ferrure** : le maréchal en tient compte pour **équilibrer** le pied.\n\n> - Profil antérieur : verticale du milieu de l'avant-bras, tombe juste derrière le talon.\n> - Profil postérieur : verticale de la pointe de la fesse, le long du jarret et du canon.\n> - On observe arrêté sur sol plat, puis au pas et au trot."
     },
     {
       "id": "g7-fiche-defauts",
       "domaine": "connaissance_cheval",
       "titre": "Les défauts d'aplombs",
       "rang": 6,
-      "contenu": "Les **défauts d'aplombs** sont des **écarts** par rapport aux aplombs réguliers. Certains sont **sans gravité**, d'autres **fragilisent** le cheval pour le sport. Il faut savoir les **nommer** et en connaître les **conséquences**.\n\n## Vus de face ou de derrière\n- **Panard** : les **pinces tournées vers l'extérieur** (les pieds « en canard »).\n- **Cagneux** : les **pinces tournées vers l'intérieur**.\n- **Serré** (du devant ou du derrière) : les **membres trop rapprochés**.\n- **Ouvert** : les **membres trop écartés**.\n- **Clos du derrière** (ou jarrets clos) : **jarrets rapprochés** et **pieds écartés**, souvent panard du derrière.\n- **Trop ouvert du derrière** (jarrets écartés, « en cerceau ») : jarrets écartés, pieds rapprochés.\n- **Genoux de bœuf** (rapprochés) ou **genoux cambrés** vers l'extérieur.\n\n## Vus de profil\n- **Campé** : le **membre placé en avant de la verticale** (devant, il peut évoquer une fourbure s'il est soudain).\n- **Sous lui** : le **membre placé en arrière de la verticale**, **sous le corps** (devant : surcharge l'avant ; derrière : jarrets fermés).\n- **Arqué** : le genou en avant de la verticale (souvent par fatigue ou usure).\n- **Genou creux** (ou « effacé ») : le genou en arrière de la verticale, qui fatigue les tendons.\n- **Bouleté** : le **boulet porté en avant**, à la verticale ou au-delà du sabot.\n- **Long-jointé** ou **court-jointé** : **paturons trop longs** (fatigue des tendons) ou **trop courts** (chocs plus forts sur les articulations).\n- **Droit-jointé** : paturon trop vertical.\n- **Jarret coudé** (trop fermé) ou **droit** (trop ouvert).\n\n## Les conséquences\n- Une **usure irrégulière des sabots** (un côté plus usé).\n- Des **allures** moins régulières, un cheval qui **se touche** (atteintes, coupures).\n- Des **efforts mal répartis** sur les **tendons** et les **articulations**, qui augmentent le risque de **tendinites**, d'**arthrose** (éparvin, formes).\n- Le **maréchal-ferrant** peut parfois **compenser** en partie par un **parage** et une **ferrure** adaptés, surtout chez le jeune cheval ; chez l'adulte, on évite de corriger brutalement un défaut ancien.\n\n## Juger avec mesure\nUn léger défaut n'empêche pas d'être un bon cheval de sport : beaucoup de champions sont légèrement panards. On regarde surtout si le cheval **se déplace bien**, **régulièrement** et **sans se toucher**.\n\n> - Panard : pinces vers l'extérieur ; cagneux : vers l'intérieur.\n> - Campé : en avant de la verticale ; sous lui : en arrière.\n> - Clos du derrière : jarrets rapprochés, pieds écartés."
+      "contenu": "Les **défauts d'aplombs** sont des **écarts** par rapport aux aplombs réguliers. Certains sont **sans gravité**, d'autres **fragilisent** le cheval pour le sport. Il faut savoir les **nommer** et en connaître les **conséquences**.\n\n## Vus de face ou de derrière\n- **Panard** : les **pinces tournées vers l'extérieur** (les pieds « en canard »).\n- **Cagneux** : les **pinces tournées vers l'intérieur**.\n- **Serré** (du devant ou du derrière) : les **membres trop rapprochés**.\n- **Ouvert** : les **membres trop écartés**.\n- **Clos du derrière** (ou jarrets clos) : **jarrets rapprochés** et **pieds écartés**, souvent panard du derrière.\n- **Trop ouvert du derrière** (jarrets écartés, « en cerceau ») : jarrets écartés, pieds rapprochés.\n- **Genoux de bœuf** (rapprochés) ou **genoux cambrés** vers l'extérieur.\n\n[[schema:aplomb-face-panard|Panard : la pince tourne vers l’extérieur.]]\n\n[[schema:aplomb-face-cagneux|Cagneux : la pince tourne vers l’intérieur.]]\n\n## Vus de profil\n- **Campé** : le **membre placé en avant de la verticale** (devant, il peut évoquer une fourbure s'il est soudain).\n- **Sous lui** : le **membre placé en arrière de la verticale**, **sous le corps** (devant : surcharge l'avant ; derrière : jarrets fermés).\n- **Arqué** : le genou en avant de la verticale (souvent par fatigue ou usure).\n- **Genou creux** (ou « effacé ») : le genou en arrière de la verticale, qui fatigue les tendons.\n- **Bouleté** : le **boulet porté en avant**, à la verticale ou au-delà du sabot.\n- **Long-jointé** ou **court-jointé** : **paturons trop longs** (fatigue des tendons) ou **trop courts** (chocs plus forts sur les articulations).\n- **Droit-jointé** : paturon trop vertical.\n- **Jarret coudé** (trop fermé) ou **droit** (trop ouvert).\n\n[[schema:aplomb-profil-campe|Campé du devant.]]\n\n[[schema:aplomb-profil-sous-lui|Sous lui du devant.]]\n\n## Les conséquences\n- Une **usure irrégulière des sabots** (un côté plus usé).\n- Des **allures** moins régulières, un cheval qui **se touche** (atteintes, coupures).\n- Des **efforts mal répartis** sur les **tendons** et les **articulations**, qui augmentent le risque de **tendinites**, d'**arthrose** (éparvin, formes).\n- Le **maréchal-ferrant** peut parfois **compenser** en partie par un **parage** et une **ferrure** adaptés, surtout chez le jeune cheval ; chez l'adulte, on évite de corriger brutalement un défaut ancien.\n\n## Juger avec mesure\nUn léger défaut n'empêche pas d'être un bon cheval de sport : beaucoup de champions sont légèrement panards. On regarde surtout si le cheval **se déplace bien**, **régulièrement** et **sans se toucher**.\n\n> - Panard : pinces vers l'extérieur ; cagneux : vers l'intérieur.\n> - Campé : en avant de la verticale ; sous lui : en arrière.\n> - Clos du derrière : jarrets rapprochés, pieds écartés."
     },
     {
       "id": "g7-fiche-document",

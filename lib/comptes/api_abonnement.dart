@@ -50,6 +50,7 @@ class ApiAbonnement {
         'prix_non_configure' => 'Cette offre n’est pas encore disponible.',
         'premium_a_vie' => 'Tu as le Premium à vie : il n’y a rien à payer.',
         'quota_atteint' => 'Tu as fait tes quiz du mois pour ce Galop.',
+        'offre_insuffisante' => 'L’examen blanc est inclus dans les offres Medium et Premium.',
         'quiz_invalide' => 'Ce quiz ne peut pas être enregistré. Relance-le depuis l’accueil.',
         _ => 'Le serveur n’a pas pu traiter la demande. Réessaie plus tard.',
       };
@@ -76,14 +77,28 @@ class ApiAbonnement {
     required String galopId,
     required int periode,
     required List<String> questions,
+    bool examen = false,
   }) async {
     final json = await _post('/api/quiz-commence', jeton, {
       'galopId': galopId,
       'periode': periode,
       'questions': questions,
+      if (examen) 'examen': true,
     });
     return (json['restants'] as num?)?.toInt();
   }
+
+  /// Statistiques anonymes de fin de quiz : pour chaque question, réussie
+  /// ou non. Elles servent seulement à repérer les questions mal comprises.
+  Future<void> envoyerStatistiques({
+    required String jeton,
+    required String galopId,
+    required Map<String, bool> reponses,
+  }) =>
+      _post('/api/statistiques', jeton, {
+        'galopId': galopId,
+        'reponses': [for (final e in reponses.entries) {'id': e.key, 'correcte': e.value}],
+      });
 
   /// Résilie l'abonnement, puis efface le profil et le compte.
   Future<void> supprimerCompte({required String jeton}) => _post('/api/supprimer-compte', jeton);

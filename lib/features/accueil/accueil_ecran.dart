@@ -2,6 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../design/palette.dart';
+import '../../design/theme.dart';
+import '../../domain/examen.dart';
+import '../../domain/programme.dart';
+import '../../domain/serie.dart';
 import '../../domain/contenu_galop.dart';
 import '../../domain/galop.dart';
 import '../../domain/offre.dart';
@@ -14,6 +18,8 @@ import '../../domain/repetition.dart';
 import '../../domain/session_quiz.dart';
 import '../../state/providers.dart';
 import '../fiches/fiches_ecran.dart';
+import '../lexique/lexique_ecran.dart';
+import '../recherche/recherche_ecran.dart';
 import '../infos/pages_info.dart';
 import '../progression/progression_ecran.dart';
 import '../quiz/quiz_ecran.dart';
@@ -44,8 +50,15 @@ class AccueilEcran extends ConsumerWidget {
             onPressed: () => Navigator.of(context).push(
               MaterialPageRoute<void>(builder: (_) => const OffresEcran()),
             ),
-            icon: const Icon(Icons.workspace_premium_outlined, color: Palette.orFonce),
-            label: Text(offre.libelle, style: const TextStyle(color: Palette.orFonce)),
+            icon: Icon(Icons.workspace_premium_outlined, color: context.teintes.accent),
+            label: Text(offre.libelle, style: TextStyle(color: context.teintes.accent)),
+          ),
+          IconButton(
+            tooltip: 'Rechercher',
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const RechercheEcran()),
+            ),
+            icon: const Icon(Icons.search),
           ),
           IconButton(
             tooltip: 'Mon compte',
@@ -84,6 +97,14 @@ class AccueilEcran extends ConsumerWidget {
               child: Center(child: CircularProgressIndicator()),
             ),
             error: (erreur, _) => Text('Le contenu de ce Galop est illisible : $erreur'),
+          ),
+          const SizedBox(height: 16),
+          OutlinedButton.icon(
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const LexiqueEcran()),
+            ),
+            icon: const Icon(Icons.translate),
+            label: const Text('Lexique équestre'),
           ),
           const SizedBox(height: 32),
           if (inclureBrouillons)
@@ -138,13 +159,20 @@ class _PanneauGalop extends ConsumerWidget {
     final enCours = ref.watch(quizEnCoursProvider).valueOrNull?[galopId];
     final reprise = enCours == null ? null : enCours.restaurer(_questionsDeLaPeriode(contenu, ecrites, enCours.periode));
 
+    final examenPossible = offre != NiveauOffre.gratuit;
+    void lancer(SessionQuiz session) => Navigator.of(context).push(
+          MaterialPageRoute<void>(builder: (_) => QuizEcran(session: session)),
+        );
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        _Objectif(contenu: contenu, questions: questions, restants: restants, peutLancer: peutLancer),
+        const SizedBox(height: 16),
         Container(
           padding: const EdgeInsets.all(20),
           decoration: BoxDecoration(
-            color: Palette.orPale,
+            color: context.teintes.carte,
             borderRadius: BorderRadius.circular(20),
           ),
           child: Column(
@@ -171,7 +199,10 @@ class _PanneauGalop extends ConsumerWidget {
                     MaterialPageRoute<void>(builder: (_) => QuizEcran(session: reprise)),
                   ),
                   icon: const Icon(Icons.play_arrow_rounded),
-                  label: Text('Reprendre le quiz (question ${reprise.prochaineQuestion + 1} sur ${reprise.questions.length})'),
+                  label: Text(
+                    '${reprise.estExamen ? 'Reprendre l’examen blanc' : 'Reprendre le quiz'} '
+                    '(question ${reprise.prochaineQuestion + 1} sur ${reprise.questions.length})',
+                  ),
                 ),
                 const SizedBox(height: 4),
                 TextButton(
@@ -196,6 +227,28 @@ class _PanneauGalop extends ConsumerWidget {
                   icon: const Icon(Icons.play_arrow_rounded),
                   label: const Text('Lancer un quiz'),
                 ),
+              if (reprise == null) ...[
+                const SizedBox(height: 10),
+                OutlinedButton.icon(
+                  onPressed: examenPossible && peutLancer && questions.isNotEmpty
+                      ? () => lancer(SessionQuiz(
+                            galopId: galopId,
+                            questions: ExamenBlanc.tirer(questions),
+                            periode: periode,
+                            estExamen: true,
+                          ))
+                      : null,
+                  icon: Icon(examenPossible ? Icons.assignment_outlined : Icons.lock_outline),
+                  label: Text('Examen blanc (${ExamenBlanc.taille} questions)'),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  examenPossible
+                      ? 'Tous les domaines du programme, corrigé à la fin. Il compte comme un quiz du mois.'
+                      : 'Medium et Premium : un examen blanc de ${ExamenBlanc.taille} questions, corrigé à la fin.',
+                  style: textes.bodySmall,
+                ),
+              ],
               if (reprise == null && profil != null && !peutLancer) ...[
                 const SizedBox(height: 12),
                 Text(
@@ -291,7 +344,7 @@ class _PanneauDecouverte extends StatelessWidget {
         Container(
           padding: const EdgeInsets.all(20),
           decoration: BoxDecoration(
-            color: Palette.orPale,
+            color: context.teintes.carte,
             borderRadius: BorderRadius.circular(20),
           ),
           child: Column(
@@ -361,7 +414,7 @@ class _RevisionDuJour extends StatelessWidget {
     if (offre != NiveauOffre.premium) {
       return Row(
         children: [
-          const Icon(Icons.lock_outline, color: Palette.orFonce, size: 20),
+          Icon(Icons.lock_outline, color: context.teintes.accent, size: 20),
           const SizedBox(width: 8),
           Expanded(
             child: Text(
@@ -381,7 +434,7 @@ class _RevisionDuJour extends StatelessWidget {
       ),
       child: Row(
         children: [
-          const Icon(Icons.replay_rounded, color: Palette.orFonce),
+          Icon(Icons.replay_rounded, color: context.teintes.accent),
           const SizedBox(width: 12),
           Expanded(
             child: Column(
@@ -437,7 +490,7 @@ class _BientotDisponible extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(
-        border: Border.all(color: Palette.traitFin),
+        border: Border.all(color: context.teintes.trait),
         borderRadius: BorderRadius.circular(20),
       ),
       child: Text(
@@ -459,11 +512,152 @@ class _Bandeau extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.all(12),
       decoration: BoxDecoration(
-        color: Palette.orPale,
+        color: context.teintes.carte,
         border: Border.all(color: Palette.or),
         borderRadius: BorderRadius.circular(14),
       ),
       child: Text(texte, style: Theme.of(context).textTheme.bodySmall),
+    );
+  }
+}
+
+/// Objectif et programme du jour : date de l'examen, série de jours de
+/// révision, fiche conseillée, quiz et révision du jour.
+class _Objectif extends ConsumerWidget {
+  const _Objectif({required this.contenu, required this.questions, required this.restants, required this.peutLancer});
+
+  final ContenuGalop contenu;
+  final List<Question> questions;
+  final int? restants;
+  final bool peutLancer;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final textes = Theme.of(context).textTheme;
+    final suivi = ref.watch(suiviProvider);
+    final offre = ref.watch(offreProvider);
+    final historique = ref.watch(historiqueProvider);
+    final maintenant = ref.watch(horlogeProvider)();
+    final serie = serieActuelle(suivi.joursActifs, maintenant);
+    final date = suivi.dateExamen;
+    final jours = date == null ? null : joursAvant(date, maintenant);
+    final accessibles = [
+      for (final f in contenu.fichesVisibles(inclureBrouillons: inclureBrouillons))
+        if (Quota.ficheAccessible(offre, f)) f,
+    ];
+    final fiche = ficheConseillee(
+      accessibles: accessibles,
+      lues: suivi.fichesLues,
+      taux: calculerProgression(contenu.galop.id, historique.reponses),
+    );
+    final aRevoir = offre == NiveauOffre.premium
+        ? questionsDues(historique.revisions, contenu.galop.id, maintenant).length
+        : 0;
+
+    Future<void> choisirDate() async {
+      final choisie = await showDatePicker(
+        context: context,
+        initialDate: date ?? maintenant.add(const Duration(days: 30)),
+        firstDate: DateTime(maintenant.year, maintenant.month, maintenant.day),
+        lastDate: maintenant.add(const Duration(days: 730)),
+        helpText: 'Date de ton examen',
+      );
+      if (choisie != null) ref.read(suiviProvider.notifier).fixerExamen(choisie);
+    }
+
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        border: Border.all(color: context.teintes.trait),
+        borderRadius: BorderRadius.circular(20),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Icon(Icons.flag_outlined, color: context.teintes.accent),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Text(
+                  jours == null
+                      ? 'Quand passes-tu ton ${contenu.galop.libelle} ?'
+                      : jours > 1
+                          ? 'J-$jours avant ton examen'
+                          : jours == 1
+                              ? 'Ton examen, c’est demain !'
+                              : jours == 0
+                                  ? 'C’est le jour J : bonne chance !'
+                                  : 'Ton examen est passé : indique la prochaine date.',
+                  style: textes.titleMedium,
+                ),
+              ),
+              TextButton(onPressed: choisirDate, child: Text(date == null ? 'Choisir' : 'Modifier')),
+            ],
+          ),
+          if (serie > 0)
+            Padding(
+              padding: const EdgeInsets.only(top: 2, bottom: 6),
+              child: Row(
+                children: [
+                  const Icon(Icons.local_fire_department, color: Palette.or, size: 20),
+                  const SizedBox(width: 6),
+                  Text(
+                    serie == 1 ? '1 jour de révision' : '$serie jours de révision de suite',
+                    style: textes.bodyMedium?.copyWith(fontWeight: FontWeight.w700),
+                  ),
+                  const SizedBox(width: 6),
+                  Text('· ${joursCetteSemaine(suivi.joursActifs, maintenant)}/7 cette semaine', style: textes.bodySmall),
+                ],
+              ),
+            ),
+          const SizedBox(height: 4),
+          Text('Programme du jour', style: textes.labelLarge?.copyWith(color: context.teintes.accent)),
+          const SizedBox(height: 4),
+          if (fiche != null)
+            _EtapeProgramme(
+              icone: Icons.menu_book_outlined,
+              texte: 'Lire la fiche « ${fiche.titre} »',
+              onTap: () => ouvrirFiche(context, ref, fiche),
+            )
+          else
+            const _EtapeProgramme(icone: Icons.check_circle_outline, texte: 'Toutes les fiches ouvertes sont lues : relis tes favoris.'),
+          _EtapeProgramme(
+            icone: Icons.quiz_outlined,
+            texte: peutLancer
+                ? (restants == null ? 'Faire un quiz' : 'Faire un quiz ($restants restant${restants! > 1 ? 's' : ''} ce mois-ci)')
+                : 'Quiz du mois faits : révise avec les fiches',
+          ),
+          if (aRevoir > 0) _EtapeProgramme(icone: Icons.replay_rounded, texte: 'Revoir $aRevoir question${aRevoir > 1 ? 's' : ''} ratée${aRevoir > 1 ? 's' : ''}'),
+        ],
+      ),
+    );
+  }
+}
+
+class _EtapeProgramme extends StatelessWidget {
+  const _EtapeProgramme({required this.icone, required this.texte, this.onTap});
+
+  final IconData icone;
+  final String texte;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(8),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: 6),
+        child: Row(
+          children: [
+            Icon(icone, size: 20),
+            const SizedBox(width: 10),
+            Expanded(child: Text(texte, style: Theme.of(context).textTheme.bodyMedium)),
+            if (onTap != null) const Icon(Icons.chevron_right, size: 20),
+          ],
+        ),
+      ),
     );
   }
 }

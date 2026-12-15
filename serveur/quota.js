@@ -31,10 +31,15 @@ export function moisDe(date) {
  * Ne garde que le mois en cours : les anciens mois sont effacés.
  * → { autorise, utilises, limite, restants, quotas }
  */
-export function decompter(profil, galopId, mois) {
+export function decompter(profil, galopId, mois, { examen = false } = {}) {
   // Premium à vie (accordé par l'admin) : comme Premium, sans abonnement.
   const plan = profil?.vie === true ? 'premium' : Object.hasOwn(LIMITES, profil?.plan) ? profil.plan : 'gratuit';
   const limite = LIMITES[plan];
+  // L'examen blanc est réservé à Medium et Premium : vérifié ici, pas
+  // seulement dans l'app.
+  if (examen && plan === 'gratuit') {
+    return { autorise: false, offreInsuffisante: true, utilises: 0, limite, restants: 0, quotas: null };
+  }
   const duMois = { ...(profil?.quotas?.[mois] ?? {}) };
   const utilises = Number.isInteger(duMois[galopId]) ? duMois[galopId] : 0;
 
@@ -63,7 +68,7 @@ export function lireDebutQuiz(corps) {
   if (!Array.isArray(questions) || questions.length < 1 || questions.length > 50) return null;
   if (!questions.every((id) => typeof id === 'string' && id.length >= 1 && id.length <= 120)) return null;
   if (new Set(questions).size !== questions.length) return null;
-  return { galopId: corps.galopId, periode, questions };
+  return { galopId: corps.galopId, periode, questions, examen: corps.examen === true };
 }
 
 /**
@@ -71,6 +76,9 @@ export function lireDebutQuiz(corps) {
  * profils/{uid}/enCours/{galopId}. L'app peut seulement y ajouter des
  * réponses (règles Firestore), le supprimer à la fin ou à l'abandon.
  */
-export function nouveauQuizEnCours({ galopId, periode, questions }, maintenant) {
-  return { galopId, periode, questions, reponses: {}, misAJourLe: maintenant.toISOString() };
+export function nouveauQuizEnCours({ galopId, periode, questions, examen }, maintenant) {
+  const quiz = { galopId, periode, questions, reponses: {}, misAJourLe: maintenant.toISOString() };
+  // Examen blanc : l'app le reprend en mode examen (corrigé à la fin).
+  if (examen === true) quiz.examen = true;
+  return quiz;
 }

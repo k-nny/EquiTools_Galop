@@ -1,0 +1,74 @@
+{
+ "photo-filet": {
+  "auteur": "Pitke",
+  "licence": "CC BY-SA 3.0",
+  "lien_licence": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:143-o-Mirlakka-03.jpg",
+  "fichier": "File:143-o-Mirlakka-03.jpg",
+  "largeur": 900,
+  "hauteur": 600
+ },
+ "photo-robe-alezan": {
+  "auteur": "Acabashi",
+  "licence": "CC BY-SA 4.0",
+  "lien_licence": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Chestnut_horse_at_Little_Hallingbury_02.jpg",
+  "fichier": "File:Chestnut horse at Little Hallingbury 02.jpg",
+  "largeur": 900,
+  "hauteur": 720
+ },
+ "photo-robe-bai": {
+  "auteur": "Marie-Claire",
+  "licence": "CC BY 3.0",
+  "lien_licence": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:0_%C3%89talon_ardennais_-_St-Michel_(2).JPG",
+  "fichier": "File:0 Étalon ardennais - St-Michel (2).JPG",
+  "largeur": 900,
+  "hauteur": 1200
+ },
+ "photo-robe-gris": {
+  "auteur": "Sheba_Also 43,000 photos",
+  "licence": "CC BY-SA 2.0",
+  "lien_licence": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:A_beautiful_Grey_at_Brackenridge-1_(8852554330).jpg",
+  "fichier": "File:A beautiful Grey at Brackenridge-1 (8852554330).jpg",
+  "largeur": 900,
+  "hauteur": 644
+ },
+ "photo-robe-isabelle": {
+  "auteur": "bjornmeansbear",
+  "licence": "CC BY-SA 2.0",
+  "lien_licence": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:AssateaguePony1.jpg",
+  "fichier": "File:AssateaguePony1.jpg",
+  "largeur": 900,
+  "hauteur": 629
+ },
+ "photo-robe-noir": {
+  "auteur": "Dagur Brynjólfsson",
+  "licence": "CC BY-SA 2.0",
+  "lien_licence": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:223_Dama_fr%C3%A1_Flugum%C3%BDri_II.jpg",
+  "fichier": "File:223 Dama frá Flugumýri II.jpg",
+  "largeur": 900,
+  "hauteur": 600
+ },
+ "photo-robe-palomino": {
+  "auteur": "Pitke",
+  "licence": "CC BY-SA 3.0",
+  "lien_licence": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:126_0_Hillan_Jarran_05.JPG",
+  "fichier": "File:126 0 Hillan Jarran 05.JPG",
+  "largeur": 900,
+  "hauteur": 637
+ },
+ "photo-selle": {
+  "auteur": "Roland zh",
+  "licence": "CC BY-SA 3.0",
+  "lien_licence": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2015_Sechsel%C3%A4uten_-_M%C3%BCnsterhof_2015-04-13_15-00-56.JPG",
+  "fichier": "File:2015 Sechseläuten - Münsterhof 2015-04-13 15-00-56.JPG",
+  "largeur": 900,
+  "hauteur": 596
+ }
+}

@@ -6,12 +6,15 @@
 //               écriture de quotas et du quiz en cours,
 //               listerVie() → [profil], compter() → {comptes, gratuit, medium, premium, vie} }
 //   journal : { ajouter(entree), lister(n) } (collection admin_journal)
+//   stats   : { ajouter(galopId, reponses), lire(galopId) } (stats_questions, anonymes)
+//   statuts : { definir(galopId, statuts), lire(galopId) } (statuts_contenu)
 //   stripe  : client Stripe
 
 import { appliquerMaj, majDepuisEvenement } from './abonnement.js';
 import { NB_VIE_ATTENDU, emailValide, estAdmin, estCodeGalop, validerCodePromo, vuePromo } from './admin.js';
 import { jetonBearer, lireCorpsBrut, lireJson, repondre, urlApp } from './http.js';
 import { prixPour } from './offres.js';
+import { lireStatistiques, plusRatees, validerStatuts } from './contenu.js';
 import { decompter, galopValide, lireDebutQuiz, moisDe, nouveauQuizEnCours } from './quota.js';
 
 async function utilisateurConnecte(req, auth) {
@@ -170,12 +173,39 @@ export function creerDebutQuiz({ auth, profils, maintenant = () => new Date() })
     const mois = moisDe(date);
     const resultat = await profils.decompterQuiz(
       utilisateur.id,
-      (profil) => decompter(profil, debut.galopId, mois),
+      (profil) => decompter(profil, debut.galopId, mois, { examen: debut.examen }),
       nouveauQuizEnCours(debut, date),
     );
     if (!resultat) return repondre(res, 404, { erreur: 'profil_absent' });
+    if (resultat.offreInsuffisante) {
+      return repondre(res, 403, { erreur: 'offre_insuffisante', message: 'L’examen blanc est inclus dans les offres Medium et Premium.' });
+    }
     if (!resultat.autorise) return repondre(res, 403, { erreur: 'quota_atteint', limite: resultat.limite });
     return repondre(res, 200, { restants: resultat.restants, limite: resultat.limite, mois });
+  };
+}
+
+/**
+ * POST /api/statistiques {galopId, reponses: [{id, correcte}]} : à la fin
+ * d'un quiz, compte anonymement les réponses de chaque question écrite
+ * (aucun identifiant d'élève n'est gardé). Sert à repérer les questions
+ * mal comprises dans l'administration.
+ */
+export function creerStatistiques({ auth, stats }) {
+  return async (req, res) => {
+    if (req.method !== 'POST') return repondre(res, 405, { erreur: 'methode' });
+    const utilisateur = await utilisateurConnecte(req, auth);
+    if (!utilisateur) return repondre(res, 401, { erreur: 'non_connecte' });
+    let corps;
+    try {
+      corps = await lireJson(req);
+    } catch {
+      return repondre(res, 400, { erreur: 'corps_invalide' });
+    }
+    const lu = lireStatistiques(corps);
+    if (!lu) return repondre(res, 400, { erreur: 'statistiques_invalides' });
+    await stats.ajouter(lu.galopId, lu.reponses);
+    return repondre(res, 200, { ok: true });
   };
 }
 
@@ -183,6 +213,9 @@ export function creerDebutQuiz({ auth, profils, maintenant = () => new Date() })
  * POST /api/admin {action, ...} : administration, réservée aux comptes
  * listés dans ADMIN_UIDS (même principe qu'EquiTools Dressage).
  *   moi                                   → { admin }
+ *   statsQuestions {galopId}              → { questions: [{id, vues, ratees, taux}] }
+ *   statutsLister {galopId}               → { statuts: {id: statut} }
+ *   statutsDefinir {galopId, statuts}     → publication sans nouvelle version de l'app
  *   resume                                → { comptes, gratuit, medium, premium, vie }
  *   vieLister                             → { comptes: [{uid, email}], attendu }
  *   vieAccorder {email, confirmer?} / vieRetirer {email}
@@ -192,7 +225,7 @@ export function creerDebutQuiz({ auth, profils, maintenant = () => new Date() })
  *   journalLister                         → { entrees }
  * Chaque modification est inscrite dans la collection admin_journal.
  */
-export function creerAdmin({ auth, profils, journal, stripe, env, maintenant = () => Date.now() }) {
+export function creerAdmin({ auth, profils, journal, stripe, stats, statuts, env, maintenant = () => Date.now() }) {
   return async (req, res) => {
     if (req.method !== 'POST') return repondre(res, 405, { erreur: 'methode' });
     const utilisateur = await utilisateurConnecte(req, auth);
@@ -283,6 +316,26 @@ export function creerAdmin({ auth, profils, journal, stripe, env, maintenant = (
         await stripe.promotionCodes.update(id, { active: corps.actif === true });
         await noter(corps.actif === true ? 'promo_activer' : 'promo_desactiver', id);
         return repondre(res, 200, { ok: true });
+      }
+
+      case 'statsQuestions': {
+        if (!galopValide(corps.galopId)) return repondre(res, 400, { erreur: 'saisie', message: 'Galop inconnu.' });
+        return repondre(res, 200, { questions: plusRatees(await stats.lire(corps.galopId)) });
+      }
+
+      case 'statutsLister': {
+        if (!galopValide(corps.galopId)) return repondre(res, 400, { erreur: 'saisie', message: 'Galop inconnu.' });
+        return repondre(res, 200, { statuts: await statuts.lire(corps.galopId) });
+      }
+
+      case 'statutsDefinir': {
+        const v = validerStatuts(corps);
+        if (v.erreur) return repondre(res, 400, { erreur: 'saisie', message: v.erreur });
+        await statuts.definir(v.galopId, v.statuts);
+        const ids = Object.keys(v.statuts);
+        const resume = ids.length === 1 ? `${ids[0]} → ${v.statuts[ids[0]]}` : `${ids.length} contenus (${v.galopId})`;
+        await noter('statuts', resume);
+        return repondre(res, 200, { ok: true, nombre: ids.length });
       }
 
       case 'journalLister':

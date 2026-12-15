@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../data/donnees_locales.dart';
-import '../../design/palette.dart';
+import '../../design/theme.dart';
 import '../../state/providers.dart';
 
 /// Premier lancement : présentation et écran d'âge neutre (tranche, pas de
@@ -53,7 +53,7 @@ class BienvenueEcran extends ConsumerWidget {
             Container(
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
-                color: Palette.orPale,
+                color: context.teintes.carte,
                 borderRadius: BorderRadius.circular(14),
               ),
               child: Text(

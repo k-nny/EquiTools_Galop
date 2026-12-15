@@ -1,6 +1,7 @@
 import 'fiche.dart';
 import 'galop.dart';
 import 'question.dart';
+import 'statut_contenu.dart';
 
 /// Tout le contenu d'un Galop : questions et fiches.
 class ContenuGalop {
@@ -39,6 +40,25 @@ class ContenuGalop {
 
   /// Triées par rang croissant.
   final List<Fiche> fiches;
+
+  /// Applique les statuts enregistrés en ligne par la relecture
+  /// (identifiant → statut) ; les autres gardent celui du fichier.
+  ContenuGalop avecStatuts(Map<String, StatutContenu> statuts) {
+    if (statuts.isEmpty) return this;
+    return ContenuGalop(
+      galop: galop,
+      versionProgramme: versionProgramme,
+      questions: [for (final q in questions) statuts[q.id] == null ? q : q.avecStatut(statuts[q.id]!)],
+      fiches: [for (final f in fiches) statuts[f.id] == null ? f : f.avecStatut(statuts[f.id]!)],
+    );
+  }
+
+  Fiche? ficheParId(String id) {
+    for (final f in fiches) {
+      if (f.id == id) return f;
+    }
+    return null;
+  }
 
   List<Question> questionsVisibles({required bool inclureBrouillons}) => questions
       .where((q) => q.statut.estVisible(inclureBrouillons: inclureBrouillons))

@@ -13,6 +13,7 @@ class QuizEnCours {
     required this.questionIds,
     required this.reponses,
     required this.misAJourLe,
+    this.estExamen = false,
   });
 
   factory QuizEnCours.depuisSession(SessionQuiz session, DateTime le) => QuizEnCours(
@@ -21,6 +22,7 @@ class QuizEnCours {
         questionIds: [for (final q in session.questions) q.id],
         reponses: session.reponses,
         misAJourLe: le,
+        estExamen: session.estExamen,
       );
 
   final String galopId;
@@ -30,6 +32,9 @@ class QuizEnCours {
   final List<String> questionIds;
   final Map<int, List<int>> reponses;
   final DateTime misAJourLe;
+
+  /// Examen blanc (corrigé à la fin) plutôt que quiz classique.
+  final bool estExamen;
 
   int get total => questionIds.length;
   int get repondues => reponses.length;
@@ -45,7 +50,13 @@ class QuizEnCours {
       questions.add(q);
     }
     try {
-      return SessionQuiz(galopId: galopId, questions: questions, periode: periode, reponses: reponses);
+      return SessionQuiz(
+        galopId: galopId,
+        questions: questions,
+        periode: periode,
+        reponses: reponses,
+        estExamen: estExamen,
+      );
     } on Object {
       return null; // réponses incohérentes : contenu modifié entre-temps
     }
@@ -63,6 +74,7 @@ class QuizEnCours {
         'galopId': galopId,
         'periode': periode,
         'questions': questionIds,
+        if (estExamen) 'examen': true,
         ...champsReponses(),
       };
 
@@ -75,6 +87,7 @@ class QuizEnCours {
             int.parse(e.key as String): [for (final i in e.value as List) (i as num).toInt()],
         },
         misAJourLe: DateTime.tryParse('${json['misAJourLe']}') ?? DateTime.fromMillisecondsSinceEpoch(0),
+        estExamen: json['examen'] == true,
       );
 
   /// Lecture tolérante : `null` si le document est illisible.

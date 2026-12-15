@@ -545,6 +545,8 @@ Une **combinaison** regroupe **deux** (**double**) ou **trois** (**triple**) obs
 - À **adapter** selon la **hauteur**, le **type d'obstacle** (vertical ou oxer : on raccourcit un peu entre deux verticaux, on allonge un peu vers un oxer) et le **niveau** de l'épreuve.
 - Pour les poneys, les distances sont plus courtes et dépendent de leur catégorie.
 
+[[schema:distances|Une foulée, deux foulées : les distances types.]]
+
 ## À l'entraînement
 On travaille d'abord avec des **barres au sol** et des **petits obstacles**, en **gymnastique**, à des distances confortables, puis on monte progressivement.
 

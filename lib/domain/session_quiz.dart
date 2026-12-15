@@ -12,6 +12,7 @@ class SessionQuiz {
     required List<Question> questions,
     this.estRevision = false,
     this.estDecouverte = false,
+    this.estExamen = false,
     this.periode,
     Map<int, List<int>> reponses = const {},
   }) : questions = List.unmodifiable(questions) {
@@ -45,6 +46,13 @@ class SessionQuiz {
   /// Quiz découverte, sans compte : toujours les mêmes questions, avec les
   /// mêmes réponses proposées. Il ne compte pas dans un quota.
   final bool estDecouverte;
+
+  /// Examen blanc : plus long, tous les domaines, corrigé seulement à la fin.
+  /// Il compte comme un quiz du mois.
+  final bool estExamen;
+
+  /// La correction s'affiche-t-elle après chaque réponse ?
+  bool get corrigeAuFurEtAMesure => !estExamen;
 
   /// Le quiz est-il décompté du quota du mois (à la première réponse) ?
   bool get compteDansLeQuota => !estRevision && !estDecouverte;
@@ -139,6 +147,7 @@ class SessionQuiz {
       termineLe: termineLe,
       bonnes: bonnes,
       total: questions.length,
+      examen: estExamen,
     );
   }
 

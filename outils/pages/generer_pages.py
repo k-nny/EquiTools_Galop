@@ -200,7 +200,7 @@ def page_confidentialite():
 <p>Cette page explique quelles informations sont utilisées lorsque tu visites {SITE.removeprefix("https://")} ou utilises l'application EquiTools - Galop. En bref : pas de publicité, pas de mesure d'audience, et le compte est facultatif.</p>
 
 <h2>1. Sans compte : tout reste sur ton appareil</h2>
-<p>Ta tranche d'âge (moins de 15 ans ou 15 ans et plus), le Galop choisi, ta progression (réponses données, quiz terminés) et ton calendrier de révision sont enregistrés uniquement sur ton appareil (stockage local du navigateur ou de l'application). Ils ne sont pas envoyés à un serveur. Si tu effaces les données du navigateur ou désinstalles l'application, ils disparaissent.</p>
+<p>Ta tranche d'âge (moins de 15 ans ou 15 ans et plus), le Galop choisi, ta progression (réponses données, quiz terminés), ton calendrier de révision, les fiches lues et tes favoris, les jours où tu as révisé, la date de ton examen si tu l'indiques et tes réglages d'affichage sont enregistrés uniquement sur ton appareil (stockage local du navigateur ou de l'application). Ils ne sont pas envoyés à un serveur. Si tu effaces les données du navigateur ou désinstalles l'application, ils disparaissent.</p>
 
 <h2>2. Avec un compte (facultatif)</h2>
 <p>L'adresse e-mail et le mot de passe sont gérés par <strong>Google Firebase Authentication</strong> (Google Ireland Limited) : le mot de passe est chiffré et nous n'y avons pas accès. L'adresse sert à te connecter, à vérifier ton compte et à réinitialiser ton mot de passe.</p>
@@ -212,6 +212,8 @@ def page_confidentialite():
 <li>les quiz commencés et pas encore terminés (liste des questions et réponses déjà données), pour que tu puisses les reprendre sur un autre appareil.</li>
 </ul>
 <p>Ces données sont propres à EquiTools - Galop : elles ne sont pas partagées avec les autres applications EquiTools, qui ont leurs propres comptes.</p>
+
+<p><strong>Statistiques anonymes des questions.</strong> Quand tu termines un quiz avec un compte, l'application envoie, pour chaque question, seulement « réussie » ou « ratée ». Le serveur ajoute ces résultats à un compteur par question (nombre de fois vue, nombre de fois ratée), <strong>sans enregistrer qui a répondu</strong>. Ces totaux servent à repérer les questions mal formulées ou trop difficiles.</p>
 
 <h2>3. Paiement</h2>
 <p>Les abonnements sont payés sur la page sécurisée de <strong>Stripe Payments Europe, Ltd.</strong> Nous ne voyons ni ne conservons ton numéro de carte. Stripe nous transmet seulement l'état de ton abonnement. Voir la <a href="https://stripe.com/fr/privacy">politique de confidentialité de Stripe</a> et nos <a href="conditions-de-vente.html">conditions de vente</a>.</p>
@@ -251,8 +253,8 @@ def page_cgv():
 <table>
 <tr><th>Offre</th><th>Quiz par Galop et par mois</th><th>Fiches de révision</th><th>Autres avantages</th></tr>
 <tr><td>Gratuit</td><td>1</td><td>5 par Galop</td><td>—</td></tr>
-<tr><td>Medium</td><td>3</td><td>12 par Galop</td><td>—</td></tr>
-<tr><td>Premium</td><td>illimités</td><td>toutes</td><td>révision du jour (les questions ratées reviennent à J+1, J+3, J+7 et J+15)</td></tr>
+<tr><td>Medium</td><td>3</td><td>12 par Galop</td><td>examen blanc de 30 questions (compte comme un quiz du mois)</td></tr>
+<tr><td>Premium</td><td>illimités</td><td>toutes</td><td>examen blanc ; révision du jour (les questions ratées reviennent à J+1, J+3, J+7 et J+15)</td></tr>
 </table>
 <p>Un quiz est décompté dès sa première réponse ; il peut ensuite être repris et terminé sur n'importe quel appareil connecté au compte. Les avantages sont ceux présentés sur l'écran « Les offres » de l'application au moment de la souscription.</p>
 
@@ -328,6 +330,23 @@ def page_contact():
 ''')
 
 
+def credits_photos():
+    chemin = os.path.join(RACINE, 'assets', 'photos', 'credits.json')
+    if not os.path.exists(chemin):
+        return ''
+    with open(chemin, encoding='utf-8') as f:
+        credits = json.load(f)
+    lignes = ''.join(
+        f'<li>{e(nom.removeprefix("photo-").replace("-", " "))} : <a href="{e(c["source"])}">{e(c["fichier"].removeprefix("File:"))}</a>, '
+        f'par {e(c["auteur"])}, licence <a href="{e(c["lien_licence"] or c["source"])}">{e(c["licence"])}</a></li>'
+        for nom, c in sorted(credits.items()))
+    return f'''
+<h2>Crédits photos</h2>
+<p>Les photos de l'application viennent de <a href="https://commons.wikimedia.org">Wikimedia Commons</a>, sous licence libre. Elles ont été redimensionnées ; les schémas sont dessinés pour l'application.</p>
+<ul>{lignes}</ul>
+'''
+
+
 def page_a_propos():
     return gabarit('a-propos.html', "À propos", "Pourquoi EquiTools - Galop existe et ce qu'il fait.", '''
 <h1>À propos d'EquiTools - Galop</h1>
@@ -337,14 +356,16 @@ def page_a_propos():
 <li>Des quiz de 20 questions par Galop, plus difficiles d'un Galop à l'autre, avec une correction expliquée à chaque réponse.</li>
 <li>Des questions variées : choix multiples, vrai ou faux, étapes à remettre dans l'ordre, questions sur une carrière avec toutes ses lettres, et figures de manège à dessiner au doigt.</li>
 <li>Des questions qui changent chaque semaine, pour ne jamais refaire deux fois le même quiz.</li>
-<li>Près de 150 fiches de révision complètes et plus de 550 questions écrites, pour pouvoir réviser sans les livres.</li>
+<li>Près de 150 fiches de révision complètes, illustrées de schémas et de photos, et près de 700 questions, pour pouvoir réviser sans les livres.</li>
+<li>Des questions sur schéma : toucher une partie du cheval, nommer un repère, reconnaître une robe, une marque, un obstacle ou un aplomb.</li>
+<li>Un examen blanc, un lexique de plus de 100 mots et un programme du jour jusqu'à la date de ton examen.</li>
 <li>Une progression par domaine (connaissance du cheval, soins, pratique à pied, pratique à cheval, connaissances générales).</li>
 </ul>
 <h2>Notre approche</h2>
 <p>Pas de publicité, pas de mesure d'audience. On peut essayer sans compte grâce au quiz découverte ; un compte gratuit donne accès aux vrais quiz et permet de reprendre un quiz sur un autre appareil. L'application est pensée pour le téléphone, celui qu'on a dans la poche à l'écurie.</p>
 <h2>Limites</h2>
 <p>EquiTools - Galop est une aide à la révision. Il ne remplace ni un enseignant ni le programme officiel de la Fédération française d'équitation, à laquelle l'application n'est pas affiliée. Les Galops se passent et se valident au club. Les questions sont relues progressivement : si tu repères une erreur, <a href="contact.html">dis-le nous</a>.</p>
-''')
+''' + credits_photos())
 
 
 # ---------------------------------------------------------------------------
@@ -355,7 +376,7 @@ def page_a_propos():
 def page_guide():
     corps = '''
 <h1>Guide d'utilisation</h1>
-<p class="sommaire"><a href="#commencer">Commencer</a> · <a href="#offres">Offres</a> · <a href="#quiz">Les quiz</a> · <a href="#questions">Types de questions</a> · <a href="#dessin">Dessiner une figure</a> · <a href="#fiches">Fiches</a> · <a href="#progression">Progression</a> · <a href="#compte">Compte</a> · <a href="#faq">Questions fréquentes</a></p>
+<p class="sommaire"><a href="#commencer">Commencer</a> · <a href="#offres">Offres</a> · <a href="#quiz">Les quiz</a> · <a href="#questions">Types de questions</a> · <a href="#dessin">Dessiner une figure</a> · <a href="#examen">Examen blanc</a> · <a href="#fiches">Fiches</a> · <a href="#objectif">Objectif et série</a> · <a href="#progression">Progression</a> · <a href="#affichage">Affichage et hors ligne</a> · <a href="#compte">Compte</a> · <a href="#faq">Questions fréquentes</a></p>
 
 <h2 id="commencer">Commencer</h2>
 <ol>
@@ -371,6 +392,7 @@ def page_guide():
 <tr><th></th><th>Gratuit</th><th>Medium</th><th>Premium</th></tr>
 <tr><td>Quiz par Galop et par mois</td><td>1</td><td>3</td><td>illimités</td></tr>
 <tr><td>Fiches par Galop</td><td>5</td><td>12</td><td>toutes</td></tr>
+<tr><td>Examen blanc</td><td>—</td><td>oui (compte comme un quiz)</td><td>oui</td></tr>
 <tr><td>Révision du jour</td><td>—</td><td>—</td><td>oui</td></tr>
 <tr><td>Prix</td><td>0 €</td><td>1,99 €/mois ou 19,90 €/an</td><td>3,99 €/mois ou 39,90 €/an</td></tr>
 </table>
@@ -393,6 +415,9 @@ def page_guide():
 <dt>Remettre dans l'ordre</dt><dd>Fais glisser les étapes (par exemple pour seller ou panser) dans le bon ordre, puis valide.</dd>
 <dt>Questions de carrière</dt><dd>Un schéma de carrière de 20 × 60 m avec toutes ses lettres (K V E S H, F P B R M, la ligne du milieu D L X I G). Une lettre est cachée ou un tracé est montré : retrouve la bonne lettre. Voir <a href="lettres-carriere.html">les lettres de la carrière</a>.</dd>
 <dt>Figures à dessiner</dt><dd>Trace la figure demandée au doigt sur la carrière. Voir ci-dessous.</dd>
+<dt>Touche le schéma</dt><dd>« Touche le garrot », « touche la fourchette »… Touche la bonne partie du cheval, du pied, de la selle ou du filet ; à la correction, la bonne zone s'affiche en vert.</dd>
+<dt>Nommer une partie</dt><dd>Un point « ? » est placé sur un schéma : choisis le nom de la partie marquée.</dd>
+<dt>Schémas et photos</dt><dd>Robes, marques blanches, obstacles, aplombs : reconnais ce que montre le dessin ou la photo. Les photos viennent de Wikimedia Commons, sous licence libre ; leur auteur est indiqué dessous.</dd>
 </dl>
 
 <h2 id="dessin">Dessiner une figure</h2>
@@ -403,12 +428,30 @@ def page_guide():
 </ol>
 <p>La précision compare ton trait au tracé attendu, point par point, du début à la fin : partir de la mauvaise lettre ou tourner à l'autre main donne donc un mauvais score, même si la forme est juste. À 1 m d'écart moyen ou moins, c'est 100 % ; la figure est réussie jusqu'à 2,5 m d'écart moyen (70 %) ; au-delà de 6 m, c'est 0 %. Un trait de moins d'un tiers de la longueur de la figure n'est pas noté. Les figures sont expliquées une par une dans <a href="figures.html">les figures de manège</a>.</p>
 
+<h2 id="examen">L'examen blanc (Medium et Premium)</h2>
+<p>30 questions de tous les domaines du programme, dans les proportions de l'examen, sans figure à dessiner. Contrairement aux quiz, <strong>la correction n'arrive qu'à la fin</strong>, comme le jour J : tu obtiens ta note sur 20 (réussi à partir de 12), le détail par domaine et la correction de chaque question. L'examen blanc compte comme un quiz du mois et se reprend s'il est interrompu.</p>
+
 <h2 id="fiches">Les fiches de révision</h2>
 <p>Chaque Galop a 21 ou 22 fiches, classées par domaine. Les fiches marquées d'un cadenas s'ouvrent avec une offre supérieure (5 fiches en Gratuit, 12 en Medium, toutes en Premium). Le sommaire de chaque Galop est sur la page <a href="galops.html">Les Galops</a>.</p>
-<p>Chaque fiche est organisée en parties, avec les mots importants en gras, les procédures en étapes numérotées, un encadré <strong>« À retenir »</strong> qui résume l'essentiel pour l'examen et, quand c'est utile, un encadré <strong>« Sécurité »</strong>. Les fiches reprennent tout ce que demandent les quiz : si tu te trompes à une question, la fiche du même sujet t'explique pourquoi.</p>
+<p>Chaque fiche est organisée en parties, avec les mots importants en gras, les procédures en étapes numérotées, un encadré <strong>« À retenir »</strong> qui résume l'essentiel pour l'examen et, quand c'est utile, un encadré <strong>« Sécurité »</strong>. Les fiches reprennent tout ce que demandent les quiz : si tu te trompes à une question, le bouton <strong>« Revoir la fiche »</strong> de la correction ouvre directement la fiche qui l'explique.</p>
+<ul>
+<li>Les fiches contiennent des <strong>schémas</strong> (parties du cheval, pied, selle, filet, robes, marques, obstacles, aplombs), des <strong>photos</strong> et la carrière avec ses lettres. Touche un schéma pour l'agrandir.</li>
+<li>Une fiche ouverte est marquée <strong>lue</strong> ; l'étoile l'ajoute à tes <strong>favoris</strong>. Les filtres « À lire » et « Favoris » t'aident à t'organiser.</li>
+<li>La <strong>loupe</strong> cherche un mot dans toutes les fiches des sept Galops et dans le lexique.</li>
+<li>Le <strong>lexique</strong> (menu ⋮) explique plus de 100 mots du vocabulaire équestre, avec le Galop où ils apparaissent.</li>
+</ul>
+
+<h2 id="objectif">Ton objectif et ta série</h2>
+<p>En haut de l'accueil, indique la <strong>date de ton examen</strong> : l'application affiche le compte à rebours (J-30…) et un <strong>programme du jour</strong> : la fiche à lire en priorité (dans le domaine où tu as le moins bon taux), le quiz du jour s'il t'en reste, et la révision du jour en Premium. Chaque jour où tu termines un quiz ou lis une fiche allonge ta <strong>série</strong> de jours de révision.</p>
 
 <h2 id="progression">Ta progression</h2>
-<p>« Ma progression » montre ton taux de bonnes réponses par domaine pour le Galop choisi, à partir de tes réponses récentes. Elle est enregistrée sur ton appareil.</p>
+<p>« Ma progression » montre ta série, tes jours de révision de la semaine, le nombre de fiches lues et ton taux de bonnes réponses par domaine pour le Galop choisi, à partir de tes réponses récentes. Elle est enregistrée sur ton appareil.</p>
+
+<h2 id="affichage">Affichage et hors ligne</h2>
+<ul>
+<li>Menu ⋮, « Affichage » : thème clair, sombre ou automatique (selon ton téléphone), et taille du texte.</li>
+<li>Une fois ouverte, l'application web garde ses fichiers : <strong>les fiches restent lisibles sans réseau</strong>. Les quiz, eux, ont besoin d'une connexion (ils sont comptés par le serveur).</li>
+</ul>
 
 <h2 id="compte">Ton compte</h2>
 <ul>
@@ -733,10 +776,22 @@ LEXIQUE = [
 
 
 def page_lexique():
-    entrees = ''.join(f'<dt>{e(mot)}</dt><dd>{definition}</dd>' for mot, definition in sorted(LEXIQUE, key=lambda x: x[0].lower()))
+    # Même lexique que dans l'application (assets/contenu/lexique.json).
+    chemin = os.path.join(RACINE, 'assets', 'contenu', 'lexique.json')
+    if os.path.exists(chemin):
+        with open(chemin, encoding='utf-8') as f:
+            mots = json.load(f)['mots']
+    else:
+        mots = [{'mot': m, 'definition': d} for m, d in LEXIQUE]
+
+    def entree(m):
+        galop = f' <small>(Galop {m["galop"]})</small>' if m.get('galop') else ''
+        return f'<dt>{e(m["mot"])}{galop}</dt><dd>{e(m["definition"])}</dd>'
+
+    entrees = ''.join(entree(m) for m in sorted(mots, key=lambda x: x['mot'].lower()))
     corps = f'''
 <h1>Lexique équestre</h1>
-<p>Les mots qu'on rencontre dans les questions et les fiches de révision, expliqués simplement. Les fiches de l'application vont plus loin, Galop par Galop (voir <a href="galops.html">les Galops</a>).</p>
+<p>Les mots qu'on rencontre dans les questions et les fiches de révision, expliqués simplement, avec le Galop où ils apparaissent. Les fiches de l'application vont plus loin, Galop par Galop (voir <a href="galops.html">les Galops</a>).</p>
 <dl class="lexique">{entrees}</dl>
 '''
     return gabarit('lexique.html', 'Lexique équestre', "Le vocabulaire équestre des Galops expliqué simplement : allures, aides, figures, carrière, soins.", corps)

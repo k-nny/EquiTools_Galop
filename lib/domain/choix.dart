@@ -24,7 +24,8 @@ List<int> choixAffiches(Question question, Random random, {int maximum = choixPa
       }
       return tous;
     case TypeQuestion.dessin:
-      return const []; // pas de réponses à choisir : on dessine.
+    case TypeQuestion.zone:
+      return const []; // pas de réponses à choisir : on dessine ou on touche.
     case TypeQuestion.qcm:
     case TypeQuestion.figure:
       final bonnes = question.bonneReponse.toSet();

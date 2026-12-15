@@ -52,6 +52,16 @@ service cloud.firestore {
       }
     }
 
+    // Statuts de relecture des questions et des fiches (un document par
+    // Galop) : lus par l'app, y compris sans compte, pour savoir ce qui est
+    // publié. Écrits seulement par le serveur (administration).
+    match /statuts_contenu/{galopId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // Statistiques anonymes des questions (stats_questions) : serveur seulement.
+
     // Tout le reste est fermé.
     match /{document=**} {
       allow read, write: if false;

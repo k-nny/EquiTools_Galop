@@ -22,7 +22,9 @@
       "difficulte": 1,
       "variantes": [
         "Comment appelle-t-on une robe noire avec de grandes plaques blanches nettes ?"
-      ]
+      ],
+      "fiche": "g2-fiche-robes",
+      "fiche_auto": true
     },
     {
       "id": "g2-robe-isabelle",
@@ -44,7 +46,9 @@
       "difficulte": 2,
       "variantes": [
         "Quelle robe a un corps beige ou jaune, avec les crins et le bas des membres noirs ?"
-      ]
+      ],
+      "fiche": "g2-fiche-robes",
+      "fiche_auto": true
     },
     {
       "id": "g2-robe-palomino",
@@ -63,7 +67,9 @@
         0
       ],
       "explication": "Le palomino a le corps couleur or et les crins clairs. L'alezan crins lavés a le corps roux, plus foncé.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-robes",
+      "fiche_auto": true
     },
     {
       "id": "g2-robe-rouan",
@@ -82,7 +88,9 @@
         0
       ],
       "explication": "Le rouan garde la tête et les extrémités plus foncées toute sa vie, contrairement au gris qui blanchit partout.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g2-fiche-robes",
+      "fiche_auto": true
     },
     {
       "id": "g2-liste",
@@ -104,7 +112,9 @@
       "difficulte": 1,
       "variantes": [
         "Comment s'appelle la marque blanche en bande le long du chanfrein ?"
-      ]
+      ],
+      "fiche": "g2-fiche-marques",
+      "fiche_auto": true
     },
     {
       "id": "g2-belle-face",
@@ -123,7 +133,9 @@
         0
       ],
       "explication": "La belle face est plus large que la liste et descend sur les côtés du chanfrein.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-marques",
+      "fiche_auto": true
     },
     {
       "id": "g2-ladre",
@@ -142,7 +154,9 @@
         0
       ],
       "explication": "Le ladre est une peau dépigmentée, plus sensible au soleil.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-marques",
+      "fiche_auto": true
     },
     {
       "id": "g2-balzane",
@@ -164,7 +178,9 @@
       "difficulte": 2,
       "variantes": [
         "Du blanc jusqu'au milieu du canon : quel nom donne-t-on à cette marque ?"
-      ]
+      ],
+      "fiche": "g2-fiche-marques",
+      "fiche_auto": true
     },
     {
       "id": "g2-oreilles",
@@ -202,7 +218,9 @@
         0
       ],
       "explication": "Le cheval se repose souvent sur trois membres en alternant les postérieurs. Une menace s'accompagne d'oreilles couchées et d'un membre levé vers quelqu'un.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-comportement",
+      "fiche_auto": true
     },
     {
       "id": "g2-angle-mort",
@@ -213,7 +231,9 @@
         1
       ],
       "explication": "Faux. Il a un angle mort devant et sous le nez : il bouge la tête ou recule pour voir, et utilise ses vibrisses et son odorat.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-sens",
+      "fiche_auto": true
     },
     {
       "id": "g2-vibrisses",
@@ -232,7 +252,9 @@
         0
       ],
       "explication": "Les vibrisses sont des poils tactiles : le cheval s'en sert pour percevoir ce qu'il ne voit pas sous son nez.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g2-fiche-sens",
+      "fiche_auto": true
     },
     {
       "id": "g2-lumiere",
@@ -251,7 +273,9 @@
         0
       ],
       "explication": "Le passage brusque de la lumière à l'ombre l'éblouit un moment : on lui laisse le temps.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g2-fiche-sens",
+      "fiche_auto": true
     },
     {
       "id": "g2-ordre-seller",
@@ -265,7 +289,9 @@
         "Mettre le filet"
       ],
       "explication": "On panse d'abord ; on selle ; on sangle progressivement ; le filet se met en dernier, juste avant de partir.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-seller",
+      "fiche_auto": true
     },
     {
       "id": "g2-lever-pied",
@@ -287,7 +313,9 @@
       "difficulte": 2,
       "variantes": [
         "Où se place-t-on pour demander un antérieur en sécurité ?"
-      ]
+      ],
+      "fiche": "g2-fiche-pieds",
+      "fiche_auto": true
     },
     {
       "id": "g2-fourchette-noire",
@@ -306,7 +334,9 @@
         0
       ],
       "explication": "Une fourchette pourrie (souvent liée à une litière humide) doit être signalée : elle se soigne vite si on la traite tôt.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-pieds",
+      "fiche_auto": true
     },
     {
       "id": "g2-pansage-but",
@@ -325,7 +355,9 @@
         0
       ],
       "explication": "C'est un moment pour inspecter tout le corps et les membres avant le travail.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g2-fiche-pansage",
+      "fiche_auto": true
     },
     {
       "id": "g2-filet-muserolle",
@@ -347,7 +379,9 @@
       "difficulte": 1,
       "variantes": [
         "Quelle partie du filet passe autour du nez du cheval ?"
-      ]
+      ],
+      "fiche": "g2-fiche-filet",
+      "fiche_auto": true
     },
     {
       "id": "g2-sous-gorge",
@@ -369,7 +403,9 @@
       "difficulte": 2,
       "variantes": [
         "Quel espace laisse-t-on entre la sous-gorge et la ganache ?"
-      ]
+      ],
+      "fiche": "g2-fiche-filet",
+      "fiche_auto": true
     },
     {
       "id": "g2-mors-plis",
@@ -391,7 +427,9 @@
       "difficulte": 2,
       "variantes": [
         "À quoi reconnaît-on un mors de filet réglé à la bonne hauteur ?"
-      ]
+      ],
+      "fiche": "g2-fiche-filet",
+      "fiche_auto": true
     },
     {
       "id": "g2-selle-pommeau",
@@ -413,7 +451,9 @@
       "difficulte": 1,
       "variantes": [
         "Quel est le nom de l'avant relevé de la selle ?"
-      ]
+      ],
+      "fiche": "g2-fiche-selle",
+      "fiche_auto": true
     },
     {
       "id": "g2-panneaux",
@@ -432,7 +472,9 @@
         0
       ],
       "explication": "Les panneaux répartissent le poids sur les muscles du dos, de part et d'autre de la colonne.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-selle",
+      "fiche_auto": true
     },
     {
       "id": "g2-selle-garrot",
@@ -451,7 +493,9 @@
         0
       ],
       "explication": "On doit pouvoir passer quelques doigts entre l'arcade et le garrot ; la selle se pose en arrière de l'épaule.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-selle",
+      "fiche_auto": true
     },
     {
       "id": "g2-transition",
@@ -470,7 +514,9 @@
         0
       ],
       "explication": "Descendante : vers une allure plus lente. Montante : vers une allure plus rapide.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g2-fiche-transitions",
+      "fiche_auto": true
     },
     {
       "id": "g2-volte",
@@ -492,7 +538,9 @@
       "difficulte": 2,
       "variantes": [
         "Quel diamètre peut avoir une volte ?"
-      ]
+      ],
+      "fiche": "g2-fiche-figures",
+      "fiche_auto": true
     },
     {
       "id": "g2-cercle",
@@ -533,7 +581,9 @@
       "difficulte": 2,
       "variantes": [
         "De quoi se compose une demi-volte ?"
-      ]
+      ],
+      "fiche": "g2-fiche-figures",
+      "fiche_auto": true
     },
     {
       "id": "g2-demi-volte-renversee",
@@ -566,7 +616,9 @@
       "difficulte": 2,
       "variantes": [
         "Que fait-on quand on « double dans la largeur » ?"
-      ]
+      ],
+      "fiche": "g2-fiche-figures",
+      "fiche_auto": true
     },
     {
       "id": "g2-diagonal-trot",
@@ -588,7 +640,9 @@
       "difficulte": 3,
       "variantes": [
         "Sur le bon diagonal au trot enlevé, à quel moment le cavalier s'assoit-il ?"
-      ]
+      ],
+      "fiche": "g2-fiche-trot-enleve",
+      "fiche_auto": true
     },
     {
       "id": "g2-changer-diagonal",
@@ -610,7 +664,9 @@
       "difficulte": 2,
       "variantes": [
         "Que fait-on pour changer de diagonal au trot enlevé ?"
-      ]
+      ],
+      "fiche": "g2-fiche-trot-enleve",
+      "fiche_auto": true
     },
     {
       "id": "g2-equilibre",
@@ -632,7 +688,9 @@
       "difficulte": 2,
       "variantes": [
         "Quelle est la position d'équilibre pour sauter ?"
-      ]
+      ],
+      "fiche": "g2-fiche-obstacle",
+      "fiche_auto": true
     },
     {
       "id": "g2-abord",
@@ -651,7 +709,9 @@
         0
       ],
       "explication": "Le regard au-delà de l'obstacle aide à garder la direction et l'équilibre.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-obstacle",
+      "fiche_auto": true
     },
     {
       "id": "g2-tirer-saut",
@@ -662,7 +722,9 @@
         1
       ],
       "explication": "Faux. Les mains avancent pour laisser l'encolure s'étendre ; tirer gêne le cheval et peut provoquer une faute ou un refus.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g2-fiche-obstacle",
+      "fiche_auto": true
     },
     {
       "id": "g2-ffe-licence",
@@ -673,7 +735,9 @@
         0
       ],
       "explication": "Vrai. Les Galops sont enregistrés sur la licence fédérale du cavalier.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g2-fiche-galop-cavalier",
+      "fiche_auto": true
     },
     {
       "id": "g2-reprise-regle",
@@ -692,7 +756,9 @@
         0
       ],
       "explication": "La piste revient à l'allure la plus rapide ; le cavalier plus lent se décale vers l'intérieur.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-circulation",
+      "fiche_auto": true
     },
     {
       "id": "g2-isabelle-palomino",
@@ -1452,6 +1518,1393 @@
       ],
       "explication": "Les rênes sur l'encolure permettent de garder le cheval pendant qu'on change de matériel.",
       "difficulte": 3
+    },
+    {
+      "id": "g2-sch-photo-isabelle",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "D’après cette photo, quelle est la robe de ce cheval ?",
+      "choix": [
+        "Isabelle",
+        "Palomino",
+        "Souris",
+        "Bai",
+        "Alezan",
+        "Café au lait"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Isabelle : corps jaune sable, crins et extrémités noirs, souvent une raie de mulet sur le dos.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "photo-robe-isabelle"
+      },
+      "fiche": "g2-fiche-robes"
+    },
+    {
+      "id": "g2-sch-photo-palomino",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "D’après cette photo, quelle est la robe de ce cheval ?",
+      "choix": [
+        "Palomino",
+        "Isabelle",
+        "Alezan",
+        "Café au lait",
+        "Crème",
+        "Aubère"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Palomino : corps doré, crins blancs ou très clairs, sans extrémités noires.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "photo-robe-palomino"
+      },
+      "fiche": "g2-fiche-robes"
+    },
+    {
+      "id": "g2-sch-robe-alezan-brule",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle est la robe de ce cheval ?",
+      "choix": [
+        "Alezan brûlé",
+        "Bai brun",
+        "Alezan",
+        "Bai",
+        "Noir",
+        "Aubère"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Alezan brûlé : un alezan très foncé, couleur chocolat, crins de la même teinte que le corps.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "robe-alezan-brule"
+      },
+      "fiche": "g2-fiche-robes"
+    },
+    {
+      "id": "g2-sch-robe-bai-brun",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle est la robe de ce cheval ?",
+      "choix": [
+        "Bai brun",
+        "Noir",
+        "Alezan brûlé",
+        "Bai",
+        "Souris",
+        "Gris foncé"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Bai brun : corps presque noir mais plus clair au museau et aux flancs, extrémités noires.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "robe-bai-brun"
+      },
+      "fiche": "g2-fiche-robes"
+    },
+    {
+      "id": "g2-sch-robe-gris-fonce",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle est la robe de ce cheval ?",
+      "choix": [
+        "Gris foncé",
+        "Souris",
+        "Rouan",
+        "Noir",
+        "Gris",
+        "Aubère"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Gris foncé : beaucoup de poils noirs mêlés aux blancs ; le cheval s’éclaircira en vieillissant.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "robe-gris-fonce"
+      },
+      "fiche": "g2-fiche-robes"
+    },
+    {
+      "id": "g2-sch-robe-isabelle",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle est la robe de ce cheval ?",
+      "choix": [
+        "Isabelle",
+        "Palomino",
+        "Souris",
+        "Bai",
+        "Alezan",
+        "Café au lait"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Isabelle : corps jaune sable, crins et extrémités noirs, souvent une raie de mulet sur le dos.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "robe-isabelle"
+      },
+      "fiche": "g2-fiche-robes"
+    },
+    {
+      "id": "g2-sch-robe-palomino",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle est la robe de ce cheval ?",
+      "choix": [
+        "Palomino",
+        "Isabelle",
+        "Alezan",
+        "Café au lait",
+        "Crème",
+        "Aubère"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Palomino : corps doré, crins blancs ou très clairs, sans extrémités noires.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "robe-palomino"
+      },
+      "fiche": "g2-fiche-robes"
+    },
+    {
+      "id": "g2-sch-robe-souris",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle est la robe de ce cheval ?",
+      "choix": [
+        "Souris",
+        "Gris",
+        "Isabelle",
+        "Rouan",
+        "Gris foncé",
+        "Bai brun"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Souris : corps gris cendré uniforme (sans poils blancs mêlés), crins et extrémités noirs, raie de mulet fréquente.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "robe-souris"
+      },
+      "fiche": "g2-fiche-robes"
+    },
+    {
+      "id": "g2-sch-robe-pie-noir",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle est la robe de ce cheval ?",
+      "choix": [
+        "Pie noir",
+        "Pie bai",
+        "Pie alezan",
+        "Appaloosa",
+        "Gris",
+        "Rouan"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Pie noir : grandes plaques blanches et noires bien délimitées.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "robe-pie-noir"
+      },
+      "fiche": "g2-fiche-robes"
+    },
+    {
+      "id": "g2-sch-robe-pie-alezan",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle est la robe de ce cheval ?",
+      "choix": [
+        "Pie alezan",
+        "Pie bai",
+        "Pie noir",
+        "Aubère",
+        "Alezan",
+        "Palomino"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Pie alezan : grandes plaques blanches et alezanes, crins alezans ou blancs.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "robe-pie-alezan"
+      },
+      "fiche": "g2-fiche-robes"
+    },
+    {
+      "id": "g2-sch-robe-pie-bai",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle est la robe de ce cheval ?",
+      "choix": [
+        "Pie bai",
+        "Pie noir",
+        "Pie alezan",
+        "Rouan",
+        "Bai",
+        "Isabelle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Pie bai : plaques blanches sur une robe baie (crins et extrémités noirs hors des plaques blanches).",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "robe-pie-bai"
+      },
+      "fiche": "g2-fiche-robes"
+    },
+    {
+      "id": "g2-sch-marque-etoile",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle marque blanche porte ce cheval ?",
+      "choix": [
+        "Une étoile",
+        "Une liste",
+        "Une belle face",
+        "Un ladre",
+        "Une pelote",
+        "Un épi"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une petite tache blanche sur le front, entre les yeux : c’est une étoile.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "marque-etoile"
+      },
+      "fiche": "g2-fiche-marques"
+    },
+    {
+      "id": "g2-sch-marque-liste",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle marque blanche porte ce cheval ?",
+      "choix": [
+        "Une liste",
+        "Une belle face",
+        "Une étoile",
+        "Un ladre",
+        "Une balzane",
+        "Une raie de mulet"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une bande blanche étroite qui descend le long du chanfrein : c’est une liste.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "marque-liste"
+      },
+      "fiche": "g2-fiche-marques"
+    },
+    {
+      "id": "g2-sch-marque-belle-face",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle marque blanche porte ce cheval ?",
+      "choix": [
+        "Une belle face",
+        "Une liste",
+        "Une étoile",
+        "Un ladre",
+        "Une liste large",
+        "Un épi"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le blanc couvre largement le front et le chanfrein, jusque sur les côtés de la tête : c’est une belle face.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "marque-belle-face"
+      },
+      "fiche": "g2-fiche-marques"
+    },
+    {
+      "id": "g2-sch-marque-ladre",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle marque blanche porte ce cheval ?",
+      "choix": [
+        "Du ladre au bout du nez",
+        "Une liste",
+        "Une étoile au museau",
+        "Une balzane",
+        "Du blanc de pelage",
+        "Une pelote au nez"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le ladre est une peau rose, sans pigment, autour des naseaux ou de la bouche.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "marque-ladre"
+      },
+      "fiche": "g2-fiche-marques"
+    },
+    {
+      "id": "g2-sch-marque-principe",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle marque blanche porte ce cheval ?",
+      "choix": [
+        "Un principe de balzane",
+        "Une balzane",
+        "Une balzane haut-chaussée",
+        "Une liste",
+        "Un ladre",
+        "Une couronne grise"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un liseré blanc qui ne dépasse pas la couronne, juste au-dessus du sabot : c’est un principe de balzane.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "marque-principe"
+      },
+      "fiche": "g2-fiche-marques"
+    },
+    {
+      "id": "g2-sch-marque-balzane",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle marque blanche porte ce cheval ?",
+      "choix": [
+        "Une balzane",
+        "Un principe de balzane",
+        "Une balzane haut-chaussée",
+        "Une balzane chaussée",
+        "Un ladre",
+        "Une liste"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le blanc monte au-dessus de la couronne mais reste sous le milieu du canon : c’est une balzane.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "marque-balzane"
+      },
+      "fiche": "g2-fiche-marques"
+    },
+    {
+      "id": "g2-sch-marque-haut-chaussee",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle marque blanche porte ce cheval ?",
+      "choix": [
+        "Une balzane haut-chaussée",
+        "Une balzane",
+        "Un principe de balzane",
+        "Une balzane simple",
+        "Une belle face",
+        "Une liste"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le blanc dépasse le milieu du canon et monte jusqu’au jarret : la balzane est haut-chaussée.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "marque-haut-chaussee"
+      },
+      "fiche": "g2-fiche-marques"
+    },
+    {
+      "id": "g2-sch-zone-filet-tetiere",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Touche la têtière sur le schéma.",
+      "choix": [
+        "Têtière",
+        "Montant",
+        "Sous-gorge",
+        "Muserolle",
+        "Mors",
+        "Rênes"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La têtière passe derrière les oreilles, sur la nuque, et tient tout le filet.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "filet"
+      },
+      "zones": [
+        [
+          0.5029,
+          0.2588,
+          0.06
+        ],
+        [
+          0.4171,
+          0.6059,
+          0.06
+        ],
+        [
+          0.56,
+          0.4882,
+          0.06
+        ],
+        [
+          0.3143,
+          0.7471,
+          0.06
+        ],
+        [
+          0.2857,
+          0.8059,
+          0.06
+        ],
+        [
+          0.6,
+          0.8706,
+          0.06
+        ]
+      ],
+      "fiche": "g2-fiche-filet"
+    },
+    {
+      "id": "g2-sch-zone-filet-montant",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Touche le montant sur le schéma.",
+      "choix": [
+        "Têtière",
+        "Montant",
+        "Sous-gorge",
+        "Muserolle",
+        "Mors",
+        "Rênes"
+      ],
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Les montants descendent de chaque côté de la tête et portent le mors.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "filet"
+      },
+      "zones": [
+        [
+          0.5029,
+          0.2588,
+          0.06
+        ],
+        [
+          0.4171,
+          0.6059,
+          0.06
+        ],
+        [
+          0.56,
+          0.4882,
+          0.06
+        ],
+        [
+          0.3143,
+          0.7471,
+          0.06
+        ],
+        [
+          0.2857,
+          0.8059,
+          0.06
+        ],
+        [
+          0.6,
+          0.8706,
+          0.06
+        ]
+      ],
+      "fiche": "g2-fiche-filet"
+    },
+    {
+      "id": "g2-sch-zone-filet-sous-gorge",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Touche la sous-gorge sur le schéma.",
+      "choix": [
+        "Têtière",
+        "Montant",
+        "Sous-gorge",
+        "Muserolle",
+        "Mors",
+        "Rênes"
+      ],
+      "bonne_reponse": [
+        2
+      ],
+      "explication": "La sous-gorge passe sous la gorge ; on doit pouvoir y glisser le poing.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "filet"
+      },
+      "zones": [
+        [
+          0.5029,
+          0.2588,
+          0.06
+        ],
+        [
+          0.4171,
+          0.6059,
+          0.06
+        ],
+        [
+          0.56,
+          0.4882,
+          0.06
+        ],
+        [
+          0.3143,
+          0.7471,
+          0.06
+        ],
+        [
+          0.2857,
+          0.8059,
+          0.06
+        ],
+        [
+          0.6,
+          0.8706,
+          0.06
+        ]
+      ],
+      "fiche": "g2-fiche-filet"
+    },
+    {
+      "id": "g2-sch-zone-filet-muserolle",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Touche la muserolle sur le schéma.",
+      "choix": [
+        "Têtière",
+        "Montant",
+        "Sous-gorge",
+        "Muserolle",
+        "Mors",
+        "Rênes"
+      ],
+      "bonne_reponse": [
+        3
+      ],
+      "explication": "La muserolle fait le tour du nez ; on doit pouvoir y glisser deux doigts.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "filet"
+      },
+      "zones": [
+        [
+          0.5029,
+          0.2588,
+          0.06
+        ],
+        [
+          0.4171,
+          0.6059,
+          0.06
+        ],
+        [
+          0.56,
+          0.4882,
+          0.06
+        ],
+        [
+          0.3143,
+          0.7471,
+          0.06
+        ],
+        [
+          0.2857,
+          0.8059,
+          0.06
+        ],
+        [
+          0.6,
+          0.8706,
+          0.06
+        ]
+      ],
+      "fiche": "g2-fiche-filet"
+    },
+    {
+      "id": "g2-sch-zone-filet-mors",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Touche le mors sur le schéma.",
+      "choix": [
+        "Têtière",
+        "Montant",
+        "Sous-gorge",
+        "Muserolle",
+        "Mors",
+        "Rênes"
+      ],
+      "bonne_reponse": [
+        4
+      ],
+      "explication": "Le mors est la pièce de métal placée dans la bouche, sur les barres.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "filet"
+      },
+      "zones": [
+        [
+          0.5029,
+          0.2588,
+          0.06
+        ],
+        [
+          0.4171,
+          0.6059,
+          0.06
+        ],
+        [
+          0.56,
+          0.4882,
+          0.06
+        ],
+        [
+          0.3143,
+          0.7471,
+          0.06
+        ],
+        [
+          0.2857,
+          0.8059,
+          0.06
+        ],
+        [
+          0.6,
+          0.8706,
+          0.06
+        ]
+      ],
+      "fiche": "g2-fiche-filet"
+    },
+    {
+      "id": "g2-sch-zone-filet-renes",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Touche les rênes sur le schéma.",
+      "choix": [
+        "Têtière",
+        "Montant",
+        "Sous-gorge",
+        "Muserolle",
+        "Mors",
+        "Rênes"
+      ],
+      "bonne_reponse": [
+        5
+      ],
+      "explication": "Les rênes relient le mors aux mains du cavalier.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "filet"
+      },
+      "zones": [
+        [
+          0.5029,
+          0.2588,
+          0.06
+        ],
+        [
+          0.4171,
+          0.6059,
+          0.06
+        ],
+        [
+          0.56,
+          0.4882,
+          0.06
+        ],
+        [
+          0.3143,
+          0.7471,
+          0.06
+        ],
+        [
+          0.2857,
+          0.8059,
+          0.06
+        ],
+        [
+          0.6,
+          0.8706,
+          0.06
+        ]
+      ],
+      "fiche": "g2-fiche-filet"
+    },
+    {
+      "id": "g2-sch-nom-filet-frontal",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Sur ce filet, comment s’appelle la pièce marquée d’un « ? » ?",
+      "choix": [
+        "Frontal",
+        "Têtière",
+        "Montant",
+        "Sous-gorge",
+        "Muserolle",
+        "Mors"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le frontal passe sur le front, devant les oreilles, et empêche la têtière de glisser vers l’arrière.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "filet",
+        "repere": [
+          0.4457,
+          0.2882
+        ]
+      },
+      "fiche": "g2-fiche-filet"
+    },
+    {
+      "id": "g2-sch-nom-filet-sous-gorge",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Sur ce filet, comment s’appelle la pièce marquée d’un « ? » ?",
+      "choix": [
+        "Sous-gorge",
+        "Têtière",
+        "Frontal",
+        "Montant",
+        "Muserolle",
+        "Mors"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La sous-gorge passe sous la gorge ; on doit pouvoir y glisser le poing.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "filet",
+        "repere": [
+          0.56,
+          0.4882
+        ]
+      },
+      "fiche": "g2-fiche-filet"
+    },
+    {
+      "id": "g2-sch-nom-filet-muserolle",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Sur ce filet, comment s’appelle la pièce marquée d’un « ? » ?",
+      "choix": [
+        "Muserolle",
+        "Têtière",
+        "Frontal",
+        "Montant",
+        "Sous-gorge",
+        "Mors"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La muserolle fait le tour du nez ; on doit pouvoir y glisser deux doigts.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "filet",
+        "repere": [
+          0.3143,
+          0.7471
+        ]
+      },
+      "fiche": "g2-fiche-filet"
+    },
+    {
+      "id": "g2-sch-nom-filet-montant",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Sur ce filet, comment s’appelle la pièce marquée d’un « ? » ?",
+      "choix": [
+        "Montant",
+        "Têtière",
+        "Frontal",
+        "Sous-gorge",
+        "Muserolle",
+        "Mors"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les montants descendent de chaque côté de la tête et portent le mors.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "filet",
+        "repere": [
+          0.4171,
+          0.6059
+        ]
+      },
+      "fiche": "g2-fiche-filet"
+    },
+    {
+      "id": "g2-sch-zone-selle-pommeau",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Touche le pommeau sur le schéma.",
+      "choix": [
+        "Pommeau",
+        "Siège",
+        "Troussequin",
+        "Quartier",
+        "Étrier",
+        "Sangle",
+        "Tapis"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le pommeau est l’avant relevé de la selle, au-dessus du garrot.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "selle"
+      },
+      "zones": [
+        [
+          0.2686,
+          0.2031,
+          0.07
+        ],
+        [
+          0.5286,
+          0.3375,
+          0.07
+        ],
+        [
+          0.8,
+          0.2031,
+          0.07
+        ],
+        [
+          0.4286,
+          0.5938,
+          0.07
+        ],
+        [
+          0.4,
+          0.9062,
+          0.07
+        ],
+        [
+          0.5029,
+          0.875,
+          0.07
+        ],
+        [
+          0.8286,
+          0.5312,
+          0.07
+        ]
+      ],
+      "fiche": "g2-fiche-selle"
+    },
+    {
+      "id": "g2-sch-zone-selle-siege",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Touche le siège sur le schéma.",
+      "choix": [
+        "Pommeau",
+        "Siège",
+        "Troussequin",
+        "Quartier",
+        "Étrier",
+        "Sangle",
+        "Tapis"
+      ],
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Le siège est le creux de la selle où s’assoit le cavalier.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "selle"
+      },
+      "zones": [
+        [
+          0.2686,
+          0.2031,
+          0.07
+        ],
+        [
+          0.5286,
+          0.3375,
+          0.07
+        ],
+        [
+          0.8,
+          0.2031,
+          0.07
+        ],
+        [
+          0.4286,
+          0.5938,
+          0.07
+        ],
+        [
+          0.4,
+          0.9062,
+          0.07
+        ],
+        [
+          0.5029,
+          0.875,
+          0.07
+        ],
+        [
+          0.8286,
+          0.5312,
+          0.07
+        ]
+      ],
+      "fiche": "g2-fiche-selle"
+    },
+    {
+      "id": "g2-sch-zone-selle-troussequin",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Touche le troussequin sur le schéma.",
+      "choix": [
+        "Pommeau",
+        "Siège",
+        "Troussequin",
+        "Quartier",
+        "Étrier",
+        "Sangle",
+        "Tapis"
+      ],
+      "bonne_reponse": [
+        2
+      ],
+      "explication": "Le troussequin est l’arrière relevé de la selle.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "selle"
+      },
+      "zones": [
+        [
+          0.2686,
+          0.2031,
+          0.07
+        ],
+        [
+          0.5286,
+          0.3375,
+          0.07
+        ],
+        [
+          0.8,
+          0.2031,
+          0.07
+        ],
+        [
+          0.4286,
+          0.5938,
+          0.07
+        ],
+        [
+          0.4,
+          0.9062,
+          0.07
+        ],
+        [
+          0.5029,
+          0.875,
+          0.07
+        ],
+        [
+          0.8286,
+          0.5312,
+          0.07
+        ]
+      ],
+      "fiche": "g2-fiche-selle"
+    },
+    {
+      "id": "g2-sch-zone-selle-quartier-selle",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Touche le quartier sur le schéma.",
+      "choix": [
+        "Pommeau",
+        "Siège",
+        "Troussequin",
+        "Quartier",
+        "Étrier",
+        "Sangle",
+        "Tapis"
+      ],
+      "bonne_reponse": [
+        3
+      ],
+      "explication": "Le quartier est le grand rabat de cuir où repose la jambe du cavalier.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "selle"
+      },
+      "zones": [
+        [
+          0.2686,
+          0.2031,
+          0.07
+        ],
+        [
+          0.5286,
+          0.3375,
+          0.07
+        ],
+        [
+          0.8,
+          0.2031,
+          0.07
+        ],
+        [
+          0.4286,
+          0.5938,
+          0.07
+        ],
+        [
+          0.4,
+          0.9062,
+          0.07
+        ],
+        [
+          0.5029,
+          0.875,
+          0.07
+        ],
+        [
+          0.8286,
+          0.5312,
+          0.07
+        ]
+      ],
+      "fiche": "g2-fiche-selle"
+    },
+    {
+      "id": "g2-sch-zone-selle-etrier",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Touche l’étrier sur le schéma.",
+      "choix": [
+        "Pommeau",
+        "Siège",
+        "Troussequin",
+        "Quartier",
+        "Étrier",
+        "Sangle",
+        "Tapis"
+      ],
+      "bonne_reponse": [
+        4
+      ],
+      "explication": "L’étrier est l’anneau de métal où le cavalier pose le pied.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "selle"
+      },
+      "zones": [
+        [
+          0.2686,
+          0.2031,
+          0.07
+        ],
+        [
+          0.5286,
+          0.3375,
+          0.07
+        ],
+        [
+          0.8,
+          0.2031,
+          0.07
+        ],
+        [
+          0.4286,
+          0.5938,
+          0.07
+        ],
+        [
+          0.4,
+          0.9062,
+          0.07
+        ],
+        [
+          0.5029,
+          0.875,
+          0.07
+        ],
+        [
+          0.8286,
+          0.5312,
+          0.07
+        ]
+      ],
+      "fiche": "g2-fiche-selle"
+    },
+    {
+      "id": "g2-sch-zone-selle-sangle",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Touche la sangle sur le schéma.",
+      "choix": [
+        "Pommeau",
+        "Siège",
+        "Troussequin",
+        "Quartier",
+        "Étrier",
+        "Sangle",
+        "Tapis"
+      ],
+      "bonne_reponse": [
+        5
+      ],
+      "explication": "La sangle passe sous le ventre et tient la selle en place.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "selle"
+      },
+      "zones": [
+        [
+          0.2686,
+          0.2031,
+          0.07
+        ],
+        [
+          0.5286,
+          0.3375,
+          0.07
+        ],
+        [
+          0.8,
+          0.2031,
+          0.07
+        ],
+        [
+          0.4286,
+          0.5938,
+          0.07
+        ],
+        [
+          0.4,
+          0.9062,
+          0.07
+        ],
+        [
+          0.5029,
+          0.875,
+          0.07
+        ],
+        [
+          0.8286,
+          0.5312,
+          0.07
+        ]
+      ],
+      "fiche": "g2-fiche-selle"
+    },
+    {
+      "id": "g2-sch-zone-selle-tapis",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Touche le tapis sur le schéma.",
+      "choix": [
+        "Pommeau",
+        "Siège",
+        "Troussequin",
+        "Quartier",
+        "Étrier",
+        "Sangle",
+        "Tapis"
+      ],
+      "bonne_reponse": [
+        6
+      ],
+      "explication": "Le tapis protège le dos du cheval sous la selle.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "selle"
+      },
+      "zones": [
+        [
+          0.2686,
+          0.2031,
+          0.07
+        ],
+        [
+          0.5286,
+          0.3375,
+          0.07
+        ],
+        [
+          0.8,
+          0.2031,
+          0.07
+        ],
+        [
+          0.4286,
+          0.5938,
+          0.07
+        ],
+        [
+          0.4,
+          0.9062,
+          0.07
+        ],
+        [
+          0.5029,
+          0.875,
+          0.07
+        ],
+        [
+          0.8286,
+          0.5312,
+          0.07
+        ]
+      ],
+      "fiche": "g2-fiche-selle"
+    },
+    {
+      "id": "g2-sch-nom-selle-pommeau",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette selle, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Pommeau",
+        "Siège",
+        "Troussequin",
+        "Quartier",
+        "Étrier",
+        "Sangle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le pommeau est l’avant relevé de la selle, au-dessus du garrot.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "selle",
+        "repere": [
+          0.2686,
+          0.2031
+        ]
+      },
+      "fiche": "g2-fiche-selle"
+    },
+    {
+      "id": "g2-sch-nom-selle-troussequin",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette selle, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Troussequin",
+        "Pommeau",
+        "Siège",
+        "Quartier",
+        "Étrier",
+        "Sangle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le troussequin est l’arrière relevé de la selle.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "selle",
+        "repere": [
+          0.8,
+          0.2031
+        ]
+      },
+      "fiche": "g2-fiche-selle"
+    },
+    {
+      "id": "g2-sch-nom-selle-quartier-selle",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette selle, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Quartier",
+        "Pommeau",
+        "Siège",
+        "Troussequin",
+        "Étrier",
+        "Sangle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le quartier est le grand rabat de cuir où repose la jambe du cavalier.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "selle",
+        "repere": [
+          0.4286,
+          0.5938
+        ]
+      },
+      "fiche": "g2-fiche-selle"
+    },
+    {
+      "id": "g2-sch-nom-selle-siege",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette selle, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Siège",
+        "Pommeau",
+        "Troussequin",
+        "Quartier",
+        "Étrier",
+        "Sangle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le siège est le creux de la selle où s’assoit le cavalier.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "selle",
+        "repere": [
+          0.5286,
+          0.3375
+        ]
+      },
+      "fiche": "g2-fiche-selle"
     }
   ],
   "fiches": [
@@ -1467,14 +2920,14 @@
       "domaine": "connaissance_cheval",
       "titre": "Les robes : pie, isabelle et les autres",
       "rang": 2,
-      "contenu": "Au Galop 2, on reconnaît plus de robes qu'au Galop 1. La méthode ne change pas : on regarde **la couleur du corps**, puis **celle des crins**, puis **celle du bas des membres**.\n\n## Les robes simples, rappel\n- **Alezan** : corps et crins roux, jamais de noir.\n- **Bai** : corps brun-roux, crins et bas des membres noirs.\n- **Noir** : tout noir, sans reflet roux.\n- **Gris** : poils blancs et foncés mélangés, il blanchit avec l'âge.\n\n## Les robes « diluées »\n- **Isabelle** : corps **jaune ou beige**, **crins et bas des membres noirs**. C'est un bai éclairci. Une raie noire le long du dos (la raie de mulet) est fréquente.\n- **Palomino** : corps **doré**, **crins blanc crème**. C'est un alezan éclairci.\n- **Souris** : corps gris-brun uniforme, crins et extrémités noirs.\n\n## Les robes à taches\n- **Pie** : de **grandes plaques blanches nettes** sur une autre couleur. On précise toujours la couleur des taches : **pie noir**, **pie alezan**, **pie bai**. Grandes plaques blanches sur du noir = pie noir.\n- **Appaloosa** (ou tacheté) : petites taches sur un fond blanc, ou blanc sur fond foncé.\n\n## Le rouan\n**Poils blancs mêlés** à une robe colorée sur le **corps**, alors que **la tête et les membres restent foncés**. Contrairement au gris, le rouan ne blanchit pas avec l'âge. On distingue le rouan bai, l'aubère (rouan alezan) et le rouan noir.\n\n## Ne pas confondre\n- **Isabelle ou palomino ?** Les crins : noirs chez l'isabelle, crème chez le palomino.\n- **Rouan ou gris ?** Le gris blanchit partout, tête comprise, et avec l'âge. Le rouan garde la tête foncée.\n- **Pie ou balzanes ?** Les balzanes sont des marques blanches en bas des membres ; le pie a des plaques sur le corps.\n\n> - Isabelle : corps beige, crins noirs.\n> - Palomino : corps doré, crins crème.\n> - Pie : grandes plaques blanches, on précise la couleur (pie noir…).\n> - Rouan : poils blancs mêlés, tête et membres foncés."
+      "contenu": "Au Galop 2, on reconnaît plus de robes qu'au Galop 1. La méthode ne change pas : on regarde **la couleur du corps**, puis **celle des crins**, puis **celle du bas des membres**.\n\n## Les robes simples, rappel\n- **Alezan** : corps et crins roux, jamais de noir.\n- **Bai** : corps brun-roux, crins et bas des membres noirs.\n- **Noir** : tout noir, sans reflet roux.\n- **Gris** : poils blancs et foncés mélangés, il blanchit avec l'âge.\n\n[[schema:robe-alezan-brule|Alezan brûlé : un alezan très foncé.]]\n\n[[schema:robe-bai-brun|Bai brun : presque noir, mais extrémités noires et museau plus clair.]]\n\n## Les robes « diluées »\n- **Isabelle** : corps **jaune ou beige**, **crins et bas des membres noirs**. C'est un bai éclairci. Une raie noire le long du dos (la raie de mulet) est fréquente.\n- **Palomino** : corps **doré**, **crins blanc crème**. C'est un alezan éclairci.\n- **Souris** : corps gris-brun uniforme, crins et extrémités noirs.\n\n[[photo:robe-isabelle|Isabelle : corps jaune, crins et extrémités noirs.]]\n\n[[photo:robe-palomino|Palomino : corps doré, crins clairs.]]\n\n[[schema:robe-souris|Souris : gris cendré, extrémités noires, raie de mulet.]]\n\n## Les robes à taches\n- **Pie** : de **grandes plaques blanches nettes** sur une autre couleur. On précise toujours la couleur des taches : **pie noir**, **pie alezan**, **pie bai**. Grandes plaques blanches sur du noir = pie noir.\n- **Appaloosa** (ou tacheté) : petites taches sur un fond blanc, ou blanc sur fond foncé.\n\n[[schema:robe-pie-noir|Pie noir.]]\n\n[[schema:robe-pie-alezan|Pie alezan.]]\n\n## Le rouan\n**Poils blancs mêlés** à une robe colorée sur le **corps**, alors que **la tête et les membres restent foncés**. Contrairement au gris, le rouan ne blanchit pas avec l'âge. On distingue le rouan bai, l'aubère (rouan alezan) et le rouan noir.\n\n[[schema:robe-rouan|Rouan : poils blancs mêlés à une robe baie, tête foncée.]]\n\n## Ne pas confondre\n- **Isabelle ou palomino ?** Les crins : noirs chez l'isabelle, crème chez le palomino.\n- **Rouan ou gris ?** Le gris blanchit partout, tête comprise, et avec l'âge. Le rouan garde la tête foncée.\n- **Pie ou balzanes ?** Les balzanes sont des marques blanches en bas des membres ; le pie a des plaques sur le corps.\n\n> - Isabelle : corps beige, crins noirs.\n> - Palomino : corps doré, crins crème.\n> - Pie : grandes plaques blanches, on précise la couleur (pie noir…).\n> - Rouan : poils blancs mêlés, tête et membres foncés."
     },
     {
       "id": "g2-fiche-marques",
       "domaine": "connaissance_cheval",
       "titre": "Les marques blanches",
       "rang": 3,
-      "contenu": "Les **marques blanches** (on dit aussi « particularités ») servent à reconnaître un cheval. Elles sont décrites dans son **document d'identification** et dessinées sur son signalement. Deux chevaux de même robe se distinguent souvent par elles.\n\n## Sur la tête\n- **Étoile** (ou en-tête) : petite tache blanche sur le **front**.\n- **Liste** : **bande blanche qui descend le long du chanfrein**. Elle peut être étroite ou large.\n- **Belle face** : grande surface blanche qui **couvre le chanfrein et déborde sur les côtés** de la tête, parfois jusqu'aux yeux.\n- **Ladre** : zone de **peau rose, sans pigment**, souvent **autour des naseaux** ou des lèvres. On parle de « ladre » pour la peau, pas pour les poils.\n- **Boit dans son blanc** : le blanc du chanfrein descend jusqu'aux deux lèvres.\n\n## Sur les membres\nOn nomme la marque d'après la **hauteur** où monte le blanc :\n- **Principe de balzane** : un peu de blanc **juste au-dessus du sabot**, sur la couronne.\n- **Trace de balzane** : le blanc ne fait pas tout le tour.\n- **Balzane** : le blanc monte sur le bas du membre, jusqu'au boulet ou **au milieu du canon**.\n- **Balzane haut chaussée** : le blanc monte haut, **jusqu'au genou ou au jarret**, ou au-dessus.\n\nOn précise le membre : « balzane antérieure gauche », « balzane postérieure droite »…\n\n## Les autres particularités\nLes épis (tourbillons de poils), les marques de feu, les cicatrices et les marques en tête sont aussi notés : ils ne changent pas et permettent d'identifier un cheval à coup sûr.\n\n## Bon à savoir\nUne **peau rose** sous une marque blanche est plus sensible au **soleil** (coups de soleil sur le nez) et aux **irritations** (gale de boue sur les balzanes). On la surveille et on la protège.\n\n> - Étoile : front. Liste : bande sur le chanfrein.\n> - Belle face : déborde sur les côtés de la tête.\n> - Ladre : peau rose sans pigment, autour des naseaux.\n> - Balzane : on la nomme selon la hauteur du blanc."
+      "contenu": "Les **marques blanches** (on dit aussi « particularités ») servent à reconnaître un cheval. Elles sont décrites dans son **document d'identification** et dessinées sur son signalement. Deux chevaux de même robe se distinguent souvent par elles.\n\n## Sur la tête\n- **Étoile** (ou en-tête) : petite tache blanche sur le **front**.\n- **Liste** : **bande blanche qui descend le long du chanfrein**. Elle peut être étroite ou large.\n- **Belle face** : grande surface blanche qui **couvre le chanfrein et déborde sur les côtés** de la tête, parfois jusqu'aux yeux.\n- **Ladre** : zone de **peau rose, sans pigment**, souvent **autour des naseaux** ou des lèvres. On parle de « ladre » pour la peau, pas pour les poils.\n- **Boit dans son blanc** : le blanc du chanfrein descend jusqu'aux deux lèvres.\n\n[[schema:marque-etoile|Étoile.]]\n\n[[schema:marque-liste|Liste.]]\n\n[[schema:marque-belle-face|Belle face.]]\n\n## Sur les membres\nOn nomme la marque d'après la **hauteur** où monte le blanc :\n- **Principe de balzane** : un peu de blanc **juste au-dessus du sabot**, sur la couronne.\n- **Trace de balzane** : le blanc ne fait pas tout le tour.\n- **Balzane** : le blanc monte sur le bas du membre, jusqu'au boulet ou **au milieu du canon**.\n- **Balzane haut chaussée** : le blanc monte haut, **jusqu'au genou ou au jarret**, ou au-dessus.\n\nOn précise le membre : « balzane antérieure gauche », « balzane postérieure droite »…\n\n[[schema:marque-principe|Principe de balzane : sous la couronne.]]\n\n[[schema:marque-balzane|Balzane : sous le milieu du canon.]]\n\n[[schema:marque-haut-chaussee|Balzane haut-chaussée : au-dessus du milieu du canon.]]\n\n## Les autres particularités\nLes épis (tourbillons de poils), les marques de feu, les cicatrices et les marques en tête sont aussi notés : ils ne changent pas et permettent d'identifier un cheval à coup sûr.\n\n## Bon à savoir\nUne **peau rose** sous une marque blanche est plus sensible au **soleil** (coups de soleil sur le nez) et aux **irritations** (gale de boue sur les balzanes). On la surveille et on la protège.\n\n> - Étoile : front. Liste : bande sur le chanfrein.\n> - Belle face : déborde sur les côtés de la tête.\n> - Ladre : peau rose sans pigment, autour des naseaux.\n> - Balzane : on la nomme selon la hauteur du blanc."
     },
     {
       "id": "g2-fiche-sens",
@@ -1509,14 +2962,14 @@
       "domaine": "pratique_a_pied",
       "titre": "Le filet et ses parties",
       "rang": 8,
-      "contenu": "Le **filet** est l'ensemble des pièces de cuir qui tiennent le **mors** et les **rênes**. Bien le connaître et bien le régler, c'est garantir le confort du cheval : un filet mal réglé fait mal et le rend inattentif ou défensif.\n\n## Les parties\n- **Têtière** : passe **derrière les oreilles**, sur la nuque.\n- **Frontal** : passe **devant le front**, sous les oreilles. Il empêche la têtière de glisser vers l'arrière.\n- **Montants** : descendent le long des joues et **tiennent le mors**.\n- **Sous-gorge** : passe **sous la gorge** ; elle empêche le filet de passer par-dessus les oreilles.\n- **Muserolle** : **entoure le nez**, au-dessus du mors. Elle aide à garder la bouche fermée.\n- **Mors** : dans la bouche, posé sur les **barres**, l'espace de gencive **sans dents** entre les incisives et les molaires.\n- **Rênes** : relient le mors aux mains du cavalier.\n\n## Bien régler\n- **Le mors** : il forme **un ou deux petits plis au coin des lèvres**. Trop bas, il tape les dents ; trop haut, il tire les lèvres.\n- **La sous-gorge** : on passe **la largeur d'une main** entre elle et la **ganache**. Serrée, elle gêne la respiration quand le cheval fléchit la tête.\n- **La muserolle** : on passe **un à deux doigts** entre elle et le chanfrein. Elle se place à environ deux doigts sous la saillie de l'os de la joue.\n- **Le frontal** : il ne doit pas tirer la têtière contre la base des oreilles.\n\n## Les principaux mors de filet\n- **Mors à canon brisé** (une articulation au milieu), le plus courant.\n- **Mors droit** ou à canon entier, plus doux sur la langue.\n- Les anneaux peuvent être **à olives**, **à aiguilles** ou **simples**.\nC'est l'enseignant qui choisit le mors : on ne change pas un mors soi-même.\n\n## L'entretien\nOn rince le mors après chaque séance et on nettoie le cuir régulièrement : un cuir sec craque et peut casser.\n\n> - Muserolle : autour du nez, un à deux doigts.\n> - Sous-gorge : une main sous la ganache.\n> - Mors : un ou deux plis au coin des lèvres, posé sur les barres."
+      "contenu": "Le **filet** est l'ensemble des pièces de cuir qui tiennent le **mors** et les **rênes**. Bien le connaître et bien le régler, c'est garantir le confort du cheval : un filet mal réglé fait mal et le rend inattentif ou défensif.\n\n## Les parties\n- **Têtière** : passe **derrière les oreilles**, sur la nuque.\n- **Frontal** : passe **devant le front**, sous les oreilles. Il empêche la têtière de glisser vers l'arrière.\n- **Montants** : descendent le long des joues et **tiennent le mors**.\n- **Sous-gorge** : passe **sous la gorge** ; elle empêche le filet de passer par-dessus les oreilles.\n- **Muserolle** : **entoure le nez**, au-dessus du mors. Elle aide à garder la bouche fermée.\n- **Mors** : dans la bouche, posé sur les **barres**, l'espace de gencive **sans dents** entre les incisives et les molaires.\n- **Rênes** : relient le mors aux mains du cavalier.\n\n[[schema:filet-parties|Les parties du filet.]]\n\n[[photo:filet|Le filet en place.]]\n\n## Bien régler\n- **Le mors** : il forme **un ou deux petits plis au coin des lèvres**. Trop bas, il tape les dents ; trop haut, il tire les lèvres.\n- **La sous-gorge** : on passe **la largeur d'une main** entre elle et la **ganache**. Serrée, elle gêne la respiration quand le cheval fléchit la tête.\n- **La muserolle** : on passe **un à deux doigts** entre elle et le chanfrein. Elle se place à environ deux doigts sous la saillie de l'os de la joue.\n- **Le frontal** : il ne doit pas tirer la têtière contre la base des oreilles.\n\n## Les principaux mors de filet\n- **Mors à canon brisé** (une articulation au milieu), le plus courant.\n- **Mors droit** ou à canon entier, plus doux sur la langue.\n- Les anneaux peuvent être **à olives**, **à aiguilles** ou **simples**.\nC'est l'enseignant qui choisit le mors : on ne change pas un mors soi-même.\n\n## L'entretien\nOn rince le mors après chaque séance et on nettoie le cuir régulièrement : un cuir sec craque et peut casser.\n\n> - Muserolle : autour du nez, un à deux doigts.\n> - Sous-gorge : une main sous la ganache.\n> - Mors : un ou deux plis au coin des lèvres, posé sur les barres."
     },
     {
       "id": "g2-fiche-selle",
       "domaine": "pratique_a_pied",
       "titre": "La selle et ses parties",
       "rang": 9,
-      "contenu": "La **selle** répartit le poids du cavalier sur le dos du cheval et l'aide à garder une bonne position. Une selle mal adaptée ou mal posée blesse le dos et gêne les épaules.\n\n## Les parties\n- **Pommeau** : l'**avant relevé** de la selle, au-dessus du garrot.\n- **Siège** : la partie où l'on s'assoit.\n- **Troussequin** : l'**arrière relevé**.\n- **Arçon** : l'armature rigide à l'intérieur, qui donne sa forme à la selle.\n- **Quartiers** : les grands rabats de cuir qui descendent sous les jambes du cavalier. Certains ont des **taquets** (avance-genou) pour caler la jambe.\n- **Panneaux** : le **dessous rembourré**, en contact avec le dos du cheval, de part et d'autre de la colonne.\n- **Arcade** (ou liberté de garrot) : le creux sous le pommeau, qui ne doit jamais toucher le garrot.\n- **Contre-sanglons** : les courroies sous les quartiers où l'on boucle la sangle.\n- **Porte-étrivières** : les crochets où s'accrochent les étrivières, avec un **cran de sécurité** à laisser ouvert.\n- **Étrivières** et **étriers**, **sangle**.\n\n## Une selle bien posée\n- Elle **ne touche pas le garrot** : on doit passer trois doigts sous le pommeau, cavalier assis.\n- Elle est posée **un peu en arrière de l'épaule**, pour **laisser l'épaule libre** de bouger.\n- Elle ne dépasse pas la dernière côte vers l'arrière.\n- Le **tapis** est tiré vers le haut dans l'arcade, **sans pli**, et dépasse un peu tout autour.\n- La sangle passe à **une main derrière les coudes**.\n\n## Les différentes selles\n- **Selle mixte** : la plus courante en club, pour le plat et le saut.\n- **Selle d'obstacle** : quartiers avancés, siège plus plat.\n- **Selle de dressage** : quartiers longs et droits, siège plus creux.\n\n## L'entretien\nOn nettoie le cuir au savon glycériné, on le nourrit avec un baume ou de la graisse, et on range la selle sur un porte-selle.\n\n> - Pommeau : l'avant relevé ; troussequin : l'arrière.\n> - Panneaux : le dessous rembourré, contre le dos.\n> - Bien posée : ne touche pas le garrot, laisse l'épaule libre."
+      "contenu": "La **selle** répartit le poids du cavalier sur le dos du cheval et l'aide à garder une bonne position. Une selle mal adaptée ou mal posée blesse le dos et gêne les épaules.\n\n## Les parties\n- **Pommeau** : l'**avant relevé** de la selle, au-dessus du garrot.\n- **Siège** : la partie où l'on s'assoit.\n- **Troussequin** : l'**arrière relevé**.\n- **Arçon** : l'armature rigide à l'intérieur, qui donne sa forme à la selle.\n- **Quartiers** : les grands rabats de cuir qui descendent sous les jambes du cavalier. Certains ont des **taquets** (avance-genou) pour caler la jambe.\n- **Panneaux** : le **dessous rembourré**, en contact avec le dos du cheval, de part et d'autre de la colonne.\n- **Arcade** (ou liberté de garrot) : le creux sous le pommeau, qui ne doit jamais toucher le garrot.\n- **Contre-sanglons** : les courroies sous les quartiers où l'on boucle la sangle.\n- **Porte-étrivières** : les crochets où s'accrochent les étrivières, avec un **cran de sécurité** à laisser ouvert.\n- **Étrivières** et **étriers**, **sangle**.\n\n[[schema:selle-parties|Les parties de la selle.]]\n\n[[photo:selle|Une selle mixte sur son tapis.]]\n\n## Une selle bien posée\n- Elle **ne touche pas le garrot** : on doit passer trois doigts sous le pommeau, cavalier assis.\n- Elle est posée **un peu en arrière de l'épaule**, pour **laisser l'épaule libre** de bouger.\n- Elle ne dépasse pas la dernière côte vers l'arrière.\n- Le **tapis** est tiré vers le haut dans l'arcade, **sans pli**, et dépasse un peu tout autour.\n- La sangle passe à **une main derrière les coudes**.\n\n## Les différentes selles\n- **Selle mixte** : la plus courante en club, pour le plat et le saut.\n- **Selle d'obstacle** : quartiers avancés, siège plus plat.\n- **Selle de dressage** : quartiers longs et droits, siège plus creux.\n\n## L'entretien\nOn nettoie le cuir au savon glycériné, on le nourrit avec un baume ou de la graisse, et on range la selle sur un porte-selle.\n\n> - Pommeau : l'avant relevé ; troussequin : l'arrière.\n> - Panneaux : le dessous rembourré, contre le dos.\n> - Bien posée : ne touche pas le garrot, laisse l'épaule libre."
     },
     {
       "id": "g2-fiche-seller",
@@ -1551,7 +3004,7 @@
       "domaine": "pratique_a_cheval",
       "titre": "Sauter un petit obstacle",
       "rang": 14,
-      "contenu": "Au Galop 2, on franchit de **petits obstacles isolés** (croisillons, petits verticaux) en restant **équilibré** et sans gêner le cheval. Le but n'est pas la hauteur, mais la bonne position et un abord régulier.\n\n## La position d'équilibre\n- Les **fesses quittent la selle**, juste au-dessus du siège.\n- Le **buste s'incline** vers l'avant, le dos plat.\n- Les **talons descendent**, les **genoux restent souples** et servent d'amortisseurs.\n- Les **mains avancent** le long de l'encolure, pour suivre son mouvement. Au début, on peut tenir une poignée de crinière.\n- Le regard reste haut, loin devant.\n\n## L'abord\n- On **regarde l'obstacle**, puis **plus loin**, au-delà, là où l'on va après.\n- On arrive **droit**, **au centre** de l'obstacle, en ligne droite sur plusieurs foulées.\n- L'allure reste **régulière** (trot ou galop calme), sans accélérer à la dernière foulée.\n- Les **jambes restent au contact** pour que le cheval reste en avant et ne refuse pas.\n\n## Pendant le saut\n- On garde la position d'équilibre et on **laisse l'encolure libre**.\n- On **ne tire jamais sur les rênes** : le cheval a besoin de sa tête et de son encolure pour sauter. Tirer lui fait mal et l'empêche de bien passer.\n\n## Après l'obstacle\nOn **continue tout droit** quelques foulées, on reprend son équilibre et son allure, puis on tourne. On félicite le cheval.\n\n## Les causes d'un refus ou d'une dérobade\n- Un abord de travers ou trop lent.\n- Un cavalier qui regarde par terre ou qui « lâche » les jambes.\n- Un cavalier qui tire sur la bouche juste avant l'obstacle.\n\n> - Équilibre : fesses hors de la selle, buste incliné, talons bas, mains avancées.\n> - Arriver droit, au centre, en regardant au-delà.\n> - On ne tire jamais sur les rênes pendant le saut."
+      "contenu": "Au Galop 2, on franchit de **petits obstacles isolés** (croisillons, petits verticaux) en restant **équilibré** et sans gêner le cheval. Le but n'est pas la hauteur, mais la bonne position et un abord régulier.\n\n## La position d'équilibre\n- Les **fesses quittent la selle**, juste au-dessus du siège.\n- Le **buste s'incline** vers l'avant, le dos plat.\n- Les **talons descendent**, les **genoux restent souples** et servent d'amortisseurs.\n- Les **mains avancent** le long de l'encolure, pour suivre son mouvement. Au début, on peut tenir une poignée de crinière.\n- Le regard reste haut, loin devant.\n\n## L'abord\n- On **regarde l'obstacle**, puis **plus loin**, au-delà, là où l'on va après.\n- On arrive **droit**, **au centre** de l'obstacle, en ligne droite sur plusieurs foulées.\n- L'allure reste **régulière** (trot ou galop calme), sans accélérer à la dernière foulée.\n- Les **jambes restent au contact** pour que le cheval reste en avant et ne refuse pas.\n\n[[schema:obstacle-croix|Une croix : le centre bas guide le cheval au milieu.]]\n\n## Pendant le saut\n- On garde la position d'équilibre et on **laisse l'encolure libre**.\n- On **ne tire jamais sur les rênes** : le cheval a besoin de sa tête et de son encolure pour sauter. Tirer lui fait mal et l'empêche de bien passer.\n\n## Après l'obstacle\nOn **continue tout droit** quelques foulées, on reprend son équilibre et son allure, puis on tourne. On félicite le cheval.\n\n## Les causes d'un refus ou d'une dérobade\n- Un abord de travers ou trop lent.\n- Un cavalier qui regarde par terre ou qui « lâche » les jambes.\n- Un cavalier qui tire sur la bouche juste avant l'obstacle.\n\n> - Équilibre : fesses hors de la selle, buste incliné, talons bas, mains avancées.\n> - Arriver droit, au centre, en regardant au-delà.\n> - On ne tire jamais sur les rênes pendant le saut."
     },
     {
       "id": "g2-fiche-circulation",
@@ -1579,7 +3032,7 @@
       "domaine": "pratique_a_cheval",
       "titre": "Les figures dans une carrière de 20 × 60",
       "rang": 18,
-      "contenu": "Dans la **grande carrière de dressage (20 × 60)**, les figures gardent leur nom, mais les **repères** changent : il y a plus de lettres, et donc plus de façons de tracer chaque figure.\n\n## Les lettres, rappel\n- Grand côté à gauche en entrant par A : **K, V, E, S, H** ; à droite : **F, P, B, R, M**.\n- Paires face à face : **K-F, V-P, E-B, S-R, H-M**.\n- Ligne du milieu : **D, L, X, I, G**.\n\n## La grande diagonale\nElle relie deux coins opposés **en passant par X** : **K-X-M**, **M-X-K**, **F-X-H** ou **H-X-F**. On change de main.\n\n## Les demi-diagonales\nElles partent d'une **lettre de coin** et arrivent au **milieu du grand côté opposé** : par exemple **de F à E** ou **de K à B**. Elles permettent de **changer de main** sur une distance plus courte. On peut aussi les tracer de la lettre centrale vers un coin (de E à M, par exemple).\n\n## Doubler dans la largeur\nOn traverse en ligne droite entre **deux lettres qui se font face** : **V-P**, **E-B** ou **S-R** (et aussi K-F ou H-M en partant près des coins). On reprend la piste **à la même main**.\n\n## Doubler dans la longueur\nOn quitte la piste en **A ou en C**, on suit la ligne du milieu, et on tourne en arrivant **du même côté** qu'en partant : même main.\n\n## Les cercles\n- Un **cercle de 20 m** se trace en **A**, en **C**, ou **en X**. Il touche les deux grands côtés et **ne suit jamais le mur**.\n- Le cercle en A touche la piste en A, et les grands côtés à **10 m** après les coins (entre K et V, entre F et P).\n- Le cercle en X touche les grands côtés en **E et B**.\n\n## Repérer la ligne du milieu\nD, L, X, I et G ne sont pas marqués au sol : on les situe **à hauteur des paires de lettres** (D au niveau de K-F, X au niveau de E-B, G au niveau de H-M). Ils servent pour les arrêts et les départs sur la ligne du milieu, comme le salut en X.\n\n> - Diagonale : par X, d'un coin à l'autre.\n> - Demi-diagonale : d'un coin au milieu du grand côté opposé.\n> - Doubler dans la largeur : entre deux lettres face à face.\n> - Cercle en X : touche E et B."
+      "contenu": "Dans la **grande carrière de dressage (20 × 60)**, les figures gardent leur nom, mais les **repères** changent : il y a plus de lettres, et donc plus de façons de tracer chaque figure.\n\n## Les lettres, rappel\n- Grand côté à gauche en entrant par A : **K, V, E, S, H** ; à droite : **F, P, B, R, M**.\n- Paires face à face : **K-F, V-P, E-B, S-R, H-M**.\n- Ligne du milieu : **D, L, X, I, G**.\n\n[[carriere:20x60|Les lettres de la carrière de 20 × 60.]]\n\n## La grande diagonale\nElle relie deux coins opposés **en passant par X** : **K-X-M**, **M-X-K**, **F-X-H** ou **H-X-F**. On change de main.\n\n## Les demi-diagonales\nElles partent d'une **lettre de coin** et arrivent au **milieu du grand côté opposé** : par exemple **de F à E** ou **de K à B**. Elles permettent de **changer de main** sur une distance plus courte. On peut aussi les tracer de la lettre centrale vers un coin (de E à M, par exemple).\n\n## Doubler dans la largeur\nOn traverse en ligne droite entre **deux lettres qui se font face** : **V-P**, **E-B** ou **S-R** (et aussi K-F ou H-M en partant près des coins). On reprend la piste **à la même main**.\n\n## Doubler dans la longueur\nOn quitte la piste en **A ou en C**, on suit la ligne du milieu, et on tourne en arrivant **du même côté** qu'en partant : même main.\n\n## Les cercles\n- Un **cercle de 20 m** se trace en **A**, en **C**, ou **en X**. Il touche les deux grands côtés et **ne suit jamais le mur**.\n- Le cercle en A touche la piste en A, et les grands côtés à **10 m** après les coins (entre K et V, entre F et P).\n- Le cercle en X touche les grands côtés en **E et B**.\n\n## Repérer la ligne du milieu\nD, L, X, I et G ne sont pas marqués au sol : on les situe **à hauteur des paires de lettres** (D au niveau de K-F, X au niveau de E-B, G au niveau de H-M). Ils servent pour les arrêts et les départs sur la ligne du milieu, comme le salut en X.\n\n> - Diagonale : par X, d'un coin à l'autre.\n> - Demi-diagonale : d'un coin au milieu du grand côté opposé.\n> - Doubler dans la largeur : entre deux lettres face à face.\n> - Cercle en X : touche E et B."
     },
     {
       "id": "g2-fiche-troupeau-hierarchie",

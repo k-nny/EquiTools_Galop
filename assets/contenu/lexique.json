@@ -1,0 +1,730 @@
+{
+ "mots": [
+  {
+   "mot": "Aides",
+   "definition": "Moyens d'agir sur le cheval. Naturelles : jambes, mains, assiette, voix. Artificielles : cravache, éperons.",
+   "galop": 3,
+   "fiche": "g3-fiche-aides"
+  },
+  {
+   "mot": "Alezan",
+   "definition": "Robe dont le corps et les crins sont de la même couleur, du blond au roux foncé, sans crins noirs.",
+   "galop": 1,
+   "fiche": "g1-fiche-robes"
+  },
+  {
+   "mot": "Allure",
+   "definition": "Façon de se déplacer du cheval. Les trois allures naturelles : le pas (4 temps), le trot (2 temps) et le galop (3 temps).",
+   "galop": 1,
+   "fiche": "g1-fiche-allures"
+  },
+  {
+   "mot": "Antérieur",
+   "definition": "Membre de devant du cheval. Les membres de derrière sont les postérieurs.",
+   "galop": 1,
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "mot": "Aplomb",
+   "definition": "Direction des membres par rapport au sol, vue de face, de profil ou de derrière.",
+   "galop": 7,
+   "fiche": "g7-fiche-aplombs"
+  },
+  {
+   "mot": "Appuyer",
+   "definition": "Mouvement de deux pistes où le cheval avance de côté, incurvé vers où il va.",
+   "galop": 7,
+   "fiche": "g7-fiche-appuyer"
+  },
+  {
+   "mot": "Arrière-main",
+   "definition": "Partie arrière du cheval : croupe, hanches et postérieurs.",
+   "galop": 3,
+   "fiche": "g3-fiche-arriere-main"
+  },
+  {
+   "mot": "Aubère",
+   "definition": "Robe où des poils blancs se mêlent à une robe alezane.",
+   "galop": 4,
+   "fiche": "g4-fiche-signalement"
+  },
+  {
+   "mot": "Avant-main",
+   "definition": "Partie avant du cheval : tête, encolure, épaules et antérieurs.",
+   "galop": 3,
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "mot": "Bai",
+   "definition": "Robe au corps brun-roux avec les crins et le bas des membres noirs.",
+   "galop": 1,
+   "fiche": "g1-fiche-robes"
+  },
+  {
+   "mot": "Balzane",
+   "definition": "Marque blanche au bas d'un membre, au-dessus de la couronne. Haut-chaussée si elle dépasse le milieu du canon.",
+   "galop": 2,
+   "fiche": "g2-fiche-marques"
+  },
+  {
+   "mot": "Belle face",
+   "definition": "Large marque blanche qui couvre le front et le chanfrein.",
+   "galop": 2,
+   "fiche": "g2-fiche-marques"
+  },
+  {
+   "mot": "Boiterie",
+   "definition": "Irrégularité de l'allure causée par une douleur ; on l'observe au trot, en main, sur sol dur.",
+   "galop": 4,
+   "fiche": "g4-fiche-boiterie"
+  },
+  {
+   "mot": "Bombe",
+   "definition": "Casque d'équitation, obligatoire pour monter. On le remplace après une chute violente, même s'il paraît intact.",
+   "galop": 1,
+   "fiche": "g1-fiche-tenue"
+  },
+  {
+   "mot": "Bouchon",
+   "definition": "Brosse à poils durs qui enlève la poussière décollée par l'étrille.",
+   "galop": 1,
+   "fiche": "g1-fiche-pansage"
+  },
+  {
+   "mot": "Boulet",
+   "definition": "Articulation entre le canon et le paturon.",
+   "galop": 3,
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "mot": "Box",
+   "definition": "Stalle fermée où le cheval vit à l'écurie, sur une litière.",
+   "galop": 1,
+   "fiche": "g1-fiche-box-pre"
+  },
+  {
+   "mot": "Bride",
+   "definition": "Harnachement à deux mors (mors de bride et filet) et deux paires de rênes.",
+   "galop": 7,
+   "fiche": "g7-fiche-bride"
+  },
+  {
+   "mot": "Cagneux",
+   "definition": "Défaut d'aplomb : la pince tourne vers l'intérieur.",
+   "galop": 7,
+   "fiche": "g7-fiche-defauts"
+  },
+  {
+   "mot": "Canon",
+   "definition": "Os long et fin entre le genou (ou le jarret) et le boulet.",
+   "galop": 3,
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "mot": "Carrière",
+   "definition": "Terrain de travail extérieur, clos, de 20 × 40 m ou 20 × 60 m, repéré par des lettres.",
+   "galop": 1,
+   "fiche": "g1-fiche-carriere"
+  },
+  {
+   "mot": "Cession à la jambe",
+   "definition": "Le cheval se déplace en avant et de côté, en cédant à une jambe, presque droit.",
+   "galop": 5,
+   "fiche": "g5-fiche-cession"
+  },
+  {
+   "mot": "Chanfrein",
+   "definition": "Devant de la tête, du front jusqu'aux naseaux.",
+   "galop": 3,
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "mot": "Changement de pied en l’air",
+   "definition": "Changement de pied au galop pendant le temps de suspension, sans repasser au trot.",
+   "galop": 7,
+   "fiche": "g7-fiche-changements-air"
+  },
+  {
+   "mot": "Coliques",
+   "definition": "Douleurs abdominales du cheval : urgence, on appelle le vétérinaire.",
+   "galop": 4,
+   "fiche": "g4-fiche-coliques"
+  },
+  {
+   "mot": "Combinaison",
+   "definition": "Suite de deux ou trois obstacles séparés par une ou deux foulées, notés A, B, C.",
+   "galop": 6,
+   "fiche": "g6-fiche-combinaisons"
+  },
+  {
+   "mot": "Concentré",
+   "definition": "Aliment riche en énergie (granulés, orge, avoine), donné en petites quantités selon le travail.",
+   "galop": 3,
+   "fiche": "g3-fiche-alimentation"
+  },
+  {
+   "mot": "Contre-galop",
+   "definition": "Galop volontaire sur le pied extérieur, demandé pour assouplir et équilibrer.",
+   "galop": 6,
+   "fiche": "g6-fiche-contre-galop"
+  },
+  {
+   "mot": "Couronne",
+   "definition": "Bourrelet au-dessus du sabot, d'où pousse la corne.",
+   "galop": 3,
+   "fiche": "g3-fiche-pied"
+  },
+  {
+   "mot": "Crinière",
+   "definition": "Crins qui poussent sur le bord supérieur de l'encolure.",
+   "galop": 1,
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "mot": "Croupe",
+   "definition": "Dessus de l'arrière-main, entre le rein et la queue.",
+   "galop": 1,
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "mot": "Cure-pied",
+   "definition": "Crochet qui sert à nettoyer le dessous des pieds, du talon vers la pince.",
+   "galop": 1,
+   "fiche": "g1-fiche-pansage"
+  },
+  {
+   "mot": "Demi-arrêt",
+   "definition": "Action brève des aides pour rééquilibrer le cheval ou le préparer à une transition.",
+   "galop": 5,
+   "fiche": "g5-fiche-demi-arret"
+  },
+  {
+   "mot": "Demi-volte",
+   "definition": "Changement de main : une demi-volte puis une oblique pour revenir sur la piste.",
+   "galop": 2,
+   "fiche": "g2-fiche-changements"
+  },
+  {
+   "mot": "Diagonal",
+   "definition": "Au trot, paire formée d'un antérieur et du postérieur opposé. Au trot enlevé, on change de diagonal en changeant de main.",
+   "galop": 2,
+   "fiche": "g2-fiche-trot-enleve"
+  },
+  {
+   "mot": "Doubler",
+   "definition": "Quitter la piste pour traverser la carrière en ligne droite, dans la largeur ou dans la longueur.",
+   "galop": 1,
+   "fiche": "g1-fiche-vocabulaire"
+  },
+  {
+   "mot": "Encolure",
+   "definition": "Partie du cheval entre la tête et le garrot ; la crinière pousse sur son bord supérieur.",
+   "galop": 1,
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "mot": "Enrênement",
+   "definition": "Équipement (gogue, chambon, rênes allemandes…) qui guide le placer de l'encolure à la longe ou monté.",
+   "galop": 6,
+   "fiche": "g6-fiche-enrenements"
+  },
+  {
+   "mot": "Ferrure",
+   "definition": "Pose de fers sous les pieds par le maréchal-ferrant, environ toutes les six à huit semaines.",
+   "galop": 4,
+   "fiche": "g4-fiche-ferrure"
+  },
+  {
+   "mot": "Filet",
+   "definition": "Partie du harnachement qui se place sur la tête et porte le mors ; on dit aussi bride à filet.",
+   "galop": 1,
+   "fiche": "g1-fiche-harnachement"
+  },
+  {
+   "mot": "Foulée",
+   "definition": "Distance parcourue en un temps de galop, environ 3,50 m pour un cheval en parcours.",
+   "galop": 5,
+   "fiche": "g5-fiche-distances"
+  },
+  {
+   "mot": "Fourbure",
+   "definition": "Inflammation grave du pied, souvent liée à l'alimentation : urgence vétérinaire.",
+   "galop": 6,
+   "fiche": "g6-fiche-fourbure"
+  },
+  {
+   "mot": "Fourchette",
+   "definition": "Partie de corne souple en forme de V sous le pied ; elle amortit et aide la circulation.",
+   "galop": 3,
+   "fiche": "g3-fiche-pied"
+  },
+  {
+   "mot": "Fourrage",
+   "definition": "Aliment riche en fibres (foin, herbe, paille) : la base de la ration du cheval.",
+   "galop": 3,
+   "fiche": "g3-fiche-alimentation"
+  },
+  {
+   "mot": "Frontal",
+   "definition": "Pièce du filet qui passe sur le front, devant les oreilles.",
+   "galop": 2,
+   "fiche": "g2-fiche-filet"
+  },
+  {
+   "mot": "Galop (allure)",
+   "definition": "Allure sautée à 3 temps, suivie d'un temps de suspension.",
+   "galop": 1,
+   "fiche": "g1-fiche-allures"
+  },
+  {
+   "mot": "Galop à juste",
+   "definition": "Galop sur le bon pied : à main droite, le cheval galope à droite.",
+   "galop": 3,
+   "fiche": "g3-fiche-galop"
+  },
+  {
+   "mot": "Ganache",
+   "definition": "Partie arrondie de la mâchoire inférieure, sous la joue.",
+   "galop": 3,
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "mot": "Garrot",
+   "definition": "Saillie à la jonction de l'encolure et du dos ; on mesure la taille du cheval au garrot.",
+   "galop": 1,
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "mot": "Gourmette",
+   "definition": "Chaînette du mors de bride, placée dans la barbe du cheval.",
+   "galop": 7,
+   "fiche": "g7-fiche-bride"
+  },
+  {
+   "mot": "Grande diagonale",
+   "definition": "Changement de main d'un coin à l'autre de la carrière en passant par X.",
+   "galop": 2,
+   "fiche": "g2-fiche-figures-60"
+  },
+  {
+   "mot": "Grasset",
+   "definition": "Articulation à l'avant du postérieur, contre le ventre ; elle correspond au genou humain.",
+   "galop": 3,
+   "fiche": "g3-fiche-arriere-main"
+  },
+  {
+   "mot": "Gris",
+   "definition": "Robe faite d'un mélange de poils blancs et noirs, qui blanchit avec l'âge.",
+   "galop": 1,
+   "fiche": "g1-fiche-robes"
+  },
+  {
+   "mot": "Gymnastique",
+   "definition": "Ligne d'obstacles à distances fixes qui fait travailler l'équilibre et la technique du saut.",
+   "galop": 5,
+   "fiche": "g5-fiche-gymnastique"
+  },
+  {
+   "mot": "Hiérarchie",
+   "definition": "Ordre de dominance entre les chevaux d'un troupeau.",
+   "galop": 2,
+   "fiche": "g2-fiche-troupeau-hierarchie"
+  },
+  {
+   "mot": "Incurvation",
+   "definition": "Courbure régulière du cheval, de la nuque à la queue, du côté de la courbe.",
+   "galop": 5,
+   "fiche": "g5-fiche-incurvation"
+  },
+  {
+   "mot": "Isabelle",
+   "definition": "Robe au corps jaune sable, crins et extrémités noirs, souvent avec une raie de mulet.",
+   "galop": 2,
+   "fiche": "g2-fiche-robes"
+  },
+  {
+   "mot": "Jarret",
+   "definition": "Grosse articulation du postérieur, au-dessus du canon ; elle correspond à la cheville humaine.",
+   "galop": 3,
+   "fiche": "g3-fiche-arriere-main"
+  },
+  {
+   "mot": "Ladre",
+   "definition": "Peau rose, sans pigment, souvent autour des naseaux ou des yeux.",
+   "galop": 2,
+   "fiche": "g2-fiche-marques"
+  },
+  {
+   "mot": "Licol",
+   "definition": "Harnachement de tête sans mors, pour mener et attacher le cheval.",
+   "galop": 1,
+   "fiche": "g1-fiche-licol"
+  },
+  {
+   "mot": "Ligne blanche",
+   "definition": "Jonction entre la paroi et la sole ; le maréchal y repère où planter les clous.",
+   "galop": 3,
+   "fiche": "g3-fiche-pied"
+  },
+  {
+   "mot": "Ligne du milieu",
+   "definition": "Ligne qui relie A et C en passant par X.",
+   "galop": 2,
+   "fiche": "g2-fiche-figures-60"
+  },
+  {
+   "mot": "Liste",
+   "definition": "Bande blanche étroite qui descend le long du chanfrein.",
+   "galop": 2,
+   "fiche": "g2-fiche-marques"
+  },
+  {
+   "mot": "Longe",
+   "definition": "Corde qui s'accroche au licol pour mener ou attacher le cheval.",
+   "galop": 1,
+   "fiche": "g1-fiche-licol"
+  },
+  {
+   "mot": "Longer",
+   "definition": "Faire travailler le cheval en cercle autour de soi, au bout d'une longe.",
+   "galop": 4,
+   "fiche": "g4-fiche-longe"
+  },
+  {
+   "mot": "Main (à gauche, à droite)",
+   "definition": "On est à main gauche quand l'intérieur de la carrière est à gauche du cavalier, à main droite quand il est à droite.",
+   "galop": 1,
+   "fiche": "g1-fiche-vocabulaire"
+  },
+  {
+   "mot": "Mise en main",
+   "definition": "Le cheval cède dans sa mâchoire et sa nuque, en gardant un contact moelleux.",
+   "galop": 5,
+   "fiche": "g5-fiche-contact"
+  },
+  {
+   "mot": "Montant",
+   "definition": "Pièce du filet qui descend le long de la joue et porte le mors.",
+   "galop": 2,
+   "fiche": "g2-fiche-filet"
+  },
+  {
+   "mot": "Mors",
+   "definition": "Pièce de métal placée dans la bouche du cheval, sur les barres, reliée aux rênes.",
+   "galop": 1,
+   "fiche": "g1-fiche-harnachement"
+  },
+  {
+   "mot": "Muserolle",
+   "definition": "Pièce du filet qui fait le tour du nez ; on doit pouvoir y glisser deux doigts.",
+   "galop": 2,
+   "fiche": "g2-fiche-filet"
+  },
+  {
+   "mot": "Naseaux",
+   "definition": "Narines du cheval.",
+   "galop": 1,
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "mot": "Noir",
+   "definition": "Robe aux poils et aux crins entièrement noirs, sans reflet roux.",
+   "galop": 1,
+   "fiche": "g1-fiche-robes"
+  },
+  {
+   "mot": "Nœud d’attache",
+   "definition": "Nœud qui se défait d'un coup en tirant sur le bout libre : on attache toujours le cheval avec lui.",
+   "galop": 1,
+   "fiche": "g1-fiche-licol"
+  },
+  {
+   "mot": "Oxer",
+   "definition": "Obstacle large formé de deux plans de barres, montant ou carré.",
+   "galop": 3,
+   "fiche": "g3-fiche-obstacles"
+  },
+  {
+   "mot": "Palomino",
+   "definition": "Robe au corps doré avec des crins blancs ou très clairs.",
+   "galop": 2,
+   "fiche": "g2-fiche-robes"
+  },
+  {
+   "mot": "Panard",
+   "definition": "Défaut d'aplomb : la pince tourne vers l'extérieur.",
+   "galop": 7,
+   "fiche": "g7-fiche-defauts"
+  },
+  {
+   "mot": "Pansage",
+   "definition": "Toilette du cheval avant et après le travail : étrille, bouchon, brosse douce, cure-pied.",
+   "galop": 1,
+   "fiche": "g1-fiche-pansage"
+  },
+  {
+   "mot": "Paroi",
+   "definition": "Corne extérieure du sabot.",
+   "galop": 3,
+   "fiche": "g3-fiche-pied"
+  },
+  {
+   "mot": "Pas",
+   "definition": "Allure marchée à 4 temps : les membres se posent l'un après l'autre.",
+   "galop": 1,
+   "fiche": "g1-fiche-allures"
+  },
+  {
+   "mot": "Paturon",
+   "definition": "Partie du membre entre le boulet et la couronne.",
+   "galop": 3,
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "mot": "Pie",
+   "definition": "Robe à grandes plaques blanches sur une autre couleur : pie noir, pie alezan, pie bai.",
+   "galop": 2,
+   "fiche": "g2-fiche-robes"
+  },
+  {
+   "mot": "Piste",
+   "definition": "Chemin qui longe les côtés de la carrière, au plus près de la lice.",
+   "galop": 1,
+   "fiche": "g1-fiche-vocabulaire"
+  },
+  {
+   "mot": "Point d’équilibre",
+   "definition": "Position du cavalier à l'obstacle : fesses légèrement soulevées, buste incliné, talons bas.",
+   "galop": 2,
+   "fiche": "g2-fiche-obstacle"
+  },
+  {
+   "mot": "Pommeau",
+   "definition": "Avant relevé de la selle, au-dessus du garrot.",
+   "galop": 2,
+   "fiche": "g2-fiche-selle"
+  },
+  {
+   "mot": "Poney",
+   "definition": "Équidé qui mesure 1,48 m au plus au garrot (non ferré).",
+   "galop": 1,
+   "fiche": "g1-fiche-poney-cheval"
+  },
+  {
+   "mot": "Postérieur",
+   "definition": "Membre de derrière du cheval.",
+   "galop": 1,
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "mot": "Quartier (de selle)",
+   "definition": "Grand rabat de cuir de la selle sur lequel repose la jambe du cavalier.",
+   "galop": 2,
+   "fiche": "g2-fiche-selle"
+  },
+  {
+   "mot": "Rassembler (début)",
+   "definition": "Raccourcir l'allure en gardant l'impulsion : le cheval se grandit et engage ses postérieurs.",
+   "galop": 5,
+   "fiche": "g5-fiche-allures-variations"
+  },
+  {
+   "mot": "Rectitude",
+   "definition": "Le cheval est droit : ses postérieurs suivent la trace de ses antérieurs.",
+   "galop": 7,
+   "fiche": "g7-fiche-rectitude"
+  },
+  {
+   "mot": "Reculer",
+   "definition": "Le cheval recule droit, par bipèdes diagonaux, sur une demande légère.",
+   "galop": 6,
+   "fiche": "g6-fiche-reculer"
+  },
+  {
+   "mot": "Robe",
+   "definition": "Ensemble des couleurs de la peau, des poils et des crins du cheval.",
+   "galop": 1,
+   "fiche": "g1-fiche-robes"
+  },
+  {
+   "mot": "Rouan",
+   "definition": "Robe où des poils blancs se mêlent à une robe baie, tête et extrémités restant foncées.",
+   "galop": 4,
+   "fiche": "g4-fiche-signalement"
+  },
+  {
+   "mot": "Rêne d’appui",
+   "definition": "Rêne qui appuie sur l'encolure, du côté opposé à la direction voulue (on dit aussi rêne contraire).",
+   "galop": 3,
+   "fiche": "g3-fiche-renes"
+  },
+  {
+   "mot": "Rêne d’ouverture",
+   "definition": "La main s'écarte sur le côté pour emmener le cheval dans cette direction.",
+   "galop": 3,
+   "fiche": "g3-fiche-renes"
+  },
+  {
+   "mot": "Rênes",
+   "definition": "Lanières de cuir qui relient le mors aux mains du cavalier.",
+   "galop": 1,
+   "fiche": "g1-fiche-aides"
+  },
+  {
+   "mot": "Sangle",
+   "definition": "Large courroie qui passe sous le ventre et tient la selle ; on la resserre avant de monter.",
+   "galop": 1,
+   "fiche": "g1-fiche-harnachement"
+  },
+  {
+   "mot": "Selle",
+   "definition": "Siège de cuir posé sur le dos du cheval, sur un tapis.",
+   "galop": 1,
+   "fiche": "g1-fiche-harnachement"
+  },
+  {
+   "mot": "Serpentine",
+   "definition": "Figure faite de boucles d'un petit côté à l'autre de la carrière.",
+   "galop": 3,
+   "fiche": "g3-fiche-figures"
+  },
+  {
+   "mot": "Signalement",
+   "definition": "Description qui identifie le cheval : robe, marques, épis, particularités.",
+   "galop": 4,
+   "fiche": "g4-fiche-signalement"
+  },
+  {
+   "mot": "SIRE",
+   "definition": "Fichier national d'identification des équidés, géré par l'IFCE.",
+   "galop": 4,
+   "fiche": "g4-fiche-identification"
+  },
+  {
+   "mot": "Sole",
+   "definition": "Corne plus tendre qui couvre le dessous du pied.",
+   "galop": 3,
+   "fiche": "g3-fiche-pied"
+  },
+  {
+   "mot": "Sous-gorge",
+   "definition": "Pièce du filet qui passe sous la gorge ; on doit pouvoir y glisser le poing.",
+   "galop": 2,
+   "fiche": "g2-fiche-filet"
+  },
+  {
+   "mot": "Squelette",
+   "definition": "Charpente osseuse du cheval, environ 205 os.",
+   "galop": 5,
+   "fiche": "g5-fiche-squelette"
+  },
+  {
+   "mot": "Tendinite",
+   "definition": "Inflammation d'un tendon, souvent à l'arrière du canon : chaleur, gonflement, boiterie.",
+   "galop": 6,
+   "fiche": "g6-fiche-tendons"
+  },
+  {
+   "mot": "Toupet",
+   "definition": "Mèche de crins qui tombe entre les oreilles sur le front.",
+   "galop": 1,
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "mot": "Transition",
+   "definition": "Passage d'une allure à une autre : montante (pas → trot) ou descendante (trot → pas).",
+   "galop": 1,
+   "fiche": "g1-fiche-allures"
+  },
+  {
+   "mot": "Transpondeur",
+   "definition": "Puce électronique posée dans l'encolure, qui identifie le cheval.",
+   "galop": 4,
+   "fiche": "g4-fiche-identification"
+  },
+  {
+   "mot": "TREC",
+   "definition": "Techniques de randonnée équestre de compétition : orientation, maîtrise des allures, parcours en terrain varié.",
+   "galop": 4,
+   "fiche": "g4-fiche-trec"
+  },
+  {
+   "mot": "Trot",
+   "definition": "Allure sautée à 2 temps : les membres se posent par paires en diagonale (diagonaux).",
+   "galop": 1,
+   "fiche": "g1-fiche-allures"
+  },
+  {
+   "mot": "Trot enlevé",
+   "definition": "Le cavalier se lève un temps sur deux, au rythme du trot.",
+   "galop": 2,
+   "fiche": "g2-fiche-trot-enleve"
+  },
+  {
+   "mot": "Troussequin",
+   "definition": "Arrière relevé de la selle.",
+   "galop": 2,
+   "fiche": "g2-fiche-selle"
+  },
+  {
+   "mot": "Têtière",
+   "definition": "Pièce du filet qui passe sur la nuque, derrière les oreilles.",
+   "galop": 2,
+   "fiche": "g2-fiche-filet"
+  },
+  {
+   "mot": "Vermifuge",
+   "definition": "Traitement contre les vers intestinaux, donné selon un plan établi avec le vétérinaire.",
+   "galop": 4,
+   "fiche": "g4-fiche-sante"
+  },
+  {
+   "mot": "Vertical",
+   "definition": "Obstacle droit : barres placées les unes au-dessus des autres dans un même plan.",
+   "galop": 3,
+   "fiche": "g3-fiche-obstacles"
+  },
+  {
+   "mot": "Volte",
+   "definition": "Petit cercle de 6 à 10 m de diamètre.",
+   "galop": 3,
+   "fiche": "g3-fiche-figures"
+  },
+  {
+   "mot": "X",
+   "definition": "Centre de la carrière, au croisement de la ligne du milieu et de la ligne E-B.",
+   "galop": 2,
+   "fiche": "g2-fiche-figures-60"
+  },
+  {
+   "mot": "Épaule en dedans",
+   "definition": "Les épaules sont amenées vers l'intérieur, le cheval incurvé autour de la jambe intérieure.",
+   "galop": 7,
+   "fiche": "g7-fiche-epaule-dedans"
+  },
+  {
+   "mot": "Étoile",
+   "definition": "Petite marque blanche sur le front.",
+   "galop": 2,
+   "fiche": "g2-fiche-marques"
+  },
+  {
+   "mot": "Étrier",
+   "definition": "Anneau de métal suspendu à l'étrivière, où le cavalier pose le pied.",
+   "galop": 1,
+   "fiche": "g1-fiche-harnachement"
+  },
+  {
+   "mot": "Étrille",
+   "definition": "Outil à picots, en caoutchouc ou en métal, passé en petits cercles pour décoller la saleté. Jamais sur la tête ni sur les os.",
+   "galop": 1,
+   "fiche": "g1-fiche-pansage"
+  },
+  {
+   "mot": "Étrivière",
+   "definition": "Courroie réglable qui relie l'étrier à la selle.",
+   "galop": 2,
+   "fiche": "g2-fiche-selle"
+  }
+ ]
+}

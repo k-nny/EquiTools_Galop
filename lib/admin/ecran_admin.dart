@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../design/palette.dart';
+import '../design/theme.dart';
+import 'onglets_contenu.dart';
 import 'service_admin.dart';
 
 export 'service_admin.dart' show estAdminProvider;
@@ -15,7 +17,7 @@ class EcranAdmin extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return DefaultTabController(
-      length: 4,
+      length: 6,
       child: Scaffold(
         appBar: AppBar(
           title: const Text('Administration'),
@@ -25,12 +27,14 @@ class EcranAdmin extends StatelessWidget {
               Tab(text: 'Résumé'),
               Tab(text: 'Codes promo'),
               Tab(text: 'Premium à vie'),
+              Tab(text: 'Questions ratées'),
+              Tab(text: 'Relecture'),
               Tab(text: 'Journal'),
             ],
           ),
         ),
         body: const SafeArea(
-          child: TabBarView(children: [_OngletResume(), _OngletPromos(), _OngletVie(), _OngletJournal()]),
+          child: TabBarView(children: [_OngletResume(), _OngletPromos(), _OngletVie(), OngletQuestionsRatees(), OngletRelecture(), _OngletJournal()]),
         ),
       ),
     );
@@ -96,7 +100,7 @@ class _Messages extends StatelessWidget {
           if (info != null)
             Padding(
               padding: const EdgeInsets.only(top: 8),
-              child: Text(info!, style: const TextStyle(color: Palette.orFonce)),
+              child: Text(info!, style: TextStyle(color: context.teintes.accent)),
             ),
         ],
       );
@@ -571,6 +575,7 @@ class _OngletJournalState extends ConsumerState<_OngletJournal> {
     'promo_creer': 'Code promo créé',
     'promo_activer': 'Code promo activé',
     'promo_desactiver': 'Code promo désactivé',
+    'statuts': 'Statuts de contenu modifiés',
   };
 
   @override

@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../comptes/profil_compte.dart';
 import '../../design/palette.dart';
+import '../../design/theme.dart';
 import '../../domain/choix.dart';
 import '../../domain/figures/comparaison.dart';
 import '../../domain/question.dart';
@@ -13,6 +14,8 @@ import '../../domain/session_quiz.dart';
 import '../../state/providers.dart';
 import '../../widgets/carriere_schema.dart';
 import '../../widgets/dessin_carriere.dart';
+import '../../widgets/schema_image.dart';
+import '../fiches/fiches_ecran.dart';
 import 'resultat_ecran.dart';
 
 /// Une question à la fois ; la correction s'affiche dès la réponse.
@@ -41,6 +44,9 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
 
   /// Résultats des questions de dessin, par indice de question.
   final Map<int, ResultatDessin> _dessins = {};
+
+  /// Point touché pour les questions de zone (de 0 à 1), par indice.
+  final Map<int, Offset> _touches = {};
 
   /// Le quiz a été décompté du quota (première réponse donnée). Un quiz
   /// repris l'a déjà été.
@@ -77,6 +83,7 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
         galopId: _session.galopId,
         periode: _session.periode ?? 0,
         questions: [for (final q in _session.questions) q.id],
+        examen: _session.estExamen,
       );
       _decompte = true;
     } on ErreurCompte catch (erreur) {
@@ -123,6 +130,17 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
     ecriture.catchError((Object erreur) => debugPrint('Quiz en cours non enregistré : $erreur'));
   }
 
+  Future<void> _repondreZone(double x, double y, double rapport) async {
+    if (_session.estRepondue(_index) || _verification) return;
+    final zone = _question.zoneTouchee(x, y, rapport: rapport);
+    if (!await _decompterSiBesoin()) return;
+    setState(() {
+      _touches[_index] = Offset(x, y);
+      _session.repondre(_index, [zone]);
+    });
+    _sauver();
+  }
+
   Future<void> _repondreDessin(ResultatDessin resultat) async {
     if (!await _decompterSiBesoin()) return;
     setState(() {
@@ -144,10 +162,35 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
     // Le quiz découverte (sans compte) n'entre pas dans la progression.
     if (!_session.estDecouverte) {
       ref.read(historiqueProvider.notifier).enregistrer(_session, ref.read(horlogeProvider)());
+      _envoyerStatistiques();
     }
     Navigator.of(context).pushReplacement(
       MaterialPageRoute<void>(builder: (_) => ResultatEcran(session: _session)),
     );
+  }
+
+  /// Statistiques anonymes (réussie ou non, par question écrite), pour
+  /// repérer les questions mal comprises. Sans effet si l'envoi échoue.
+  void _envoyerStatistiques() {
+    if (ref.read(compteProvider).valueOrNull == null) return;
+    final reponses = <String, bool>{
+      for (var i = 0; i < _session.questions.length; i++)
+        if (!_session.questions[i].id.startsWith('auto-') && _session.estRepondue(i))
+          _session.questions[i].id: _session.estCorrecte(i)!,
+    };
+    if (reponses.isEmpty) return;
+    () async {
+      try {
+        final jeton = await ref.read(serviceCompteProvider).jeton();
+        await ref.read(apiAbonnementProvider).envoyerStatistiques(
+              jeton: jeton,
+              galopId: _session.galopId,
+              reponses: reponses,
+            );
+      } catch (erreur) {
+        debugPrint('Statistiques non envoyées : $erreur');
+      }
+    }();
   }
 
   @override
@@ -156,12 +199,15 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
     final repondue = _session.estRepondue(_index);
     final textes = Theme.of(context).textTheme;
     final dessinEnCours = _question.estDessin && !repondue;
+    // En examen blanc, la correction n'arrive qu'à la fin.
+    final corrige = _session.corrigeAuFurEtAMesure;
+    final illustration = _question.illustration;
     // Hauteur de la carrière à dessiner : le plus grand possible à l'écran.
     final hauteurDessin = (MediaQuery.sizeOf(context).height - 300).clamp(320.0, 560.0).toDouble();
 
     return Scaffold(
       appBar: AppBar(
-        title: Text('Question ${_index + 1} sur $total'),
+        title: Text('${_session.estExamen ? 'Examen blanc · ' : ''}Question ${_index + 1} sur $total'),
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(4),
           child: LinearProgressIndicator(value: (_index + (repondue ? 1 : 0)) / total),
@@ -176,7 +222,7 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
             Text(
               _question.domaine.libelle.toUpperCase(),
               style: textes.labelMedium?.copyWith(
-                color: Palette.orFonce,
+                color: context.teintes.accent,
                 fontWeight: FontWeight.w700,
                 letterSpacing: 0.8,
               ),
@@ -190,8 +236,34 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
               const SizedBox(height: 16),
               CarriereSchema(figure: _question.figure!),
             ],
+            if (illustration != null && !_question.estZone) ...[
+              const SizedBox(height: 16),
+              SchemaImage(schema: illustration.schema, repere: illustration.repere),
+            ],
             const SizedBox(height: 20),
-            if (_question.estDessin)
+            if (_question.estZone && illustration != null) ...[
+              if (!repondue)
+                Text('Touche le schéma au bon endroit.', style: textes.bodySmall),
+              const SizedBox(height: 6),
+              SchemaImage(
+                key: ValueKey('zone-$_index'),
+                schema: illustration.schema,
+                agrandissable: false,
+                surToucher: repondue || _verification ? null : _repondreZone,
+                calque: repondue && corrige
+                    ? CalqueZone(
+                        bonne: _question.zones[_question.bonneReponse.first],
+                        touche: _touches[_index],
+                        juste: _session.estCorrecte(_index) == true,
+                      )
+                    : null,
+              ),
+              if (repondue && !corrige)
+                Padding(
+                  padding: const EdgeInsets.only(top: 8),
+                  child: Text('Réponse enregistrée.', style: textes.bodyMedium),
+                ),
+            ] else if (_question.estDessin)
               DessinCarriere(
                 key: ValueKey('dessin-$_index'),
                 figure: _question.dessin!,
@@ -206,6 +278,7 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
                 affichageInitial: _affichage,
                 reponse: _session.reponseA(_index),
                 onValider: _repondre,
+                corrige: corrige,
               )
             else
               for (final indice in _affichage)
@@ -217,7 +290,7 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
                     onTap: repondue || _verification ? null : () => _repondre([indice]),
                   ),
                 ),
-            if (repondue) ...[
+            if (repondue && corrige) ...[
               const SizedBox(height: 8),
               _Correction(
                 correcte: _session.estCorrecte(_index)!,
@@ -225,7 +298,11 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
                     ? '${_rappelBonneReponse()}${_question.explication}'
                     : 'Précision : ${_dessins[_index]!.score} %. ${_dessins[_index]!.conseil}\n\n${_question.explication}',
               ),
-              const SizedBox(height: 20),
+              BoutonRevoirFiche(question: _question),
+              const SizedBox(height: 12),
+            ],
+            if (repondue) ...[
+              const SizedBox(height: 8),
               FilledButton(
                 onPressed: _suivante,
                 child: Text(_index + 1 < total ? 'Question suivante' : 'Voir mon résultat'),
@@ -242,6 +319,7 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
   String _rappelBonneReponse() {
     if (_session.estCorrecte(_index) != false) return '';
     if (_question.estOrdre || _question.estDessin) return '';
+    if (_question.estZone) return 'Il fallait toucher : ${_question.choix[_question.bonneReponse.first]}.\n\n';
     final bonnes = [for (final i in _question.bonneReponse) _question.choix[i]];
     return 'La bonne réponse : ${bonnes.join(' ; ')}.\n\n';
   }
@@ -249,13 +327,16 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
   _EtatChoix _etatChoix(int indice) {
     final reponse = _session.reponseA(_index);
     if (reponse == null) return _EtatChoix.neutre;
+    if (!_session.corrigeAuFurEtAMesure) {
+      return reponse.contains(indice) ? _EtatChoix.choisi : _EtatChoix.neutre;
+    }
     if (_question.bonneReponse.contains(indice)) return _EtatChoix.juste;
     if (reponse.contains(indice)) return _EtatChoix.faux;
     return _EtatChoix.neutre;
   }
 }
 
-enum _EtatChoix { neutre, juste, faux }
+enum _EtatChoix { neutre, juste, faux, choisi }
 
 class _BoutonChoix extends StatelessWidget {
   const _BoutonChoix({required this.texte, required this.etat, required this.onTap});
@@ -267,12 +348,13 @@ class _BoutonChoix extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final (bordure, icone) = switch (etat) {
-      _EtatChoix.neutre => (Palette.traitFin, null),
+      _EtatChoix.neutre => (context.teintes.trait, null),
       _EtatChoix.juste => (Palette.juste, Icons.check_circle),
       _EtatChoix.faux => (Palette.faux, Icons.cancel),
+      _EtatChoix.choisi => (context.teintes.accent, Icons.radio_button_checked),
     };
     return Material(
-      color: Colors.white,
+      color: context.teintes.surface,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(14),
         side: BorderSide(color: bordure, width: etat == _EtatChoix.neutre ? 1 : 2),
@@ -309,7 +391,7 @@ class _Correction extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
-        color: Palette.orPale,
+        color: context.teintes.carte,
         borderRadius: BorderRadius.circular(14),
         border: Border(left: BorderSide(color: couleur, width: 4)),
       ),
@@ -342,7 +424,11 @@ class _ReponseOrdre extends StatefulWidget {
     required this.affichageInitial,
     required this.reponse,
     required this.onValider,
+    this.corrige = true,
   });
+
+  /// Montrer la correction (faux en examen blanc).
+  final bool corrige;
 
   final Question question;
   final List<int> affichageInitial;
@@ -368,13 +454,15 @@ class _ReponseOrdreState extends State<_ReponseOrdre> {
               padding: const EdgeInsets.only(bottom: 10),
               child: _BoutonChoix(
                 texte: '${position + 1}. ${widget.question.choix[reponse[position]]}',
-                etat: reponse[position] == widget.question.bonneReponse[position]
-                    ? _EtatChoix.juste
-                    : _EtatChoix.faux,
+                etat: !widget.corrige
+                    ? _EtatChoix.choisi
+                    : reponse[position] == widget.question.bonneReponse[position]
+                        ? _EtatChoix.juste
+                        : _EtatChoix.faux,
                 onTap: null,
               ),
             ),
-          if (!widget.question.estCorrecte(reponse))
+          if (widget.corrige && !widget.question.estCorrecte(reponse))
             Text(
               'Bon ordre : ${widget.question.bonneReponse.map((i) => widget.question.choix[i]).join(' → ')}',
               style: Theme.of(context).textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w700),
@@ -405,10 +493,10 @@ class _ReponseOrdreState extends State<_ReponseOrdre> {
                 key: ValueKey(_ordre[position]),
                 padding: const EdgeInsets.only(bottom: 10),
                 child: Material(
-                  color: Colors.white,
+                  color: context.teintes.surface,
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(14),
-                    side: const BorderSide(color: Palette.traitFin),
+                    side: BorderSide(color: context.teintes.trait),
                   ),
                   child: ListTile(
                     title: Text(widget.question.choix[_ordre[position]]),
@@ -427,6 +515,30 @@ class _ReponseOrdreState extends State<_ReponseOrdre> {
           child: const Text('Valider l’ordre'),
         ),
       ],
+    );
+  }
+}
+
+/// « Revoir la fiche » : ouvre la fiche qui explique la notion de la
+/// question (si elle existe et est publiée).
+class BoutonRevoirFiche extends ConsumerWidget {
+  const BoutonRevoirFiche({super.key, required this.question});
+
+  final Question question;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final id = question.ficheId;
+    if (id == null) return const SizedBox.shrink();
+    final fiche = ref.watch(ficheParIdProvider(id));
+    if (fiche == null) return const SizedBox.shrink();
+    return Align(
+      alignment: Alignment.centerLeft,
+      child: TextButton.icon(
+        onPressed: () => ouvrirFiche(context, ref, fiche),
+        icon: const Icon(Icons.menu_book_outlined),
+        label: Text('Revoir la fiche : ${fiche.titre}'),
+      ),
     );
   }
 }

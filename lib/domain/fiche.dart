@@ -43,4 +43,17 @@ class Fiche {
   /// de base, ouvertes en premier aux offres limitées.
   final int rang;
   final StatutContenu statut;
+
+  /// La même fiche, avec un autre statut (relecture enregistrée en ligne).
+  Fiche avecStatut(StatutContenu nouveau) => nouveau == statut
+      ? this
+      : Fiche(
+          id: id,
+          galopId: galopId,
+          domaine: domaine,
+          titre: titre,
+          contenu: contenu,
+          rang: rang,
+          statut: nouveau,
+        );
 }

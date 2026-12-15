@@ -17,7 +17,12 @@ enum TypeQuestion {
 
   /// Dessiner une figure au doigt sur la carrière ; le tracé est comparé à
   /// la figure attendue.
-  dessin('dessin');
+  dessin('dessin'),
+
+  /// Toucher la bonne partie d'un schéma (« Touche le garrot »). Les choix
+  /// sont les noms des zones ; la réponse est l'indice de la zone touchée,
+  /// ou `choix.length` si le doigt n'est tombé sur aucune zone.
+  zone('zone');
 
   const TypeQuestion(this.code);
 
@@ -113,6 +118,43 @@ class FigureCarriere {
   }
 }
 
+/// Image d'un schéma (assets/schemas/<schema>.png) qui accompagne une
+/// question. [repere] : point à nommer, marqué « ? » sur le schéma
+/// (coordonnées de 0 à 1 dans l'image).
+class Illustration {
+  const Illustration({required this.schema, this.repere});
+
+  factory Illustration.fromJson(Map<String, dynamic> json) {
+    final repere = json['repere'] as List?;
+    return Illustration(
+      schema: json['schema'] as String,
+      repere: repere == null
+          ? null
+          : (x: (repere[0] as num).toDouble(), y: (repere[1] as num).toDouble()),
+    );
+  }
+
+  final String schema;
+  final ({double x, double y})? repere;
+
+  String get chemin => 'assets/schemas/$schema.png';
+}
+
+/// Zone ronde d'un schéma, en coordonnées de 0 à 1 (le rayon est une part
+/// de la largeur de l'image).
+class ZoneSchema {
+  const ZoneSchema(this.x, this.y, this.rayon);
+
+  factory ZoneSchema.fromJson(Object? json) {
+    final l = json as List;
+    return ZoneSchema((l[0] as num).toDouble(), (l[1] as num).toDouble(), (l[2] as num).toDouble());
+  }
+
+  final double x;
+  final double y;
+  final double rayon;
+}
+
 class Question {
   const Question({
     required this.id,
@@ -128,6 +170,9 @@ class Question {
     this.figure,
     this.variantes = const [],
     this.dessin,
+    this.illustration,
+    this.zones = const [],
+    this.ficheId,
   });
 
   /// Question de dessin : la bonne « réponse » est la figure réussie.
@@ -164,6 +209,7 @@ class Question {
         ? List<int>.generate(choix.length, (i) => i)
         : (json['bonne_reponse'] as List).cast<int>().toList();
     final figureJson = json['figure'];
+    final illustrationJson = json['illustration'];
     final question = Question(
       id: id,
       galopId: galopId,
@@ -179,6 +225,11 @@ class Question {
           ? null
           : FigureCarriere.fromJson(figureJson as Map<String, dynamic>),
       variantes: _listeDeTextes(json['variantes']),
+      illustration: illustrationJson == null
+          ? null
+          : Illustration.fromJson(illustrationJson as Map<String, dynamic>),
+      zones: [for (final z in (json['zones'] as List?) ?? const <Object?>[]) ZoneSchema.fromJson(z)],
+      ficheId: json['fiche'] as String?,
     );
     question.valider();
     return question;
@@ -206,6 +257,39 @@ class Question {
   /// Figure attendue, pour une question de dessin.
   final FigureReprise? dessin;
 
+  /// Schéma affiché avec la question (robe, partie à nommer, zones).
+  final Illustration? illustration;
+
+  /// Zones à toucher, pour une question de type [TypeQuestion.zone] (même
+  /// ordre que [choix]).
+  final List<ZoneSchema> zones;
+
+  /// Fiche qui explique la notion (identifiant, par ex. « g3-fiche-pied ») :
+  /// le bouton « Revoir la fiche » l'ouvre après la réponse.
+  final String? ficheId;
+
+  bool get estZone => type == TypeQuestion.zone;
+
+  /// Indice de la zone touchée en ([x], [y]) (de 0 à 1), ou `choix.length`
+  /// si aucune zone n'est touchée. La zone la plus proche l'emporte.
+  /// [rapport] : hauteur / largeur de l'image (le rayon est une part de la
+  /// largeur).
+  int zoneTouchee(double x, double y, {double rapport = 1}) {
+    var meilleure = choix.length;
+    var meilleureDistance = double.infinity;
+    for (var i = 0; i < zones.length; i++) {
+      final z = zones[i];
+      final dx = x - z.x;
+      final dy = (y - z.y) * rapport;
+      final d = dx * dx + dy * dy;
+      if (d <= z.rayon * z.rayon && d < meilleureDistance) {
+        meilleure = i;
+        meilleureDistance = d;
+      }
+    }
+    return meilleure;
+  }
+
   bool get estOrdre => type == TypeQuestion.ordre;
 
   bool get estDessin => type == TypeQuestion.dessin;
@@ -228,7 +312,33 @@ class Question {
         figure: figure,
         variantes: variantes,
         dessin: dessin,
+        illustration: illustration,
+        zones: zones,
+        ficheId: ficheId,
       );
+
+  /// La même question, avec un autre statut (relecture faite depuis
+  /// l'administration, enregistrée en ligne).
+  Question avecStatut(StatutContenu nouveau) => nouveau == statut
+      ? this
+      : Question(
+          id: id,
+          galopId: galopId,
+          domaine: domaine,
+          type: type,
+          enonce: enonce,
+          choix: choix,
+          bonneReponse: bonneReponse,
+          explication: explication,
+          difficulte: difficulte,
+          statut: nouveau,
+          figure: figure,
+          variantes: variantes,
+          dessin: dessin,
+          illustration: illustration,
+          zones: zones,
+          ficheId: ficheId,
+        );
 
   bool estCorrecte(List<int> reponse) {
     if (reponse.length != bonneReponse.length) return false;
@@ -263,6 +373,9 @@ class Question {
     }
     if (type == TypeQuestion.dessin && dessin == null) {
       throw FormatException('Question de dessin sans figure attendue : $id');
+    }
+    if (type == TypeQuestion.zone && (illustration == null || zones.length != choix.length)) {
+      throw FormatException('Question de zone sans schéma ou zones incomplètes : $id');
     }
     for (final variante in variantes) {
       if (variante.trim().isEmpty) throw FormatException('Variante vide : $id');

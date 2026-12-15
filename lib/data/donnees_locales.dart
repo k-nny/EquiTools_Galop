@@ -21,6 +21,24 @@ enum TrancheAge {
   }
 }
 
+/// Thème d'affichage choisi dans les réglages.
+enum ThemeChoisi {
+  systeme('systeme'),
+  clair('clair'),
+  sombre('sombre');
+
+  const ThemeChoisi(this.code);
+
+  final String code;
+
+  static ThemeChoisi depuisCode(Object? code) {
+    for (final t in ThemeChoisi.values) {
+      if (t.code == code) return t;
+    }
+    return ThemeChoisi.systeme;
+  }
+}
+
 /// Ce que l'app garde sur le téléphone. Le niveau d'offre n'y est pas :
 /// il vient du compte (profil Firestore mis à jour par Stripe).
 class DonneesLocales {
@@ -30,9 +48,19 @@ class DonneesLocales {
     this.quiz = const [],
     this.reponses = const [],
     this.revisions = const {},
+    this.fichesLues = const {},
+    this.favoris = const {},
+    this.joursActifs = const {},
+    this.dateExamen,
+    this.theme = ThemeChoisi.systeme,
+    this.tailleTexte = 1.0,
   });
 
   static const versionFormat = 1;
+
+  /// Taille du texte : de 90 % à 140 %.
+  static const tailleTexteMin = 0.9;
+  static const tailleTexteMax = 1.4;
 
   /// Au-delà, les plus anciennes réponses sont oubliées (la progression
   /// reste représentative et le stockage léger).
@@ -44,12 +72,36 @@ class DonneesLocales {
   final List<ReponseDonnee> reponses;
   final Map<String, EtatRevision> revisions;
 
+  /// Fiches ouvertes au moins une fois (identifiants).
+  final Set<String> fichesLues;
+
+  /// Fiches mises en favori (identifiants).
+  final Set<String> favoris;
+
+  /// Jours où l'élève a révisé (« 2026-12-14 ») : série de jours.
+  final Set<String> joursActifs;
+
+  /// Date de l'examen du Galop visé, si l'élève l'a indiquée.
+  final DateTime? dateExamen;
+
+  final ThemeChoisi theme;
+
+  /// Facteur de taille du texte (1 : taille normale).
+  final double tailleTexte;
+
   DonneesLocales copyWith({
     int? galopVise,
     TrancheAge? trancheAge,
     List<QuizTermine>? quiz,
     List<ReponseDonnee>? reponses,
     Map<String, EtatRevision>? revisions,
+    Set<String>? fichesLues,
+    Set<String>? favoris,
+    Set<String>? joursActifs,
+    DateTime? dateExamen,
+    bool effacerDateExamen = false,
+    ThemeChoisi? theme,
+    double? tailleTexte,
   }) {
     final toutes = reponses ?? this.reponses;
     return DonneesLocales(
@@ -58,6 +110,12 @@ class DonneesLocales {
       quiz: quiz ?? this.quiz,
       reponses: toutes.length > reponsesMax ? toutes.sublist(toutes.length - reponsesMax) : toutes,
       revisions: revisions ?? this.revisions,
+      fichesLues: fichesLues ?? this.fichesLues,
+      favoris: favoris ?? this.favoris,
+      joursActifs: joursActifs ?? this.joursActifs,
+      dateExamen: effacerDateExamen ? null : (dateExamen ?? this.dateExamen),
+      theme: theme ?? this.theme,
+      tailleTexte: (tailleTexte ?? this.tailleTexte).clamp(tailleTexteMin, tailleTexteMax).toDouble(),
     );
   }
 
@@ -72,6 +130,7 @@ class DonneesLocales {
               'termine_le': q.termineLe.toIso8601String(),
               'bonnes': q.bonnes,
               'total': q.total,
+              if (q.examen) 'examen': true,
             },
         ],
         'reponses': [
@@ -93,6 +152,12 @@ class DonneesLocales {
               'prochaine_date': e.prochaineDate.toIso8601String(),
             },
         ],
+        'fiches_lues': fichesLues.toList(),
+        'favoris': favoris.toList(),
+        'jours_actifs': joursActifs.toList(),
+        'date_examen': dateExamen?.toIso8601String(),
+        'theme': theme.code,
+        'taille_texte': tailleTexte,
       };
 
   /// Lève une exception si le JSON est illisible : l'appelant repart
@@ -122,6 +187,7 @@ class DonneesLocales {
             termineLe: DateTime.parse(e['termine_le'] as String),
             bonnes: e['bonnes'] as int,
             total: e['total'] as int,
+            examen: e['examen'] == true,
           ),
       ],
       reponses: [
@@ -135,6 +201,15 @@ class DonneesLocales {
           ),
       ],
       revisions: revisions,
+      fichesLues: _ensemble(json['fiches_lues']),
+      favoris: _ensemble(json['favoris']),
+      joursActifs: _ensemble(json['jours_actifs']),
+      dateExamen: DateTime.tryParse((json['date_examen'] as String?) ?? ''),
+      theme: ThemeChoisi.depuisCode(json['theme']),
+      tailleTexte: ((json['taille_texte'] as num?)?.toDouble() ?? 1.0).clamp(tailleTexteMin, tailleTexteMax).toDouble(),
     );
   }
+
+  static Set<String> _ensemble(Object? valeur) =>
+      valeur is List ? {for (final e in valeur) if (e is String) e} : const {};
 }

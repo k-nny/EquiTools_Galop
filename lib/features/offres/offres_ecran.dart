@@ -5,6 +5,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../comptes/config.dart';
 import '../../data/donnees_locales.dart';
 import '../../design/palette.dart';
+import '../../design/theme.dart';
 import '../../domain/offre.dart';
 import '../../state/providers.dart';
 import '../infos/pages_info.dart';
@@ -38,7 +39,11 @@ class _OffresEcranState extends ConsumerState<OffresEcran> {
             ? '1 quiz par Galop et par mois'
             : '${n.quizParGalopParMois} quiz par Galop et par mois';
     final fiches = n.fichesParGalop == null ? 'toutes les fiches' : '${n.fichesParGalop} fiches par Galop';
-    final extra = n == NiveauOffre.premium ? ' · révision du jour' : '';
+    final extra = switch (n) {
+      NiveauOffre.premium => ' · examen blanc · révision du jour',
+      NiveauOffre.medium => ' · examen blanc',
+      _ => '',
+    };
     return '$quiz · $fiches$extra';
   }
 
@@ -106,8 +111,8 @@ class _OffresEcranState extends ConsumerState<OffresEcran> {
                 child: Container(
                   padding: const EdgeInsets.all(16),
                   decoration: BoxDecoration(
-                    color: niveau == NiveauOffre.premium ? Palette.orPale : Colors.white,
-                    border: Border.all(color: niveau == actuel ? Palette.or : Palette.traitFin, width: niveau == actuel ? 2 : 1),
+                    color: niveau == NiveauOffre.premium ? context.teintes.carte : context.teintes.surface,
+                    border: Border.all(color: niveau == actuel ? Palette.or : context.teintes.trait, width: niveau == actuel ? 2 : 1),
                     borderRadius: BorderRadius.circular(16),
                   ),
                   child: Column(
@@ -126,7 +131,7 @@ class _OffresEcranState extends ConsumerState<OffresEcran> {
                       Text(_detail(niveau), style: textes.bodyMedium),
                       const SizedBox(height: 12),
                       if (niveau == actuel)
-                        const Text('Ton offre actuelle', style: TextStyle(fontWeight: FontWeight.w700, color: Palette.orFonce))
+                        Text('Ton offre actuelle', style: TextStyle(fontWeight: FontWeight.w700, color: context.teintes.accent))
                       else if (niveau != NiveauOffre.gratuit && paiementWebDisponible && comptesActifs)
                         FilledButton(
                           onPressed: _enCours == null ? () => _choisir(niveau) : null,

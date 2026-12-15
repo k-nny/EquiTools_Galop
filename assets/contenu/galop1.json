@@ -22,7 +22,9 @@
       "difficulte": 1,
       "variantes": [
         "Comment décrit-on l'allure du pas ?"
-      ]
+      ],
+      "fiche": "g1-fiche-allures",
+      "fiche_auto": true
     },
     {
       "id": "g1-allures-trot",
@@ -44,7 +46,9 @@
       "difficulte": 1,
       "variantes": [
         "Comment décrit-on l'allure du trot ?"
-      ]
+      ],
+      "fiche": "g1-fiche-allures",
+      "fiche_auto": true
     },
     {
       "id": "g1-allures-galop",
@@ -66,7 +70,9 @@
       "difficulte": 1,
       "variantes": [
         "Comment décrit-on l'allure du galop ?"
-      ]
+      ],
+      "fiche": "g1-fiche-allures",
+      "fiche_auto": true
     },
     {
       "id": "g1-allure-marchee",
@@ -85,7 +91,9 @@
         0
       ],
       "explication": "Allure marchée : jamais de suspension (le pas). Allure sautée : avec un temps de suspension (le trot, le galop).",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-allures",
+      "fiche_auto": true
     },
     {
       "id": "g1-robe-alezan",
@@ -107,7 +115,9 @@
       "difficulte": 1,
       "variantes": [
         "Un cheval roux de la tête à la queue, sans aucun crin noir : quelle robe ?"
-      ]
+      ],
+      "fiche": "g1-fiche-robes",
+      "fiche_auto": true
     },
     {
       "id": "g1-robe-bai",
@@ -129,7 +139,9 @@
       "difficulte": 1,
       "variantes": [
         "Quelle robe a un cheval au corps brun, aux crins noirs et au bas des membres noir ?"
-      ]
+      ],
+      "fiche": "g1-fiche-robes",
+      "fiche_auto": true
     },
     {
       "id": "g1-robe-gris",
@@ -148,7 +160,9 @@
         0
       ],
       "explication": "La robe grise est un mélange de poils blancs et colorés ; la proportion de blanc augmente avec l'âge.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-robes",
+      "fiche_auto": true
     },
     {
       "id": "g1-robe-noir",
@@ -167,7 +181,9 @@
         0
       ],
       "explication": "Chez le bai foncé, on voit des reflets bruns ou roux, souvent autour des yeux, du nez et aux flancs. Le noir est noir partout.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g1-fiche-robes",
+      "fiche_auto": true
     },
     {
       "id": "g1-herbivore",
@@ -186,7 +202,9 @@
         0
       ],
       "explication": "Le cheval est un herbivore qui broute de longues heures. Les céréales ne sont qu'un complément.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-alimentation",
+      "fiche_auto": true
     },
     {
       "id": "g1-estomac",
@@ -205,7 +223,9 @@
         0
       ],
       "explication": "Son estomac ne contient qu'environ 8 à 15 litres pour un cheval de selle : dans la nature, il mange par petites quantités presque toute la journée.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-alimentation",
+      "fiche_auto": true
     },
     {
       "id": "g1-oreilles-couchees",
@@ -224,7 +244,9 @@
         0
       ],
       "explication": "Oreilles plaquées en arrière : mécontentement, menace. Une oreille tournée vers l'arrière, souple, montre au contraire qu'il écoute son cavalier.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-securite",
+      "fiche_auto": true
     },
     {
       "id": "g1-proie",
@@ -262,7 +284,9 @@
         0
       ],
       "explication": "Ses yeux sur les côtés de la tête lui donnent une vision presque circulaire, sauf derrière la croupe et sous le nez.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-securite",
+      "fiche_auto": true
     },
     {
       "id": "g1-garrot",
@@ -284,7 +308,9 @@
       "difficulte": 1,
       "variantes": [
         "Qu'appelle-t-on le garrot ?"
-      ]
+      ],
+      "fiche": "g1-fiche-poney-cheval",
+      "fiche_auto": true
     },
     {
       "id": "g1-chanfrein",
@@ -306,7 +332,9 @@
       "difficulte": 1,
       "variantes": [
         "Quel nom porte la partie de la tête qui va du front aux naseaux ?"
-      ]
+      ],
+      "fiche": "g1-fiche-corps",
+      "fiche_auto": true
     },
     {
       "id": "g1-anterieurs",
@@ -355,7 +383,9 @@
         1
       ],
       "explication": "Faux. On s'annonce à la voix avant d'entrer : un cheval surpris peut se retourner et ruer. On arrive ensuite vers son épaule.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-securite",
+      "fiche_auto": true
     },
     {
       "id": "g1-pansage-ordre",
@@ -369,7 +399,9 @@
         "Cure-pied"
       ],
       "explication": "L'étrille décolle la poussière, le bouchon l'enlève, la brosse douce finit. On termine (ou on commence, selon les clubs) par les pieds.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-pansage",
+      "fiche_auto": true
     },
     {
       "id": "g1-etrille",
@@ -388,7 +420,9 @@
         0
       ],
       "explication": "L'étrille est dure : on l'utilise en petits cercles sur les parties musclées, jamais sur la tête ni sur les os des membres.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-pansage",
+      "fiche_auto": true
     },
     {
       "id": "g1-cure-pied",
@@ -410,7 +444,9 @@
       "difficulte": 2,
       "variantes": [
         "Comment passe-t-on le cure-pied sous le sabot ?"
-      ]
+      ],
+      "fiche": "g1-fiche-pansage",
+      "fiche_auto": true
     },
     {
       "id": "g1-noeud-attache",
@@ -432,7 +468,9 @@
       "difficulte": 1,
       "variantes": [
         "Quel est l'intérêt du nœud d'attache rapide ?"
-      ]
+      ],
+      "fiche": "g1-fiche-licol",
+      "fiche_auto": true
     },
     {
       "id": "g1-hauteur-attache",
@@ -451,7 +489,9 @@
         0
       ],
       "explication": "Trop bas ou trop long, le cheval risque de passer un membre dans la longe.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-licol",
+      "fiche_auto": true
     },
     {
       "id": "g1-eau",
@@ -470,7 +510,9 @@
         0
       ],
       "explication": "Le cheval boit souvent plusieurs dizaines de litres par jour, plus par forte chaleur. L'eau doit être propre et toujours disponible.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-alimentation",
+      "fiche_auto": true
     },
     {
       "id": "g1-foin",
@@ -489,7 +531,9 @@
         0
       ],
       "explication": "Le foin est la base de l'alimentation à l'écurie. La paille (tiges de céréales) sert surtout de litière.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-alimentation",
+      "fiche_auto": true
     },
     {
       "id": "g1-main-plate",
@@ -500,7 +544,9 @@
         0
       ],
       "explication": "Vrai. Main à plat, doigts serrés : le cheval prend la friandise avec ses lèvres sans risquer de pincer un doigt.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-alimentation",
+      "fiche_auto": true
     },
     {
       "id": "g1-mener-cote",
@@ -522,7 +568,9 @@
       "difficulte": 1,
       "variantes": [
         "Où se place-t-on pour mener son cheval en main ?"
-      ]
+      ],
+      "fiche": "g1-fiche-mener",
+      "fiche_auto": true
     },
     {
       "id": "g1-enrouler",
@@ -533,7 +581,9 @@
         1
       ],
       "explication": "Faux. Si le cheval part, la longe se serre et entraîne la personne. On plie la longe en boucles dans la main.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-mener",
+      "fiche_auto": true
     },
     {
       "id": "g1-filet",
@@ -552,7 +602,9 @@
         0
       ],
       "explication": "Les rênes transmettent les actions des mains au mors : diriger, ralentir. Ce sont les jambes qui font avancer.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-harnachement",
+      "fiche_auto": true
     },
     {
       "id": "g1-sangle",
@@ -571,7 +623,9 @@
         0
       ],
       "explication": "La sangle passe sous le ventre et s'attache aux contre-sanglons de la selle.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-harnachement",
+      "fiche_auto": true
     },
     {
       "id": "g1-etriers",
@@ -609,7 +663,9 @@
         0
       ],
       "explication": "Par tradition, on monte et on descend par la gauche, si possible avec un montoir, plus doux pour le dos du cheval.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-monter",
+      "fiche_auto": true
     },
     {
       "id": "g1-monter",
@@ -650,7 +706,9 @@
       "difficulte": 1,
       "variantes": [
         "Avec quoi demande-t-on au cheval de se porter en avant ?"
-      ]
+      ],
+      "fiche": "g1-fiche-aides",
+      "fiche_auto": true
     },
     {
       "id": "g1-arreter",
@@ -672,7 +730,9 @@
       "difficulte": 1,
       "variantes": [
         "Comment le cavalier demande-t-il de ralentir ou de s'arrêter ?"
-      ]
+      ],
+      "fiche": "g1-fiche-aides",
+      "fiche_auto": true
     },
     {
       "id": "g1-tourner",
@@ -691,7 +751,9 @@
         0
       ],
       "explication": "Le regard indique la direction, la rêne d'ouverture « ouvre la porte » du côté où l'on tourne, sans tirer vers l'arrière.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-aides",
+      "fiche_auto": true
     },
     {
       "id": "g1-position",
@@ -710,7 +772,9 @@
         0
       ],
       "explication": "Cette ligne verticale est le repère d'une position équilibrée sur le plat.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-position",
+      "fiche_auto": true
     },
     {
       "id": "g1-talons",
@@ -732,7 +796,9 @@
       "difficulte": 1,
       "variantes": [
         "Quelle est la bonne position des talons à cheval ?"
-      ]
+      ],
+      "fiche": "g1-fiche-position",
+      "fiche_auto": true
     },
     {
       "id": "g1-main-gauche",
@@ -754,7 +820,9 @@
       "difficulte": 1,
       "variantes": [
         "Que signifie « être à main gauche » ?"
-      ]
+      ],
+      "fiche": "g1-fiche-vocabulaire",
+      "fiche_auto": true
     },
     {
       "id": "g1-croiser",
@@ -765,7 +833,9 @@
         0
       ],
       "explication": "Vrai. Chacun garde sa droite : on se croise épaule gauche contre épaule gauche.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-vocabulaire",
+      "fiche_auto": true
     },
     {
       "id": "g1-distance",
@@ -787,7 +857,9 @@
       "difficulte": 1,
       "variantes": [
         "Quelle distance minimale garde-t-on derrière un autre cheval ?"
-      ]
+      ],
+      "fiche": "g1-fiche-vocabulaire",
+      "fiche_auto": true
     },
     {
       "id": "g1-casque",
@@ -798,7 +870,9 @@
         0
       ],
       "explication": "Vrai. Détaché, il peut tomber au moment de la chute, quand il doit justement protéger.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-tenue",
+      "fiche_auto": true
     },
     {
       "id": "g1-ffe",
@@ -820,7 +894,9 @@
       "difficulte": 1,
       "variantes": [
         "Qui délivre les diplômes des Galops ?"
-      ]
+      ],
+      "fiche": "g1-fiche-tenue",
+      "fiche_auto": true
     },
     {
       "id": "g1-tenue",
@@ -842,7 +918,9 @@
       "difficulte": 1,
       "variantes": [
         "Quel type de chaussures est adapté pour monter à cheval ?"
-      ]
+      ],
+      "fiche": "g1-fiche-tenue",
+      "fiche_auto": true
     },
     {
       "id": "g1-angle-mort-avant",
@@ -1475,6 +1553,1349 @@
       ],
       "explication": "On vérifie le matériel avant de monter, puis on s'assoit sans se laisser tomber.",
       "difficulte": 2
+    },
+    {
+      "id": "g1-sch-zone-garrot",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche le garrot sur le schéma.",
+      "choix": [
+        "Toupet",
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        4
+      ],
+      "explication": "Le garrot est la saillie à la base de l’encolure, entre les épaules : c’est là qu’on mesure la taille du cheval.",
+      "difficulte": 1,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.19,
+          0.1921,
+          0.055
+        ],
+        [
+          0.104,
+          0.3816,
+          0.055
+        ],
+        [
+          0.276,
+          0.3316,
+          0.055
+        ],
+        [
+          0.3,
+          0.2447,
+          0.055
+        ],
+        [
+          0.396,
+          0.3395,
+          0.055
+        ],
+        [
+          0.47,
+          0.3658,
+          0.055
+        ],
+        [
+          0.668,
+          0.3526,
+          0.055
+        ],
+        [
+          0.8,
+          0.6184,
+          0.055
+        ],
+        [
+          0.33,
+          0.4474,
+          0.055
+        ],
+        [
+          0.3,
+          0.5526,
+          0.055
+        ],
+        [
+          0.52,
+          0.6184,
+          0.055
+        ],
+        [
+          0.62,
+          0.5,
+          0.055
+        ],
+        [
+          0.33,
+          0.9368,
+          0.055
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-zone-croupe",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche la croupe sur le schéma.",
+      "choix": [
+        "Toupet",
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        6
+      ],
+      "explication": "La croupe est le dessus de l’arrière-main, entre le rein et la queue.",
+      "difficulte": 1,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.19,
+          0.1921,
+          0.055
+        ],
+        [
+          0.104,
+          0.3816,
+          0.055
+        ],
+        [
+          0.276,
+          0.3316,
+          0.055
+        ],
+        [
+          0.3,
+          0.2447,
+          0.055
+        ],
+        [
+          0.396,
+          0.3395,
+          0.055
+        ],
+        [
+          0.47,
+          0.3658,
+          0.055
+        ],
+        [
+          0.668,
+          0.3526,
+          0.055
+        ],
+        [
+          0.8,
+          0.6184,
+          0.055
+        ],
+        [
+          0.33,
+          0.4474,
+          0.055
+        ],
+        [
+          0.3,
+          0.5526,
+          0.055
+        ],
+        [
+          0.52,
+          0.6184,
+          0.055
+        ],
+        [
+          0.62,
+          0.5,
+          0.055
+        ],
+        [
+          0.33,
+          0.9368,
+          0.055
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-zone-encolure",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche l’encolure sur le schéma.",
+      "choix": [
+        "Toupet",
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        2
+      ],
+      "explication": "L’encolure relie la tête au corps ; la crinière pousse sur son bord supérieur.",
+      "difficulte": 1,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.19,
+          0.1921,
+          0.055
+        ],
+        [
+          0.104,
+          0.3816,
+          0.055
+        ],
+        [
+          0.276,
+          0.3316,
+          0.055
+        ],
+        [
+          0.3,
+          0.2447,
+          0.055
+        ],
+        [
+          0.396,
+          0.3395,
+          0.055
+        ],
+        [
+          0.47,
+          0.3658,
+          0.055
+        ],
+        [
+          0.668,
+          0.3526,
+          0.055
+        ],
+        [
+          0.8,
+          0.6184,
+          0.055
+        ],
+        [
+          0.33,
+          0.4474,
+          0.055
+        ],
+        [
+          0.3,
+          0.5526,
+          0.055
+        ],
+        [
+          0.52,
+          0.6184,
+          0.055
+        ],
+        [
+          0.62,
+          0.5,
+          0.055
+        ],
+        [
+          0.33,
+          0.9368,
+          0.055
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-zone-poitrail",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche le poitrail sur le schéma.",
+      "choix": [
+        "Toupet",
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        9
+      ],
+      "explication": "Le poitrail est l’avant de la poitrine, entre les deux antérieurs, sous l’encolure.",
+      "difficulte": 1,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.19,
+          0.1921,
+          0.055
+        ],
+        [
+          0.104,
+          0.3816,
+          0.055
+        ],
+        [
+          0.276,
+          0.3316,
+          0.055
+        ],
+        [
+          0.3,
+          0.2447,
+          0.055
+        ],
+        [
+          0.396,
+          0.3395,
+          0.055
+        ],
+        [
+          0.47,
+          0.3658,
+          0.055
+        ],
+        [
+          0.668,
+          0.3526,
+          0.055
+        ],
+        [
+          0.8,
+          0.6184,
+          0.055
+        ],
+        [
+          0.33,
+          0.4474,
+          0.055
+        ],
+        [
+          0.3,
+          0.5526,
+          0.055
+        ],
+        [
+          0.52,
+          0.6184,
+          0.055
+        ],
+        [
+          0.62,
+          0.5,
+          0.055
+        ],
+        [
+          0.33,
+          0.9368,
+          0.055
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-zone-flanc",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche le flanc sur le schéma.",
+      "choix": [
+        "Toupet",
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        11
+      ],
+      "explication": "Le flanc est le creux sur le côté, entre les côtes et la hanche : on y observe la respiration.",
+      "difficulte": 1,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.19,
+          0.1921,
+          0.055
+        ],
+        [
+          0.104,
+          0.3816,
+          0.055
+        ],
+        [
+          0.276,
+          0.3316,
+          0.055
+        ],
+        [
+          0.3,
+          0.2447,
+          0.055
+        ],
+        [
+          0.396,
+          0.3395,
+          0.055
+        ],
+        [
+          0.47,
+          0.3658,
+          0.055
+        ],
+        [
+          0.668,
+          0.3526,
+          0.055
+        ],
+        [
+          0.8,
+          0.6184,
+          0.055
+        ],
+        [
+          0.33,
+          0.4474,
+          0.055
+        ],
+        [
+          0.3,
+          0.5526,
+          0.055
+        ],
+        [
+          0.52,
+          0.6184,
+          0.055
+        ],
+        [
+          0.62,
+          0.5,
+          0.055
+        ],
+        [
+          0.33,
+          0.9368,
+          0.055
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-zone-naseaux",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche les naseaux sur le schéma.",
+      "choix": [
+        "Toupet",
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Les naseaux sont les narines du cheval, au bout du chanfrein.",
+      "difficulte": 1,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.19,
+          0.1921,
+          0.055
+        ],
+        [
+          0.104,
+          0.3816,
+          0.055
+        ],
+        [
+          0.276,
+          0.3316,
+          0.055
+        ],
+        [
+          0.3,
+          0.2447,
+          0.055
+        ],
+        [
+          0.396,
+          0.3395,
+          0.055
+        ],
+        [
+          0.47,
+          0.3658,
+          0.055
+        ],
+        [
+          0.668,
+          0.3526,
+          0.055
+        ],
+        [
+          0.8,
+          0.6184,
+          0.055
+        ],
+        [
+          0.33,
+          0.4474,
+          0.055
+        ],
+        [
+          0.3,
+          0.5526,
+          0.055
+        ],
+        [
+          0.52,
+          0.6184,
+          0.055
+        ],
+        [
+          0.62,
+          0.5,
+          0.055
+        ],
+        [
+          0.33,
+          0.9368,
+          0.055
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-zone-criniere",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche la crinière sur le schéma.",
+      "choix": [
+        "Toupet",
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        3
+      ],
+      "explication": "La crinière est faite des crins qui poussent sur le bord supérieur de l’encolure.",
+      "difficulte": 1,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.19,
+          0.1921,
+          0.055
+        ],
+        [
+          0.104,
+          0.3816,
+          0.055
+        ],
+        [
+          0.276,
+          0.3316,
+          0.055
+        ],
+        [
+          0.3,
+          0.2447,
+          0.055
+        ],
+        [
+          0.396,
+          0.3395,
+          0.055
+        ],
+        [
+          0.47,
+          0.3658,
+          0.055
+        ],
+        [
+          0.668,
+          0.3526,
+          0.055
+        ],
+        [
+          0.8,
+          0.6184,
+          0.055
+        ],
+        [
+          0.33,
+          0.4474,
+          0.055
+        ],
+        [
+          0.3,
+          0.5526,
+          0.055
+        ],
+        [
+          0.52,
+          0.6184,
+          0.055
+        ],
+        [
+          0.62,
+          0.5,
+          0.055
+        ],
+        [
+          0.33,
+          0.9368,
+          0.055
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-zone-dos",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche le dos sur le schéma.",
+      "choix": [
+        "Toupet",
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        5
+      ],
+      "explication": "Le dos se trouve entre le garrot et le rein : c’est là que repose la selle.",
+      "difficulte": 1,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.19,
+          0.1921,
+          0.055
+        ],
+        [
+          0.104,
+          0.3816,
+          0.055
+        ],
+        [
+          0.276,
+          0.3316,
+          0.055
+        ],
+        [
+          0.3,
+          0.2447,
+          0.055
+        ],
+        [
+          0.396,
+          0.3395,
+          0.055
+        ],
+        [
+          0.47,
+          0.3658,
+          0.055
+        ],
+        [
+          0.668,
+          0.3526,
+          0.055
+        ],
+        [
+          0.8,
+          0.6184,
+          0.055
+        ],
+        [
+          0.33,
+          0.4474,
+          0.055
+        ],
+        [
+          0.3,
+          0.5526,
+          0.055
+        ],
+        [
+          0.52,
+          0.6184,
+          0.055
+        ],
+        [
+          0.62,
+          0.5,
+          0.055
+        ],
+        [
+          0.33,
+          0.9368,
+          0.055
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-zone-epaule",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche l’épaule sur le schéma.",
+      "choix": [
+        "Toupet",
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        8
+      ],
+      "explication": "L’épaule est la grande partie oblique qui part du garrot et descend vers l’avant-bras.",
+      "difficulte": 1,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.19,
+          0.1921,
+          0.055
+        ],
+        [
+          0.104,
+          0.3816,
+          0.055
+        ],
+        [
+          0.276,
+          0.3316,
+          0.055
+        ],
+        [
+          0.3,
+          0.2447,
+          0.055
+        ],
+        [
+          0.396,
+          0.3395,
+          0.055
+        ],
+        [
+          0.47,
+          0.3658,
+          0.055
+        ],
+        [
+          0.668,
+          0.3526,
+          0.055
+        ],
+        [
+          0.8,
+          0.6184,
+          0.055
+        ],
+        [
+          0.33,
+          0.4474,
+          0.055
+        ],
+        [
+          0.3,
+          0.5526,
+          0.055
+        ],
+        [
+          0.52,
+          0.6184,
+          0.055
+        ],
+        [
+          0.62,
+          0.5,
+          0.055
+        ],
+        [
+          0.33,
+          0.9368,
+          0.055
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-zone-ventre",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche le ventre sur le schéma.",
+      "choix": [
+        "Toupet",
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        10
+      ],
+      "explication": "Le ventre est le dessous du tronc, entre le passage de sangle et les membres postérieurs.",
+      "difficulte": 1,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.19,
+          0.1921,
+          0.055
+        ],
+        [
+          0.104,
+          0.3816,
+          0.055
+        ],
+        [
+          0.276,
+          0.3316,
+          0.055
+        ],
+        [
+          0.3,
+          0.2447,
+          0.055
+        ],
+        [
+          0.396,
+          0.3395,
+          0.055
+        ],
+        [
+          0.47,
+          0.3658,
+          0.055
+        ],
+        [
+          0.668,
+          0.3526,
+          0.055
+        ],
+        [
+          0.8,
+          0.6184,
+          0.055
+        ],
+        [
+          0.33,
+          0.4474,
+          0.055
+        ],
+        [
+          0.3,
+          0.5526,
+          0.055
+        ],
+        [
+          0.52,
+          0.6184,
+          0.055
+        ],
+        [
+          0.62,
+          0.5,
+          0.055
+        ],
+        [
+          0.33,
+          0.9368,
+          0.055
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-nom-garrot",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Garrot",
+        "Nuque",
+        "Rein",
+        "Encolure",
+        "Dos",
+        "Épaule"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le garrot est la saillie à la base de l’encolure, entre les épaules : c’est là qu’on mesure la taille du cheval.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.396,
+          0.3395
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-nom-croupe",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Croupe",
+        "Rein",
+        "Hanche",
+        "Fesse",
+        "Dos",
+        "Cuisse"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La croupe est le dessus de l’arrière-main, entre le rein et la queue.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.668,
+          0.3526
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-nom-toupet",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Toupet",
+        "Crinière",
+        "Front",
+        "Nuque",
+        "Chanfrein",
+        "Ganache"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le toupet est la mèche de crins qui tombe entre les oreilles sur le front.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.19,
+          0.1921
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-nom-poitrail",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Poitrail",
+        "Épaule",
+        "Passage de sangle",
+        "Encolure",
+        "Coude",
+        "Ventre"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le poitrail est l’avant de la poitrine, entre les deux antérieurs, sous l’encolure.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.3,
+          0.5526
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-nom-ventre",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Ventre",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Rein",
+        "Grasset"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le ventre est le dessous du tronc, entre le passage de sangle et les membres postérieurs.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.52,
+          0.6184
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-nom-epaule",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Épaule",
+        "Poitrail",
+        "Garrot",
+        "Bras",
+        "Encolure",
+        "Coude"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L’épaule est la grande partie oblique qui part du garrot et descend vers l’avant-bras.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.33,
+          0.4474
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-nom-flanc",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Flanc",
+        "Ventre",
+        "Rein",
+        "Hanche",
+        "Dos",
+        "Cuisse"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le flanc est le creux sur le côté, entre les côtes et la hanche : on y observe la respiration.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.62,
+          0.5
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-sch-robe-alezan",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle est la robe de ce cheval ?",
+      "choix": [
+        "Alezan",
+        "Alezan brûlé",
+        "Bai",
+        "Palomino",
+        "Isabelle",
+        "Aubère"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Robe alezane : poils et crins de la même couleur, du blond au roux. Pas de crins noirs.",
+      "difficulte": 1,
+      "illustration": {
+        "schema": "robe-alezan"
+      },
+      "fiche": "g1-fiche-robes"
+    },
+    {
+      "id": "g1-sch-robe-bai",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle est la robe de ce cheval ?",
+      "choix": [
+        "Bai",
+        "Alezan",
+        "Bai brun",
+        "Alezan brûlé",
+        "Isabelle",
+        "Noir"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Robe baie : corps marron à roux, crins et bas des membres noirs (les « extrémités noires »).",
+      "difficulte": 1,
+      "illustration": {
+        "schema": "robe-bai"
+      },
+      "fiche": "g1-fiche-robes"
+    },
+    {
+      "id": "g1-sch-robe-noir",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle est la robe de ce cheval ?",
+      "choix": [
+        "Noir",
+        "Bai brun",
+        "Alezan brûlé",
+        "Gris foncé",
+        "Souris",
+        "Bai"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Robe noire : poils et crins entièrement noirs, sans reflet roux sur le corps.",
+      "difficulte": 1,
+      "illustration": {
+        "schema": "robe-noir"
+      },
+      "fiche": "g1-fiche-robes"
+    },
+    {
+      "id": "g1-sch-robe-gris",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelle est la robe de ce cheval ?",
+      "choix": [
+        "Gris",
+        "Blanc",
+        "Rouan",
+        "Souris",
+        "Aubère",
+        "Isabelle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Robe grise : mélange de poils blancs et noirs ; elle blanchit avec l’âge.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "robe-gris"
+      },
+      "fiche": "g1-fiche-robes"
+    },
+    {
+      "id": "g1-sch-photo-alezan",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "D’après cette photo, quelle est la robe de ce cheval ?",
+      "choix": [
+        "Alezan",
+        "Alezan brûlé",
+        "Bai",
+        "Palomino",
+        "Isabelle",
+        "Aubère"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Robe alezane : poils et crins de la même couleur, du blond au roux. Pas de crins noirs.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "photo-robe-alezan"
+      },
+      "fiche": "g1-fiche-robes"
+    },
+    {
+      "id": "g1-sch-photo-bai",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "D’après cette photo, quelle est la robe de ce cheval ?",
+      "choix": [
+        "Bai",
+        "Alezan",
+        "Bai brun",
+        "Alezan brûlé",
+        "Isabelle",
+        "Noir"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Robe baie : corps marron à roux, crins et bas des membres noirs (les « extrémités noires »).",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "photo-robe-bai"
+      },
+      "fiche": "g1-fiche-robes"
+    },
+    {
+      "id": "g1-sch-photo-noir",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "D’après cette photo, quelle est la robe de ce cheval ?",
+      "choix": [
+        "Noir",
+        "Bai brun",
+        "Alezan brûlé",
+        "Gris foncé",
+        "Souris",
+        "Bai"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Robe noire : poils et crins entièrement noirs, sans reflet roux sur le corps.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "photo-robe-noir"
+      },
+      "fiche": "g1-fiche-robes"
+    },
+    {
+      "id": "g1-sch-photo-gris",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "D’après cette photo, quelle est la robe de ce cheval ?",
+      "choix": [
+        "Gris",
+        "Blanc",
+        "Rouan",
+        "Souris",
+        "Aubère",
+        "Isabelle"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Robe grise : mélange de poils blancs et noirs ; elle blanchit avec l’âge.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "photo-robe-gris"
+      },
+      "fiche": "g1-fiche-robes"
     }
   ],
   "fiches": [
@@ -1490,14 +2911,14 @@
       "domaine": "connaissance_cheval",
       "titre": "Les trois allures",
       "rang": 2,
-      "contenu": "Le cheval a trois **allures naturelles** : le pas, le trot et le galop. Elles se distinguent par l'ordre dans lequel les membres se posent (les **temps**) et par l'existence ou non d'un moment où le cheval ne touche plus le sol (la **suspension**).\n\n## Marchée ou sautée ?\n- Une allure **marchée** : le cheval a **toujours au moins un pied au sol**. C'est le cas du pas.\n- Une allure **sautée** : il y a un **temps de suspension**, où les quatre pieds sont en l'air. C'est le cas du trot et du galop.\n\n## Le pas\n- Allure **marchée, à 4 temps** : on entend quatre battues régulières, un, deux, trois, quatre.\n- Les membres se posent l'un après l'autre, par exemple postérieur gauche, antérieur gauche, postérieur droit, antérieur droit.\n- C'est l'allure la plus lente (environ 6 km/h) et la plus calme. On commence et on finit toujours la séance au pas.\n\n## Le trot\n- Allure **sautée, à 2 temps, par diagonaux** : les membres se déplacent par paires en diagonale, **antérieur gauche avec postérieur droit**, puis **antérieur droit avec postérieur gauche**.\n- Entre deux diagonaux, il y a un temps de suspension : c'est ce qui fait « sauter » le cavalier.\n- Le cavalier peut trotter **assis** (il reste dans la selle) ou **enlevé** (il se lève et se rassoit un temps sur deux).\n- Vitesse : environ 12 à 15 km/h.\n\n## Le galop\n- Allure **sautée, à 3 temps**, suivie d'un **temps de suspension**.\n- Au galop à gauche : postérieur droit, puis le diagonal postérieur gauche et antérieur droit ensemble, puis l'**antérieur gauche**, qui va le plus loin devant ; enfin la suspension.\n- On dit que le cheval galope « à gauche » quand c'est l'antérieur gauche qui avance le plus, « à droite » dans l'autre cas.\n- C'est l'allure la plus rapide : environ 20 km/h en carrière, bien plus en course.\n\n## Les transitions\nPasser d'une allure à une autre s'appelle une **transition**.\n- **Montante** : on passe à une allure plus rapide (pas → trot, trot → galop).\n- **Descendante** : on passe à une allure plus lente (galop → trot, trot → pas, pas → arrêt).\n\n> - Pas : marché, 4 temps.\n> - Trot : sauté, 2 temps, par diagonaux.\n> - Galop : sauté, 3 temps + suspension.\n> - Allure marchée = toujours au moins un pied au sol."
+      "contenu": "Le cheval a trois **allures naturelles** : le pas, le trot et le galop. Elles se distinguent par l'ordre dans lequel les membres se posent (les **temps**) et par l'existence ou non d'un moment où le cheval ne touche plus le sol (la **suspension**).\n\n## Marchée ou sautée ?\n- Une allure **marchée** : le cheval a **toujours au moins un pied au sol**. C'est le cas du pas.\n- Une allure **sautée** : il y a un **temps de suspension**, où les quatre pieds sont en l'air. C'est le cas du trot et du galop.\n\n[[schema:allures|L’ordre des posers au pas, au trot et au galop.]]\n\n## Le pas\n- Allure **marchée, à 4 temps** : on entend quatre battues régulières, un, deux, trois, quatre.\n- Les membres se posent l'un après l'autre, par exemple postérieur gauche, antérieur gauche, postérieur droit, antérieur droit.\n- C'est l'allure la plus lente (environ 6 km/h) et la plus calme. On commence et on finit toujours la séance au pas.\n\n## Le trot\n- Allure **sautée, à 2 temps, par diagonaux** : les membres se déplacent par paires en diagonale, **antérieur gauche avec postérieur droit**, puis **antérieur droit avec postérieur gauche**.\n- Entre deux diagonaux, il y a un temps de suspension : c'est ce qui fait « sauter » le cavalier.\n- Le cavalier peut trotter **assis** (il reste dans la selle) ou **enlevé** (il se lève et se rassoit un temps sur deux).\n- Vitesse : environ 12 à 15 km/h.\n\n## Le galop\n- Allure **sautée, à 3 temps**, suivie d'un **temps de suspension**.\n- Au galop à gauche : postérieur droit, puis le diagonal postérieur gauche et antérieur droit ensemble, puis l'**antérieur gauche**, qui va le plus loin devant ; enfin la suspension.\n- On dit que le cheval galope « à gauche » quand c'est l'antérieur gauche qui avance le plus, « à droite » dans l'autre cas.\n- C'est l'allure la plus rapide : environ 20 km/h en carrière, bien plus en course.\n\n## Les transitions\nPasser d'une allure à une autre s'appelle une **transition**.\n- **Montante** : on passe à une allure plus rapide (pas → trot, trot → galop).\n- **Descendante** : on passe à une allure plus lente (galop → trot, trot → pas, pas → arrêt).\n\n> - Pas : marché, 4 temps.\n> - Trot : sauté, 2 temps, par diagonaux.\n> - Galop : sauté, 3 temps + suspension.\n> - Allure marchée = toujours au moins un pied au sol."
     },
     {
       "id": "g1-fiche-carriere",
       "domaine": "pratique_a_cheval",
       "titre": "La carrière et ses lettres",
       "rang": 3,
-      "contenu": "Autour de la piste, des **lettres** servent de repères. Elles sont toujours dans le même ordre, quelle que soit la carrière : elles permettent à l'enseignant de dire exactement où faire une figure ou une transition.\n\n## La carrière de 20 × 60 (dressage)\n- **A** et **C** sont au milieu des petits côtés, face à face. On entre par A.\n- En entrant par A, sur la **gauche** : **K, V, E, S, H**, puis C.\n- En entrant par A, sur la **droite** : **F, P, B, R, M**, puis C.\n- Les lettres vont par **paires face à face** : **K-F, V-P, E-B, S-R, H-M**.\n- K, F, H et M sont à **6 m** des coins ; ensuite il y a **12 m** entre deux lettres d'un même grand côté.\n- E et B sont au milieu des grands côtés.\n\n## La ligne du milieu\nDe A vers C, elle passe par **D, L, X, I et G**. Ces points ne sont pas marqués au sol : on les repère à hauteur des paires de lettres.\n- D au niveau de K-F, L au niveau de V-P, **X au niveau de E-B**, I au niveau de S-R, G au niveau de H-M.\n- **X est le centre** de la carrière.\n\n## La carrière de 20 × 40\nPlus petite, on n'y trouve que **A, K, E, H, C, M, B, F**, et sur la ligne du milieu **D, X et G**. E et B y sont aussi au milieu des grands côtés. Les distances changent : 6 m des coins à K, F, H, M, puis 14 m jusqu'à E ou B.\n\n## Un moyen de retenir\nLe tour des lettres à partir de A, à main droite : **A, K, V, E, S, H, C, M, R, B, P, F**. Une phrase aide : « **A**ll **K**ing **E**dward's **H**orses **C**an **M**ake **B**ig **F**ences » pour A, K, E, H, C, M, B, F.\n\n## Les mains\n- À **main gauche**, l'intérieur de la carrière est à **gauche** du cavalier : on tourne dans le sens inverse des aiguilles d'une montre.\n- À **main droite**, l'intérieur est à droite.\n\n> - 20 × 60 : A, K, V, E, S, H, C, M, R, B, P, F.\n> - Paires face à face : K-F, V-P, E-B, S-R, H-M.\n> - Ligne du milieu : D, L, X, I, G ; X au centre.\n> - 20 × 40 : A, K, E, H, C, M, B, F, avec D, X, G."
+      "contenu": "Autour de la piste, des **lettres** servent de repères. Elles sont toujours dans le même ordre, quelle que soit la carrière : elles permettent à l'enseignant de dire exactement où faire une figure ou une transition.\n\n## La carrière de 20 × 60 (dressage)\n- **A** et **C** sont au milieu des petits côtés, face à face. On entre par A.\n- En entrant par A, sur la **gauche** : **K, V, E, S, H**, puis C.\n- En entrant par A, sur la **droite** : **F, P, B, R, M**, puis C.\n- Les lettres vont par **paires face à face** : **K-F, V-P, E-B, S-R, H-M**.\n- K, F, H et M sont à **6 m** des coins ; ensuite il y a **12 m** entre deux lettres d'un même grand côté.\n- E et B sont au milieu des grands côtés.\n\n[[carriere:20x60|La carrière de 20 × 60 et toutes ses lettres.]]\n\n## La ligne du milieu\nDe A vers C, elle passe par **D, L, X, I et G**. Ces points ne sont pas marqués au sol : on les repère à hauteur des paires de lettres.\n- D au niveau de K-F, L au niveau de V-P, **X au niveau de E-B**, I au niveau de S-R, G au niveau de H-M.\n- **X est le centre** de la carrière.\n\n## La carrière de 20 × 40\nPlus petite, on n'y trouve que **A, K, E, H, C, M, B, F**, et sur la ligne du milieu **D, X et G**. E et B y sont aussi au milieu des grands côtés. Les distances changent : 6 m des coins à K, F, H, M, puis 14 m jusqu'à E ou B.\n\n[[carriere:20x40|La carrière de 20 × 40.]]\n\n## Un moyen de retenir\nLe tour des lettres à partir de A, à main droite : **A, K, V, E, S, H, C, M, R, B, P, F**. Une phrase aide : « **A**ll **K**ing **E**dward's **H**orses **C**an **M**ake **B**ig **F**ences » pour A, K, E, H, C, M, B, F.\n\n## Les mains\n- À **main gauche**, l'intérieur de la carrière est à **gauche** du cavalier : on tourne dans le sens inverse des aiguilles d'une montre.\n- À **main droite**, l'intérieur est à droite.\n\n> - 20 × 60 : A, K, V, E, S, H, C, M, R, B, P, F.\n> - Paires face à face : K-F, V-P, E-B, S-R, H-M.\n> - Ligne du milieu : D, L, X, I, G ; X au centre.\n> - 20 × 40 : A, K, E, H, C, M, B, F, avec D, X, G."
     },
     {
       "id": "g1-fiche-pansage",
@@ -1511,14 +2932,14 @@
       "domaine": "pratique_a_pied",
       "titre": "Le harnachement",
       "rang": 5,
-      "contenu": "Le **harnachement** (on dit aussi la « sellerie »), c'est l'équipement du cheval monté. Il doit être **propre, en bon état et adapté** à la taille du cheval : un matériel mal réglé ou abîmé blesse le cheval et peut casser.\n\n## Le filet\nLe filet est la bride la plus simple. Ses pièces principales :\n- La **têtière**, qui passe derrière les oreilles, et le **frontal**, devant les oreilles.\n- Les **montants**, de chaque côté de la tête, qui portent le mors.\n- La **sous-gorge**, sous la tête : on doit pouvoir passer la largeur d'une main entre elle et la ganache.\n- La **muserolle**, autour du nez : on doit pouvoir passer deux doigts.\n- Le **mors**, qui se place dans la bouche, sur les **barres**, un espace de gencive sans dents.\n- Les **rênes**, reliées au mors : elles servent à **diriger et à ralentir**.\n\n## La selle\n- Le **siège** accueille le cavalier ; le **pommeau** est à l'avant, le **troussequin** à l'arrière.\n- Les **quartiers** protègent les jambes du cavalier.\n- La **sangle** passe sous le ventre et **tient la selle**.\n- Les **étrivières** portent les **étriers**, où le cavalier pose ses pieds.\n- Le **tapis** se place sous la selle : il protège le dos et absorbe la transpiration.\n\n## Le licol\nCe n'est pas du harnachement de cheval monté, mais c'est l'outil de base : il sert à **tenir et attacher** le cheval à pied, avec une **longe**.\n\n## Avant de monter\n- On **vérifie la sangle**, puis on la resserre après quelques minutes de pas : le cheval gonfle parfois son ventre.\n- On règle les étriers : la longueur du **bras tendu**, du bout des doigts à l'aisselle.\n- On vérifie que rien n'est tordu, coincé ou retourné (rêne vrillée, tapis plié).\n\n! Une sangle trop lâche fait tourner la selle : on la vérifie avant de monter et après quelques minutes.\n\n> - Rênes : diriger et ralentir.\n> - Sangle : maintenir la selle.\n> - Mors : posé sur les barres, sans dents.\n> - On vérifie la sangle juste avant de monter."
+      "contenu": "Le **harnachement** (on dit aussi la « sellerie »), c'est l'équipement du cheval monté. Il doit être **propre, en bon état et adapté** à la taille du cheval : un matériel mal réglé ou abîmé blesse le cheval et peut casser.\n\n## Le filet\nLe filet est la bride la plus simple. Ses pièces principales :\n- La **têtière**, qui passe derrière les oreilles, et le **frontal**, devant les oreilles.\n- Les **montants**, de chaque côté de la tête, qui portent le mors.\n- La **sous-gorge**, sous la tête : on doit pouvoir passer la largeur d'une main entre elle et la ganache.\n- La **muserolle**, autour du nez : on doit pouvoir passer deux doigts.\n- Le **mors**, qui se place dans la bouche, sur les **barres**, un espace de gencive sans dents.\n- Les **rênes**, reliées au mors : elles servent à **diriger et à ralentir**.\n\n[[photo:filet|Un cheval bridé avec un filet.]]\n\n## La selle\n- Le **siège** accueille le cavalier ; le **pommeau** est à l'avant, le **troussequin** à l'arrière.\n- Les **quartiers** protègent les jambes du cavalier.\n- La **sangle** passe sous le ventre et **tient la selle**.\n- Les **étrivières** portent les **étriers**, où le cavalier pose ses pieds.\n- Le **tapis** se place sous la selle : il protège le dos et absorbe la transpiration.\n\n[[photo:selle|Une selle sur son tapis : étrier remonté, sangle sous le quartier.]]\n\n## Le licol\nCe n'est pas du harnachement de cheval monté, mais c'est l'outil de base : il sert à **tenir et attacher** le cheval à pied, avec une **longe**.\n\n## Avant de monter\n- On **vérifie la sangle**, puis on la resserre après quelques minutes de pas : le cheval gonfle parfois son ventre.\n- On règle les étriers : la longueur du **bras tendu**, du bout des doigts à l'aisselle.\n- On vérifie que rien n'est tordu, coincé ou retourné (rêne vrillée, tapis plié).\n\n! Une sangle trop lâche fait tourner la selle : on la vérifie avant de monter et après quelques minutes.\n\n> - Rênes : diriger et ralentir.\n> - Sangle : maintenir la selle.\n> - Mors : posé sur les barres, sans dents.\n> - On vérifie la sangle juste avant de monter."
     },
     {
       "id": "g1-fiche-robes",
       "domaine": "connaissance_cheval",
       "titre": "Les robes de base",
       "rang": 6,
-      "contenu": "La **robe**, c'est l'ensemble des couleurs de la peau, des poils et des crins du cheval. Pour la reconnaître, on regarde **le corps**, **les crins** (crinière et queue) et **le bas des membres**.\n\n## Les quatre robes de base\n- **Alezan** : corps roux, du clair au très foncé (alezan brûlé). Les **crins sont roux ou plus clairs, jamais noirs**. Le bas des membres est roux aussi.\n- **Bai** : corps brun-roux, du clair au très foncé. **Crins noirs** et **bas des membres noirs** (on parle des « extrémités noires »).\n- **Noir** : poils et crins entièrement noirs, **sans aucun reflet roux**, même au bout du nez ou aux flancs.\n- **Gris** : mélange de poils blancs et de poils foncés sur une peau noire. Le cheval gris **naît foncé** et **blanchit avec l'âge** : un vieux gris peut paraître tout blanc.\n\n## Pour ne pas confondre\n- **Alezan ou bai ?** Regarde les crins et le bas des membres : noirs chez le bai, jamais noirs chez l'alezan.\n- **Noir ou bai très foncé ?** Le bai brun garde des reflets roux, surtout autour des yeux, du bout du nez et aux flancs. Le noir n'en a aucun.\n- **Gris ou blanc ?** Presque tous les chevaux qui paraissent blancs sont des gris âgés : leur peau est noire. Un vrai blanc, très rare, a la peau rose.\n\n## Pourquoi c'est utile\nLa robe fait partie du **signalement** : elle sert à identifier le cheval sur ses papiers. Au Galop 1, on doit reconnaître ces quatre robes ; les autres (pie, isabelle, palomino…) viennent au Galop 2.\n\n> - Alezan : tout roux, crins jamais noirs.\n> - Bai : corps brun-roux, crins et bas des membres noirs.\n> - Noir : aucun reflet roux.\n> - Gris : naît foncé, blanchit avec l'âge."
+      "contenu": "La **robe**, c'est l'ensemble des couleurs de la peau, des poils et des crins du cheval. Pour la reconnaître, on regarde **le corps**, **les crins** (crinière et queue) et **le bas des membres**.\n\n## Les quatre robes de base\n- **Alezan** : corps roux, du clair au très foncé (alezan brûlé). Les **crins sont roux ou plus clairs, jamais noirs**. Le bas des membres est roux aussi.\n- **Bai** : corps brun-roux, du clair au très foncé. **Crins noirs** et **bas des membres noirs** (on parle des « extrémités noires »).\n- **Noir** : poils et crins entièrement noirs, **sans aucun reflet roux**, même au bout du nez ou aux flancs.\n- **Gris** : mélange de poils blancs et de poils foncés sur une peau noire. Le cheval gris **naît foncé** et **blanchit avec l'âge** : un vieux gris peut paraître tout blanc.\n\n[[photo:robe-alezan|Alezan : corps et crins de la même couleur.]]\n\n[[photo:robe-bai|Bai : crins et bas des membres noirs.]]\n\n[[photo:robe-noir|Noir : poils et crins noirs.]]\n\n[[photo:robe-gris|Gris : poils blancs et noirs mélangés (ici gris pommelé).]]\n\n## Pour ne pas confondre\n- **Alezan ou bai ?** Regarde les crins et le bas des membres : noirs chez le bai, jamais noirs chez l'alezan.\n- **Noir ou bai très foncé ?** Le bai brun garde des reflets roux, surtout autour des yeux, du bout du nez et aux flancs. Le noir n'en a aucun.\n- **Gris ou blanc ?** Presque tous les chevaux qui paraissent blancs sont des gris âgés : leur peau est noire. Un vrai blanc, très rare, a la peau rose.\n\n## Pourquoi c'est utile\nLa robe fait partie du **signalement** : elle sert à identifier le cheval sur ses papiers. Au Galop 1, on doit reconnaître ces quatre robes ; les autres (pie, isabelle, palomino…) viennent au Galop 2.\n\n> - Alezan : tout roux, crins jamais noirs.\n> - Bai : corps brun-roux, crins et bas des membres noirs.\n> - Noir : aucun reflet roux.\n> - Gris : naît foncé, blanchit avec l'âge."
     },
     {
       "id": "g1-fiche-troupeau",
@@ -1532,7 +2953,7 @@
       "domaine": "connaissance_cheval",
       "titre": "Les premières parties du corps",
       "rang": 8,
-      "contenu": "Connaître le nom des parties du corps aide à comprendre les consignes, à soigner le cheval et à dire précisément où il a une blessure.\n\n## La tête\n- Le **toupet** : la mèche de crins entre les oreilles, qui tombe sur le front.\n- Le **front**, entre les yeux.\n- Le **chanfrein** : le devant de la tête, **entre les yeux et les naseaux**.\n- Les **naseaux** : les narines.\n- La **bouche** et le **menton** ; la **ganache** : l'arrière arrondi de la mâchoire.\n- La **nuque**, derrière les oreilles, où passe la têtière.\n\n## L'avant du corps\n- L'**encolure** : le cou, qui porte la **crinière**.\n- Le **garrot** : la **saillie entre l'encolure et le dos**. C'est là qu'on **mesure la taille** du cheval.\n- Le **poitrail**, devant, entre les deux antérieurs.\n- L'**épaule**, en biais au-dessus du bras.\n\n## Le corps\n- Le **dos**, où l'on pose la selle, et les **reins**, juste derrière.\n- Le **passage de sangle**, juste derrière les coudes, et le **ventre**.\n- Les **flancs**, sur les côtés, en arrière des côtes.\n- La **croupe**, à l'arrière, au-dessus de la queue.\n- La **queue**, avec son tronçon (l'os) et ses crins.\n\n## Les membres\n- Les **antérieurs** : les membres de **devant**.\n- Les **postérieurs** : les membres de **derrière**.\n- Le **genou** (antérieur) et le **jarret** (postérieur), le **canon**, le **boulet**, le **paturon**, la **couronne**.\n- Le **sabot** : le pied du cheval.\n\n## Les crins\nOn appelle **crins** les poils longs : la **crinière**, le **toupet** et la **queue**. Les poils courts du corps forment la robe.\n\n> - Garrot : entre l'encolure et le dos ; on y mesure le cheval.\n> - Chanfrein : entre les yeux et les naseaux.\n> - Antérieurs = devant, postérieurs = derrière.\n> - Crins = crinière, toupet et queue."
+      "contenu": "Connaître le nom des parties du corps aide à comprendre les consignes, à soigner le cheval et à dire précisément où il a une blessure.\n\n## La tête\n- Le **toupet** : la mèche de crins entre les oreilles, qui tombe sur le front.\n- Le **front**, entre les yeux.\n- Le **chanfrein** : le devant de la tête, **entre les yeux et les naseaux**.\n- Les **naseaux** : les narines.\n- La **bouche** et le **menton** ; la **ganache** : l'arrière arrondi de la mâchoire.\n- La **nuque**, derrière les oreilles, où passe la têtière.\n\n[[schema:cheval-parties-g1|Les parties du cheval à connaître au Galop 1.]]\n\n## L'avant du corps\n- L'**encolure** : le cou, qui porte la **crinière**.\n- Le **garrot** : la **saillie entre l'encolure et le dos**. C'est là qu'on **mesure la taille** du cheval.\n- Le **poitrail**, devant, entre les deux antérieurs.\n- L'**épaule**, en biais au-dessus du bras.\n\n## Le corps\n- Le **dos**, où l'on pose la selle, et les **reins**, juste derrière.\n- Le **passage de sangle**, juste derrière les coudes, et le **ventre**.\n- Les **flancs**, sur les côtés, en arrière des côtes.\n- La **croupe**, à l'arrière, au-dessus de la queue.\n- La **queue**, avec son tronçon (l'os) et ses crins.\n\n## Les membres\n- Les **antérieurs** : les membres de **devant**.\n- Les **postérieurs** : les membres de **derrière**.\n- Le **genou** (antérieur) et le **jarret** (postérieur), le **canon**, le **boulet**, le **paturon**, la **couronne**.\n- Le **sabot** : le pied du cheval.\n\n## Les crins\nOn appelle **crins** les poils longs : la **crinière**, le **toupet** et la **queue**. Les poils courts du corps forment la robe.\n\n> - Garrot : entre l'encolure et le dos ; on y mesure le cheval.\n> - Chanfrein : entre les yeux et les naseaux.\n> - Antérieurs = devant, postérieurs = derrière.\n> - Crins = crinière, toupet et queue."
     },
     {
       "id": "g1-fiche-alimentation",

@@ -22,7 +22,9 @@
       "difficulte": 1,
       "variantes": [
         "Quelles sont les pièces obligatoires de l'identification d'un équidé ?"
-      ]
+      ],
+      "fiche": "g4-fiche-identification",
+      "fiche_auto": true
     },
     {
       "id": "g4-puce-place",
@@ -44,7 +46,9 @@
       "difficulte": 2,
       "variantes": [
         "Où le transpondeur est-il implanté ?"
-      ]
+      ],
+      "fiche": "g4-fiche-identification",
+      "fiche_auto": true
     },
     {
       "id": "g4-sire",
@@ -63,7 +67,9 @@
         0
       ],
       "explication": "L'IFCE gère le SIRE ; la FFE gère les licences et les Galops.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-identification",
+      "fiche_auto": true
     },
     {
       "id": "g4-signalement",
@@ -85,7 +91,9 @@
       "difficulte": 1,
       "variantes": [
         "Que décrit un signalement ?"
-      ]
+      ],
+      "fiche": "g4-fiche-signalement",
+      "fiche_auto": true
     },
     {
       "id": "g4-epis",
@@ -104,7 +112,9 @@
         0
       ],
       "explication": "Ils ne changent pas avec l'âge : c'est un repère fiable d'identification.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-signalement",
+      "fiche_auto": true
     },
     {
       "id": "g4-abattage",
@@ -123,7 +133,9 @@
         0
       ],
       "explication": "Certains médicaments ne peuvent être donnés qu'à un cheval exclu de la consommation humaine.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-identification",
+      "fiche_auto": true
     },
     {
       "id": "g4-vaccin-grippe",
@@ -134,7 +146,9 @@
         0
       ],
       "explication": "Vrai. Les vaccinations à jour doivent figurer dans le document d'identification.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-sante",
+      "fiche_auto": true
     },
     {
       "id": "g4-tetanos",
@@ -153,7 +167,9 @@
         0
       ],
       "explication": "Le tétanos, souvent mortel chez le cheval, peut entrer par une plaie minime.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-sante",
+      "fiche_auto": true
     },
     {
       "id": "g4-vermifuge",
@@ -172,7 +188,9 @@
         0
       ],
       "explication": "Traiter à bon escient limite la résistance des vers aux vermifuges.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-sante",
+      "fiche_auto": true
     },
     {
       "id": "g4-dentiste",
@@ -191,7 +209,9 @@
         0
       ],
       "explication": "Les dents poussent et s'usent en continu ; des pointes peuvent blesser la bouche.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-sante",
+      "fiche_auto": true
     },
     {
       "id": "g4-marechal",
@@ -213,7 +233,9 @@
       "difficulte": 1,
       "variantes": [
         "Tous les combien passe le maréchal-ferrant, en général ?"
-      ]
+      ],
+      "fiche": "g4-fiche-ferrure",
+      "fiche_auto": true
     },
     {
       "id": "g4-parer",
@@ -232,7 +254,9 @@
         0
       ],
       "explication": "Le maréchal pare à chaque visite, même un cheval pieds nus.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-ferrure",
+      "fiche_auto": true
     },
     {
       "id": "g4-boiterie",
@@ -254,7 +278,9 @@
       "difficulte": 3,
       "variantes": [
         "Boiterie d'un antérieur : que fait la tête du cheval au trot ?"
-      ]
+      ],
+      "fiche": "g4-fiche-boiterie",
+      "fiche_auto": true
     },
     {
       "id": "g4-observer-boiterie",
@@ -273,7 +299,9 @@
         0
       ],
       "explication": "Au trot, allure symétrique, les irrégularités se voient mieux.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-boiterie",
+      "fiche_auto": true
     },
     {
       "id": "g4-coliques",
@@ -295,7 +323,9 @@
       "difficulte": 2,
       "variantes": [
         "Quels signes font penser à des coliques ?"
-      ]
+      ],
+      "fiche": "g4-fiche-coliques",
+      "fiche_auto": true
     },
     {
       "id": "g4-coliques-que-faire",
@@ -314,7 +344,9 @@
         0
       ],
       "explication": "On suit les consignes du vétérinaire ; aucun médicament sans son avis.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-coliques",
+      "fiche_auto": true
     },
     {
       "id": "g4-eau",
@@ -336,7 +368,9 @@
       "difficulte": 2,
       "variantes": [
         "Quelle quantité d'eau boit un cheval adulte par jour ?"
-      ]
+      ],
+      "fiche": "g4-fiche-ration",
+      "fiche_auto": true
     },
     {
       "id": "g4-ration-base",
@@ -355,7 +389,9 @@
         0
       ],
       "explication": "Le fourrage couvre l'essentiel des besoins et entretient la digestion et les dents.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g4-fiche-ration",
+      "fiche_auto": true
     },
     {
       "id": "g4-repas-fractionnes",
@@ -374,7 +410,9 @@
         0
       ],
       "explication": "Un gros repas de concentrés augmente le risque de coliques.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-ration",
+      "fiche_auto": true
     },
     {
       "id": "g4-route-droite",
@@ -396,7 +434,9 @@
       "difficulte": 1,
       "variantes": [
         "Quelle règle suit un cavalier sur la voie publique ?"
-      ]
+      ],
+      "fiche": "g4-fiche-route",
+      "fiche_auto": true
     },
     {
       "id": "g4-route-visible",
@@ -415,7 +455,9 @@
         0
       ],
       "explication": "Être visible de loin est essentiel ; de nuit ou par faible visibilité, il faut un éclairage.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g4-fiche-route",
+      "fiche_auto": true
     },
     {
       "id": "g4-traverser",
@@ -434,7 +476,9 @@
         0
       ],
       "explication": "Le groupe traverse d'un bloc pour réduire le temps passé sur la chaussée.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-route",
+      "fiche_auto": true
     },
     {
       "id": "g4-sortie",
@@ -453,7 +497,9 @@
         0
       ],
       "explication": "En cas de problème, on saura où chercher.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g4-fiche-sortie",
+      "fiche_auto": true
     },
     {
       "id": "g4-trousse",
@@ -472,7 +518,9 @@
         0
       ],
       "explication": "De quoi prévenir, soigner une petite blessure et tenir un cheval à pied.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-sortie",
+      "fiche_auto": true
     },
     {
       "id": "g4-secours",
@@ -494,7 +542,9 @@
       "difficulte": 1,
       "variantes": [
         "Quel numéro composer en cas d'accident grave ?"
-      ]
+      ],
+      "fiche": "g4-fiche-sortie",
+      "fiche_auto": true
     },
     {
       "id": "g4-echappe",
@@ -513,7 +563,9 @@
         0
       ],
       "explication": "Courir derrière lui l'excite et met tout le groupe en danger.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-imprevus",
+      "fiche_auto": true
     },
     {
       "id": "g4-descente",
@@ -532,7 +584,9 @@
         0
       ],
       "explication": "Au pas et droit dans la pente, le cheval garde son équilibre.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-sortie",
+      "fiche_auto": true
     },
     {
       "id": "g4-longe-triangle",
@@ -573,7 +627,9 @@
       "difficulte": 2,
       "variantes": [
         "Quel est le rôle de la chambrière ?"
-      ]
+      ],
+      "fiche": "g4-fiche-longe",
+      "fiche_auto": true
     },
     {
       "id": "g4-longe-main",
@@ -584,7 +640,9 @@
         1
       ],
       "explication": "Faux. On la plie en boucles dans la main ; enroulée, elle peut se serrer et entraîner la personne.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g4-fiche-longe",
+      "fiche_auto": true
     },
     {
       "id": "g4-longe-changer",
@@ -603,7 +661,9 @@
         0
       ],
       "explication": "Un travail toujours à la même main développe un seul côté.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g4-fiche-longe",
+      "fiche_auto": true
     },
     {
       "id": "g4-arret-carre",
@@ -625,7 +685,9 @@
       "difficulte": 2,
       "variantes": [
         "À quoi reconnaît-on un arrêt réussi ?"
-      ]
+      ],
+      "fiche": "g4-fiche-transitions",
+      "fiche_auto": true
     },
     {
       "id": "g4-transition-lettre",
@@ -644,7 +706,9 @@
         0
       ],
       "explication": "La transition se fait quand le cavalier (sa jambe) passe à hauteur de la lettre.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-transitions",
+      "fiche_auto": true
     },
     {
       "id": "g4-parcours-reco",
@@ -663,7 +727,9 @@
         0
       ],
       "explication": "Une bonne reconnaissance évite les erreurs de parcours et les mauvais abords.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-parcours",
+      "fiche_auto": true
     },
     {
       "id": "g4-changement-pied-parcours",
@@ -682,7 +748,9 @@
         0
       ],
       "explication": "S'il ne change pas seul, le cavalier l'y aide, par exemple par une transition au trot.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-parcours",
+      "fiche_auto": true
     },
     {
       "id": "g4-tournants",
@@ -701,7 +769,9 @@
         0
       ],
       "explication": "On tourne assez large pour arriver droit et au centre de l'obstacle.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-parcours",
+      "fiche_auto": true
     },
     {
       "id": "g4-pre",
@@ -712,7 +782,9 @@
         1
       ],
       "explication": "Faux. On vérifie chaque jour l'eau, l'état du cheval et les clôtures, et on complète en foin quand l'herbe manque.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g4-fiche-vie",
+      "fiche_auto": true
     },
     {
       "id": "g4-cloture",
@@ -734,7 +806,9 @@
       "difficulte": 1,
       "variantes": [
         "Quelle clôture faut-il éviter pour des chevaux ?"
-      ]
+      ],
+      "fiche": "g4-fiche-vie",
+      "fiche_auto": true
     },
     {
       "id": "g4-litiere",
@@ -753,7 +827,9 @@
         0
       ],
       "explication": "Une litière humide abîme les pieds (fourchette) et les poumons (ammoniac).",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-vie",
+      "fiche_auto": true
     },
     {
       "id": "g4-tics",
@@ -772,7 +848,9 @@
         0
       ],
       "explication": "L'ennui et l'isolement favorisent les stéréotypies.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-vie",
+      "fiche_auto": true
     },
     {
       "id": "g4-sire-quoi",
@@ -1580,6 +1658,98 @@
       ],
       "explication": "On ne laisse jamais un cavalier seul d'un côté de la route.",
       "difficulte": 3
+    },
+    {
+      "id": "g4-sch-robe-rouan",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Pour le signalement, quelle est la robe de ce cheval ?",
+      "choix": [
+        "Rouan",
+        "Aubère",
+        "Gris",
+        "Souris",
+        "Bai",
+        "Pie bai"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Rouan : poils blancs mêlés à une robe baie, tête et extrémités restant foncées.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "robe-rouan"
+      },
+      "fiche": "g4-fiche-signalement"
+    },
+    {
+      "id": "g4-sch-robe-aubere",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Pour le signalement, quelle est la robe de ce cheval ?",
+      "choix": [
+        "Aubère",
+        "Rouan",
+        "Alezan",
+        "Gris",
+        "Pie alezan",
+        "Palomino"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Aubère : poils blancs mêlés à une robe alezane, tête et bas des membres plus foncés.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "robe-aubere"
+      },
+      "fiche": "g4-fiche-signalement"
+    },
+    {
+      "id": "g4-sch-signalement-pd",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Ce cheval est vu de son côté gauche. Quel membre porte la balzane ?",
+      "choix": [
+        "Le postérieur droit",
+        "Le postérieur gauche",
+        "L’antérieur droit",
+        "L’antérieur gauche",
+        "Les deux postérieurs",
+        "Aucun : c’est un principe"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le membre blanc est le postérieur le plus éloigné : vu du côté gauche, c’est le postérieur droit. On le signale « balzane postérieur droit ».",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "marque-balzane-pd"
+      },
+      "fiche": "g4-fiche-signalement"
+    },
+    {
+      "id": "g4-sch-signalement-quatre",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quelles marques porte ce cheval alezan brûlé ?",
+      "choix": [
+        "Liste, quatre balzanes dont une haut-chaussée",
+        "Belle face, quatre balzanes dont deux haut-chaussées",
+        "Liste, trois balzanes et un principe de balzane",
+        "Étoile, quatre balzanes toutes haut-chaussées",
+        "Liste, deux balzanes et deux principes",
+        "Belle face, quatre balzanes chaussées"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une bande étroite sur le chanfrein (liste) et du blanc aux quatre membres ; au postérieur gauche, il monte au-dessus du milieu du canon : balzane haut-chaussée.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "marque-quatre"
+      },
+      "fiche": "g4-fiche-signalement"
     }
   ],
   "fiches": [
@@ -1595,7 +1765,7 @@
       "domaine": "connaissance_cheval",
       "titre": "Le signalement",
       "rang": 2,
-      "contenu": "Le **signalement** est la **description précise** du cheval, qui permet de le **reconnaître à coup sûr** et de vérifier que le cheval présenté est bien celui du document. Il est relevé par un vétérinaire ou un agent habilité, souvent quand le cheval est jeune.\n\n## Ce que l'on note\n- **La robe** : la couleur du corps, des crins et des extrémités (alezan, bai, gris, pie…), avec ses nuances.\n- **Les marques blanches de la tête** : étoile (ou en-tête), liste, belle face, ladre, « boit dans son blanc ».\n- **Les marques blanches des membres** : principe de balzane, trace de balzane, balzane, balzane haut chaussée, en précisant **le membre** concerné.\n- **Les épis** : des **tourbillons de poils**, sur le front, l'encolure, le poitrail ou les flancs. Ils sont **stables toute la vie** : c'est un repère très sûr, même chez un cheval gris qui blanchit.\n- **Les particularités** : cicatrices, marques au feu, marques en tête, yeux vairons (de couleurs différentes), « coup de lance » (creux dans l'encolure), châtaignes…\n\n## Le relevé graphique\nLe document comporte des **silhouettes** du cheval (de face, des deux côtés, les membres vus de derrière). On y **dessine** les marques blanches au trait et les **épis** avec une petite croix ou un symbole. Le texte et le dessin doivent concorder.\n\n## Comment décrire précisément\n- On décrit **de la tête vers la queue**, puis les membres dans l'ordre : antérieur gauche, antérieur droit, postérieur gauche, postérieur droit.\n- On utilise les termes officiels, sans approximation : « liste large, déviée à gauche » plutôt que « tache sur la tête ».\n\n## Pourquoi c'est utile\n- En cas de **perte** ou de **vol**, pour prouver que le cheval est le sien.\n- Lors des **contrôles** en compétition, au transport, à la vente : on compare le cheval et son document.\n- Pour éviter les **fraudes** (un cheval présenté à la place d'un autre).\n\n> - Le signalement décrit robe, marques, épis et particularités.\n> - Les épis sont des tourbillons de poils stables toute la vie.\n> - On décrit de la tête vers la queue, puis les membres dans l'ordre."
+      "contenu": "Le **signalement** est la **description précise** du cheval, qui permet de le **reconnaître à coup sûr** et de vérifier que le cheval présenté est bien celui du document. Il est relevé par un vétérinaire ou un agent habilité, souvent quand le cheval est jeune.\n\n## Ce que l'on note\n- **La robe** : la couleur du corps, des crins et des extrémités (alezan, bai, gris, pie…), avec ses nuances.\n- **Les marques blanches de la tête** : étoile (ou en-tête), liste, belle face, ladre, « boit dans son blanc ».\n- **Les marques blanches des membres** : principe de balzane, trace de balzane, balzane, balzane haut chaussée, en précisant **le membre** concerné.\n- **Les épis** : des **tourbillons de poils**, sur le front, l'encolure, le poitrail ou les flancs. Ils sont **stables toute la vie** : c'est un repère très sûr, même chez un cheval gris qui blanchit.\n- **Les particularités** : cicatrices, marques au feu, marques en tête, yeux vairons (de couleurs différentes), « coup de lance » (creux dans l'encolure), châtaignes…\n\n[[schema:marque-quatre|Liste, trois balzanes et une balzane haut-chaussée au postérieur gauche.]]\n\n## Le relevé graphique\nLe document comporte des **silhouettes** du cheval (de face, des deux côtés, les membres vus de derrière). On y **dessine** les marques blanches au trait et les **épis** avec une petite croix ou un symbole. Le texte et le dessin doivent concorder.\n\n## Comment décrire précisément\n- On décrit **de la tête vers la queue**, puis les membres dans l'ordre : antérieur gauche, antérieur droit, postérieur gauche, postérieur droit.\n- On utilise les termes officiels, sans approximation : « liste large, déviée à gauche » plutôt que « tache sur la tête ».\n\n[[schema:robe-aubere|Aubère : poils blancs mêlés à une robe alezane.]]\n\n## Pourquoi c'est utile\n- En cas de **perte** ou de **vol**, pour prouver que le cheval est le sien.\n- Lors des **contrôles** en compétition, au transport, à la vente : on compare le cheval et son document.\n- Pour éviter les **fraudes** (un cheval présenté à la place d'un autre).\n\n> - Le signalement décrit robe, marques, épis et particularités.\n> - Les épis sont des tourbillons de poils stables toute la vie.\n> - On décrit de la tête vers la queue, puis les membres dans l'ordre."
     },
     {
       "id": "g4-fiche-sante",

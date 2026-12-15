@@ -22,7 +22,9 @@
       "difficulte": 2,
       "variantes": [
         "Comment définir la ganache ?"
-      ]
+      ],
+      "fiche": "g3-fiche-avant-main",
+      "fiche_auto": true
     },
     {
       "id": "g3-nuque",
@@ -41,7 +43,9 @@
         0
       ],
       "explication": "La nuque est la jonction entre la tête et l'encolure, derrière les oreilles.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-avant-main",
+      "fiche_auto": true
     },
     {
       "id": "g3-jarret",
@@ -63,7 +67,9 @@
       "difficulte": 2,
       "variantes": [
         "Le jarret est une articulation située…"
-      ]
+      ],
+      "fiche": "g3-fiche-arriere-main",
+      "fiche_auto": true
     },
     {
       "id": "g3-grasset",
@@ -82,7 +88,9 @@
         0
       ],
       "explication": "Le grasset correspond à notre genou : il contient la rotule.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-arriere-main",
+      "fiche_auto": true
     },
     {
       "id": "g3-boulet",
@@ -104,7 +112,9 @@
       "difficulte": 1,
       "variantes": [
         "Entre le canon et le paturon se trouve…"
-      ]
+      ],
+      "fiche": "g3-fiche-avant-main",
+      "fiche_auto": true
     },
     {
       "id": "g3-anterieur-ordre",
@@ -120,7 +130,9 @@
         "Couronne"
       ],
       "explication": "De haut en bas : avant-bras, genou, canon, boulet, paturon, couronne, puis le sabot.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-avant-main",
+      "fiche_auto": true
     },
     {
       "id": "g3-hanche",
@@ -139,7 +151,9 @@
         0
       ],
       "explication": "La pointe de la hanche est bien visible chez un cheval maigre ; la pointe de la fesse est à l'arrière.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-arriere-main",
+      "fiche_auto": true
     },
     {
       "id": "g3-flanc",
@@ -158,7 +172,9 @@
         0
       ],
       "explication": "On compte les mouvements du flanc pendant une minute.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-sante",
+      "fiche_auto": true
     },
     {
       "id": "g3-fourchette",
@@ -180,7 +196,9 @@
       "difficulte": 1,
       "variantes": [
         "Comment s'appelle la partie souple en V sous le pied ?"
-      ]
+      ],
+      "fiche": "g3-fiche-pied",
+      "fiche_auto": true
     },
     {
       "id": "g3-ligne-blanche",
@@ -199,7 +217,9 @@
         0
       ],
       "explication": "C'est un repère essentiel pour clouer le fer sans toucher les tissus sensibles.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-pied",
+      "fiche_auto": true
     },
     {
       "id": "g3-paroi-pousse",
@@ -221,7 +241,9 @@
       "difficulte": 2,
       "variantes": [
         "À quelle vitesse pousse la paroi du sabot ?"
-      ]
+      ],
+      "fiche": "g3-fiche-pied",
+      "fiche_auto": true
     },
     {
       "id": "g3-pince",
@@ -240,7 +262,9 @@
         0
       ],
       "explication": "Pince à l'avant, quartiers sur les côtés, talons à l'arrière.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g3-fiche-pied",
+      "fiche_auto": true
     },
     {
       "id": "g3-temperature",
@@ -262,7 +286,9 @@
       "difficulte": 2,
       "variantes": [
         "Quelle est la température d'un cheval adulte en bonne santé, au repos ?"
-      ]
+      ],
+      "fiche": "g3-fiche-sante",
+      "fiche_auto": true
     },
     {
       "id": "g3-bonne-sante",
@@ -281,7 +307,9 @@
         0
       ],
       "explication": "Un cheval en forme est attentif, s'alimente normalement et a des crottins bien formés.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g3-fiche-sante",
+      "fiche_auto": true
     },
     {
       "id": "g3-apres-travail",
@@ -300,7 +328,9 @@
         0
       ],
       "explication": "Le retour au calme au pas laisse le cœur et la respiration redescendre. On douche et on sèche ensuite.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-apres-travail",
+      "fiche_auto": true
     },
     {
       "id": "g3-hiver-sechage",
@@ -319,7 +349,9 @@
         0
       ],
       "explication": "Laissé mouillé au froid, il risque de prendre froid.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-apres-travail",
+      "fiche_auto": true
     },
     {
       "id": "g3-fourrage",
@@ -341,7 +373,9 @@
       "difficulte": 1,
       "variantes": [
         "Dans quelle catégorie d'aliments classe-t-on le foin et l'herbe ?"
-      ]
+      ],
+      "fiche": "g3-fiche-alimentation",
+      "fiche_auto": true
     },
     {
       "id": "g3-concentres-exces",
@@ -360,7 +394,9 @@
         0
       ],
       "explication": "Les concentrés en excès dérèglent la digestion : coliques, fourbure, excitation.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-alimentation",
+      "fiche_auto": true
     },
     {
       "id": "g3-changement-brusque",
@@ -371,7 +407,9 @@
         1
       ],
       "explication": "Faux. Tout changement se fait progressivement, sur une à deux semaines, pour éviter les coliques.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g3-fiche-alimentation",
+      "fiche_auto": true
     },
     {
       "id": "g3-galop-juste",
@@ -393,7 +431,9 @@
       "difficulte": 2,
       "variantes": [
         "À main gauche, comment le cheval doit-il galoper pour être « à juste pied » ?"
-      ]
+      ],
+      "fiche": "g3-fiche-galop",
+      "fiche_auto": true
     },
     {
       "id": "g3-reperer-pied",
@@ -412,7 +452,9 @@
         0
       ],
       "explication": "On ne se penche pas : un coup d'œil vers le bas, sur l'épaule, suffit.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-galop",
+      "fiche_auto": true
     },
     {
       "id": "g3-aide-galop",
@@ -434,7 +476,9 @@
       "difficulte": 3,
       "variantes": [
         "Quelles sont les aides de jambes pour un départ au galop à gauche ?"
-      ]
+      ],
+      "fiche": "g3-fiche-galop",
+      "fiche_auto": true
     },
     {
       "id": "g3-preparer-galop",
@@ -453,7 +497,9 @@
         0
       ],
       "explication": "Le trot assis permet des aides précises ; le tournant aide le cheval à partir sur le bon pied.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-galop",
+      "fiche_auto": true
     },
     {
       "id": "g3-aides-naturelles",
@@ -475,7 +521,9 @@
       "difficulte": 2,
       "variantes": [
         "Quelle liste ne contient que des aides naturelles ?"
-      ]
+      ],
+      "fiche": "g3-fiche-aides",
+      "fiche_auto": true
     },
     {
       "id": "g3-rene-ouverture",
@@ -497,7 +545,9 @@
       "difficulte": 2,
       "variantes": [
         "Que fait la main avec une rêne d'ouverture ?"
-      ]
+      ],
+      "fiche": "g3-fiche-renes",
+      "fiche_auto": true
     },
     {
       "id": "g3-rene-appui",
@@ -516,7 +566,9 @@
         0
       ],
       "explication": "La rêne s'appuie sur l'encolure et déplace les épaules vers l'intérieur du tournant.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-renes",
+      "fiche_auto": true
     },
     {
       "id": "g3-trot-assis",
@@ -527,7 +579,9 @@
         1
       ],
       "explication": "Faux. Il garde le bassin et le dos souples pour accompagner le mouvement ; se raidir et serrer les genoux le fait rebondir.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-trot-assis",
+      "fiche_auto": true
     },
     {
       "id": "g3-serpentine",
@@ -549,7 +603,9 @@
       "difficulte": 2,
       "variantes": [
         "Que fait-on en passant la ligne du milieu, dans une serpentine ?"
-      ]
+      ],
+      "fiche": "g3-fiche-figures",
+      "fiche_auto": true
     },
     {
       "id": "g3-boucle",
@@ -568,7 +624,9 @@
         0
       ],
       "explication": "La boucle quitte la piste de quelques mètres et y revient à la même main.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-figures",
+      "fiche_auto": true
     },
     {
       "id": "g3-cercle-rond",
@@ -587,7 +645,9 @@
         0
       ],
       "explication": "Un cercle ne suit pas les murs : il n'a ni coin ni ligne droite.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-figures",
+      "fiche_auto": true
     },
     {
       "id": "g3-enchainement",
@@ -606,7 +666,9 @@
         0
       ],
       "explication": "Une cadence régulière et un tracé anticipé permettent d'arriver droit sur chaque obstacle.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-enchainement",
+      "fiche_auto": true
     },
     {
       "id": "g3-refus",
@@ -625,7 +687,9 @@
         0
       ],
       "explication": "On reprend de l'élan sur un cercle, on garde les jambes et on regarde au-delà de l'obstacle.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-enchainement",
+      "fiche_auto": true
     },
     {
       "id": "g3-presenter",
@@ -647,7 +711,9 @@
       "difficulte": 2,
       "variantes": [
         "Comment présente-t-on un cheval au trot en main ?"
-      ]
+      ],
+      "fiche": "g3-fiche-pied-a-terre",
+      "fiche_auto": true
     },
     {
       "id": "g3-demi-tour-main",
@@ -666,7 +732,9 @@
         0
       ],
       "explication": "En tournant à l'opposé de soi, on évite de se faire marcher sur les pieds et on garde le contrôle.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-pied-a-terre",
+      "fiche_auto": true
     },
     {
       "id": "g3-reculer-main",
@@ -685,7 +753,9 @@
         0
       ],
       "explication": "Une pression légère et constante, relâchée dès le premier pas en arrière.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-pied-a-terre",
+      "fiche_auto": true
     },
     {
       "id": "g3-groupe",
@@ -704,7 +774,9 @@
         0
       ],
       "explication": "Ralentir évite les accidents et garde de bonnes relations avec les autres usagers.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g3-fiche-groupe",
+      "fiche_auto": true
     },
     {
       "id": "g3-barrieres",
@@ -723,7 +795,9 @@
         0
       ],
       "explication": "Une barrière ouverte peut laisser s'échapper un troupeau.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g3-fiche-groupe",
+      "fiche_auto": true
     },
     {
       "id": "g3-chanfrein-limites",
@@ -1471,6 +1545,3471 @@
       ],
       "explication": "Le regard vers l'obstacle suivant dès la réception est la clé d'un bon enchaînement.",
       "difficulte": 3
+    },
+    {
+      "id": "g3-sch-zone-ganache",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche la ganache sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        2
+      ],
+      "explication": "La ganache est la partie arrondie de la mâchoire inférieure, sous la joue.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-zone-nuque",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche la nuque sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La nuque est le haut de la tête, juste derrière les oreilles : la têtière du filet passe dessus.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-zone-chanfrein",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche le chanfrein sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Le chanfrein est le devant de la tête, du front jusqu’aux naseaux.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-zone-coude",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche le coude sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        14
+      ],
+      "explication": "Le coude est la pointe à l’arrière du haut de l’antérieur, contre le passage de sangle.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-zone-genou",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche le genou sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        16
+      ],
+      "explication": "Le genou est l’articulation de l’antérieur entre l’avant-bras et le canon : il correspond à notre poignet.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-zone-boulet-anterieur",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche le boulet de l’antérieur sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        18
+      ],
+      "explication": "Le boulet est l’articulation entre le canon et le paturon.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-zone-canon-anterieur",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche le canon de l’antérieur sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        17
+      ],
+      "explication": "Le canon est l’os long et fin entre le genou (ou le jarret) et le boulet.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-zone-avant-bras",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche l’avant-bras sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        15
+      ],
+      "explication": "L’avant-bras est la partie musclée de l’antérieur entre le coude et le genou.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-zone-rein",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche le rein sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        4
+      ],
+      "explication": "Le rein est la partie du dessus entre le dos et la croupe ; il transmet la poussée des postérieurs.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-zone-hanche",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche la hanche sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        6
+      ],
+      "explication": "La pointe de la hanche est l’os saillant à l’avant de la croupe, au-dessus du flanc.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-zone-grasset",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche le grasset sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        9
+      ],
+      "explication": "Le grasset est l’articulation à l’avant du postérieur, contre le ventre : il correspond à notre genou.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-zone-jarret",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche le jarret sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        20
+      ],
+      "explication": "Le jarret est la grosse articulation du postérieur, au-dessus du canon : il correspond à notre cheville.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-zone-jambe",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche la jambe sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        19
+      ],
+      "explication": "Chez le cheval, la jambe est la partie du postérieur entre le grasset et le jarret.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-zone-fesse",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche la fesse sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        7
+      ],
+      "explication": "La fesse est l’arrière de l’arrière-main, sous la queue.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-zone-passage-de-sangle",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "enonce": "Touche le passage de sangle sur le schéma.",
+      "choix": [
+        "Nuque",
+        "Chanfrein",
+        "Ganache",
+        "Garrot",
+        "Rein",
+        "Croupe",
+        "Hanche",
+        "Fesse",
+        "Cuisse",
+        "Grasset",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Épaule",
+        "Coude",
+        "Avant-bras",
+        "Genou",
+        "Canon de l’antérieur",
+        "Boulet",
+        "Jambe",
+        "Jarret",
+        "Canon du postérieur",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        11
+      ],
+      "explication": "Le passage de sangle est le creux derrière les coudes, là où passe la sangle.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "zones": [
+        [
+          0.204,
+          0.1658,
+          0.045
+        ],
+        [
+          0.122,
+          0.3026,
+          0.045
+        ],
+        [
+          0.194,
+          0.3737,
+          0.045
+        ],
+        [
+          0.396,
+          0.3395,
+          0.045
+        ],
+        [
+          0.566,
+          0.3553,
+          0.045
+        ],
+        [
+          0.668,
+          0.3526,
+          0.045
+        ],
+        [
+          0.632,
+          0.3816,
+          0.045
+        ],
+        [
+          0.77,
+          0.5,
+          0.045
+        ],
+        [
+          0.72,
+          0.5658,
+          0.045
+        ],
+        [
+          0.694,
+          0.6395,
+          0.045
+        ],
+        [
+          0.62,
+          0.5,
+          0.045
+        ],
+        [
+          0.378,
+          0.6,
+          0.045
+        ],
+        [
+          0.3,
+          0.5526,
+          0.045
+        ],
+        [
+          0.33,
+          0.4474,
+          0.045
+        ],
+        [
+          0.346,
+          0.6079,
+          0.045
+        ],
+        [
+          0.336,
+          0.6842,
+          0.045
+        ],
+        [
+          0.336,
+          0.7737,
+          0.045
+        ],
+        [
+          0.334,
+          0.8237,
+          0.045
+        ],
+        [
+          0.338,
+          0.8868,
+          0.045
+        ],
+        [
+          0.744,
+          0.6842,
+          0.045
+        ],
+        [
+          0.768,
+          0.7868,
+          0.045
+        ],
+        [
+          0.756,
+          0.8368,
+          0.045
+        ],
+        [
+          0.752,
+          0.9368,
+          0.045
+        ]
+      ],
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-nom-ganache",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Ganache",
+        "Joue",
+        "Nuque",
+        "Chanfrein",
+        "Gorge",
+        "Naseaux"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La ganache est la partie arrondie de la mâchoire inférieure, sous la joue.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.194,
+          0.3737
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-nom-chanfrein",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Chanfrein",
+        "Front",
+        "Naseaux",
+        "Ganache",
+        "Toupet",
+        "Bout du nez"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le chanfrein est le devant de la tête, du front jusqu’aux naseaux.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.122,
+          0.3026
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-nom-grasset",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Grasset",
+        "Genou",
+        "Jarret",
+        "Hanche",
+        "Cuisse",
+        "Jambe"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le grasset est l’articulation à l’avant du postérieur, contre le ventre : il correspond à notre genou.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.694,
+          0.6395
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-nom-jarret",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Jarret",
+        "Genou",
+        "Grasset",
+        "Boulet",
+        "Jambe",
+        "Canon"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le jarret est la grosse articulation du postérieur, au-dessus du canon : il correspond à notre cheville.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.768,
+          0.7868
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-nom-genou",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Genou",
+        "Jarret",
+        "Coude",
+        "Boulet",
+        "Grasset",
+        "Canon"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le genou est l’articulation de l’antérieur entre l’avant-bras et le canon : il correspond à notre poignet.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.336,
+          0.7737
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-nom-coude",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Coude",
+        "Genou",
+        "Épaule",
+        "Avant-bras",
+        "Passage de sangle",
+        "Grasset"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le coude est la pointe à l’arrière du haut de l’antérieur, contre le passage de sangle.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.346,
+          0.6079
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-nom-rein",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Rein",
+        "Dos",
+        "Croupe",
+        "Flanc",
+        "Hanche",
+        "Garrot"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le rein est la partie du dessus entre le dos et la croupe ; il transmet la poussée des postérieurs.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.566,
+          0.3553
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-nom-hanche",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Hanche",
+        "Grasset",
+        "Croupe",
+        "Rein",
+        "Fesse",
+        "Flanc"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La pointe de la hanche est l’os saillant à l’avant de la croupe, au-dessus du flanc.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.632,
+          0.3816
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-nom-paturon-anterieur",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Paturon",
+        "Boulet",
+        "Couronne",
+        "Canon",
+        "Sabot",
+        "Talon"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le paturon est la partie entre le boulet et la couronne du sabot.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.336,
+          0.9079
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-nom-avant-bras",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Avant-bras",
+        "Canon",
+        "Jambe",
+        "Épaule",
+        "Coude",
+        "Genou"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L’avant-bras est la partie musclée de l’antérieur entre le coude et le genou.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.336,
+          0.6842
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-nom-cuisse",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Cuisse",
+        "Fesse",
+        "Jambe",
+        "Grasset",
+        "Flanc",
+        "Hanche"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La cuisse est la masse musclée sur le côté de l’arrière-main, au-dessus de la jambe.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.72,
+          0.5658
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-nom-jambe",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Jambe",
+        "Cuisse",
+        "Canon",
+        "Avant-bras",
+        "Jarret",
+        "Fesse"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Chez le cheval, la jambe est la partie du postérieur entre le grasset et le jarret.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval",
+        "repere": [
+          0.744,
+          0.6842
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-zone-pied-pince",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Pied vu de dessous : touche la pince.",
+      "choix": [
+        "Pince",
+        "Quartier",
+        "Talon",
+        "Paroi",
+        "Ligne blanche",
+        "Sole",
+        "Fourchette",
+        "Lacune"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La pince est l’avant du sabot : c’est là que la paroi est la plus épaisse.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "pied-dessous"
+      },
+      "zones": [
+        [
+          0.5,
+          0.0821,
+          0.07
+        ],
+        [
+          0.1427,
+          0.5107,
+          0.07
+        ],
+        [
+          0.3133,
+          0.8821,
+          0.07
+        ],
+        [
+          0.8147,
+          0.2307,
+          0.07
+        ],
+        [
+          0.7773,
+          0.5393,
+          0.07
+        ],
+        [
+          0.3133,
+          0.3679,
+          0.07
+        ],
+        [
+          0.5,
+          0.6536,
+          0.07
+        ],
+        [
+          0.3613,
+          0.7393,
+          0.07
+        ]
+      ],
+      "fiche": "g3-fiche-pied"
+    },
+    {
+      "id": "g3-sch-zone-pied-quartier",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Pied vu de dessous : touche le quartier.",
+      "choix": [
+        "Pince",
+        "Quartier",
+        "Talon",
+        "Paroi",
+        "Ligne blanche",
+        "Sole",
+        "Fourchette",
+        "Lacune"
+      ],
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "Les quartiers sont les côtés du sabot, entre la pince et les talons.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "pied-dessous"
+      },
+      "zones": [
+        [
+          0.5,
+          0.0821,
+          0.07
+        ],
+        [
+          0.1427,
+          0.5107,
+          0.07
+        ],
+        [
+          0.3133,
+          0.8821,
+          0.07
+        ],
+        [
+          0.8147,
+          0.2307,
+          0.07
+        ],
+        [
+          0.7773,
+          0.5393,
+          0.07
+        ],
+        [
+          0.3133,
+          0.3679,
+          0.07
+        ],
+        [
+          0.5,
+          0.6536,
+          0.07
+        ],
+        [
+          0.3613,
+          0.7393,
+          0.07
+        ]
+      ],
+      "fiche": "g3-fiche-pied"
+    },
+    {
+      "id": "g3-sch-zone-pied-talon",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Pied vu de dessous : touche le talon.",
+      "choix": [
+        "Pince",
+        "Quartier",
+        "Talon",
+        "Paroi",
+        "Ligne blanche",
+        "Sole",
+        "Fourchette",
+        "Lacune"
+      ],
+      "bonne_reponse": [
+        2
+      ],
+      "explication": "Les talons sont à l’arrière du sabot, de part et d’autre de la fourchette.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "pied-dessous"
+      },
+      "zones": [
+        [
+          0.5,
+          0.0821,
+          0.07
+        ],
+        [
+          0.1427,
+          0.5107,
+          0.07
+        ],
+        [
+          0.3133,
+          0.8821,
+          0.07
+        ],
+        [
+          0.8147,
+          0.2307,
+          0.07
+        ],
+        [
+          0.7773,
+          0.5393,
+          0.07
+        ],
+        [
+          0.3133,
+          0.3679,
+          0.07
+        ],
+        [
+          0.5,
+          0.6536,
+          0.07
+        ],
+        [
+          0.3613,
+          0.7393,
+          0.07
+        ]
+      ],
+      "fiche": "g3-fiche-pied"
+    },
+    {
+      "id": "g3-sch-zone-pied-paroi",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Pied vu de dessous : touche la paroi.",
+      "choix": [
+        "Pince",
+        "Quartier",
+        "Talon",
+        "Paroi",
+        "Ligne blanche",
+        "Sole",
+        "Fourchette",
+        "Lacune"
+      ],
+      "bonne_reponse": [
+        3
+      ],
+      "explication": "La paroi est la corne extérieure du sabot, celle qu’on voit pied posé.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "pied-dessous"
+      },
+      "zones": [
+        [
+          0.5,
+          0.0821,
+          0.07
+        ],
+        [
+          0.1427,
+          0.5107,
+          0.07
+        ],
+        [
+          0.3133,
+          0.8821,
+          0.07
+        ],
+        [
+          0.8147,
+          0.2307,
+          0.07
+        ],
+        [
+          0.7773,
+          0.5393,
+          0.07
+        ],
+        [
+          0.3133,
+          0.3679,
+          0.07
+        ],
+        [
+          0.5,
+          0.6536,
+          0.07
+        ],
+        [
+          0.3613,
+          0.7393,
+          0.07
+        ]
+      ],
+      "fiche": "g3-fiche-pied"
+    },
+    {
+      "id": "g3-sch-zone-pied-ligne-blanche",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Pied vu de dessous : touche la ligne blanche.",
+      "choix": [
+        "Pince",
+        "Quartier",
+        "Talon",
+        "Paroi",
+        "Ligne blanche",
+        "Sole",
+        "Fourchette",
+        "Lacune"
+      ],
+      "bonne_reponse": [
+        4
+      ],
+      "explication": "La ligne blanche joint la paroi et la sole : le maréchal y repère où planter les clous.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "pied-dessous"
+      },
+      "zones": [
+        [
+          0.5,
+          0.0821,
+          0.07
+        ],
+        [
+          0.1427,
+          0.5107,
+          0.07
+        ],
+        [
+          0.3133,
+          0.8821,
+          0.07
+        ],
+        [
+          0.8147,
+          0.2307,
+          0.07
+        ],
+        [
+          0.7773,
+          0.5393,
+          0.07
+        ],
+        [
+          0.3133,
+          0.3679,
+          0.07
+        ],
+        [
+          0.5,
+          0.6536,
+          0.07
+        ],
+        [
+          0.3613,
+          0.7393,
+          0.07
+        ]
+      ],
+      "fiche": "g3-fiche-pied"
+    },
+    {
+      "id": "g3-sch-zone-pied-sole",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Pied vu de dessous : touche la sole.",
+      "choix": [
+        "Pince",
+        "Quartier",
+        "Talon",
+        "Paroi",
+        "Ligne blanche",
+        "Sole",
+        "Fourchette",
+        "Lacune"
+      ],
+      "bonne_reponse": [
+        5
+      ],
+      "explication": "La sole est la corne plus tendre qui couvre le dessous du pied, à l’intérieur de la paroi.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "pied-dessous"
+      },
+      "zones": [
+        [
+          0.5,
+          0.0821,
+          0.07
+        ],
+        [
+          0.1427,
+          0.5107,
+          0.07
+        ],
+        [
+          0.3133,
+          0.8821,
+          0.07
+        ],
+        [
+          0.8147,
+          0.2307,
+          0.07
+        ],
+        [
+          0.7773,
+          0.5393,
+          0.07
+        ],
+        [
+          0.3133,
+          0.3679,
+          0.07
+        ],
+        [
+          0.5,
+          0.6536,
+          0.07
+        ],
+        [
+          0.3613,
+          0.7393,
+          0.07
+        ]
+      ],
+      "fiche": "g3-fiche-pied"
+    },
+    {
+      "id": "g3-sch-zone-pied-fourchette",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Pied vu de dessous : touche la fourchette.",
+      "choix": [
+        "Pince",
+        "Quartier",
+        "Talon",
+        "Paroi",
+        "Ligne blanche",
+        "Sole",
+        "Fourchette",
+        "Lacune"
+      ],
+      "bonne_reponse": [
+        6
+      ],
+      "explication": "La fourchette est la partie en V, souple, qui amortit et aide la circulation du sang.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "pied-dessous"
+      },
+      "zones": [
+        [
+          0.5,
+          0.0821,
+          0.07
+        ],
+        [
+          0.1427,
+          0.5107,
+          0.07
+        ],
+        [
+          0.3133,
+          0.8821,
+          0.07
+        ],
+        [
+          0.8147,
+          0.2307,
+          0.07
+        ],
+        [
+          0.7773,
+          0.5393,
+          0.07
+        ],
+        [
+          0.3133,
+          0.3679,
+          0.07
+        ],
+        [
+          0.5,
+          0.6536,
+          0.07
+        ],
+        [
+          0.3613,
+          0.7393,
+          0.07
+        ]
+      ],
+      "fiche": "g3-fiche-pied"
+    },
+    {
+      "id": "g3-sch-zone-pied-lacune",
+      "domaine": "soins_cheval",
+      "type": "zone",
+      "enonce": "Pied vu de dessous : touche une lacune.",
+      "choix": [
+        "Pince",
+        "Quartier",
+        "Talon",
+        "Paroi",
+        "Ligne blanche",
+        "Sole",
+        "Fourchette",
+        "Lacune"
+      ],
+      "bonne_reponse": [
+        7
+      ],
+      "explication": "Les lacunes sont les sillons de chaque côté de la fourchette : on les cure avec soin.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "pied-dessous"
+      },
+      "zones": [
+        [
+          0.5,
+          0.0821,
+          0.07
+        ],
+        [
+          0.1427,
+          0.5107,
+          0.07
+        ],
+        [
+          0.3133,
+          0.8821,
+          0.07
+        ],
+        [
+          0.8147,
+          0.2307,
+          0.07
+        ],
+        [
+          0.7773,
+          0.5393,
+          0.07
+        ],
+        [
+          0.3133,
+          0.3679,
+          0.07
+        ],
+        [
+          0.5,
+          0.6536,
+          0.07
+        ],
+        [
+          0.3613,
+          0.7393,
+          0.07
+        ]
+      ],
+      "fiche": "g3-fiche-pied"
+    },
+    {
+      "id": "g3-sch-nom-pied-fourchette",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pied vu de dessous : comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Fourchette",
+        "Pince",
+        "Quartier",
+        "Talon",
+        "Paroi",
+        "Ligne blanche"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La fourchette est la partie en V, souple, qui amortit et aide la circulation du sang.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "pied-dessous",
+        "repere": [
+          0.5,
+          0.6536
+        ]
+      },
+      "fiche": "g3-fiche-pied"
+    },
+    {
+      "id": "g3-sch-nom-pied-sole",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pied vu de dessous : comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Sole",
+        "Pince",
+        "Quartier",
+        "Talon",
+        "Paroi",
+        "Ligne blanche"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La sole est la corne plus tendre qui couvre le dessous du pied, à l’intérieur de la paroi.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "pied-dessous",
+        "repere": [
+          0.3133,
+          0.3679
+        ]
+      },
+      "fiche": "g3-fiche-pied"
+    },
+    {
+      "id": "g3-sch-nom-pied-ligne-blanche",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pied vu de dessous : comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Ligne blanche",
+        "Pince",
+        "Quartier",
+        "Talon",
+        "Paroi",
+        "Sole"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La ligne blanche joint la paroi et la sole : le maréchal y repère où planter les clous.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "pied-dessous",
+        "repere": [
+          0.7773,
+          0.5393
+        ]
+      },
+      "fiche": "g3-fiche-pied"
+    },
+    {
+      "id": "g3-sch-nom-pied-lacune",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pied vu de dessous : comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Lacune",
+        "Pince",
+        "Quartier",
+        "Talon",
+        "Paroi",
+        "Ligne blanche"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les lacunes sont les sillons de chaque côté de la fourchette : on les cure avec soin.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "pied-dessous",
+        "repere": [
+          0.3613,
+          0.7393
+        ]
+      },
+      "fiche": "g3-fiche-pied"
+    },
+    {
+      "id": "g3-sch-nom-pied-talon",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pied vu de dessous : comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Talon",
+        "Pince",
+        "Quartier",
+        "Paroi",
+        "Ligne blanche",
+        "Sole"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les talons sont à l’arrière du sabot, de part et d’autre de la fourchette.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "pied-dessous",
+        "repere": [
+          0.3133,
+          0.8821
+        ]
+      },
+      "fiche": "g3-fiche-pied"
+    },
+    {
+      "id": "g3-sch-obstacle-croix",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Quel est cet obstacle (vu de profil, le cheval arrive par la gauche) ?",
+      "choix": [
+        "Une croix",
+        "Un vertical",
+        "Un oxer montant",
+        "Un oxer carré",
+        "Une triple barre",
+        "Un mur"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Deux barres croisées : le centre, plus bas, guide le cheval au milieu de l’obstacle.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "obstacle-croix"
+      },
+      "fiche": "g3-fiche-obstacles"
+    },
+    {
+      "id": "g3-sch-obstacle-vertical",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Quel est cet obstacle (vu de profil, le cheval arrive par la gauche) ?",
+      "choix": [
+        "Un vertical",
+        "Une croix",
+        "Un oxer montant",
+        "Un oxer carré",
+        "Une triple barre",
+        "Un mur"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Des barres l’une au-dessus de l’autre, dans un même plan : obstacle droit, sans largeur.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "obstacle-vertical"
+      },
+      "fiche": "g3-fiche-obstacles"
+    },
+    {
+      "id": "g3-sch-obstacle-oxer-montant",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Quel est cet obstacle (vu de profil, le cheval arrive par la gauche) ?",
+      "choix": [
+        "Un oxer montant",
+        "Une croix",
+        "Un vertical",
+        "Un oxer carré",
+        "Une triple barre",
+        "Un mur"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Deux plans de barres, le second plus haut que le premier : l’oxer montant est facile à juger pour le cheval.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "obstacle-oxer-montant"
+      },
+      "fiche": "g3-fiche-obstacles"
+    },
+    {
+      "id": "g3-sch-obstacle-oxer-carre",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Quel est cet obstacle (vu de profil, le cheval arrive par la gauche) ?",
+      "choix": [
+        "Un oxer carré",
+        "Une croix",
+        "Un vertical",
+        "Un oxer montant",
+        "Une triple barre",
+        "Un mur"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Deux plans de barres à la même hauteur : l’oxer carré demande plus d’impulsion.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "obstacle-oxer-carre"
+      },
+      "fiche": "g3-fiche-obstacles"
+    },
+    {
+      "id": "g3-sch-obstacle-triple-barre",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Quel est cet obstacle (vu de profil, le cheval arrive par la gauche) ?",
+      "choix": [
+        "Une triple barre",
+        "Une croix",
+        "Un vertical",
+        "Un oxer montant",
+        "Un oxer carré",
+        "Un mur"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Trois plans de barres de plus en plus hauts : c’est l’obstacle le plus large.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "obstacle-triple-barre"
+      },
+      "fiche": "g3-fiche-obstacles"
     }
   ],
   "fiches": [
@@ -1479,21 +5018,21 @@
       "domaine": "connaissance_cheval",
       "titre": "L'extérieur : tête et avant-main",
       "rang": 1,
-      "contenu": "L'**extérieur** du cheval, c'est l'ensemble des parties visibles de son corps. Au Galop 3, on les nomme **précisément**, ce qui permet de décrire une blessure, de comprendre le vétérinaire ou le maréchal-ferrant, et de juger un cheval. On le divise en trois : l'**avant-main** (tête, encolure, épaules, antérieurs), le **corps** et l'**arrière-main**.\n\n## La tête\n- Le **toupet**, le **front**, les **yeux**, les **salières** (les creux au-dessus des yeux).\n- Le **chanfrein** : le devant de la tête, **du front aux naseaux**.\n- Les **naseaux**, la **bouche**, les **lèvres** et le **menton**.\n- La **ganache** : **l'arrière arrondi de la mâchoire inférieure**. On règle la sous-gorge par rapport à elle.\n- La **nuque** : **juste derrière les oreilles**, là où passe la **têtière**. C'est le point le plus haut quand le cheval est bien mis en main.\n- La **gorge** : sous la tête, entre les deux ganaches.\n\n## L'encolure, le poitrail et l'épaule\n- L'**encolure** relie la tête au corps. Son bord supérieur porte la **crinière** ; son bord inférieur s'appelle le **bord trachéal**.\n- Le **poitrail** est à l'avant, **entre les deux antérieurs**.\n- L'**épaule** est oblique. Plus elle est **longue et inclinée**, plus les mouvements des antérieurs sont **amples**.\n- Le **garrot** termine l'encolure vers l'arrière.\n\n## L'antérieur, de haut en bas\n1. L'**épaule**, puis le **bras**, presque caché.\n2. Le **coude**, contre le corps, près du passage de sangle.\n3. L'**avant-bras**, musclé.\n4. Le **genou** : une articulation faite de plusieurs petits os.\n5. Le **canon** : l'os long et fin, avec les **tendons** à l'arrière.\n6. Le **boulet** : l'articulation qui **relie le canon au paturon**.\n7. Le **paturon**, incliné.\n8. La **couronne**, à la limite de la peau et de la corne.\n9. Le **sabot**.\n\n## Les repères utiles\n- Le **genou** est sur l'antérieur ; son équivalent sur le postérieur est le **jarret** (qui n'est pas au même niveau).\n- Le **châtaigne** est une petite plaque de corne sur la face intérieure de l'avant-bras, l'**ergot** une petite corne derrière le boulet.\n\n> - Ganache : arrière arrondi de la mâchoire.\n> - Nuque : derrière les oreilles, où passe la têtière.\n> - Antérieur : avant-bras, genou, canon, boulet, paturon, couronne, sabot.\n> - Le boulet relie le canon au paturon."
+      "contenu": "L'**extérieur** du cheval, c'est l'ensemble des parties visibles de son corps. Au Galop 3, on les nomme **précisément**, ce qui permet de décrire une blessure, de comprendre le vétérinaire ou le maréchal-ferrant, et de juger un cheval. On le divise en trois : l'**avant-main** (tête, encolure, épaules, antérieurs), le **corps** et l'**arrière-main**.\n\n## La tête\n- Le **toupet**, le **front**, les **yeux**, les **salières** (les creux au-dessus des yeux).\n- Le **chanfrein** : le devant de la tête, **du front aux naseaux**.\n- Les **naseaux**, la **bouche**, les **lèvres** et le **menton**.\n- La **ganache** : **l'arrière arrondi de la mâchoire inférieure**. On règle la sous-gorge par rapport à elle.\n- La **nuque** : **juste derrière les oreilles**, là où passe la **têtière**. C'est le point le plus haut quand le cheval est bien mis en main.\n- La **gorge** : sous la tête, entre les deux ganaches.\n\n[[schema:cheval-parties-g3|L’extérieur du cheval au Galop 3.]]\n\n## L'encolure, le poitrail et l'épaule\n- L'**encolure** relie la tête au corps. Son bord supérieur porte la **crinière** ; son bord inférieur s'appelle le **bord trachéal**.\n- Le **poitrail** est à l'avant, **entre les deux antérieurs**.\n- L'**épaule** est oblique. Plus elle est **longue et inclinée**, plus les mouvements des antérieurs sont **amples**.\n- Le **garrot** termine l'encolure vers l'arrière.\n\n## L'antérieur, de haut en bas\n1. L'**épaule**, puis le **bras**, presque caché.\n2. Le **coude**, contre le corps, près du passage de sangle.\n3. L'**avant-bras**, musclé.\n4. Le **genou** : une articulation faite de plusieurs petits os.\n5. Le **canon** : l'os long et fin, avec les **tendons** à l'arrière.\n6. Le **boulet** : l'articulation qui **relie le canon au paturon**.\n7. Le **paturon**, incliné.\n8. La **couronne**, à la limite de la peau et de la corne.\n9. Le **sabot**.\n\n## Les repères utiles\n- Le **genou** est sur l'antérieur ; son équivalent sur le postérieur est le **jarret** (qui n'est pas au même niveau).\n- Le **châtaigne** est une petite plaque de corne sur la face intérieure de l'avant-bras, l'**ergot** une petite corne derrière le boulet.\n\n> - Ganache : arrière arrondi de la mâchoire.\n> - Nuque : derrière les oreilles, où passe la têtière.\n> - Antérieur : avant-bras, genou, canon, boulet, paturon, couronne, sabot.\n> - Le boulet relie le canon au paturon."
     },
     {
       "id": "g3-fiche-arriere-main",
       "domaine": "connaissance_cheval",
       "titre": "L'extérieur : corps et arrière-main",
       "rang": 2,
-      "contenu": "Après l'avant-main, on décrit le **corps** et l'**arrière-main**. L'arrière-main est le **« moteur »** du cheval : c'est elle qui le **pousse vers l'avant**. Une bonne arrière-main, musclée, permet d'avoir de l'impulsion et de sauter.\n\n## Le corps\n- Le **garrot** : la saillie entre l'encolure et le dos. On y mesure le cheval.\n- Le **dos**, puis le **rein** : la zone qui porte la selle et le cavalier. Le rein est la partie la plus fragile : **aucune côte ne soutient ses vertèbres** (les lombaires). On ne s'assoit jamais trop en arrière.\n- Les **côtes** sur les côtés, le **passage de sangle** juste derrière les coudes.\n- Le **flanc** : sur le côté, **entre les dernières côtes et la hanche**. C'est là qu'on **voit le mieux la respiration**.\n- Le **ventre** : dessous, là où passe la sangle.\n\n## L'arrière-main\n- La **croupe** : au-dessus de la queue, entre les hanches.\n- La **hanche** : la **pointe osseuse à l'avant de la croupe**, de chaque côté.\n- La **pointe de la fesse**, à l'arrière, et la **fesse**.\n- La **cuisse**, très musclée.\n- Le **grasset** : une articulation située **sur le postérieur, à l'avant de la cuisse, près du ventre**. Il correspond à notre genou.\n\n## Le postérieur, de haut en bas\n1. La **cuisse**, avec le **grasset** à l'avant.\n2. La **jambe**, jusqu'au jarret.\n3. Le **jarret** : la grande articulation **entre la jambe et le canon**, en forme d'angle. Il travaille énormément à chaque foulée et au saut.\n4. Le **canon**, un peu plus long que celui de l'antérieur.\n5. Le **boulet**, le **paturon**, la **couronne**.\n6. Le **sabot**, souvent un peu plus étroit que celui de l'antérieur.\n\n## Ne pas confondre\n- **Genou** (antérieur) et **jarret** (postérieur).\n- **Grasset** (à l'avant de la cuisse, près du ventre) et **hanche** (pointe osseuse en haut de la croupe).\n- **Rein** (arrière du dos) et **croupe** (au-dessus de la queue).\n\n> - L'arrière-main est le moteur du cheval.\n> - Hanche : pointe osseuse à l'avant de la croupe.\n> - Grasset : avant de la cuisse, près du ventre.\n> - Jarret : entre la jambe et le canon.\n> - La respiration se voit au flanc."
+      "contenu": "Après l'avant-main, on décrit le **corps** et l'**arrière-main**. L'arrière-main est le **« moteur »** du cheval : c'est elle qui le **pousse vers l'avant**. Une bonne arrière-main, musclée, permet d'avoir de l'impulsion et de sauter.\n\n## Le corps\n- Le **garrot** : la saillie entre l'encolure et le dos. On y mesure le cheval.\n- Le **dos**, puis le **rein** : la zone qui porte la selle et le cavalier. Le rein est la partie la plus fragile : **aucune côte ne soutient ses vertèbres** (les lombaires). On ne s'assoit jamais trop en arrière.\n- Les **côtes** sur les côtés, le **passage de sangle** juste derrière les coudes.\n- Le **flanc** : sur le côté, **entre les dernières côtes et la hanche**. C'est là qu'on **voit le mieux la respiration**.\n- Le **ventre** : dessous, là où passe la sangle.\n\n## L'arrière-main\n- La **croupe** : au-dessus de la queue, entre les hanches.\n- La **hanche** : la **pointe osseuse à l'avant de la croupe**, de chaque côté.\n- La **pointe de la fesse**, à l'arrière, et la **fesse**.\n- La **cuisse**, très musclée.\n- Le **grasset** : une articulation située **sur le postérieur, à l'avant de la cuisse, près du ventre**. Il correspond à notre genou.\n\n[[schema:cheval-parties-g3|Repère le grasset, la jambe et le jarret.]]\n\n## Le postérieur, de haut en bas\n1. La **cuisse**, avec le **grasset** à l'avant.\n2. La **jambe**, jusqu'au jarret.\n3. Le **jarret** : la grande articulation **entre la jambe et le canon**, en forme d'angle. Il travaille énormément à chaque foulée et au saut.\n4. Le **canon**, un peu plus long que celui de l'antérieur.\n5. Le **boulet**, le **paturon**, la **couronne**.\n6. Le **sabot**, souvent un peu plus étroit que celui de l'antérieur.\n\n## Ne pas confondre\n- **Genou** (antérieur) et **jarret** (postérieur).\n- **Grasset** (à l'avant de la cuisse, près du ventre) et **hanche** (pointe osseuse en haut de la croupe).\n- **Rein** (arrière du dos) et **croupe** (au-dessus de la queue).\n\n> - L'arrière-main est le moteur du cheval.\n> - Hanche : pointe osseuse à l'avant de la croupe.\n> - Grasset : avant de la cuisse, près du ventre.\n> - Jarret : entre la jambe et le canon.\n> - La respiration se voit au flanc."
     },
     {
       "id": "g3-fiche-pied",
       "domaine": "connaissance_cheval",
       "titre": "Le pied du cheval",
       "rang": 3,
-      "contenu": "On dit « **pas de pied, pas de cheval** » : un pied abîmé ou douloureux empêche de travailler. Le pied supporte tout le poids du cheval et amortit chaque foulée : il mérite un soin quotidien.\n\n## Vu de l'extérieur\n- La **couronne** : la bande de peau juste au-dessus de la corne. C'est d'elle que **pousse la paroi** : une blessure à la couronne peut laisser une marque durable sur le sabot.\n- La **paroi** : la corne visible, dure, sans nerfs. Elle **pousse vers le bas** d'environ **un centimètre par mois**. Il faut donc près d'un an pour qu'elle se renouvelle entièrement.\n- La **pince** : **l'avant** du sabot.\n- Les **mamelles**, entre la pince et les quartiers.\n- Les **quartiers** : les côtés.\n- Les **talons** : l'arrière.\n\n## Vu de dessous\n- La **sole** : la surface un peu creuse du dessous. Elle protège l'intérieur du pied ; un caillou peut la meurtrir (une « bleime »).\n- La **fourchette** : la **partie souple en forme de V**, vers l'arrière. Elle **amortit les chocs** et, en s'écrasant à chaque foulée, **aide le sang à remonter** dans le membre.\n- Les **lacunes** : les sillons de chaque côté de la fourchette, à bien nettoyer.\n- Les **barres** : les replis de la paroi le long de la fourchette.\n- La **ligne blanche** : la **jonction entre la paroi et la sole**. Le maréchal-ferrant plante les **clous** à l'extérieur de cette ligne : un clou trop à l'intérieur blesserait le pied (une « piqûre »).\n\n## L'intérieur du pied\nSous la corne se trouvent les tissus vivants, très irrigués et sensibles, et les os du pied (dont la **troisième phalange**). C'est pourquoi un pied chaud ou douloureux est à prendre au sérieux.\n\n## L'entretien\n- On **cure tous les jours**, avant et après le travail.\n- Le **maréchal-ferrant** passe en général toutes les **6 à 8 semaines** pour **parer** (raccourcir la corne) et changer ou reposer les fers.\n- Un pied trop sec se fend ; un pied toujours dans l'humidité ou le fumier pourrit. On garde une litière propre.\n\n> - Paroi : pousse d'environ 1 cm par mois.\n> - Pince = avant du sabot.\n> - Fourchette : en V, souple, amortit.\n> - Ligne blanche : jonction paroi-sole, repère pour les clous."
+      "contenu": "On dit « **pas de pied, pas de cheval** » : un pied abîmé ou douloureux empêche de travailler. Le pied supporte tout le poids du cheval et amortit chaque foulée : il mérite un soin quotidien.\n\n## Vu de l'extérieur\n- La **couronne** : la bande de peau juste au-dessus de la corne. C'est d'elle que **pousse la paroi** : une blessure à la couronne peut laisser une marque durable sur le sabot.\n- La **paroi** : la corne visible, dure, sans nerfs. Elle **pousse vers le bas** d'environ **un centimètre par mois**. Il faut donc près d'un an pour qu'elle se renouvelle entièrement.\n- La **pince** : **l'avant** du sabot.\n- Les **mamelles**, entre la pince et les quartiers.\n- Les **quartiers** : les côtés.\n- Les **talons** : l'arrière.\n\n[[schema:pied-parties|Le pied de profil et vu de dessous.]]\n\n## Vu de dessous\n- La **sole** : la surface un peu creuse du dessous. Elle protège l'intérieur du pied ; un caillou peut la meurtrir (une « bleime »).\n- La **fourchette** : la **partie souple en forme de V**, vers l'arrière. Elle **amortit les chocs** et, en s'écrasant à chaque foulée, **aide le sang à remonter** dans le membre.\n- Les **lacunes** : les sillons de chaque côté de la fourchette, à bien nettoyer.\n- Les **barres** : les replis de la paroi le long de la fourchette.\n- La **ligne blanche** : la **jonction entre la paroi et la sole**. Le maréchal-ferrant plante les **clous** à l'extérieur de cette ligne : un clou trop à l'intérieur blesserait le pied (une « piqûre »).\n\n## L'intérieur du pied\nSous la corne se trouvent les tissus vivants, très irrigués et sensibles, et les os du pied (dont la **troisième phalange**). C'est pourquoi un pied chaud ou douloureux est à prendre au sérieux.\n\n## L'entretien\n- On **cure tous les jours**, avant et après le travail.\n- Le **maréchal-ferrant** passe en général toutes les **6 à 8 semaines** pour **parer** (raccourcir la corne) et changer ou reposer les fers.\n- Un pied trop sec se fend ; un pied toujours dans l'humidité ou le fumier pourrit. On garde une litière propre.\n\n> - Paroi : pousse d'environ 1 cm par mois.\n> - Pince = avant du sabot.\n> - Fourchette : en V, souple, amortit.\n> - Ligne blanche : jonction paroi-sole, repère pour les clous."
     },
     {
       "id": "g3-fiche-sante",
@@ -1591,7 +5130,7 @@
       "domaine": "pratique_a_cheval",
       "titre": "Les types d'obstacles",
       "rang": 17,
-      "contenu": "Au Galop 3, on reconnaît les principaux **types d'obstacles** et on sait ce que chacun demande au cheval et au cavalier. On distingue les obstacles **droits** (un seul plan) et **larges** (plusieurs plans).\n\n## Les obstacles droits\n- **Le vertical** : des barres **l'une au-dessus de l'autre**, sur **un seul plan**. Il demande un **abord précis** et un cheval **équilibré**, qui monte bien. Il est souvent plus fautif qu'il n'en a l'air.\n- **La croix** (croisillon) : **deux barres croisées**, qui **guident le cheval vers le centre**. Idéale pour **débuter** et pour travailler la trajectoire.\n- **Le mur**, la **palanque** : des verticaux pleins, impressionnants pour un cheval inexpérimenté.\n\n## Les obstacles larges\n- **L'oxer** : **deux plans** de barres, l'un derrière l'autre. Il demande de l'**impulsion** et un saut en arc de cercle.\n  - **Oxer montant** : la barre arrière plus haute que l'avant. Plus **facile** : le cheval voit l'obstacle et son arrondi suit la forme.\n  - **Oxer carré** : les deux barres à la même hauteur. Plus difficile.\n- **La spa** ou le **triple barre** : **trois plans de hauteur croissante**. Il demande beaucoup d'impulsion.\n- **La rivière** : un bassin d'eau à franchir en largeur.\n\n## Les éléments d'un obstacle\n- **Barre de réglage au sol** : posée devant l'obstacle, elle aide le cheval à trouver sa **battue** (l'endroit où il décolle).\n- **Chandeliers** : les montants qui portent les barres.\n- **Taquets** (ou cuillères) : les supports des barres. Les taquets de sécurité, pour les barres arrière des oxers, se décrochent en cas de choc.\n- **Drapeaux** : **rouge à droite**, **blanc à gauche**. On passe entre les deux, le rouge à sa droite : cela indique le **sens** de franchissement.\n\n## Les combinaisons\n**Deux ou trois obstacles** séparés d'**une ou deux foulées**, numérotés **A, B, C** (par exemple 5A, 5B). En cas de **refus dans une combinaison**, on **recommence au premier élément**.\n\n> - Vertical : un plan ; oxer : deux plans ; triple barre : trois.\n> - Oxer montant : plus facile que l'oxer carré.\n> - Drapeau rouge à droite, blanc à gauche.\n> - Refus dans une combinaison : on recommence au premier élément."
+      "contenu": "Au Galop 3, on reconnaît les principaux **types d'obstacles** et on sait ce que chacun demande au cheval et au cavalier. On distingue les obstacles **droits** (un seul plan) et **larges** (plusieurs plans).\n\n## Les obstacles droits\n- **Le vertical** : des barres **l'une au-dessus de l'autre**, sur **un seul plan**. Il demande un **abord précis** et un cheval **équilibré**, qui monte bien. Il est souvent plus fautif qu'il n'en a l'air.\n- **La croix** (croisillon) : **deux barres croisées**, qui **guident le cheval vers le centre**. Idéale pour **débuter** et pour travailler la trajectoire.\n- **Le mur**, la **palanque** : des verticaux pleins, impressionnants pour un cheval inexpérimenté.\n\n[[schema:obstacles|Les principaux obstacles, de profil.]]\n\n## Les obstacles larges\n- **L'oxer** : **deux plans** de barres, l'un derrière l'autre. Il demande de l'**impulsion** et un saut en arc de cercle.\n  - **Oxer montant** : la barre arrière plus haute que l'avant. Plus **facile** : le cheval voit l'obstacle et son arrondi suit la forme.\n  - **Oxer carré** : les deux barres à la même hauteur. Plus difficile.\n- **La spa** ou le **triple barre** : **trois plans de hauteur croissante**. Il demande beaucoup d'impulsion.\n- **La rivière** : un bassin d'eau à franchir en largeur.\n\n## Les éléments d'un obstacle\n- **Barre de réglage au sol** : posée devant l'obstacle, elle aide le cheval à trouver sa **battue** (l'endroit où il décolle).\n- **Chandeliers** : les montants qui portent les barres.\n- **Taquets** (ou cuillères) : les supports des barres. Les taquets de sécurité, pour les barres arrière des oxers, se décrochent en cas de choc.\n- **Drapeaux** : **rouge à droite**, **blanc à gauche**. On passe entre les deux, le rouge à sa droite : cela indique le **sens** de franchissement.\n\n## Les combinaisons\n**Deux ou trois obstacles** séparés d'**une ou deux foulées**, numérotés **A, B, C** (par exemple 5A, 5B). En cas de **refus dans une combinaison**, on **recommence au premier élément**.\n\n> - Vertical : un plan ; oxer : deux plans ; triple barre : trois.\n> - Oxer montant : plus facile que l'oxer carré.\n> - Drapeau rouge à droite, blanc à gauche.\n> - Refus dans une combinaison : on recommence au premier élément."
     },
     {
       "id": "g3-fiche-disciplines",

@@ -9,6 +9,8 @@ L'**extérieur** du cheval, c'est l'ensemble des parties visibles de son corps. 
 - La **nuque** : **juste derrière les oreilles**, là où passe la **têtière**. C'est le point le plus haut quand le cheval est bien mis en main.
 - La **gorge** : sous la tête, entre les deux ganaches.
 
+[[schema:cheval-parties-g3|L’extérieur du cheval au Galop 3.]]
+
 ## L'encolure, le poitrail et l'épaule
 - L'**encolure** relie la tête au corps. Son bord supérieur porte la **crinière** ; son bord inférieur s'appelle le **bord trachéal**.
 - Le **poitrail** est à l'avant, **entre les deux antérieurs**.
@@ -52,6 +54,8 @@ Après l'avant-main, on décrit le **corps** et l'**arrière-main**. L'arrière-
 - La **cuisse**, très musclée.
 - Le **grasset** : une articulation située **sur le postérieur, à l'avant de la cuisse, près du ventre**. Il correspond à notre genou.
 
+[[schema:cheval-parties-g3|Repère le grasset, la jambe et le jarret.]]
+
 ## Le postérieur, de haut en bas
 1. La **cuisse**, avec le **grasset** à l'avant.
 2. La **jambe**, jusqu'au jarret.
@@ -81,6 +85,8 @@ On dit « **pas de pied, pas de cheval** » : un pied abîmé ou douloureux emp�
 - Les **mamelles**, entre la pince et les quartiers.
 - Les **quartiers** : les côtés.
 - Les **talons** : l'arrière.
+
+[[schema:pied-parties|Le pied de profil et vu de dessous.]]
 
 ## Vu de dessous
 - La **sole** : la surface un peu creuse du dessous. Elle protège l'intérieur du pied ; un caillou peut la meurtrir (une « bleime »).
@@ -507,6 +513,8 @@ Au Galop 3, on reconnaît les principaux **types d'obstacles** et on sait ce que
 - **Le vertical** : des barres **l'une au-dessus de l'autre**, sur **un seul plan**. Il demande un **abord précis** et un cheval **équilibré**, qui monte bien. Il est souvent plus fautif qu'il n'en a l'air.
 - **La croix** (croisillon) : **deux barres croisées**, qui **guident le cheval vers le centre**. Idéale pour **débuter** et pour travailler la trajectoire.
 - **Le mur**, la **palanque** : des verticaux pleins, impressionnants pour un cheval inexpérimenté.
+
+[[schema:obstacles|Les principaux obstacles, de profil.]]
 
 ## Les obstacles larges
 - **L'oxer** : **deux plans** de barres, l'un derrière l'autre. Il demande de l'**impulsion** et un saut en arc de cercle.

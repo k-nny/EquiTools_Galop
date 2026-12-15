@@ -2,6 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../comptes/config.dart';
+import '../lexique/lexique_ecran.dart';
+import '../recherche/recherche_ecran.dart';
+import '../reglages/reglages_ecran.dart';
 
 /// Pages d'information du site (dossier web/, générées par
 /// outils/pages/generer_pages.py), comme dans EquiTools Dressage :
@@ -34,8 +37,24 @@ class MenuInfos extends StatelessWidget {
   Widget build(BuildContext context) => PopupMenuButton<String>(
         tooltip: 'Informations',
         icon: const Icon(Icons.more_vert),
-        onSelected: ouvrirPageInfo,
+        onSelected: (valeur) {
+          final ecran = switch (valeur) {
+            '#affichage' => const ReglagesEcran(),
+            '#lexique' => const LexiqueEcran(),
+            '#recherche' => const RechercheEcran(),
+            _ => null,
+          };
+          if (ecran == null) {
+            ouvrirPageInfo(valeur);
+          } else {
+            Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => ecran));
+          }
+        },
         itemBuilder: (context) => [
+          const PopupMenuItem<String>(value: '#affichage', child: Text('Affichage (thème, texte)')),
+          const PopupMenuItem<String>(value: '#lexique', child: Text('Lexique équestre')),
+          const PopupMenuItem<String>(value: '#recherche', child: Text('Rechercher dans les fiches')),
+          const PopupMenuDivider(),
           for (final (fichier, titre) in pagesInfo) PopupMenuItem<String>(value: fichier, child: Text(titre)),
         ],
       );

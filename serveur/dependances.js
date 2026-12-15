@@ -2,7 +2,7 @@
 
 import { cert, getApps, initializeApp } from 'firebase-admin/app';
 import { getAuth } from 'firebase-admin/auth';
-import { getFirestore } from 'firebase-admin/firestore';
+import { FieldValue, getFirestore } from 'firebase-admin/firestore';
 import Stripe from 'stripe';
 
 import { normaliserClePrivee } from './cle_privee.js';
@@ -125,7 +125,33 @@ function firebase(env) {
     },
   };
 
-  return { auth, profils, journal };
+  // Statistiques anonymes par question, un document par Galop.
+  const collectionStats = getFirestore(app).collection('stats_questions');
+  const stats = {
+    async ajouter(galopId, reponses) {
+      const champs = {};
+      for (const { id, correcte } of reponses) {
+        champs[id] = { vues: FieldValue.increment(1), ratees: FieldValue.increment(correcte ? 0 : 1) };
+      }
+      await collectionStats.doc(galopId).set(champs, { merge: true });
+    },
+    async lire(galopId) {
+      return (await collectionStats.doc(galopId).get()).data() ?? {};
+    },
+  };
+
+  // Statuts de relecture (lus par l'app, écrits par l'administration).
+  const collectionStatuts = getFirestore(app).collection('statuts_contenu');
+  const statuts = {
+    async definir(galopId, valeurs) {
+      await collectionStatuts.doc(galopId).set(valeurs, { merge: true });
+    },
+    async lire(galopId) {
+      return (await collectionStatuts.doc(galopId).get()).data() ?? {};
+    },
+  };
+
+  return { auth, profils, journal, stats, statuts };
 }
 
 export function dependances() {

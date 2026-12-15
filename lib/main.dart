@@ -6,6 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app.dart';
 import 'comptes/service_compte.dart';
+import 'comptes/statuts_firebase.dart';
 import 'data/depot_local.dart';
 import 'firebase_options.dart';
 import 'state/providers.dart';
@@ -20,9 +21,11 @@ Future<void> main() async {
   // Comptes EquiTools Galop (Firebase) si la configuration est présente ;
   // sinon l'app reste utilisable sans compte, en Gratuit.
   ServiceCompte service = const ServiceCompteAbsent();
+  SourceStatuts statuts = const SourceStatutsAbsente();
   try {
     await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
     service = ServiceCompteFirebase();
+    statuts = SourceStatutsFirebase();
   } catch (erreur) {
     debugPrint('Comptes désactivés : $erreur');
   }
@@ -32,6 +35,7 @@ Future<void> main() async {
       overrides: [
         depotLocalProvider.overrideWithValue(DepotLocal(StockagePreferences(preferences))),
         serviceCompteProvider.overrideWithValue(service),
+        sourceStatutsProvider.overrideWithValue(statuts),
       ],
       child: const EquiToolsGalopApp(),
     ),

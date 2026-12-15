@@ -42,6 +42,8 @@ Le cheval a trois **allures naturelles** : le pas, le trot et le galop. Elles se
 - Une allure **marchée** : le cheval a **toujours au moins un pied au sol**. C'est le cas du pas.
 - Une allure **sautée** : il y a un **temps de suspension**, où les quatre pieds sont en l'air. C'est le cas du trot et du galop.
 
+[[schema:allures|L’ordre des posers au pas, au trot et au galop.]]
+
 ## Le pas
 - Allure **marchée, à 4 temps** : on entend quatre battues régulières, un, deux, trois, quatre.
 - Les membres se posent l'un après l'autre, par exemple postérieur gauche, antérieur gauche, postérieur droit, antérieur droit.
@@ -80,6 +82,8 @@ Autour de la piste, des **lettres** servent de repères. Elles sont toujours dan
 - K, F, H et M sont à **6 m** des coins ; ensuite il y a **12 m** entre deux lettres d'un même grand côté.
 - E et B sont au milieu des grands côtés.
 
+[[carriere:20x60|La carrière de 20 × 60 et toutes ses lettres.]]
+
 ## La ligne du milieu
 De A vers C, elle passe par **D, L, X, I et G**. Ces points ne sont pas marqués au sol : on les repère à hauteur des paires de lettres.
 - D au niveau de K-F, L au niveau de V-P, **X au niveau de E-B**, I au niveau de S-R, G au niveau de H-M.
@@ -87,6 +91,8 @@ De A vers C, elle passe par **D, L, X, I et G**. Ces points ne sont pas marqués
 
 ## La carrière de 20 × 40
 Plus petite, on n'y trouve que **A, K, E, H, C, M, B, F**, et sur la ligne du milieu **D, X et G**. E et B y sont aussi au milieu des grands côtés. Les distances changent : 6 m des coins à K, F, H, M, puis 14 m jusqu'à E ou B.
+
+[[carriere:20x40|La carrière de 20 × 40.]]
 
 ## Un moyen de retenir
 Le tour des lettres à partir de A, à main droite : **A, K, V, E, S, H, C, M, R, B, P, F**. Une phrase aide : « **A**ll **K**ing **E**dward's **H**orses **C**an **M**ake **B**ig **F**ences » pour A, K, E, H, C, M, B, F.
@@ -143,12 +149,16 @@ Le filet est la bride la plus simple. Ses pièces principales :
 - Le **mors**, qui se place dans la bouche, sur les **barres**, un espace de gencive sans dents.
 - Les **rênes**, reliées au mors : elles servent à **diriger et à ralentir**.
 
+[[photo:filet|Un cheval bridé avec un filet.]]
+
 ## La selle
 - Le **siège** accueille le cavalier ; le **pommeau** est à l'avant, le **troussequin** à l'arrière.
 - Les **quartiers** protègent les jambes du cavalier.
 - La **sangle** passe sous le ventre et **tient la selle**.
 - Les **étrivières** portent les **étriers**, où le cavalier pose ses pieds.
 - Le **tapis** se place sous la selle : il protège le dos et absorbe la transpiration.
+
+[[photo:selle|Une selle sur son tapis : étrier remonté, sangle sous le quartier.]]
 
 ## Le licol
 Ce n'est pas du harnachement de cheval monté, mais c'est l'outil de base : il sert à **tenir et attacher** le cheval à pied, avec une **longe**.
@@ -173,6 +183,14 @@ La **robe**, c'est l'ensemble des couleurs de la peau, des poils et des crins du
 - **Bai** : corps brun-roux, du clair au très foncé. **Crins noirs** et **bas des membres noirs** (on parle des « extrémités noires »).
 - **Noir** : poils et crins entièrement noirs, **sans aucun reflet roux**, même au bout du nez ou aux flancs.
 - **Gris** : mélange de poils blancs et de poils foncés sur une peau noire. Le cheval gris **naît foncé** et **blanchit avec l'âge** : un vieux gris peut paraître tout blanc.
+
+[[photo:robe-alezan|Alezan : corps et crins de la même couleur.]]
+
+[[photo:robe-bai|Bai : crins et bas des membres noirs.]]
+
+[[photo:robe-noir|Noir : poils et crins noirs.]]
+
+[[photo:robe-gris|Gris : poils blancs et noirs mélangés (ici gris pommelé).]]
 
 ## Pour ne pas confondre
 - **Alezan ou bai ?** Regarde les crins et le bas des membres : noirs chez le bai, jamais noirs chez l'alezan.
@@ -225,6 +243,8 @@ Connaître le nom des parties du corps aide à comprendre les consignes, à soig
 - Les **naseaux** : les narines.
 - La **bouche** et le **menton** ; la **ganache** : l'arrière arrondi de la mâchoire.
 - La **nuque**, derrière les oreilles, où passe la têtière.
+
+[[schema:cheval-parties-g1|Les parties du cheval à connaître au Galop 1.]]
 
 ## L'avant du corps
 - L'**encolure** : le cou, qui porte la **crinière**.

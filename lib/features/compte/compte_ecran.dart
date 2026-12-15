@@ -6,6 +6,7 @@ import '../../admin/ecran_admin.dart';
 import '../../comptes/profil_compte.dart';
 import '../../data/donnees_locales.dart';
 import '../../design/palette.dart';
+import '../../design/theme.dart';
 import '../../domain/offre.dart';
 import '../../state/providers.dart';
 import '../infos/pages_info.dart';
@@ -245,7 +246,7 @@ class _FormulaireInscriptionState extends ConsumerState<_FormulaireInscription> 
           if (moinsDe15) ...[
             Container(
               padding: const EdgeInsets.all(14),
-              decoration: BoxDecoration(color: Palette.orPale, borderRadius: BorderRadius.circular(14)),
+              decoration: BoxDecoration(color: context.teintes.carte, borderRadius: BorderRadius.circular(14)),
               child: Text(
                 'Tu as moins de 15 ans : le compte se crée avec un parent ou un responsable légal, '
                 'de préférence avec son adresse e-mail.',
@@ -406,7 +407,7 @@ class _ProfilState extends ConsumerState<_Profil> {
                 const SizedBox(height: 20),
                 Container(
                   padding: const EdgeInsets.all(16),
-                  decoration: BoxDecoration(color: Palette.orPale, borderRadius: BorderRadius.circular(16)),
+                  decoration: BoxDecoration(color: context.teintes.carte, borderRadius: BorderRadius.circular(16)),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [

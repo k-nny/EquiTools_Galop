@@ -1,7 +1,7 @@
 name: equitools_galop
 description: EquiTools Galop — révision de la théorie des Galops FFE.
 publish_to: none
-version: 10.0.0+19
+version: 11.0.0+20
 
 environment:
   sdk: ^3.5.0
@@ -30,6 +30,8 @@ flutter:
   assets:
     - assets/contenu/
     - assets/images/
+    - assets/schemas/
+    - assets/photos/
 
 # Icônes Android et iOS : dart run flutter_launcher_icons
 # (les icônes web sont déjà dans web/).

@@ -37,17 +37,33 @@ Au Galop 2, on reconnaît plus de robes qu'au Galop 1. La méthode ne change pas
 - **Noir** : tout noir, sans reflet roux.
 - **Gris** : poils blancs et foncés mélangés, il blanchit avec l'âge.
 
+[[schema:robe-alezan-brule|Alezan brûlé : un alezan très foncé.]]
+
+[[schema:robe-bai-brun|Bai brun : presque noir, mais extrémités noires et museau plus clair.]]
+
 ## Les robes « diluées »
 - **Isabelle** : corps **jaune ou beige**, **crins et bas des membres noirs**. C'est un bai éclairci. Une raie noire le long du dos (la raie de mulet) est fréquente.
 - **Palomino** : corps **doré**, **crins blanc crème**. C'est un alezan éclairci.
 - **Souris** : corps gris-brun uniforme, crins et extrémités noirs.
 
+[[photo:robe-isabelle|Isabelle : corps jaune, crins et extrémités noirs.]]
+
+[[photo:robe-palomino|Palomino : corps doré, crins clairs.]]
+
+[[schema:robe-souris|Souris : gris cendré, extrémités noires, raie de mulet.]]
+
 ## Les robes à taches
 - **Pie** : de **grandes plaques blanches nettes** sur une autre couleur. On précise toujours la couleur des taches : **pie noir**, **pie alezan**, **pie bai**. Grandes plaques blanches sur du noir = pie noir.
 - **Appaloosa** (ou tacheté) : petites taches sur un fond blanc, ou blanc sur fond foncé.
 
+[[schema:robe-pie-noir|Pie noir.]]
+
+[[schema:robe-pie-alezan|Pie alezan.]]
+
 ## Le rouan
 **Poils blancs mêlés** à une robe colorée sur le **corps**, alors que **la tête et les membres restent foncés**. Contrairement au gris, le rouan ne blanchit pas avec l'âge. On distingue le rouan bai, l'aubère (rouan alezan) et le rouan noir.
+
+[[schema:robe-rouan|Rouan : poils blancs mêlés à une robe baie, tête foncée.]]
 
 ## Ne pas confondre
 - **Isabelle ou palomino ?** Les crins : noirs chez l'isabelle, crème chez le palomino.
@@ -69,6 +85,12 @@ Les **marques blanches** (on dit aussi « particularités ») servent à reconna
 - **Ladre** : zone de **peau rose, sans pigment**, souvent **autour des naseaux** ou des lèvres. On parle de « ladre » pour la peau, pas pour les poils.
 - **Boit dans son blanc** : le blanc du chanfrein descend jusqu'aux deux lèvres.
 
+[[schema:marque-etoile|Étoile.]]
+
+[[schema:marque-liste|Liste.]]
+
+[[schema:marque-belle-face|Belle face.]]
+
 ## Sur les membres
 On nomme la marque d'après la **hauteur** où monte le blanc :
 - **Principe de balzane** : un peu de blanc **juste au-dessus du sabot**, sur la couronne.
@@ -77,6 +99,12 @@ On nomme la marque d'après la **hauteur** où monte le blanc :
 - **Balzane haut chaussée** : le blanc monte haut, **jusqu'au genou ou au jarret**, ou au-dessus.
 
 On précise le membre : « balzane antérieure gauche », « balzane postérieure droite »…
+
+[[schema:marque-principe|Principe de balzane : sous la couronne.]]
+
+[[schema:marque-balzane|Balzane : sous le milieu du canon.]]
+
+[[schema:marque-haut-chaussee|Balzane haut-chaussée : au-dessus du milieu du canon.]]
 
 ## Les autres particularités
 Les épis (tourbillons de poils), les marques de feu, les cicatrices et les marques en tête sont aussi notés : ils ne changent pas et permettent d'identifier un cheval à coup sûr.
@@ -223,6 +251,10 @@ Le **filet** est l'ensemble des pièces de cuir qui tiennent le **mors** et les 
 - **Mors** : dans la bouche, posé sur les **barres**, l'espace de gencive **sans dents** entre les incisives et les molaires.
 - **Rênes** : relient le mors aux mains du cavalier.
 
+[[schema:filet-parties|Les parties du filet.]]
+
+[[photo:filet|Le filet en place.]]
+
 ## Bien régler
 - **Le mors** : il forme **un ou deux petits plis au coin des lèvres**. Trop bas, il tape les dents ; trop haut, il tire les lèvres.
 - **La sous-gorge** : on passe **la largeur d'une main** entre elle et la **ganache**. Serrée, elle gêne la respiration quand le cheval fléchit la tête.
@@ -256,6 +288,10 @@ La **selle** répartit le poids du cavalier sur le dos du cheval et l'aide à ga
 - **Contre-sanglons** : les courroies sous les quartiers où l'on boucle la sangle.
 - **Porte-étrivières** : les crochets où s'accrochent les étrivières, avec un **cran de sécurité** à laisser ouvert.
 - **Étrivières** et **étriers**, **sangle**.
+
+[[schema:selle-parties|Les parties de la selle.]]
+
+[[photo:selle|Une selle mixte sur son tapis.]]
 
 ## Une selle bien posée
 - Elle **ne touche pas le garrot** : on doit passer trois doigts sous le pommeau, cavalier assis.
@@ -420,6 +456,8 @@ Au Galop 2, on franchit de **petits obstacles isolés** (croisillons, petits ver
 - L'allure reste **régulière** (trot ou galop calme), sans accélérer à la dernière foulée.
 - Les **jambes restent au contact** pour que le cheval reste en avant et ne refuse pas.
 
+[[schema:obstacle-croix|Une croix : le centre bas guide le cheval au milieu.]]
+
 ## Pendant le saut
 - On garde la position d'équilibre et on **laisse l'encolure libre**.
 - On **ne tire jamais sur les rênes** : le cheval a besoin de sa tête et de son encolure pour sauter. Tirer lui fait mal et l'empêche de bien passer.
@@ -531,6 +569,8 @@ Dans la **grande carrière de dressage (20 × 60)**, les figures gardent leur no
 - Grand côté à gauche en entrant par A : **K, V, E, S, H** ; à droite : **F, P, B, R, M**.
 - Paires face à face : **K-F, V-P, E-B, S-R, H-M**.
 - Ligne du milieu : **D, L, X, I, G**.
+
+[[carriere:20x60|Les lettres de la carrière de 20 × 60.]]
 
 ## La grande diagonale
 Elle relie deux coins opposés **en passant par X** : **K-X-M**, **M-X-K**, **F-X-H** ou **H-X-F**. On change de main.
