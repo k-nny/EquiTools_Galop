@@ -77,7 +77,9 @@
         0
       ],
       "explication": "Six lombaires forment le rein ; il y a 18 dorsales et 7 cervicales.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-squelette",
+      "fiche_auto": true
     },
     {
       "id": "g5-os-nombre",
@@ -450,7 +452,8 @@
         0
       ],
       "explication": "Pas rênes longues, puis trot et galop calmes, avant de demander plus.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g5-fiche-competition"
     },
     {
       "id": "g5-foulee",
@@ -878,7 +881,9 @@
         0
       ],
       "explication": "Les vertèbres sacrées soudées, sous la croupe, reçoivent la poussée du bassin.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-squelette",
+      "fiche_auto": true
     },
     {
       "id": "g5-garrot-os",
@@ -897,7 +902,9 @@
         0
       ],
       "explication": "Les apophyses épineuses des dorsales, très hautes à cet endroit, forment la saillie du garrot.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-squelette",
+      "fiche_auto": true
     },
     {
       "id": "g5-genou-poignet",
@@ -916,7 +923,9 @@
         0
       ],
       "explication": "Le carpe est fait de petits os, comme notre poignet. Le grasset correspond à notre genou.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-articulations",
+      "fiche_auto": true
     },
     {
       "id": "g5-jarret-cheville",
@@ -935,7 +944,9 @@
         0
       ],
       "explication": "Le jarret (le tarse) est l'équivalent de notre cheville, le talon remonté très haut.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-articulations",
+      "fiche_auto": true
     },
     {
       "id": "g5-phalanges",
@@ -954,7 +965,9 @@
         0
       ],
       "explication": "Première phalange dans le paturon, deuxième dans la couronne, troisième dans le sabot.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-squelette",
+      "fiche_auto": true
     },
     {
       "id": "g5-poids-anterieurs",
@@ -973,7 +986,9 @@
         0
       ],
       "explication": "La tête et l'encolure chargent l'avant ; le dressage cherche à reporter du poids vers l'arrière.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-locomotion",
+      "fiche_auto": true
     },
     {
       "id": "g5-ligaments",
@@ -992,7 +1007,9 @@
         0
       ],
       "explication": "Les tendons relient les muscles aux os ; les ligaments, les os entre eux.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-locomotion",
+      "fiche_auto": true
     },
     {
       "id": "g5-tendon-guerison",
@@ -1011,7 +1028,9 @@
         0
       ],
       "explication": "Peu de sang arrive dans le tendon : la réparation demande des mois.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-locomotion",
+      "fiche_auto": true
     },
     {
       "id": "g5-lhotte-qui",
@@ -1030,7 +1049,9 @@
         0
       ],
       "explication": "Écuyer en chef à Saumur au XIXe siècle, il est l'auteur de « calme, en avant et droit ».",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-principes",
+      "fiche_auto": true
     },
     {
       "id": "g5-ordre-principes",
@@ -1049,7 +1070,9 @@
         0
       ],
       "explication": "On ne redresse pas un cheval qui n'est pas en avant, ni ne met en avant un cheval paniqué.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-principes",
+      "fiche_auto": true
     },
     {
       "id": "g5-oeil-interieur",
@@ -1068,7 +1091,9 @@
         0
       ],
       "explication": "On doit voir l'œil intérieur, sans tirer sur la rêne.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-incurvation",
+      "fiche_auto": true
     },
     {
       "id": "g5-incurvation-rene-ext",
@@ -1087,7 +1112,9 @@
         0
       ],
       "explication": "Sans rêne extérieure, l'encolure se plie trop et l'épaule extérieure s'échappe.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-incurvation",
+      "fiche_auto": true
     },
     {
       "id": "g5-cession-croisement",
@@ -1106,7 +1133,9 @@
         0
       ],
       "explication": "Le cheval s'éloigne de la jambe droite : ses membres droits croisent devant les gauches.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-cession",
+      "fiche_auto": true
     },
     {
       "id": "g5-cession-cavalier",
@@ -1125,7 +1154,9 @@
         0
       ],
       "explication": "Un cavalier qui se penche déséquilibre le cheval et gêne le mouvement.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-cession",
+      "fiche_auto": true
     },
     {
       "id": "g5-changement-trot-ou",
@@ -1144,7 +1175,9 @@
         0
       ],
       "explication": "On repasse au trot vers X et on repart au galop avant la nouvelle piste.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-galop",
+      "fiche_auto": true
     },
     {
       "id": "g5-simple-difficulte",
@@ -1163,7 +1196,9 @@
         0
       ],
       "explication": "Le cheval doit passer directement du galop au pas, sans trottiner, puis repartir au galop.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-galop",
+      "fiche_auto": true
     },
     {
       "id": "g5-allure-travail",
@@ -1182,7 +1217,9 @@
         0
       ],
       "explication": "Entre le rassemblé et le moyen, c'est l'allure de base.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-allures-variations",
+      "fiche_auto": true
     },
     {
       "id": "g5-raccourcir-ralentir",
@@ -1201,7 +1238,9 @@
         0
       ],
       "explication": "Un cheval qui se traîne n'est pas raccourci : les postérieurs restent actifs.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-allures-variations",
+      "fiche_auto": true
     },
     {
       "id": "g5-rendre-main-saut",
@@ -1220,7 +1259,8 @@
         0
       ],
       "explication": "En baissant et en allongeant l'encolure, il arrondit son dos et passe mieux.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-equilibre-obstacle"
     },
     {
       "id": "g5-reception-assis",
@@ -1239,7 +1279,9 @@
         0
       ],
       "explication": "On se redresse progressivement, en amortissant avec les chevilles et les genoux.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-equilibre-obstacle",
+      "fiche_auto": true
     },
     {
       "id": "g5-gymnastique",
@@ -1258,7 +1300,9 @@
         0
       ],
       "explication": "Le cheval s'organise, le cavalier travaille sa position.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-gymnastique",
+      "fiche_auto": true
     },
     {
       "id": "g5-distance-vertical",
@@ -1277,7 +1321,9 @@
         0
       ],
       "explication": "Le vertical demande d'être abordé un peu plus près et plus équilibré ; on allonge un peu vers un oxer.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-distances",
+      "fiche_auto": true
     },
     {
       "id": "g5-trois-foulees",
@@ -1296,7 +1342,9 @@
         0
       ],
       "explication": "7 m pour une foulée, puis environ 3,50 m par foulée en plus : 10,50 m pour deux, 14 m pour trois.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-distances",
+      "fiche_auto": true
     },
     {
       "id": "g5-compter-pas",
@@ -1315,7 +1363,9 @@
         0
       ],
       "explication": "26 pas restants, à 4 pas par foulée : environ 6 ou 7 foulées selon le galop.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-distances",
+      "fiche_auto": true
     },
     {
       "id": "g5-plaie-alcool",
@@ -1334,7 +1384,9 @@
         0
       ],
       "explication": "L'alcool pur brûle les tissus ; on utilise le produit conseillé par le vétérinaire.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-plaies",
+      "fiche_auto": true
     },
     {
       "id": "g5-clou-pied",
@@ -1353,7 +1405,9 @@
         0
       ],
       "explication": "Le vétérinaire doit voir où et à quelle profondeur il est entré ; on note sa position s'il tombe.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-plaies",
+      "fiche_auto": true
     },
     {
       "id": "g5-temperature-fievre",
@@ -1372,7 +1426,9 @@
         0
       ],
       "explication": "Normale : 37,5 à 38,5 °C. Au-dessus de 39,5 °C, c'est une forte fièvre.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-constantes",
+      "fiche_auto": true
     },
     {
       "id": "g5-remplissage",
@@ -1391,7 +1447,9 @@
         0
       ],
       "explication": "Le temps de remplissage capillaire normal est inférieur à 2 secondes.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-constantes",
+      "fiche_auto": true
     },
     {
       "id": "g5-pouls-alerte",
@@ -1410,7 +1468,9 @@
         0
       ],
       "explication": "Normal : 28 à 40. Au-delà de 50 au repos : douleur, fièvre, colique possible.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-constantes",
+      "fiche_auto": true
     },
     {
       "id": "g5-etat-corporel",
@@ -1429,7 +1489,9 @@
         0
       ],
       "explication": "Ni maigre (côtes visibles) ni gras (crête, dépôts sur la croupe).",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-alimentation-travail",
+      "fiche_auto": true
     },
     {
       "id": "g5-huile",
@@ -1448,7 +1510,9 @@
         0
       ],
       "explication": "Les matières grasses donnent une énergie « calme ».",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-alimentation-travail",
+      "fiche_auto": true
     },
     {
       "id": "g5-debarquer",
@@ -1467,7 +1531,9 @@
         0
       ],
       "explication": "Attaché pendant qu'il recule, il tirerait au renard et pourrait paniquer.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-transport",
+      "fiche_auto": true
     },
     {
       "id": "g5-pauses-van",
@@ -1486,7 +1552,9 @@
         0
       ],
       "explication": "On propose de l'eau et on vérifie l'état du cheval à chaque arrêt.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-transport",
+      "fiche_auto": true
     },
     {
       "id": "g5-detente-commissaire",
@@ -1505,7 +1573,9 @@
         0
       ],
       "explication": "Le commissaire peut sanctionner un comportement dangereux ou brutal.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-competition",
+      "fiche_auto": true
     },
     {
       "id": "g5-molettes",
@@ -1524,7 +1594,9 @@
         0
       ],
       "explication": "Souvent sans gravité, mais à surveiller. Au jarret, on parle de vessigons.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-articulations",
+      "fiche_auto": true
     },
     {
       "id": "g5-demi-arret-rene",
@@ -1543,7 +1615,9 @@
         0
       ],
       "explication": "Les doigts se ferment brièvement, surtout sur la rêne extérieure, les jambes restant présentes.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-demi-arret",
+      "fiche_auto": true
     },
     {
       "id": "g5-derriere-main",
@@ -1562,7 +1636,9 @@
         0
       ],
       "explication": "Il se dérobe au contact, souvent à cause de mains trop dures ou d'enrênements trop courts.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-contact",
+      "fiche_auto": true
     },
     {
       "id": "g5-cuir-chaleur",
@@ -1581,7 +1657,9 @@
         0
       ],
       "explication": "Le cuir sèche à l'air, loin des sources de chaleur.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-cuir",
+      "fiche_auto": true
     },
     {
       "id": "g5-salut-main",
@@ -1600,7 +1678,9 @@
         0
       ],
       "explication": "Rênes dans la main gauche, la main droite descend le long du corps, et il incline la tête.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-reprise",
+      "fiche_auto": true
     },
     {
       "id": "g5-note-5",
@@ -1619,7 +1699,9 @@
         0
       ],
       "explication": "De 0 (non exécuté) à 10 (excellent) : 5 est « suffisant », 6 « satisfaisant ».",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-reprise",
+      "fiche_auto": true
     },
     {
       "id": "g5-clavicule-vf",
@@ -1630,7 +1712,9 @@
         0
       ],
       "explication": "Vrai. Le cheval n'a pas de clavicule : le thorax est comme suspendu entre les épaules.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-squelette",
+      "fiche_auto": true
     },
     {
       "id": "g5-allonger-accelerer",
@@ -1641,7 +1725,9 @@
         1
       ],
       "explication": "Faux. On agrandit les foulées sans accélérer le rythme ; accélérer, c'est « courir ».",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g5-fiche-allures-variations",
+      "fiche_auto": true
     },
     {
       "id": "g5-coefficient",
@@ -1652,7 +1738,9 @@
         0
       ],
       "explication": "Vrai. Ils ont un coefficient 2 sur le protocole.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-reprise",
+      "fiche_auto": true
     },
     {
       "id": "g5-plaie-ordre",
@@ -1667,7 +1755,9 @@
         "Surveiller les jours suivants"
       ],
       "explication": "En cas de doute (profondeur, articulation, tendon, œil), on appelle le vétérinaire.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-plaies",
+      "fiche_auto": true
     },
     {
       "id": "g5-squelette-anterieur",
@@ -1683,7 +1773,269 @@
         "Phalanges"
       ],
       "explication": "L'omoplate n'est reliée au tronc que par des muscles.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g5-fiche-squelette",
+      "fiche_auto": true
+    },
+    {
+      "id": "g5-mors-filet-effet",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un filet à anneaux simple agit surtout…",
+      "choix": [
+        "sur les commissures des lèvres et les barres, sans levier",
+        "sur la nuque, par un effet de levier marqué",
+        "sur la barbe, grâce à une gourmette serrée",
+        "sur le chanfrein seulement, comme un licol",
+        "sur le palais, en appuyant fortement dessus",
+        "sur les dents de devant, pour arrêter le cheval"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Sans branches ni gourmette, le filet n'a pas d'effet de levier : il agit directement sur la bouche.",
+      "difficulte": 2,
+      "fiche": "g5-fiche-mors",
+      "fiche_auto": true
+    },
+    {
+      "id": "g5-mors-aiguilles",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "À quoi servent les aiguilles d'un filet à aiguilles ?",
+      "choix": [
+        "À empêcher le mors de glisser et à aider à tourner",
+        "À piquer le cheval pour le faire avancer plus vite",
+        "À tenir la gourmette bien en place dans la barbe",
+        "À attacher la martingale de chaque côté du mors",
+        "À remplacer la muserolle sur un jeune cheval",
+        "À faire baisser la tête par un effet de levier"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "En appuyant sur la joue du côté opposé, les aiguilles aident le cheval à tourner ; elles évitent aussi que le mors traverse la bouche.",
+      "difficulte": 2,
+      "fiche": "g5-fiche-mors",
+      "fiche_auto": true
+    },
+    {
+      "id": "g5-mors-largeur",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un mors bien ajusté en largeur…",
+      "choix": [
+        "dépasse d'environ un demi-centimètre de chaque côté de la bouche",
+        "touche juste les lèvres, sans laisser aucun jeu",
+        "dépasse d'au moins 3 cm de chaque côté de la bouche",
+        "est toujours le plus large possible, pour le confort",
+        "est choisi selon la taille de la main du cavalier",
+        "se règle en serrant plus ou moins la sous-gorge"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Trop étroit, il pince les lèvres ; trop large, il bouge et la brisure descend sur la langue.",
+      "difficulte": 2,
+      "fiche": "g5-fiche-mors",
+      "fiche_auto": true
+    },
+    {
+      "id": "g5-mors-hauteur",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un filet bien réglé en hauteur…",
+      "choix": [
+        "forme un ou deux petits plis au coin des lèvres",
+        "tape doucement contre les crochets et les incisives",
+        "tire fort vers le haut et forme quatre plis",
+        "pend sous les lèvres, sans toucher les commissures",
+        "repose directement sur les dents de devant",
+        "touche le menton quand le cheval baisse la tête"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un ou deux plis à la commissure : trop bas, il cogne les dents ; trop haut, il gêne le cheval en permanence.",
+      "difficulte": 2,
+      "fiche": "g5-fiche-mors",
+      "fiche_auto": true
+    },
+    {
+      "id": "g5-muscles-dos",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Quel muscle long, de chaque côté de la colonne, porte la selle et transmet la poussée des postérieurs ?",
+      "choix": [
+        "Le long dorsal",
+        "Le trapèze",
+        "Le grand dentelé",
+        "Le sterno-céphalique",
+        "Le biceps",
+        "Le pectoral"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le long dorsal court du garrot jusqu'au bassin : un cheval qui se creuse le fatigue ; un cheval qui se tend dans le bon sens le muscle.",
+      "difficulte": 3,
+      "fiche": "g5-fiche-squelette",
+      "fiche_auto": true
+    },
+    {
+      "id": "g5-muscles-abdominaux",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Pour que le cheval « monte son dos », quels muscles doivent travailler ?",
+      "choix": [
+        "Les abdominaux, avec une encolure qui s'étend",
+        "Seulement les muscles de la croupe et des cuisses",
+        "Ceux de la mâchoire, pour bien mâchonner",
+        "Les muscles du dessus de l'encolure, tête haute",
+        "Aucun : c'est le cavalier qui porte le dos",
+        "Les muscles des joues"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les abdominaux soulèvent le dos ; l'encolure s'étend vers l'avant et le bas. Un cheval tête haute et dos creux fait l'inverse.",
+      "difficulte": 3,
+      "fiche": "g5-fiche-locomotion",
+      "fiche_auto": true
+    },
+    {
+      "id": "g5-squelette-cervicales",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Combien de vertèbres cervicales a un cheval ?",
+      "choix": [
+        "7",
+        "5",
+        "6",
+        "12",
+        "18",
+        "3"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Comme presque tous les mammifères, le cheval a 7 cervicales, longues et très mobiles.",
+      "difficulte": 2,
+      "fiche": "g5-fiche-squelette",
+      "fiche_auto": true
+    },
+    {
+      "id": "g5-squelette-dorsales",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Combien de vertèbres dorsales, qui portent les côtes, a en général un cheval ?",
+      "choix": [
+        "18",
+        "7",
+        "12",
+        "6",
+        "24",
+        "15"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "18 dorsales et 18 paires de côtes : 8 vraies côtes reliées au sternum et 10 fausses côtes.",
+      "difficulte": 3,
+      "fiche": "g5-fiche-squelette",
+      "fiche_auto": true
+    },
+    {
+      "id": "g5-sch-mors-filet-simple",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Quel est ce mors ?",
+      "choix": [
+        "Filet à simple brisure",
+        "Filet à double brisure",
+        "Filet à aiguilles",
+        "Mors Baucher",
+        "Pelham",
+        "Hackamore"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Deux anneaux libres et un canon brisé en son milieu : le filet le plus courant, sans effet de levier.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "mors-filet-simple"
+      },
+      "fiche": "g5-fiche-mors"
+    },
+    {
+      "id": "g5-sch-mors-filet-double",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Quel est ce mors ?",
+      "choix": [
+        "Filet à double brisure",
+        "Filet à simple brisure",
+        "Filet à aiguilles",
+        "Mors Baucher",
+        "Pelham",
+        "Hackamore"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le canon est brisé deux fois, avec une petite pièce au centre : il épouse mieux la langue et pince moins.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "mors-filet-double"
+      },
+      "fiche": "g5-fiche-mors"
+    },
+    {
+      "id": "g5-sch-mors-filet-aiguilles",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Quel est ce mors ?",
+      "choix": [
+        "Filet à aiguilles",
+        "Filet à simple brisure",
+        "Filet à double brisure",
+        "Mors Baucher",
+        "Pelham",
+        "Hackamore"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les aiguilles de chaque côté empêchent le mors de glisser dans la bouche et aident à tourner : utile pour les jeunes chevaux.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "mors-filet-aiguilles"
+      },
+      "fiche": "g5-fiche-mors"
+    },
+    {
+      "id": "g5-sch-mors-baucher",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Quel est ce mors ?",
+      "choix": [
+        "Mors Baucher",
+        "Filet à simple brisure",
+        "Filet à double brisure",
+        "Filet à aiguilles",
+        "Pelham",
+        "Hackamore"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le Baucher a un petit anneau au-dessus du canon pour le montant : le mors est stable dans la bouche.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "mors-baucher"
+      },
+      "fiche": "g5-fiche-mors"
     }
   ],
   "fiches": [
@@ -1825,7 +2177,7 @@
       "domaine": "pratique_a_pied",
       "titre": "Les mors et leurs actions",
       "rang": 20,
-      "contenu": "Le **mors** transmet les indications de la **main** à la **bouche**. Il en existe beaucoup : chacun agit différemment. Le choix revient à l'**enseignant**, et le meilleur mors reste toujours **une main légère**.\n\n## Où agit le mors\n- Sur les **barres** (gencives sans dents) et la **langue**.\n- Sur les **commissures** (coins des lèvres).\n- Pour les mors à branches, aussi sur la **nuque** et la **barbe**.\n\n## Les mors de filet (sans levier)\n- **Canon brisé simple** : une articulation au milieu. Il agit surtout sur les commissures et les barres, avec un effet « casse-noix » s'il est tiré fort.\n- **Double brisure** (avec olive centrale) : plus doux sur le palais, il épouse la langue.\n- **Canon droit** (ou entier, souvent en caoutchouc) : doux, il répartit la pression sur la langue.\n- **Anneaux simples** (mobiles) : le mors bouge, le cheval le mâche.\n- **Olives** : le mors est plus fixe et ne pince pas les lèvres.\n- **Aiguilles** : elles aident à tourner en appuyant sur la joue.\n\n## Les mors à levier\n- **Pelham**, **mors de bride**, **releveur** (« 3 anneaux »), **hackamore** (sans mors, sur le nez).\n- Ils agissent **plus fort** : réservés aux cavaliers confirmés et aux besoins précis.\n\n## Choisir la taille\nLe mors doit **dépasser d'environ 0,5 cm** de chaque côté de la bouche. Trop étroit, il pince ; trop large, il glisse et tape les dents.\n\n## Les signes d'un mors inadapté\n- Cheval qui **ouvre la bouche**, **passe la langue** par-dessus le mors.\n- Tête qui **bat**, cheval qui **se cache** derrière la main.\n- **Blessures** aux commissures.\nOn en parle à l'enseignant ; on vérifie aussi les **dents**.\n\n! Un mors plus dur ne règle jamais un problème d'éducation ou de main : il l'aggrave souvent.\n\n> - Filet : sans levier ; bride, pelham : avec levier, plus forts.\n> - Le mors dépasse d'environ 0,5 cm de chaque côté.\n> - La main compte plus que le mors."
+      "contenu": "Le **mors** transmet les indications de la **main** à la **bouche**. Il en existe beaucoup : chacun agit différemment. Le choix revient à l'**enseignant**, et le meilleur mors reste toujours **une main légère**.\n\n## Où agit le mors\n- Sur les **barres** (gencives sans dents) et la **langue**.\n- Sur les **commissures** (coins des lèvres).\n- Pour les mors à branches, aussi sur la **nuque** et la **barbe**.\n\n## Les mors de filet (sans levier)\n- **Canon brisé simple** : une articulation au milieu. Il agit surtout sur les commissures et les barres, avec un effet « casse-noix » s'il est tiré fort.\n- **Double brisure** (avec olive centrale) : plus doux sur le palais, il épouse la langue.\n- **Canon droit** (ou entier, souvent en caoutchouc) : doux, il répartit la pression sur la langue.\n- **Anneaux simples** (mobiles) : le mors bouge, le cheval le mâche.\n- **Olives** : le mors est plus fixe et ne pince pas les lèvres.\n- **Aiguilles** : elles aident à tourner en appuyant sur la joue.\n\n[[schema:mors-filet-simple|Filet à simple brisure.]]\n\n[[schema:mors-filet-double|Filet à double brisure.]]\n\n[[schema:mors-filet-aiguilles|Filet à aiguilles.]]\n\n[[schema:mors-baucher|Mors Baucher : petit anneau pour le montant.]]\n\n## Les mors à levier\n- **Pelham**, **mors de bride**, **releveur** (« 3 anneaux »), **hackamore** (sans mors, sur le nez).\n- Ils agissent **plus fort** : réservés aux cavaliers confirmés et aux besoins précis.\n\n[[schema:mors-pelham|Pelham : branches, gourmette, deux paires d’anneaux.]]\n\n## Choisir la taille\nLe mors doit **dépasser d'environ 0,5 cm** de chaque côté de la bouche. Trop étroit, il pince ; trop large, il glisse et tape les dents.\n\n## Les signes d'un mors inadapté\n- Cheval qui **ouvre la bouche**, **passe la langue** par-dessus le mors.\n- Tête qui **bat**, cheval qui **se cache** derrière la main.\n- **Blessures** aux commissures.\nOn en parle à l'enseignant ; on vérifie aussi les **dents**.\n\n! Un mors plus dur ne règle jamais un problème d'éducation ou de main : il l'aggrave souvent.\n\n> - Filet : sans levier ; bride, pelham : avec levier, plus forts.\n> - Le mors dépasse d'environ 0,5 cm de chaque côté.\n> - La main compte plus que le mors."
     },
     {
       "id": "g5-fiche-gymnastique",

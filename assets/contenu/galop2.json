@@ -199,7 +199,8 @@
         0
       ],
       "explication": "Les oreilles suivent l'attention : vers l'avant, il observe ce qui est devant lui.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g2-fiche-comportement"
     },
     {
       "id": "g2-posterieur-repos",
@@ -559,7 +560,8 @@
         0
       ],
       "explication": "Le cercle touche les deux grands côtés : il fait toute la largeur, 20 m.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g2-fiche-figures"
     },
     {
       "id": "g2-demi-volte",
@@ -594,7 +596,9 @@
         0
       ],
       "explication": "Vrai. Oblique d'abord, puis demi-cercle pour revenir sur la piste à l'autre main.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-figures",
+      "fiche_auto": true
     },
     {
       "id": "g2-doubler",
@@ -777,7 +781,9 @@
         0
       ],
       "explication": "Crins noirs chez l'isabelle, crème chez le palomino. Les deux ont le corps clair.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-robes",
+      "fiche_auto": true
     },
     {
       "id": "g2-raie-mulet",
@@ -796,7 +802,9 @@
         0
       ],
       "explication": "La raie de mulet est fréquente chez l'isabelle et le souris, robes diluées à crins noirs.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g2-fiche-robes",
+      "fiche_auto": true
     },
     {
       "id": "g2-rouan-gris",
@@ -815,7 +823,9 @@
         0
       ],
       "explication": "Le gris blanchit partout avec l'âge, tête comprise. Le rouan a des poils blancs mêlés sur le corps, tête et membres restant foncés.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g2-fiche-robes",
+      "fiche_auto": true
     },
     {
       "id": "g2-aubere",
@@ -834,7 +844,9 @@
         0
       ],
       "explication": "L'aubère est un rouan sur base alezane : poils blancs mêlés à une robe rousse.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g2-fiche-robes",
+      "fiche_auto": true
     },
     {
       "id": "g2-pie-precision",
@@ -853,7 +865,9 @@
         0
       ],
       "explication": "Pour un pie, on précise toujours la couleur des taches : pie noir, pie alezan, pie bai.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-robes",
+      "fiche_auto": true
     },
     {
       "id": "g2-etoile",
@@ -872,7 +886,9 @@
         0
       ],
       "explication": "L'étoile (ou en-tête) est sur le front. La liste descend le long du chanfrein.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g2-fiche-marques",
+      "fiche_auto": true
     },
     {
       "id": "g2-balzane-haute",
@@ -891,7 +907,9 @@
         0
       ],
       "explication": "Haut chaussée : le blanc monte jusqu'au genou ou au jarret, ou au-dessus.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-marques",
+      "fiche_auto": true
     },
     {
       "id": "g2-principe-balzane",
@@ -910,7 +928,9 @@
         0
       ],
       "explication": "Le principe de balzane est la plus petite marque blanche au pied.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-marques",
+      "fiche_auto": true
     },
     {
       "id": "g2-peau-rose",
@@ -929,7 +949,9 @@
         0
       ],
       "explication": "Coups de soleil sur le nez, gale de boue sur les balzanes : la peau non pigmentée est plus fragile.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-marques",
+      "fiche_auto": true
     },
     {
       "id": "g2-angle-mort-dessous",
@@ -948,7 +970,9 @@
         0
       ],
       "explication": "C'est un angle mort : il sent et touche avec ses vibrisses plutôt que de voir.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-sens",
+      "fiche_auto": true
     },
     {
       "id": "g2-objet-deux-yeux",
@@ -967,7 +991,9 @@
         0
       ],
       "explication": "Sur les côtés, chaque œil voit séparément : vu de l'autre œil, l'objet peut l'effrayer à nouveau.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g2-fiche-sens",
+      "fiche_auto": true
     },
     {
       "id": "g2-vent",
@@ -986,7 +1012,9 @@
         0
       ],
       "explication": "Sons brouillés et mouvements partout : un animal-proie se sent moins en sécurité.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-sens",
+      "fiche_auto": true
     },
     {
       "id": "g2-machonner",
@@ -1005,7 +1033,9 @@
         0
       ],
       "explication": "C'est un signe de détente, souvent après une situation qui l'a inquiété.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-comportement",
+      "fiche_auto": true
     },
     {
       "id": "g2-gratte-couche",
@@ -1024,7 +1054,9 @@
         0
       ],
       "explication": "Ces signes peuvent indiquer une douleur au ventre (colique) : c'est à signaler tout de suite.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-comportement",
+      "fiche_auto": true
     },
     {
       "id": "g2-hennir",
@@ -1043,7 +1075,9 @@
         0
       ],
       "explication": "Le hennissement est surtout un appel à ses congénères.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g2-fiche-comportement",
+      "fiche_auto": true
     },
     {
       "id": "g2-lacunes",
@@ -1062,7 +1096,9 @@
         0
       ],
       "explication": "Les lacunes entourent la fourchette ; la boue et le fumier s'y logent.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-pieds",
+      "fiche_auto": true
     },
     {
       "id": "g2-posterieur-lever",
@@ -1081,7 +1117,9 @@
         0
       ],
       "explication": "On reste à côté, près du cheval, sans jamais passer le bras entre les postérieurs.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-pieds",
+      "fiche_auto": true
     },
     {
       "id": "g2-muserolle",
@@ -1100,7 +1138,9 @@
         0
       ],
       "explication": "Bien serrée sans gêner : un à deux doigts.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-filet",
+      "fiche_auto": true
     },
     {
       "id": "g2-frontal-role",
@@ -1119,7 +1159,9 @@
         0
       ],
       "explication": "Le frontal retient la têtière ; c'est la sous-gorge qui empêche le filet de passer par-dessus les oreilles.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g2-fiche-filet",
+      "fiche_auto": true
     },
     {
       "id": "g2-sous-gorge-role",
@@ -1138,7 +1180,9 @@
         0
       ],
       "explication": "La sous-gorge, sous la gorge, retient le filet si le cheval se frotte ou tire en arrière.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g2-fiche-filet",
+      "fiche_auto": true
     },
     {
       "id": "g2-troussequin",
@@ -1157,7 +1201,9 @@
         0
       ],
       "explication": "Le pommeau est à l'avant, le troussequin à l'arrière.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g2-fiche-selle",
+      "fiche_auto": true
     },
     {
       "id": "g2-arcade",
@@ -1176,7 +1222,9 @@
         0
       ],
       "explication": "La selle ne doit jamais toucher le garrot : environ trois doigts sous le pommeau.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-selle",
+      "fiche_auto": true
     },
     {
       "id": "g2-sangle-place",
@@ -1195,7 +1243,9 @@
         0
       ],
       "explication": "À une main derrière les coudes : collée aux coudes, elle les blesse.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-selle",
+      "fiche_auto": true
     },
     {
       "id": "g2-tapis-arcade",
@@ -1214,7 +1264,9 @@
         0
       ],
       "explication": "Un tapis tendu sur le garrot le comprime et le blesse.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-seller",
+      "fiche_auto": true
     },
     {
       "id": "g2-cercle-a-touche",
@@ -1233,7 +1285,8 @@
         0
       ],
       "explication": "Le cercle de 20 m de diamètre touche les grands côtés à 10 m du petit côté, entre K et V (et F et P).",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g2-fiche-figures-60"
     },
     {
       "id": "g2-cercle-x",
@@ -1252,7 +1305,9 @@
         0
       ],
       "explication": "Centré en X, il touche le milieu des grands côtés : E et B.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-figures-60",
+      "fiche_auto": true
     },
     {
       "id": "g2-demi-diagonale",
@@ -1271,7 +1326,9 @@
         0
       ],
       "explication": "Une demi-diagonale va d'une lettre de coin au milieu du grand côté opposé. F à H, c'est une grande diagonale ; E à B, doubler.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g2-fiche-figures-60",
+      "fiche_auto": true
     },
     {
       "id": "g2-volte-difficile",
@@ -1290,7 +1347,9 @@
         0
       ],
       "explication": "Plus la courbe est petite, plus le cheval doit s'incurver et s'équilibrer.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-figures",
+      "fiche_auto": true
     },
     {
       "id": "g2-diagonal-regarder",
@@ -1309,7 +1368,9 @@
         0
       ],
       "explication": "On est assis quand l'épaule extérieure revient vers l'arrière, c'est-à-dire quand l'antérieur extérieur se pose.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-trot-enleve",
+      "fiche_auto": true
     },
     {
       "id": "g2-ruban-rouge",
@@ -1328,7 +1389,9 @@
         0
       ],
       "explication": "On garde encore plus de distance avec un cheval qui porte un ruban rouge.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g2-fiche-circulation",
+      "fiche_auto": true
     },
     {
       "id": "g2-arret-piste",
@@ -1347,7 +1410,9 @@
         0
       ],
       "explication": "On ne s'arrête jamais sur la piste : on se met au centre, loin des autres.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g2-fiche-circulation",
+      "fiche_auto": true
     },
     {
       "id": "g2-guetres",
@@ -1366,7 +1431,9 @@
         0
       ],
       "explication": "Les guêtres entourent le canon ; ce sont les cloches qui protègent les talons et les couronnes.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-protections",
+      "fiche_auto": true
     },
     {
       "id": "g2-cloches",
@@ -1385,7 +1452,9 @@
         0
       ],
       "explication": "Les cloches protègent talons et couronnes des antérieurs.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-protections",
+      "fiche_auto": true
     },
     {
       "id": "g2-protections-attaches",
@@ -1404,7 +1473,8 @@
         0
       ],
       "explication": "Vers l'arrière et à l'extérieur : elles ne s'ouvrent pas en frottant et ne blessent pas l'autre membre.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g2-fiche-protections"
     },
     {
       "id": "g2-obstacle-regard",
@@ -1423,7 +1493,9 @@
         0
       ],
       "explication": "Regarder au-delà aide le cheval à passer : il s'arrête souvent là où regarde le cavalier.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g2-fiche-obstacle",
+      "fiche_auto": true
     },
     {
       "id": "g2-galop-balancement",
@@ -1442,7 +1514,9 @@
         0
       ],
       "explication": "Le galop est une allure basculée : le bassin « essuie » la selle, sans subir le mouvement.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-galop-cavalier",
+      "fiche_auto": true
     },
     {
       "id": "g2-hierarchie-seau",
@@ -1461,7 +1535,9 @@
         0
       ],
       "explication": "La compétition pour la nourriture déclenche menaces et bousculades : on risque de prendre un coup.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-troupeau-hierarchie",
+      "fiche_auto": true
     },
     {
       "id": "g2-toilettage",
@@ -1480,7 +1556,9 @@
         0
       ],
       "explication": "Le toilettage mutuel est un signe d'entente entre deux chevaux.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-troupeau-hierarchie",
+      "fiche_auto": true
     },
     {
       "id": "g2-pie-balzanes",
@@ -1491,7 +1569,8 @@
         1
       ],
       "explication": "Faux. Les balzanes sont des marques en bas des membres ; un pie a de grandes plaques blanches sur le corps.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-robes"
     },
     {
       "id": "g2-mors-change",
@@ -1502,7 +1581,9 @@
         1
       ],
       "explication": "Faux. C'est l'enseignant qui choisit le mors ; un mors plus dur ne règle pas un problème d'éducation.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g2-fiche-filet",
+      "fiche_auto": true
     },
     {
       "id": "g2-brider-ordre",
@@ -1517,7 +1598,9 @@
         "Attacher la sous-gorge et la muserolle"
       ],
       "explication": "Les rênes sur l'encolure permettent de garder le cheval pendant qu'on change de matériel.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g2-fiche-seller",
+      "fiche_auto": true
     },
     {
       "id": "g2-sch-photo-isabelle",
@@ -1562,6 +1645,29 @@
       "difficulte": 2,
       "illustration": {
         "schema": "photo-robe-palomino"
+      },
+      "fiche": "g2-fiche-robes"
+    },
+    {
+      "id": "g2-sch-photo-pie-alezan",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "D’après cette photo, quelle est la robe de ce cheval ?",
+      "choix": [
+        "Pie alezan",
+        "Pie bai",
+        "Pie noir",
+        "Aubère",
+        "Alezan",
+        "Palomino"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Pie alezan : grandes plaques blanches et alezanes, crins alezans ou blancs.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "photo-robe-pie-alezan"
       },
       "fiche": "g2-fiche-robes"
     },
@@ -2905,6 +3011,24 @@
         ]
       },
       "fiche": "g2-fiche-selle"
+    },
+    {
+      "id": "g2-sch-ordre-filet",
+      "domaine": "soins_cheval",
+      "type": "ordre",
+      "enonce": "Remets dans l’ordre, de haut en bas, les pièces du filet.",
+      "choix": [
+        "Têtière",
+        "Frontal",
+        "Muserolle",
+        "Mors"
+      ],
+      "explication": "La têtière passe sur la nuque, le frontal sur le front ; la muserolle entoure le nez au-dessus du mors.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "filet"
+      },
+      "fiche": "g2-fiche-filet"
     }
   ],
   "fiches": [
@@ -2920,7 +3044,7 @@
       "domaine": "connaissance_cheval",
       "titre": "Les robes : pie, isabelle et les autres",
       "rang": 2,
-      "contenu": "Au Galop 2, on reconnaît plus de robes qu'au Galop 1. La méthode ne change pas : on regarde **la couleur du corps**, puis **celle des crins**, puis **celle du bas des membres**.\n\n## Les robes simples, rappel\n- **Alezan** : corps et crins roux, jamais de noir.\n- **Bai** : corps brun-roux, crins et bas des membres noirs.\n- **Noir** : tout noir, sans reflet roux.\n- **Gris** : poils blancs et foncés mélangés, il blanchit avec l'âge.\n\n[[schema:robe-alezan-brule|Alezan brûlé : un alezan très foncé.]]\n\n[[schema:robe-bai-brun|Bai brun : presque noir, mais extrémités noires et museau plus clair.]]\n\n## Les robes « diluées »\n- **Isabelle** : corps **jaune ou beige**, **crins et bas des membres noirs**. C'est un bai éclairci. Une raie noire le long du dos (la raie de mulet) est fréquente.\n- **Palomino** : corps **doré**, **crins blanc crème**. C'est un alezan éclairci.\n- **Souris** : corps gris-brun uniforme, crins et extrémités noirs.\n\n[[photo:robe-isabelle|Isabelle : corps jaune, crins et extrémités noirs.]]\n\n[[photo:robe-palomino|Palomino : corps doré, crins clairs.]]\n\n[[schema:robe-souris|Souris : gris cendré, extrémités noires, raie de mulet.]]\n\n## Les robes à taches\n- **Pie** : de **grandes plaques blanches nettes** sur une autre couleur. On précise toujours la couleur des taches : **pie noir**, **pie alezan**, **pie bai**. Grandes plaques blanches sur du noir = pie noir.\n- **Appaloosa** (ou tacheté) : petites taches sur un fond blanc, ou blanc sur fond foncé.\n\n[[schema:robe-pie-noir|Pie noir.]]\n\n[[schema:robe-pie-alezan|Pie alezan.]]\n\n## Le rouan\n**Poils blancs mêlés** à une robe colorée sur le **corps**, alors que **la tête et les membres restent foncés**. Contrairement au gris, le rouan ne blanchit pas avec l'âge. On distingue le rouan bai, l'aubère (rouan alezan) et le rouan noir.\n\n[[schema:robe-rouan|Rouan : poils blancs mêlés à une robe baie, tête foncée.]]\n\n## Ne pas confondre\n- **Isabelle ou palomino ?** Les crins : noirs chez l'isabelle, crème chez le palomino.\n- **Rouan ou gris ?** Le gris blanchit partout, tête comprise, et avec l'âge. Le rouan garde la tête foncée.\n- **Pie ou balzanes ?** Les balzanes sont des marques blanches en bas des membres ; le pie a des plaques sur le corps.\n\n> - Isabelle : corps beige, crins noirs.\n> - Palomino : corps doré, crins crème.\n> - Pie : grandes plaques blanches, on précise la couleur (pie noir…).\n> - Rouan : poils blancs mêlés, tête et membres foncés."
+      "contenu": "Au Galop 2, on reconnaît plus de robes qu'au Galop 1. La méthode ne change pas : on regarde **la couleur du corps**, puis **celle des crins**, puis **celle du bas des membres**.\n\n## Les robes simples, rappel\n- **Alezan** : corps et crins roux, jamais de noir.\n- **Bai** : corps brun-roux, crins et bas des membres noirs.\n- **Noir** : tout noir, sans reflet roux.\n- **Gris** : poils blancs et foncés mélangés, il blanchit avec l'âge.\n\n[[schema:robe-alezan-brule|Alezan brûlé : un alezan très foncé.]]\n\n[[schema:robe-bai-brun|Bai brun : presque noir, mais extrémités noires et museau plus clair.]]\n\n## Les robes « diluées »\n- **Isabelle** : corps **jaune ou beige**, **crins et bas des membres noirs**. C'est un bai éclairci. Une raie noire le long du dos (la raie de mulet) est fréquente.\n- **Palomino** : corps **doré**, **crins blanc crème**. C'est un alezan éclairci.\n- **Souris** : corps gris-brun uniforme, crins et extrémités noirs.\n\n[[photo:robe-isabelle|Isabelle : corps jaune, crins et extrémités noirs.]]\n\n[[photo:robe-palomino|Palomino : corps doré, crins clairs.]]\n\n[[schema:robe-souris|Souris : gris cendré, extrémités noires, raie de mulet.]]\n\n## Les robes à taches\n- **Pie** : de **grandes plaques blanches nettes** sur une autre couleur. On précise toujours la couleur des taches : **pie noir**, **pie alezan**, **pie bai**. Grandes plaques blanches sur du noir = pie noir.\n- **Appaloosa** (ou tacheté) : petites taches sur un fond blanc, ou blanc sur fond foncé.\n\n[[schema:robe-pie-noir|Pie noir.]]\n\n[[schema:robe-pie-alezan|Pie alezan.]]\n\n[[photo:robe-pie-alezan|Pie alezan, en photo.]]\n\n## Le rouan\n**Poils blancs mêlés** à une robe colorée sur le **corps**, alors que **la tête et les membres restent foncés**. Contrairement au gris, le rouan ne blanchit pas avec l'âge. On distingue le rouan bai, l'aubère (rouan alezan) et le rouan noir.\n\n[[schema:robe-rouan|Rouan : poils blancs mêlés à une robe baie, tête foncée.]]\n\n## Ne pas confondre\n- **Isabelle ou palomino ?** Les crins : noirs chez l'isabelle, crème chez le palomino.\n- **Rouan ou gris ?** Le gris blanchit partout, tête comprise, et avec l'âge. Le rouan garde la tête foncée.\n- **Pie ou balzanes ?** Les balzanes sont des marques blanches en bas des membres ; le pie a des plaques sur le corps.\n\n> - Isabelle : corps beige, crins noirs.\n> - Palomino : corps doré, crins crème.\n> - Pie : grandes plaques blanches, on précise la couleur (pie noir…).\n> - Rouan : poils blancs mêlés, tête et membres foncés."
     },
     {
       "id": "g2-fiche-marques",

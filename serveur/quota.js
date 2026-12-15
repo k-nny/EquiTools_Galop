@@ -68,7 +68,10 @@ export function lireDebutQuiz(corps) {
   if (!Array.isArray(questions) || questions.length < 1 || questions.length > 50) return null;
   if (!questions.every((id) => typeof id === 'string' && id.length >= 1 && id.length <= 120)) return null;
   if (new Set(questions).size !== questions.length) return null;
-  return { galopId: corps.galopId, periode, questions, examen: corps.examen === true };
+  const examen = corps.examen === true;
+  // Défi chrono : compte comme un quiz, mais ne se reprend pas (pas de quiz en cours).
+  const chrono = corps.chrono === true && !examen;
+  return { galopId: corps.galopId, periode, questions, examen, chrono };
 }
 
 /**

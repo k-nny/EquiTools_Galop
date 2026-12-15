@@ -884,6 +884,9 @@ def main():
     schemas_aplombs()
     schemas_selle()
     schemas_filet()
+    import schemas_v12  # noqa: E402
+    schemas_v12.G = sys.modules[__name__]  # mêmes outils et même index
+    schemas_v12.main()
     (SORTIE / 'schemas.json').write_text(json.dumps(INDEX, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     poids = sum(f.stat().st_size for f in SORTIE.glob('*.png'))
     print(f'{len(INDEX)} schémas, {poids // 1024} Ko au total')

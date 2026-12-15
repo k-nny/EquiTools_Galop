@@ -9,6 +9,7 @@ import '../../domain/fiche.dart';
 import '../../domain/offre.dart';
 import '../../domain/question.dart';
 import '../../domain/quota.dart';
+import '../../services/lecture.dart';
 import '../../state/providers.dart';
 import '../../widgets/carriere_schema.dart';
 import '../../widgets/schema_image.dart';
@@ -135,7 +136,7 @@ class TuileFiche extends ConsumerWidget {
       contentPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 4),
       leading: Icon(
         lue ? Icons.check_circle : Icons.circle_outlined,
-        color: lue ? Palette.juste : context.teintes.trait,
+        color: lue ? context.teintes.juste : context.teintes.trait,
         semanticLabel: lue ? 'Lue' : 'À lire',
       ),
       title: Text(fiche.titre, style: Theme.of(context).textTheme.titleMedium),
@@ -185,6 +186,12 @@ class _FicheEcranState extends ConsumerState<FicheEcran> {
   }
 
   @override
+  void dispose() {
+    ServiceLecture.instance.arreter();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     final fiche = widget.fiche;
     final textes = Theme.of(context).textTheme;
@@ -195,6 +202,16 @@ class _FicheEcranState extends ConsumerState<FicheEcran> {
       appBar: AppBar(
         title: Text(fiche.titre),
         actions: [
+          ValueListenableBuilder<bool>(
+            valueListenable: ServiceLecture.instance.enCours,
+            builder: (_, lecture, __) => IconButton(
+              tooltip: lecture ? 'Arrêter la lecture' : 'Écouter la fiche',
+              icon: Icon(lecture ? Icons.stop_circle_outlined : Icons.volume_up_outlined),
+              onPressed: () => lecture
+                  ? ServiceLecture.instance.arreter()
+                  : ServiceLecture.instance.lire(texteALire(fiche.titre, fiche.contenu)),
+            ),
+          ),
           IconButton(
             tooltip: favori ? 'Retirer des favoris' : 'Ajouter aux favoris',
             icon: Icon(favori ? Icons.star : Icons.star_border, color: favori ? context.teintes.accent : null),
@@ -373,7 +390,7 @@ class _Bloc extends StatelessWidget {
         return _Encadre(
           titre: 'Sécurité',
           icone: Icons.warning_amber_rounded,
-          couleur: Palette.faux,
+          couleur: context.teintes.faux,
           fond: context.teintes.fondSecurite,
           lignes: bloc.lignes,
         );

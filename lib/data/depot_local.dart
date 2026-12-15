@@ -62,4 +62,34 @@ class DepotLocal {
     _stockage.ecrire(cle, jsonEncode(_donnees.toJson()));
     return _donnees;
   }
+
+  /// Sauvegarde de toute la progression, à copier vers un autre appareil.
+  String exporter(DateTime le) => jsonEncode({
+        'application': 'equitools_galop',
+        'export': 1,
+        'le': le.toIso8601String(),
+        'donnees': _donnees.toJson(),
+      });
+
+  /// Lit une sauvegarde faite avec [exporter]. Lève une [FormatException]
+  /// si le texte n'en est pas une.
+  static DonneesLocales lireExport(String texte) {
+    final Object? json;
+    try {
+      json = jsonDecode(texte.trim());
+    } on FormatException {
+      throw const FormatException('Ce texte n’est pas une sauvegarde EquiTools Galop.');
+    }
+    if (json is! Map || json['application'] != 'equitools_galop' || json['donnees'] is! Map) {
+      throw const FormatException('Ce texte n’est pas une sauvegarde EquiTools Galop.');
+    }
+    try {
+      return DonneesLocales.fromJson(Map<String, dynamic>.from(json['donnees'] as Map));
+    } catch (_) {
+      throw const FormatException('La sauvegarde est abîmée ou incomplète.');
+    }
+  }
+
+  /// Remplace toute la progression (import d'une sauvegarde).
+  DonneesLocales remplacer(DonneesLocales nouvelles) => modifier((_) => nouvelles);
 }

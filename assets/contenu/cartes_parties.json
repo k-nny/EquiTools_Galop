@@ -1,0 +1,667 @@
+{
+ "cartes": [
+  {
+   "id": "part:cheval:toupet",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Toupet",
+   "explication": "Le toupet est la mèche de crins qui tombe entre les oreilles sur le front.",
+   "galop": 1,
+   "schema": "cheval",
+   "repere": [
+    0.19,
+    0.1921
+   ],
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "id": "part:cheval:naseaux",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Naseaux",
+   "explication": "Les naseaux sont les narines du cheval, au bout du chanfrein.",
+   "galop": 1,
+   "schema": "cheval",
+   "repere": [
+    0.104,
+    0.3816
+   ],
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "id": "part:cheval:encolure",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Encolure",
+   "explication": "L’encolure relie la tête au corps ; la crinière pousse sur son bord supérieur.",
+   "galop": 1,
+   "schema": "cheval",
+   "repere": [
+    0.276,
+    0.3316
+   ],
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "id": "part:cheval:criniere",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Crinière",
+   "explication": "La crinière est faite des crins qui poussent sur le bord supérieur de l’encolure.",
+   "galop": 1,
+   "schema": "cheval",
+   "repere": [
+    0.3,
+    0.2447
+   ],
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "id": "part:cheval:garrot",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Garrot",
+   "explication": "Le garrot est la saillie à la base de l’encolure, entre les épaules : c’est là qu’on mesure la taille du cheval.",
+   "galop": 1,
+   "schema": "cheval",
+   "repere": [
+    0.396,
+    0.3395
+   ],
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "id": "part:cheval:dos",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Dos",
+   "explication": "Le dos se trouve entre le garrot et le rein : c’est là que repose la selle.",
+   "galop": 1,
+   "schema": "cheval",
+   "repere": [
+    0.47,
+    0.3658
+   ],
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "id": "part:cheval:croupe",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Croupe",
+   "explication": "La croupe est le dessus de l’arrière-main, entre le rein et la queue.",
+   "galop": 1,
+   "schema": "cheval",
+   "repere": [
+    0.668,
+    0.3526
+   ],
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "id": "part:cheval:queue",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Queue",
+   "explication": "La queue prolonge la colonne vertébrale ; ses crins chassent les insectes.",
+   "galop": 1,
+   "schema": "cheval",
+   "repere": [
+    0.8,
+    0.6184
+   ],
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "id": "part:cheval:epaule",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Épaule",
+   "explication": "L’épaule est la grande partie oblique qui part du garrot et descend vers l’avant-bras.",
+   "galop": 1,
+   "schema": "cheval",
+   "repere": [
+    0.33,
+    0.4474
+   ],
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "id": "part:cheval:poitrail",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Poitrail",
+   "explication": "Le poitrail est l’avant de la poitrine, entre les deux antérieurs, sous l’encolure.",
+   "galop": 1,
+   "schema": "cheval",
+   "repere": [
+    0.3,
+    0.5526
+   ],
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "id": "part:cheval:ventre",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Ventre",
+   "explication": "Le ventre est le dessous du tronc, entre le passage de sangle et les membres postérieurs.",
+   "galop": 1,
+   "schema": "cheval",
+   "repere": [
+    0.52,
+    0.6184
+   ],
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "id": "part:cheval:flanc",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Flanc",
+   "explication": "Le flanc est le creux sur le côté, entre les côtes et la hanche : on y observe la respiration.",
+   "galop": 1,
+   "schema": "cheval",
+   "repere": [
+    0.62,
+    0.5
+   ],
+   "fiche": "g1-fiche-corps"
+  },
+  {
+   "id": "part:cheval:nuque",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Nuque",
+   "explication": "La nuque est le haut de la tête, juste derrière les oreilles : la têtière du filet passe dessus.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.204,
+    0.1658
+   ],
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "id": "part:cheval:chanfrein",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Chanfrein",
+   "explication": "Le chanfrein est le devant de la tête, du front jusqu’aux naseaux.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.122,
+    0.3026
+   ],
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "id": "part:cheval:ganache",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Ganache",
+   "explication": "La ganache est la partie arrondie de la mâchoire inférieure, sous la joue.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.194,
+    0.3737
+   ],
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "id": "part:cheval:rein",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Rein",
+   "explication": "Le rein est la partie du dessus entre le dos et la croupe ; il transmet la poussée des postérieurs.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.566,
+    0.3553
+   ],
+   "fiche": "g3-fiche-arriere-main"
+  },
+  {
+   "id": "part:cheval:hanche",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Hanche",
+   "explication": "La pointe de la hanche est l’os saillant à l’avant de la croupe, au-dessus du flanc.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.632,
+    0.3816
+   ],
+   "fiche": "g3-fiche-arriere-main"
+  },
+  {
+   "id": "part:cheval:fesse",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Fesse",
+   "explication": "La fesse est l’arrière de l’arrière-main, sous la queue.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.77,
+    0.5
+   ],
+   "fiche": "g3-fiche-arriere-main"
+  },
+  {
+   "id": "part:cheval:cuisse",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Cuisse",
+   "explication": "La cuisse est la masse musclée sur le côté de l’arrière-main, au-dessus de la jambe.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.72,
+    0.5658
+   ],
+   "fiche": "g3-fiche-arriere-main"
+  },
+  {
+   "id": "part:cheval:grasset",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Grasset",
+   "explication": "Le grasset est l’articulation à l’avant du postérieur, contre le ventre : il correspond à notre genou.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.694,
+    0.6395
+   ],
+   "fiche": "g3-fiche-arriere-main"
+  },
+  {
+   "id": "part:cheval:passage_de_sangle",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Passage de sangle",
+   "explication": "Le passage de sangle est le creux derrière les coudes, là où passe la sangle.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.378,
+    0.6
+   ],
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "id": "part:cheval:coude",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Coude",
+   "explication": "Le coude est la pointe à l’arrière du haut de l’antérieur, contre le passage de sangle.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.346,
+    0.6079
+   ],
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "id": "part:cheval:avant_bras",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Avant-bras",
+   "explication": "L’avant-bras est la partie musclée de l’antérieur entre le coude et le genou.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.336,
+    0.6842
+   ],
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "id": "part:cheval:genou",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Genou",
+   "explication": "Le genou est l’articulation de l’antérieur entre l’avant-bras et le canon : il correspond à notre poignet.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.336,
+    0.7737
+   ],
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "id": "part:cheval:canon_anterieur",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Canon de l’antérieur",
+   "explication": "Le canon est l’os long et fin entre le genou (ou le jarret) et le boulet.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.334,
+    0.8237
+   ],
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "id": "part:cheval:boulet_anterieur",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Boulet de l’antérieur",
+   "explication": "Le boulet est l’articulation entre le canon et le paturon.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.338,
+    0.8868
+   ],
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "id": "part:cheval:jambe",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Jambe",
+   "explication": "Chez le cheval, la jambe est la partie du postérieur entre le grasset et le jarret.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.744,
+    0.6842
+   ],
+   "fiche": "g3-fiche-arriere-main"
+  },
+  {
+   "id": "part:cheval:jarret",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Jarret",
+   "explication": "Le jarret est la grosse articulation du postérieur, au-dessus du canon : il correspond à notre cheville.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.768,
+    0.7868
+   ],
+   "fiche": "g3-fiche-arriere-main"
+  },
+  {
+   "id": "part:cheval:paturon_anterieur",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Paturon",
+   "explication": "Le paturon est la partie entre le boulet et la couronne du sabot.",
+   "galop": 3,
+   "schema": "cheval",
+   "repere": [
+    0.336,
+    0.9079
+   ],
+   "fiche": "g3-fiche-avant-main"
+  },
+  {
+   "id": "part:pied-dessous:pince",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Pince",
+   "explication": "La pince est l’avant du sabot : c’est là que la paroi est la plus épaisse.",
+   "galop": 3,
+   "schema": "pied-dessous",
+   "repere": [
+    0.5,
+    0.0821
+   ],
+   "fiche": "g3-fiche-pied"
+  },
+  {
+   "id": "part:pied-dessous:quartier",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Quartier",
+   "explication": "Les quartiers sont les côtés du sabot, entre la pince et les talons.",
+   "galop": 3,
+   "schema": "pied-dessous",
+   "repere": [
+    0.1427,
+    0.5107
+   ],
+   "fiche": "g3-fiche-pied"
+  },
+  {
+   "id": "part:pied-dessous:talon",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Talon",
+   "explication": "Les talons sont à l’arrière du sabot, de part et d’autre de la fourchette.",
+   "galop": 3,
+   "schema": "pied-dessous",
+   "repere": [
+    0.3133,
+    0.8821
+   ],
+   "fiche": "g3-fiche-pied"
+  },
+  {
+   "id": "part:pied-dessous:paroi",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Paroi",
+   "explication": "La paroi est la corne extérieure du sabot, celle qu’on voit pied posé.",
+   "galop": 3,
+   "schema": "pied-dessous",
+   "repere": [
+    0.8147,
+    0.2307
+   ],
+   "fiche": "g3-fiche-pied"
+  },
+  {
+   "id": "part:pied-dessous:ligne_blanche",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Ligne blanche",
+   "explication": "La ligne blanche joint la paroi et la sole : le maréchal y repère où planter les clous.",
+   "galop": 3,
+   "schema": "pied-dessous",
+   "repere": [
+    0.7773,
+    0.5393
+   ],
+   "fiche": "g3-fiche-pied"
+  },
+  {
+   "id": "part:pied-dessous:sole",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Sole",
+   "explication": "La sole est la corne plus tendre qui couvre le dessous du pied, à l’intérieur de la paroi.",
+   "galop": 3,
+   "schema": "pied-dessous",
+   "repere": [
+    0.3133,
+    0.3679
+   ],
+   "fiche": "g3-fiche-pied"
+  },
+  {
+   "id": "part:pied-dessous:fourchette",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Fourchette",
+   "explication": "La fourchette est la partie en V, souple, qui amortit et aide la circulation du sang.",
+   "galop": 3,
+   "schema": "pied-dessous",
+   "repere": [
+    0.5,
+    0.6536
+   ],
+   "fiche": "g3-fiche-pied"
+  },
+  {
+   "id": "part:pied-dessous:lacune",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Lacune",
+   "explication": "Les lacunes sont les sillons de chaque côté de la fourchette : on les cure avec soin.",
+   "galop": 3,
+   "schema": "pied-dessous",
+   "repere": [
+    0.3613,
+    0.7393
+   ],
+   "fiche": "g3-fiche-pied"
+  },
+  {
+   "id": "part:selle:pommeau",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Pommeau",
+   "explication": "Le pommeau est l’avant relevé de la selle, au-dessus du garrot.",
+   "galop": 2,
+   "schema": "selle",
+   "repere": [
+    0.2686,
+    0.2031
+   ],
+   "fiche": "g2-fiche-selle"
+  },
+  {
+   "id": "part:selle:siege",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Siège",
+   "explication": "Le siège est le creux de la selle où s’assoit le cavalier.",
+   "galop": 2,
+   "schema": "selle",
+   "repere": [
+    0.5286,
+    0.3375
+   ],
+   "fiche": "g2-fiche-selle"
+  },
+  {
+   "id": "part:selle:troussequin",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Troussequin",
+   "explication": "Le troussequin est l’arrière relevé de la selle.",
+   "galop": 2,
+   "schema": "selle",
+   "repere": [
+    0.8,
+    0.2031
+   ],
+   "fiche": "g2-fiche-selle"
+  },
+  {
+   "id": "part:selle:quartier_selle",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Quartier",
+   "explication": "Le quartier est le grand rabat de cuir où repose la jambe du cavalier.",
+   "galop": 2,
+   "schema": "selle",
+   "repere": [
+    0.4286,
+    0.5938
+   ],
+   "fiche": "g2-fiche-selle"
+  },
+  {
+   "id": "part:selle:etrier",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Étrier",
+   "explication": "L’étrier est l’anneau de métal où le cavalier pose le pied.",
+   "galop": 2,
+   "schema": "selle",
+   "repere": [
+    0.4,
+    0.9062
+   ],
+   "fiche": "g2-fiche-selle"
+  },
+  {
+   "id": "part:selle:sangle",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Sangle",
+   "explication": "La sangle passe sous le ventre et tient la selle en place.",
+   "galop": 2,
+   "schema": "selle",
+   "repere": [
+    0.5029,
+    0.875
+   ],
+   "fiche": "g2-fiche-selle"
+  },
+  {
+   "id": "part:selle:tapis",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Tapis",
+   "explication": "Le tapis protège le dos du cheval sous la selle.",
+   "galop": 2,
+   "schema": "selle",
+   "repere": [
+    0.8286,
+    0.5312
+   ],
+   "fiche": "g2-fiche-selle"
+  },
+  {
+   "id": "part:filet:tetiere",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Têtière",
+   "explication": "La têtière passe derrière les oreilles, sur la nuque, et tient tout le filet.",
+   "galop": 2,
+   "schema": "filet",
+   "repere": [
+    0.5029,
+    0.2588
+   ],
+   "fiche": "g2-fiche-filet"
+  },
+  {
+   "id": "part:filet:montant",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Montant",
+   "explication": "Les montants descendent de chaque côté de la tête et portent le mors.",
+   "galop": 2,
+   "schema": "filet",
+   "repere": [
+    0.4171,
+    0.6059
+   ],
+   "fiche": "g2-fiche-filet"
+  },
+  {
+   "id": "part:filet:sous_gorge",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Sous-gorge",
+   "explication": "La sous-gorge passe sous la gorge ; on doit pouvoir y glisser le poing.",
+   "galop": 2,
+   "schema": "filet",
+   "repere": [
+    0.56,
+    0.4882
+   ],
+   "fiche": "g2-fiche-filet"
+  },
+  {
+   "id": "part:filet:muserolle",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Muserolle",
+   "explication": "La muserolle fait le tour du nez ; on doit pouvoir y glisser deux doigts.",
+   "galop": 2,
+   "schema": "filet",
+   "repere": [
+    0.3143,
+    0.7471
+   ],
+   "fiche": "g2-fiche-filet"
+  },
+  {
+   "id": "part:filet:mors",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Mors",
+   "explication": "Le mors est la pièce de métal placée dans la bouche, sur les barres.",
+   "galop": 2,
+   "schema": "filet",
+   "repere": [
+    0.2857,
+    0.8059
+   ],
+   "fiche": "g2-fiche-filet"
+  },
+  {
+   "id": "part:filet:renes",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Rênes",
+   "explication": "Les rênes relient le mors aux mains du cavalier.",
+   "galop": 2,
+   "schema": "filet",
+   "repere": [
+    0.6,
+    0.8706
+   ],
+   "fiche": "g2-fiche-filet"
+  },
+  {
+   "id": "part:filet:frontal",
+   "recto": "Comment s’appelle la partie marquée ?",
+   "verso": "Frontal",
+   "explication": "Le frontal passe sur le front, devant les oreilles, et empêche la têtière de glisser vers l’arrière.",
+   "galop": 2,
+   "schema": "filet",
+   "repere": [
+    0.4457,
+    0.2882
+   ],
+   "fiche": "g2-fiche-filet"
+  }
+ ]
+}

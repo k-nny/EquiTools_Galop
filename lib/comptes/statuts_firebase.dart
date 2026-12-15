@@ -19,7 +19,22 @@ class SourceStatutsFirebase implements SourceStatuts {
       .snapshots()
       .map((s) => lireStatuts(s.data()))
       .handleError((Object _) {});
+
+  @override
+  Stream<Map<String, Map<String, dynamic>>> corrections(String galopId) => _firestore
+      .collection('corrections_contenu')
+      .doc(galopId)
+      .snapshots()
+      .map((s) => lireCorrections(s.data()))
+      .handleError((Object _) {});
 }
+
+/// Lecture tolérante du document de corrections : seules les entrées qui
+/// sont des objets sont gardées.
+Map<String, Map<String, dynamic>> lireCorrections(Map<String, dynamic>? donnees) => {
+      for (final e in (donnees ?? const <String, dynamic>{}).entries)
+        if (e.value is Map) e.key: Map<String, dynamic>.from(e.value as Map),
+    };
 
 /// Lecture tolérante d'un document de statuts : les valeurs inconnues sont
 /// ignorées.

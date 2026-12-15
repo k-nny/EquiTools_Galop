@@ -28,7 +28,27 @@ WEB = os.path.join(RACINE, 'web')
 
 CONTACT = 'reprisedressage@gmail.com'  # provisoire, à remplacer
 SITE = 'https://equitoolsgalop.vercel.app'
-MEDIATEUR = '[MEDIATEUR_DE_LA_CONSOMMATION]'
+# Identité de l'éditeur : obligatoire (loi pour la confiance dans l'économie
+# numérique, art. 6 ; Code de la consommation) avant de vendre des
+# abonnements réels. Les valeurs entre crochets sont à compléter.
+EDITEUR = {
+    'nom': '[Prénom et nom, ou nom de la société]',
+    'statut': '[Statut : entrepreneur individuel (micro-entreprise), SAS…]',
+    'adresse': '[Adresse postale (ou de domiciliation)]',
+    'siret': '[Numéro SIRET]',
+    # Micro-entreprise en franchise de TVA : 'TVA non applicable, art. 293 B du CGI'.
+    'tva': '[Numéro de TVA intracommunautaire, ou « TVA non applicable, art. 293 B du CGI »]',
+    'directeur': '[Prénom et nom du directeur de la publication]',
+}
+# Médiateur de la consommation auquel l'éditeur adhère (nom et site).
+MEDIATEUR = '[Nom du médiateur de la consommation et adresse de son site]'
+HEBERGEUR = ('Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis — '
+             'téléphone : +1 951 383 6898 — <a href="https://vercel.com">vercel.com</a>')
+
+
+def a_completer():
+    """Champs légaux encore à compléter (affichés par le générateur)."""
+    return [k for k, v in {**EDITEUR, 'mediateur': MEDIATEUR}.items() if v.startswith('[')]
 MAJ = '1er décembre 2026'
 NOM = 'EquiTools - Galop'
 
@@ -177,12 +197,15 @@ def page_mentions():
                    'Mentions légales du site EquiTools - Galop : éditeur, hébergement et responsabilité.', f'''
 <h1>Mentions légales</h1>
 <h2>Éditeur du site</h2>
-<p>Le site <strong>{SITE.removeprefix("https://")}</strong> et l'application EquiTools - Galop sont édités par EquiTools.<br>
+<p>Le site <strong>{SITE.removeprefix("https://")}</strong> et l'application EquiTools - Galop sont édités par
+{EDITEUR['nom']}, {EDITEUR['statut']}.<br>
+Adresse : {EDITEUR['adresse']}<br>
+SIRET : {EDITEUR['siret']} — {EDITEUR['tva']}<br>
 Contact : {mail()}</p>
 <h2>Directeur de la publication</h2>
-<p>EquiTools</p>
+<p>{EDITEUR['directeur']}</p>
 <h2>Hébergement</h2>
-<p>Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis — <a href="https://vercel.com">vercel.com</a>.<br>
+<p>{HEBERGEUR}.<br>
 Comptes et données : Google Firebase (Google Ireland Limited). Paiements : Stripe Payments Europe, Ltd.</p>
 <h2>Propriété intellectuelle</h2>
 <p>Les textes des questions et des fiches, le code et les éléments graphiques du site et de l'application sont protégés. Toute reproduction sans autorisation est interdite, sauf pour un usage personnel de révision. Le vocabulaire équestre et les noms des lettres de la carrière relèvent de l'usage courant.</p>
@@ -200,7 +223,7 @@ def page_confidentialite():
 <p>Cette page explique quelles informations sont utilisées lorsque tu visites {SITE.removeprefix("https://")} ou utilises l'application EquiTools - Galop. En bref : pas de publicité, pas de mesure d'audience, et le compte est facultatif.</p>
 
 <h2>1. Sans compte : tout reste sur ton appareil</h2>
-<p>Ta tranche d'âge (moins de 15 ans ou 15 ans et plus), le Galop choisi, ta progression (réponses données, quiz terminés), ton calendrier de révision, les fiches lues et tes favoris, les jours où tu as révisé, la date de ton examen si tu l'indiques et tes réglages d'affichage sont enregistrés uniquement sur ton appareil (stockage local du navigateur ou de l'application). Ils ne sont pas envoyés à un serveur. Si tu effaces les données du navigateur ou désinstalles l'application, ils disparaissent.</p>
+<p>Ta tranche d'âge (moins de 15 ans ou 15 ans et plus), le Galop choisi, ta progression (réponses données, quiz terminés), ton calendrier de révision, les fiches lues et tes favoris, les jours où tu as révisé, tes cartes de révision, tes records de défi chrono et tes badges, la date de ton examen si tu l'indiques, tes réglages d'affichage et ton rappel quotidien sont enregistrés uniquement sur ton appareil (stockage local du navigateur ou de l'application). Ils ne sont pas envoyés à un serveur. Si tu effaces les données du navigateur ou désinstalles l'application, ils disparaissent ; « Réglages », puis « Sauvegarder ma progression », permet d'en faire une copie (un texte que tu gardes toi-même). Le rappel quotidien est une notification programmée sur ton téléphone, sans serveur. La lecture à voix haute des fiches utilise la synthèse vocale de ton appareil.</p>
 
 <h2>2. Avec un compte (facultatif)</h2>
 <p>L'adresse e-mail et le mot de passe sont gérés par <strong>Google Firebase Authentication</strong> (Google Ireland Limited) : le mot de passe est chiffré et nous n'y avons pas accès. L'adresse sert à te connecter, à vérifier ton compte et à réinitialiser ton mot de passe.</p>
@@ -221,19 +244,22 @@ def page_confidentialite():
 <h2>4. Données techniques</h2>
 <p>Le site est hébergé par Vercel Inc. Comme tout hébergeur, il peut enregistrer des données techniques de connexion (adresse IP, navigateur, date et page demandée) pour la sécurité et le bon fonctionnement du service. Nous ne les utilisons pas pour t'identifier.</p>
 
-<h2>5. Publicité et mesure d'audience</h2>
+<h2>5. Transferts hors de l'Union européenne</h2>
+<p>L'hébergeur Vercel Inc. et, selon les cas, Google et Stripe peuvent traiter des données aux États-Unis. Ces transferts sont encadrés par le cadre de protection des données UE–États-Unis (Data Privacy Framework) auquel ces sociétés adhèrent, ou à défaut par les clauses contractuelles types de la Commission européenne.</p>
+
+<h2>6. Publicité et mesure d'audience</h2>
 <p>Il n'y a <strong>aucune publicité</strong> et <strong>aucun outil de mesure d'audience</strong> dans l'application ni sur le site. Aucun cookie publicitaire n'est déposé.</p>
 
-<h2>6. Mineurs</h2>
+<h2>7. Mineurs</h2>
 <p>L'application est utilisée par de jeunes cavaliers. L'âge exact n'est jamais demandé, seulement une tranche d'âge. Conformément à la loi française, un compte pour un enfant de moins de 15 ans demande l'accord d'un parent, confirmé au moment de l'inscription, et tout abonnement doit être pris par un parent.</p>
 
-<h2>7. Durée de conservation</h2>
+<h2>8. Durée de conservation</h2>
 <p>Les données du compte sont conservées tant que le compte existe. Le compteur de quiz ne garde que le mois en cours. Après suppression du compte, il ne reste que les informations de facturation que Stripe doit conserver pendant la durée légale.</p>
 
-<h2>8. Tes droits</h2>
+<h2>9. Tes droits</h2>
 <p>Conformément au RGPD et à la loi Informatique et Libertés, tu disposes d'un droit d'accès, de rectification, d'effacement, d'opposition, de limitation et de portabilité sur tes données. Tu peux supprimer ton compte à tout moment depuis l'application (<a href="suppression-compte.html">comment faire</a>). Pour toute question : {mail()}. Tu peux aussi saisir la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
 
-<h2>9. Modifications</h2>
+<h2>10. Modifications</h2>
 <p>Cette politique peut évoluer ; la date de mise à jour figure en bas de la page.</p>
 ''')
 
@@ -244,7 +270,7 @@ def page_cgv():
 <h1>Conditions générales de vente — abonnements Medium et Premium</h1>
 
 <h2>1. Éditeur</h2>
-<p>Le service est édité par EquiTools — contact : {mail()}. Voir aussi les <a href="mentions-legales.html">mentions légales</a>.</p>
+<p>Le service est édité par {EDITEUR['nom']}, {EDITEUR['statut']}, {EDITEUR['adresse']}, SIRET {EDITEUR['siret']} — contact : {mail()}. Voir aussi les <a href="mentions-legales.html">mentions légales</a>.</p>
 
 <h2>2. Objet</h2>
 <p>Les présentes conditions régissent la vente des abonnements « Medium » et « Premium » d'EquiTools - Galop, souscrits depuis un compte utilisateur. L'offre Gratuit reste utilisable sans abonnement. Ces abonnements sont propres à EquiTools - Galop et ne donnent pas accès aux autres applications EquiTools.</p>
@@ -264,16 +290,16 @@ def page_cgv():
 <tr><td>Medium</td><td>1,99 € par mois</td><td>19,90 € par an</td></tr>
 <tr><td>Premium</td><td>3,99 € par mois</td><td>39,90 € par an</td></tr>
 </table>
-<p>Les prix sont indiqués en euros, toutes taxes comprises, dans l'application et sur la page de paiement avant toute validation. Un code promotionnel peut être saisi sur la page de paiement ; la réduction, sa durée et ses conditions y sont affichées avant validation. L'éditeur peut modifier ses prix ; le changement ne s'applique qu'aux renouvellements suivants, après information préalable de l'abonné.</p>
+<p>Les prix sont indiqués en euros, toutes taxes comprises ({EDITEUR['tva']}), dans l'application et sur la page de paiement avant toute validation. Un code promotionnel peut être saisi sur la page de paiement ; la réduction, sa durée et ses conditions y sont affichées avant validation. L'éditeur peut modifier ses prix ; le changement ne s'applique qu'aux renouvellements suivants, après information préalable de l'abonné.</p>
 
 <h2>5. Commande et paiement</h2>
-<p>La commande se fait depuis l'application (écran « Les offres »), après connexion à un compte. Le paiement est réalisé par carte bancaire sur la page sécurisée de notre prestataire Stripe ; l'éditeur n'a pas accès aux numéros de carte. L'offre est activée dès que Stripe confirme le paiement. Pour un cavalier de moins de 15 ans, l'abonnement doit être souscrit par un parent ou avec son accord.</p>
+<p>La commande se fait depuis l'application (écran « Les offres »), après connexion à un compte. Avant de payer, l'abonné accepte les présentes conditions et demande l'activation immédiate de son abonnement en cochant la case prévue sur la page de paiement. Le paiement est réalisé par carte bancaire sur la page sécurisée de notre prestataire Stripe ; l'éditeur n'a pas accès aux numéros de carte. L'offre est activée dès que Stripe confirme le paiement. Pour un cavalier de moins de 15 ans, l'abonnement doit être souscrit par un parent ou avec son accord.</p>
 
 <h2>6. Durée et renouvellement</h2>
-<p>L'abonnement est conclu pour la période choisie (un mois ou un an) et se renouvelle automatiquement pour une durée identique, au prix alors en vigueur, tant qu'il n'est pas résilié.</p>
+<p>L'abonnement est conclu pour la période choisie (un mois ou un an) et se renouvelle automatiquement pour une durée identique, au prix alors en vigueur, tant qu'il n'est pas résilié. Pour un abonnement annuel, l'abonné est prévenu par e-mail avant le renouvellement.</p>
 
 <h2>7. Changement d'offre et résiliation</h2>
-<p>L'abonné peut changer d'offre ou résilier à tout moment depuis l'application : « Mon compte », puis « Gérer mon abonnement » (portail sécurisé de Stripe). La résiliation prend effet à la fin de la période déjà payée ; les avantages restent disponibles jusqu'à cette date. Les périodes entamées ne sont pas remboursées, sous réserve des droits impératifs du consommateur. La suppression du compte résilie l'abonnement immédiatement, sans remboursement (voir <a href="suppression-compte.html">Supprimer mon compte</a>).</p>
+<p>L'abonné peut changer d'offre ou résilier à tout moment, en quelques clics, depuis l'application : « Mon compte », puis « Résilier mon abonnement » ou « Gérer mon abonnement » (portail sécurisé de Stripe). Une confirmation de la résiliation est envoyée par e-mail. La résiliation prend effet à la fin de la période déjà payée ; les avantages restent disponibles jusqu'à cette date. Les périodes entamées ne sont pas remboursées, sous réserve des droits impératifs du consommateur. La suppression du compte résilie l'abonnement immédiatement, sans remboursement (voir <a href="suppression-compte.html">Supprimer mon compte</a>).</p>
 
 <h2>8. Droit de rétractation</h2>
 <p>Conformément au Code de la consommation, le consommateur dispose d'un délai de 14 jours à compter de la souscription pour se rétracter, sans avoir à justifier de motif. Lorsque l'abonné demande expressément l'activation immédiate du service avant la fin de ce délai, il est informé qu'il peut perdre son droit de rétractation une fois le service pleinement exécuté, ou qu'il devra payer la part du service déjà fournie en cas de rétractation. Pour exercer ce droit, il suffit d'écrire à {mail()} en indiquant l'adresse e-mail du compte.</p>
@@ -376,7 +402,7 @@ def page_a_propos():
 def page_guide():
     corps = '''
 <h1>Guide d'utilisation</h1>
-<p class="sommaire"><a href="#commencer">Commencer</a> · <a href="#offres">Offres</a> · <a href="#quiz">Les quiz</a> · <a href="#questions">Types de questions</a> · <a href="#dessin">Dessiner une figure</a> · <a href="#examen">Examen blanc</a> · <a href="#fiches">Fiches</a> · <a href="#objectif">Objectif et série</a> · <a href="#progression">Progression</a> · <a href="#affichage">Affichage et hors ligne</a> · <a href="#compte">Compte</a> · <a href="#faq">Questions fréquentes</a></p>
+<p class="sommaire"><a href="#commencer">Commencer</a> · <a href="#offres">Offres</a> · <a href="#quiz">Les quiz</a> · <a href="#questions">Types de questions</a> · <a href="#dessin">Dessiner une figure</a> · <a href="#examen">Examen blanc</a> · <a href="#defi">Défi chrono</a> · <a href="#cartes">Cartes</a> · <a href="#fiches">Fiches</a> · <a href="#objectif">Objectif et série</a> · <a href="#progression">Progression</a> · <a href="#affichage">Affichage et hors ligne</a> · <a href="#compte">Compte</a> · <a href="#faq">Questions fréquentes</a></p>
 
 <h2 id="commencer">Commencer</h2>
 <ol>
@@ -431,25 +457,34 @@ def page_guide():
 <h2 id="examen">L'examen blanc (Medium et Premium)</h2>
 <p>30 questions de tous les domaines du programme, dans les proportions de l'examen, sans figure à dessiner. Contrairement aux quiz, <strong>la correction n'arrive qu'à la fin</strong>, comme le jour J : tu obtiens ta note sur 20 (réussi à partir de 12), le détail par domaine et la correction de chaque question. L'examen blanc compte comme un quiz du mois et se reprend s'il est interrompu.</p>
 
+<h2 id="defi">Le défi chrono</h2>
+<p>10 questions rapides en 100 secondes : la correction s'affiche un instant, puis la question suivante arrive. 10 points par bonne réponse, et un bonus de temps si tu termines avant la fin. Ton record est gardé pour chaque Galop. Le défi compte comme un quiz du mois (illimité en Premium).</p>
+
+<h2 id="cartes">Les cartes de révision</h2>
+<p>Deux paquets : le <strong>lexique</strong> (un mot, sa définition) et les <strong>parties du cheval et du matériel</strong> (un repère sur un schéma, son nom). Retourne la carte, puis dis si tu savais. Les cartes sues reviennent de plus en plus tard (le lendemain, puis 3, 7 et 15 jours après) ; celles que tu rates reviennent dans la séance. Gratuites pour tous.</p>
+
 <h2 id="fiches">Les fiches de révision</h2>
 <p>Chaque Galop a 21 ou 22 fiches, classées par domaine. Les fiches marquées d'un cadenas s'ouvrent avec une offre supérieure (5 fiches en Gratuit, 12 en Medium, toutes en Premium). Le sommaire de chaque Galop est sur la page <a href="galops.html">Les Galops</a>.</p>
 <p>Chaque fiche est organisée en parties, avec les mots importants en gras, les procédures en étapes numérotées, un encadré <strong>« À retenir »</strong> qui résume l'essentiel pour l'examen et, quand c'est utile, un encadré <strong>« Sécurité »</strong>. Les fiches reprennent tout ce que demandent les quiz : si tu te trompes à une question, le bouton <strong>« Revoir la fiche »</strong> de la correction ouvre directement la fiche qui l'explique.</p>
 <ul>
 <li>Les fiches contiennent des <strong>schémas</strong> (parties du cheval, pied, selle, filet, robes, marques, obstacles, aplombs), des <strong>photos</strong> et la carrière avec ses lettres. Touche un schéma pour l'agrandir.</li>
 <li>Une fiche ouverte est marquée <strong>lue</strong> ; l'étoile l'ajoute à tes <strong>favoris</strong>. Les filtres « À lire » et « Favoris » t'aident à t'organiser.</li>
+<li>Le <strong>haut-parleur</strong> lit la fiche à voix haute (synthèse vocale de ton appareil).</li>
 <li>La <strong>loupe</strong> cherche un mot dans toutes les fiches des sept Galops et dans le lexique.</li>
 <li>Le <strong>lexique</strong> (menu ⋮) explique plus de 100 mots du vocabulaire équestre, avec le Galop où ils apparaissent.</li>
 </ul>
 
 <h2 id="objectif">Ton objectif et ta série</h2>
-<p>En haut de l'accueil, indique la <strong>date de ton examen</strong> : l'application affiche le compte à rebours (J-30…) et un <strong>programme du jour</strong> : la fiche à lire en priorité (dans le domaine où tu as le moins bon taux), le quiz du jour s'il t'en reste, et la révision du jour en Premium. Chaque jour où tu termines un quiz ou lis une fiche allonge ta <strong>série</strong> de jours de révision.</p>
+<p>En haut de l'accueil, indique la <strong>date de ton examen</strong> : l'application affiche le compte à rebours (J-30…) et un <strong>programme du jour</strong> : la fiche à lire en priorité (dans le domaine où tu as le moins bon taux), le quiz du jour s'il t'en reste, et la révision du jour en Premium. Chaque jour où tu termines un quiz, lis une fiche ou révises des cartes allonge ta <strong>série</strong> de jours de révision. Des <strong>badges</strong> récompensent tes séries (7, 30 et 100 jours), ton premier examen blanc, un examen réussi, un 20/20 et 50 fiches lues.</p>
 
 <h2 id="progression">Ta progression</h2>
 <p>« Ma progression » montre ta série, tes jours de révision de la semaine, le nombre de fiches lues et ton taux de bonnes réponses par domaine pour le Galop choisi, à partir de tes réponses récentes. Elle est enregistrée sur ton appareil.</p>
 
 <h2 id="affichage">Affichage et hors ligne</h2>
 <ul>
-<li>Menu ⋮, « Affichage » : thème clair, sombre ou automatique (selon ton téléphone), et taille du texte.</li>
+<li>Menu ⋮, « Réglages » : thème clair, sombre ou automatique (selon ton téléphone), taille du texte et, dans l'application Android et iPhone, un <strong>rappel quotidien</strong> à l'heure de ton choix.</li>
+<li>« Sauvegarder ma progression » (dans les Réglages) copie ta progression pour la retrouver sur un autre appareil.</li>
+<li>Avec un lecteur d'écran, les questions « Touche le schéma » proposent aussi les réponses en liste.</li>
 <li>Une fois ouverte, l'application web garde ses fichiers : <strong>les fiches restent lisibles sans réseau</strong>. Les quiz, eux, ont besoin d'une connexion (ils sont comptés par le serveur).</li>
 </ul>
 
@@ -841,3 +876,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+    if a_completer():
+        print('À compléter avant de vendre en mode réel : ' + ', '.join(a_completer()))

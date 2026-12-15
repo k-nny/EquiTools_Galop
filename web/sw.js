@@ -4,7 +4,7 @@
 // - fichiers de l'app, contenu, schémas, photos, CanvasKit et polices :
 //   cache d'abord, mis en cache au premier usage ;
 // - jamais l'API (/api), Firebase ni Stripe : ils ont besoin du réseau.
-const VERSION = 'v11';
+const VERSION = 'v12';
 const CACHE = `equitools-galop-${VERSION}`;
 const ESSENTIELS = ['./', 'index.html', 'flutter_bootstrap.js', 'main.dart.js', 'manifest.json', 'favicon.png'];
 

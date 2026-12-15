@@ -14,6 +14,9 @@ class Teintes extends ThemeExtension<Teintes> {
     required this.texte,
     required this.accent,
     required this.fondSecurite,
+    required this.juste,
+    required this.faux,
+    required this.bordure,
   });
 
   /// Encadré doré (panneau du Galop, correction, « À retenir »).
@@ -34,13 +37,25 @@ class Teintes extends ThemeExtension<Teintes> {
   /// Fond de l'encadré « Sécurité ».
   final Color fondSecurite;
 
+  /// Bonne et mauvaise réponse : contraste d'au moins 4,5:1 sur les fonds
+  /// du thème (toujours doublées d'une icône ✓ / ✗).
+  final Color juste;
+  final Color faux;
+
+  /// Bord des éléments à toucher (réponses) : contraste d'au moins 3:1.
+  final Color bordure;
+
   static const clair = Teintes(
     carte: Palette.orPale,
     surface: Colors.white,
     trait: Palette.traitFin,
     texte: Palette.charbon,
-    accent: Palette.orFonce,
+    // Un peu plus foncé que orFonce : 5:1 sur l'encadré doré.
+    accent: Color(0xFF7D5C17),
     fondSecurite: Color(0xFFFDECEA),
+    juste: Palette.juste,
+    faux: Palette.faux,
+    bordure: Color(0xFF8C8170),
   );
 
   static const sombre = Teintes(
@@ -50,10 +65,23 @@ class Teintes extends ThemeExtension<Teintes> {
     texte: Color(0xFFEDE8DE),
     accent: Palette.orClair,
     fondSecurite: Color(0xFF3A2526),
+    juste: Color(0xFF81C784),
+    faux: Color(0xFFEF9A9A),
+    bordure: Color(0xFF6B767C),
   );
 
   @override
-  Teintes copyWith({Color? carte, Color? surface, Color? trait, Color? texte, Color? accent, Color? fondSecurite}) =>
+  Teintes copyWith({
+    Color? carte,
+    Color? surface,
+    Color? trait,
+    Color? texte,
+    Color? accent,
+    Color? fondSecurite,
+    Color? juste,
+    Color? faux,
+    Color? bordure,
+  }) =>
       Teintes(
         carte: carte ?? this.carte,
         surface: surface ?? this.surface,
@@ -61,6 +89,9 @@ class Teintes extends ThemeExtension<Teintes> {
         texte: texte ?? this.texte,
         accent: accent ?? this.accent,
         fondSecurite: fondSecurite ?? this.fondSecurite,
+        juste: juste ?? this.juste,
+        faux: faux ?? this.faux,
+        bordure: bordure ?? this.bordure,
       );
 
   @override
@@ -73,6 +104,9 @@ class Teintes extends ThemeExtension<Teintes> {
       texte: Color.lerp(texte, other.texte, t)!,
       accent: Color.lerp(accent, other.accent, t)!,
       fondSecurite: Color.lerp(fondSecurite, other.fondSecurite, t)!,
+      juste: Color.lerp(juste, other.juste, t)!,
+      faux: Color.lerp(faux, other.faux, t)!,
+      bordure: Color.lerp(bordure, other.bordure, t)!,
     );
   }
 }

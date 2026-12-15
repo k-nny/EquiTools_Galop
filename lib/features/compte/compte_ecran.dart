@@ -5,7 +5,6 @@ import 'package:url_launcher/url_launcher.dart';
 import '../../admin/ecran_admin.dart';
 import '../../comptes/profil_compte.dart';
 import '../../data/donnees_locales.dart';
-import '../../design/palette.dart';
 import '../../design/theme.dart';
 import '../../domain/offre.dart';
 import '../../state/providers.dart';
@@ -358,7 +357,7 @@ class _ProfilState extends ConsumerState<_Profil> {
           TextButton(onPressed: () => Navigator.of(context).pop(false), child: const Text('Annuler')),
           TextButton(
             onPressed: () => Navigator.of(context).pop(true),
-            style: TextButton.styleFrom(foregroundColor: Palette.faux),
+            style: TextButton.styleFrom(foregroundColor: context.teintes.faux),
             child: const Text('Supprimer'),
           ),
         ],
@@ -430,11 +429,18 @@ class _ProfilState extends ConsumerState<_Profil> {
                     ),
                     child: const Text('Voir les offres'),
                   )
-                else
+                else ...[
                   OutlinedButton(
                     onPressed: _enCours ? null : _portail,
                     child: const Text('Gérer mon abonnement'),
                   ),
+                  // Résiliation accessible directement (obligation légale
+                  // depuis 2023) : elle ouvre le même portail sécurisé.
+                  TextButton(
+                    onPressed: _enCours ? null : _portail,
+                    child: const Text('Résilier mon abonnement'),
+                  ),
+                ],
               ],
             ),
           ),
@@ -458,7 +464,7 @@ class _ProfilState extends ConsumerState<_Profil> {
           const SizedBox(height: 12),
           TextButton(
             onPressed: _enCours ? null : _supprimer,
-            style: TextButton.styleFrom(foregroundColor: Palette.faux),
+            style: TextButton.styleFrom(foregroundColor: context.teintes.faux),
             child: const Text('Supprimer mon compte'),
           ),
         ],

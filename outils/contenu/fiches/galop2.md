@@ -60,6 +60,8 @@ Au Galop 2, on reconnaît plus de robes qu'au Galop 1. La méthode ne change pas
 
 [[schema:robe-pie-alezan|Pie alezan.]]
 
+[[photo:robe-pie-alezan|Pie alezan, en photo.]]
+
 ## Le rouan
 **Poils blancs mêlés** à une robe colorée sur le **corps**, alors que **la tête et les membres restent foncés**. Contrairement au gris, le rouan ne blanchit pas avec l'âge. On distingue le rouan bai, l'aubère (rouan alezan) et le rouan noir.
 

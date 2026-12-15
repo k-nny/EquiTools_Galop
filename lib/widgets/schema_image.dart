@@ -107,7 +107,14 @@ class SchemaImage extends ConsumerWidget {
                 Image.asset(
                   cheminImage(schema),
                   fit: BoxFit.fill,
-                  semanticLabel: legende,
+                  semanticLabel: legende ??
+                      (surToucher != null
+                          ? 'Schéma à toucher. Avec un lecteur d’écran, les réponses sont aussi proposées en liste.'
+                          : repere != null
+                              ? 'Schéma avec une partie marquée d’un point d’interrogation'
+                              : photo
+                                  ? 'Photo'
+                                  : 'Schéma'),
                   errorBuilder: (_, __, ___) => const Center(child: Icon(Icons.image_not_supported_outlined)),
                 ),
                 if (repere != null) CustomPaint(painter: _Repere(repere!)),

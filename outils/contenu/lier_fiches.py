@@ -42,6 +42,9 @@ def mots(texte):
     return liste
 
 
+MANUELS = json.loads((Path(__file__).parent / 'liens_manuels.json').read_text(encoding='utf-8'))
+
+
 def main():
     incertaines = 0
     for chemin in sorted(CONTENU.glob('galop*.json')):
@@ -53,6 +56,10 @@ def main():
         idf = {m: math.log(1 + len(fiches) / n) for m, n in df.items()}
         liees = 0
         for q in donnees['questions']:
+            if q['id'] in MANUELS:
+                q['fiche'] = MANUELS[q['id']]
+                q.pop('fiche_auto', None)
+                continue
             if q.get('fiche') and not q.get('fiche_auto'):
                 continue
             texte = ' '.join([q['enonce'], ' '.join(q.get('choix', [])) if q['type'] in ('ordre', 'vrai_faux') else (q['choix'][q.get('bonne_reponse', [0])[0]] if q.get('choix') else ''), q.get('explication', '')])

@@ -6,7 +6,7 @@ import Stripe from 'stripe';
 
 import { planDepuisAbonnement } from '../abonnement.js';
 import { estAdmin, validerCodePromo, vuePromo } from '../admin.js';
-import { plusRatees } from '../contenu.js';
+import { debutDuMoisParis, plusRatees, resumerRevenus, validerCorrection, validerNouvelleQuestion } from '../contenu.js';
 import { creerAdmin, creerCheckout, creerDebutQuiz, creerPortail, creerStatistiques, creerSuppressionCompte, creerWebhook } from '../handlers.js';
 import { niveauDepuisPrix, prixPour } from '../offres.js';
 import { decompter, lireDebutQuiz, moisDe, nouveauQuizEnCours } from '../quota.js';
@@ -427,6 +427,14 @@ describe('Quota de quiz (/api/quiz-commence)', () => {
     });
   });
 
+  it('défi chrono : décompté comme un quiz, sans quiz en cours à reprendre', async () => {
+    const profils = fauxProfils({ u1: { plan: 'medium' } });
+    const res = await commencer(profils, 'cavalier-1', 'jeton-valide', { chrono: true });
+    assert.equal(res.statusCode, 200);
+    assert.deepEqual(profils.enCours, {});
+    assert.deepEqual(profils.docs.u1.quotas, { '2026-12': { 'cavalier-1': 1 } });
+  });
+
   it('pas de quiz en cours si le quota est atteint', async () => {
     const profils = fauxProfils({ u1: { plan: 'gratuit', quotas: { '2026-12': { 'cavalier-1': 1 } } } });
     assert.equal((await commencer(profils)).statusCode, 403);
@@ -724,5 +732,63 @@ describe('Statistiques anonymes et relecture (v11)', () => {
     assert.equal(nouveauQuizEnCours(debut, new Date('2026-12-01T00:00:00Z')).examen, true);
     const normal = lireDebutQuiz({ galopId: 'cavalier-2', periode: 3, questions: ['g2-a'] });
     assert.equal('examen' in nouveauQuizEnCours(normal, new Date()), false);
+  });
+});
+
+describe('Revenus du mois (admin, v12)', () => {
+  it('additionne les factures payées, par offre, sans données personnelles', () => {
+    const niveau = (prix) => ({ price_m: 'medium', price_p: 'premium' })[prix] ?? null;
+    const r = resumerRevenus(
+      [
+        { status: 'paid', amount_paid: 199, currency: 'eur', lines: { data: [{ price: { id: 'price_m' } }] } },
+        { status: 'paid', amount_paid: 3990, currency: 'eur', lines: { data: [{ price: { id: 'price_p' } }] } },
+        { status: 'paid', amount_paid: 0, lines: { data: [] } },
+        { status: 'open', amount_paid: 399 },
+      ],
+      niveau,
+    );
+    assert.deepEqual(r, { paiements: 2, totalCentimes: 4189, parOffre: { medium: 199, premium: 3990, autre: 0 }, devise: 'eur' });
+  });
+
+  it('début du mois à minuit, heure de Paris (hiver et été)', () => {
+    assert.equal(new Date(debutDuMoisParis(new Date('2026-12-15T10:00:00Z')) * 1000).toISOString(), '2026-11-30T23:00:00.000Z');
+    assert.equal(new Date(debutDuMoisParis(new Date('2026-07-15T10:00:00Z')) * 1000).toISOString(), '2026-06-30T22:00:00.000Z');
+    // Le 1er à 0 h 30 à Paris est déjà le nouveau mois.
+    assert.equal(new Date(debutDuMoisParis(new Date('2026-11-30T23:30:00Z')) * 1000).toISOString(), '2026-11-30T23:00:00.000Z');
+  });
+});
+
+describe('Correction du contenu en ligne (admin, v12)', () => {
+  it('corrige l’énoncé, les réponses ou l’explication d’une question du Galop', () => {
+    assert.deepEqual(validerCorrection({ galopId: 'cavalier-2', id: 'g2-oreilles', enonce: '  Les oreilles pointées vers l’avant…  ' }), {
+      galopId: 'cavalier-2',
+      id: 'g2-oreilles',
+      champs: { enonce: 'Les oreilles pointées vers l’avant…' },
+    });
+    assert.ok(validerCorrection({ galopId: 'cavalier-2', id: 'g3-coude', enonce: 'Un énoncé correct' }).erreur);
+    assert.ok(validerCorrection({ galopId: 'cavalier-2', id: 'g2-oreilles' }).erreur);
+    assert.ok(validerCorrection({ galopId: 'cavalier-2', id: 'g2-oreilles', choix: ['A', 'a'] }).erreur);
+  });
+
+  it('ajoute une question en brouillon, bonne réponse en premier', () => {
+    const v = validerNouvelleQuestion(
+      {
+        galopId: 'cavalier-1', type: 'qcm', domaine: 'soins_cheval', difficulte: 1,
+        enonce: 'Avec quoi démêle-t-on la queue ?', choix: ['Les doigts', 'L’étrille', 'Le cure-pied', 'Le bouchon'],
+        explication: 'On démêle aux doigts pour ne pas casser les crins.',
+      },
+      () => 0,
+    );
+    assert.match(v.id, /^g1-admin-[a-z0-9]+$/);
+    assert.equal(v.question.statut, 'brouillon');
+    assert.equal(v.question.nouvelle, true);
+    assert.deepEqual(v.question.bonne_reponse, [0]);
+    const vf = validerNouvelleQuestion({
+      galopId: 'cavalier-1', type: 'vrai_faux', domaine: 'soins_cheval', enonce: 'On monte par la gauche.', vrai: true,
+      explication: 'Vrai, par tradition et pour la sécurité.',
+    });
+    assert.deepEqual(vf.question.bonne_reponse, [0]);
+    assert.ok(validerNouvelleQuestion({ galopId: 'cavalier-1', type: 'ordre' }).erreur);
+    assert.ok(validerNouvelleQuestion({ galopId: 'cavalier-1', type: 'qcm', domaine: 'x' }).erreur);
   });
 });

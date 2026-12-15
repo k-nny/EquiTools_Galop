@@ -78,12 +78,14 @@ class ApiAbonnement {
     required int periode,
     required List<String> questions,
     bool examen = false,
+    bool chrono = false,
   }) async {
     final json = await _post('/api/quiz-commence', jeton, {
       'galopId': galopId,
       'periode': periode,
       'questions': questions,
       if (examen) 'examen': true,
+      if (chrono) 'chrono': true,
     });
     return (json['restants'] as num?)?.toInt();
   }

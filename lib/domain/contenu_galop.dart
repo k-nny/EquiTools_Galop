@@ -53,6 +53,47 @@ class ContenuGalop {
     );
   }
 
+  /// Corrections et questions ajoutées en ligne par l'administration
+  /// (corrections_contenu/{galopId}). [corrections] : identifiant → champs
+  /// corrigés (« enonce », « choix », « explication ») ; une entrée qui porte
+  /// « nouvelle: true » est une question complète ajoutée (brouillon tant
+  /// qu'elle n'est pas publiée dans l'onglet Relecture). Toute entrée
+  /// illisible est ignorée.
+  ContenuGalop avecCorrections(Map<String, Map<String, dynamic>> corrections) {
+    if (corrections.isEmpty) return this;
+    final existantes = {for (final q in questions) q.id};
+    final ajoutees = <Question>[];
+    for (final e in corrections.entries) {
+      if (e.value['nouvelle'] != true || existantes.contains(e.key)) continue;
+      try {
+        final q = Question.fromJson({...e.value, 'id': e.key}, galopId: galop.id);
+        q.valider();
+        ajoutees.add(q);
+      } catch (_) {
+        // Question ajoutée illisible : ignorée.
+      }
+    }
+    return ContenuGalop(
+      galop: galop,
+      versionProgramme: versionProgramme,
+      questions: [
+        for (final q in questions)
+          if (corrections[q.id] case final c? when c['nouvelle'] != true)
+            q.corrigee(
+              enonce: c['enonce'] is String ? c['enonce'] as String : null,
+              choix: c['choix'] is List && (c['choix'] as List).every((x) => x is String)
+                  ? List<String>.from(c['choix'] as List)
+                  : null,
+              explication: c['explication'] is String ? c['explication'] as String : null,
+            )
+          else
+            q,
+        ...ajoutees,
+      ],
+      fiches: fiches,
+    );
+  }
+
   Fiche? ficheParId(String id) {
     for (final f in fiches) {
       if (f.id == id) return f;

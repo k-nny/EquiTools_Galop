@@ -713,7 +713,9 @@
         0
       ],
       "explication": "Il apporte au poulain ses défenses immunitaires.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-reproduction",
+      "fiche_auto": true
     },
     {
       "id": "g6-hongre",
@@ -843,7 +845,9 @@
         0
       ],
       "explication": "Les dents de joue broient par un mouvement latéral de la mâchoire.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-dents",
+      "fiche_auto": true
     },
     {
       "id": "g6-dents-loup",
@@ -862,7 +866,9 @@
         0
       ],
       "explication": "Inconstantes, juste devant les molaires du haut, elles peuvent gêner le mors.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-dents",
+      "fiche_auto": true
     },
     {
       "id": "g6-pousse-dents",
@@ -881,7 +887,9 @@
         0
       ],
       "explication": "Elles poussent toute la vie et s'usent en mâchant ; l'usure irrégulière crée des pointes.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-dents",
+      "fiche_auto": true
     },
     {
       "id": "g6-table-forme",
@@ -900,7 +908,9 @@
         0
       ],
       "explication": "C'est l'un des repères pour estimer l'âge d'un cheval adulte.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-dents",
+      "fiche_auto": true
     },
     {
       "id": "g6-gourme",
@@ -919,7 +929,9 @@
         0
       ],
       "explication": "Maladie bactérienne très contagieuse : fièvre, jetage épais, ganglions qui abcèdent.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-maladies",
+      "fiche_auto": true
     },
     {
       "id": "g6-asthme",
@@ -938,7 +950,9 @@
         0
       ],
       "explication": "Il n'est pas contagieux ; on limite les poussières.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-maladies",
+      "fiche_auto": true
     },
     {
       "id": "g6-double-soufflet",
@@ -957,7 +971,9 @@
         0
       ],
       "explication": "On parle de « double soufflet » : le cheval force pour vider ses poumons.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-respiration",
+      "fiche_auto": true
     },
     {
       "id": "g6-quarantaine",
@@ -976,7 +992,9 @@
         0
       ],
       "explication": "La quarantaine évite d'introduire une maladie contagieuse.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-maladies",
+      "fiche_auto": true
     },
     {
       "id": "g6-dermite-prevention",
@@ -995,7 +1013,9 @@
         0
       ],
       "explication": "Les moucherons piquent surtout au lever et au coucher du soleil.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-maladies",
+      "fiche_auto": true
     },
     {
       "id": "g6-fourbure-pouls",
@@ -1014,7 +1034,9 @@
         0
       ],
       "explication": "Le « pouls digité » bat fort, et le pied est chaud.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-fourbure",
+      "fiche_auto": true
     },
     {
       "id": "g6-fourbure-sol",
@@ -1033,7 +1055,9 @@
         0
       ],
       "explication": "On ne force pas à marcher ; un sol mou soulage les pieds.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-fourbure",
+      "fiche_auto": true
     },
     {
       "id": "g6-cushing",
@@ -1052,7 +1076,9 @@
         0
       ],
       "explication": "Les troubles hormonaux et le surpoids sont des causes classiques de fourbure.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-fourbure",
+      "fiche_auto": true
     },
     {
       "id": "g6-flechisseurs",
@@ -1071,7 +1097,9 @@
         0
       ],
       "explication": "En dessous : le fléchisseur profond, puis le ligament suspenseur, contre l'os.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-tendons",
+      "fiche_auto": true
     },
     {
       "id": "g6-tendinite-arc",
@@ -1090,7 +1118,9 @@
         0
       ],
       "explication": "On parle de tendon « en arc » : chaleur, gonflement, douleur.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-tendons",
+      "fiche_auto": true
     },
     {
       "id": "g6-tendinite-duree",
@@ -1109,7 +1139,9 @@
         0
       ],
       "explication": "Repos puis reprise très progressive, contrôlée par échographie.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-tendons",
+      "fiche_auto": true
     },
     {
       "id": "g6-contre-galop-poids",
@@ -1128,7 +1160,9 @@
         0
       ],
       "explication": "On garde les aides du galop à gauche : poids et pli du côté du pied du galop.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-contre-galop",
+      "fiche_auto": true
     },
     {
       "id": "g6-contre-galop-erreur",
@@ -1147,7 +1181,9 @@
         0
       ],
       "explication": "On revient à des courbes plus larges et on garde les aides du pied du galop.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-contre-galop",
+      "fiche_auto": true
     },
     {
       "id": "g6-enrenement-court",
@@ -1166,7 +1202,9 @@
         0
       ],
       "explication": "Un enrênement ne doit jamais contraindre : on le règle plus long.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-enrenements",
+      "fiche_auto": true
     },
     {
       "id": "g6-martingale",
@@ -1185,7 +1223,8 @@
         0
       ],
       "explication": "Elle limite la hauteur de la tête, surtout à l'obstacle.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-enrenements"
     },
     {
       "id": "g6-detente-pas",
@@ -1204,7 +1243,9 @@
         0
       ],
       "explication": "Les muscles et les tendons se réchauffent avant de demander plus.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-detente",
+      "fiche_auto": true
     },
     {
       "id": "g6-detente-tendu",
@@ -1223,7 +1264,9 @@
         0
       ],
       "explication": "Il doit se concentrer sur autre chose que sa peur ; courir l'excite davantage.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-detente",
+      "fiche_auto": true
     },
     {
       "id": "g6-detente-signes",
@@ -1242,7 +1285,9 @@
         0
       ],
       "explication": "Souffler, mâcher, étirer l'encolure : signes de décontraction.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-detente",
+      "fiche_auto": true
     },
     {
       "id": "g6-trace-vertical",
@@ -1261,7 +1306,9 @@
         0
       ],
       "explication": "Le vertical demande un abord précis et équilibré.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-trace",
+      "fiche_auto": true
     },
     {
       "id": "g6-ligne-courbe",
@@ -1280,7 +1327,9 @@
         0
       ],
       "explication": "Le cavalier choisit son nombre de foulées en choisissant l'arrondi.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-trace",
+      "fiche_auto": true
     },
     {
       "id": "g6-cross-etriers",
@@ -1299,7 +1348,9 @@
         0
       ],
       "explication": "Une position plus courte permet de rester en équilibre au galop entre les obstacles.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-cross",
+      "fiche_auto": true
     },
     {
       "id": "g6-gue",
@@ -1318,7 +1369,9 @@
         0
       ],
       "explication": "Le freinage de l'eau projette le cavalier vers l'avant s'il est trop penché.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-cross",
+      "fiche_auto": true
     },
     {
       "id": "g6-cross-chute",
@@ -1337,7 +1390,9 @@
         0
       ],
       "explication": "La sécurité prime : on ne remonte pas sans avis médical.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-cross",
+      "fiche_auto": true
     },
     {
       "id": "g6-trotteur",
@@ -1356,7 +1411,9 @@
         0
       ],
       "explication": "Après les courses, il devient souvent un bon cheval de loisir.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-races",
+      "fiche_auto": true
     },
     {
       "id": "g6-camargue",
@@ -1375,7 +1432,9 @@
         0
       ],
       "explication": "Rustique, il vit en semi-liberté dans les marais et travaille le bétail.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-races",
+      "fiche_auto": true
     },
     {
       "id": "g6-merens",
@@ -1394,7 +1453,9 @@
         0
       ],
       "explication": "Rustique et sûr, il est apprécié en randonnée.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-races",
+      "fiche_auto": true
     },
     {
       "id": "g6-studbook",
@@ -1413,7 +1474,9 @@
         0
       ],
       "explication": "Il fixe les règles d'inscription des chevaux dans la race.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-races",
+      "fiche_auto": true
     },
     {
       "id": "g6-chaleurs",
@@ -1432,7 +1495,9 @@
         0
       ],
       "explication": "Les jours longs déclenchent le cycle, qui revient environ toutes les trois semaines.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-reproduction",
+      "fiche_auto": true
     },
     {
       "id": "g6-yearling",
@@ -1451,7 +1516,9 @@
         0
       ],
       "explication": "On l'utilise surtout dans les ventes de jeunes chevaux.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-reproduction",
+      "fiche_auto": true
     },
     {
       "id": "g6-anniversaire",
@@ -1470,7 +1537,9 @@
         0
       ],
       "explication": "Tous les chevaux prennent un an au 1er janvier, quel que soit leur mois de naissance.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-reproduction",
+      "fiche_auto": true
     },
     {
       "id": "g6-3f",
@@ -1489,7 +1558,9 @@
         0
       ],
       "explication": "En anglais : Friends, Forage, Freedom. Congénères, fourrage à volonté, liberté de mouvement.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-bien-etre",
+      "fiche_auto": true
     },
     {
       "id": "g6-defense-douleur",
@@ -1508,7 +1579,8 @@
         0
       ],
       "explication": "Avant de parler de caractère, on cherche une douleur : dos, selle, ulcères.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-defenses"
     },
     {
       "id": "g6-une-objectif",
@@ -1527,7 +1599,9 @@
         0
       ],
       "explication": "Un objectif clair permet de progresser et de finir sur une réussite.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-entrainement",
+      "fiche_auto": true
     },
     {
       "id": "g6-hanche-dedans",
@@ -1546,7 +1620,9 @@
         0
       ],
       "explication": "Le cheval est incurvé dans le sens du déplacement, épaules sur la piste.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-deplacements",
+      "fiche_auto": true
     },
     {
       "id": "g6-respire-bouche",
@@ -1565,7 +1641,9 @@
         0
       ],
       "explication": "Son voile du palais ferme le passage : il respire uniquement par le nez.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-respiration",
+      "fiche_auto": true
     },
     {
       "id": "g6-rate",
@@ -1584,7 +1662,9 @@
         0
       ],
       "explication": "Le sang transporte alors plus d'oxygène.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-respiration",
+      "fiche_auto": true
     },
     {
       "id": "g6-cornage",
@@ -1603,7 +1683,9 @@
         0
       ],
       "explication": "C'est un trouble du larynx, à signaler au vétérinaire.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-respiration",
+      "fiche_auto": true
     },
     {
       "id": "g6-sensibilisation",
@@ -1622,7 +1704,9 @@
         0
       ],
       "explication": "L'inverse de l'habituation : il devient plus réactif. On reprend très progressivement.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-apprentissage",
+      "fiche_auto": true
     },
     {
       "id": "g6-negatif-sens",
@@ -1641,7 +1725,9 @@
         0
       ],
       "explication": "On retire la pression dès la bonne réponse : c'est ce retrait qui renforce.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-apprentissage",
+      "fiche_auto": true
     },
     {
       "id": "g6-reculer-assiette",
@@ -1660,7 +1746,9 @@
         0
       ],
       "explication": "Un dos libéré permet au cheval de reculer par diagonaux.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-reculer",
+      "fiche_auto": true
     },
     {
       "id": "g6-crampons-box",
@@ -1679,7 +1767,9 @@
         0
       ],
       "explication": "Gardés au box ou au pré, ils blessent le cheval et fatiguent ses articulations.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-ferrure",
+      "fiche_auto": true
     },
     {
       "id": "g6-pincons",
@@ -1698,7 +1788,9 @@
         0
       ],
       "explication": "Ils empêchent le fer de glisser sur le pied.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g6-fiche-ferrure",
+      "fiche_auto": true
     },
     {
       "id": "g6-teigne-homme",
@@ -1709,7 +1801,9 @@
         0
       ],
       "explication": "Vrai. On porte des gants et on utilise du matériel individuel.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-maladies",
+      "fiche_auto": true
     },
     {
       "id": "g6-combinaison-refus",
@@ -1720,7 +1814,9 @@
         1
       ],
       "explication": "Faux. On recommence la combinaison entièrement, depuis le premier élément.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-combinaisons",
+      "fiche_auto": true
     },
     {
       "id": "g6-hongre-reproducteur",
@@ -1731,7 +1827,9 @@
         1
       ],
       "explication": "Faux. Un hongre est un mâle castré ; le reproducteur est l'étalon.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g6-fiche-reproduction",
+      "fiche_auto": true
     },
     {
       "id": "g6-seance-ordre",
@@ -1746,7 +1844,281 @@
         "Retour au calme au pas"
       ],
       "explication": "On finit toujours sur une réussite, puis au pas.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g6-fiche-entrainement",
+      "fiche_auto": true
+    },
+    {
+      "id": "g6-pelham-renes",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Sur un pelham utilisé avec deux paires de rênes, la rêne fixée en bas de la branche…",
+      "choix": [
+        "agit par levier, comme une rêne de bride",
+        "agit comme un filet simple",
+        "ne sert qu'à attacher le cheval",
+        "remplace la gourmette",
+        "agit seulement sur la muserolle",
+        "n'a aucun effet si la gourmette est mise"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "En haut, la rêne de filet agit sur les commissures ; en bas, la rêne de bride fait levier sur la nuque et la barbe, par la gourmette.",
+      "difficulte": 3,
+      "fiche": "g6-fiche-enrenements",
+      "fiche_auto": true
+    },
+    {
+      "id": "g6-hackamore",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Un hackamore est…",
+      "choix": [
+        "une embouchure sans mors, qui agit sur le chanfrein et la barbe",
+        "un filet à double brisure, avec une olive au centre",
+        "un mors en caoutchouc souple pour jeunes chevaux",
+        "une muserolle croisée qui empêche d'ouvrir la bouche",
+        "un enrênement utilisé seulement pour le travail en longe",
+        "un filet à aiguilles avec une gourmette ajoutée"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Sans rien dans la bouche, il agit par levier sur le nez et la barbe : il peut être sévère dans des mains dures.",
+      "difficulte": 3,
+      "fiche": "g6-fiche-enrenements",
+      "fiche_auto": true
+    },
+    {
+      "id": "g6-combinaison-distance",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Dans un double « à une foulée » pour chevaux, la distance entre deux verticaux est souvent d'environ…",
+      "choix": [
+        "7,50 à 8 m",
+        "3,50 m",
+        "5 m",
+        "11 m",
+        "14 m",
+        "18 m"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Réception (environ 2 m) + une foulée (environ 3,50 m) + battue (environ 2 m) : 7,50 à 8 m. Vers un oxer, la distance se raccourcit un peu.",
+      "difficulte": 3,
+      "fiche": "g6-fiche-combinaisons",
+      "fiche_auto": true
+    },
+    {
+      "id": "g6-oxer-vertical-distance",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pour un double vertical-oxer, par rapport à vertical-vertical, la distance est en général…",
+      "choix": [
+        "un peu plus courte",
+        "un peu plus longue",
+        "exactement la même",
+        "doublée",
+        "divisée par deux",
+        "sans importance"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Sur l'oxer, le cheval saute plus près de la barre et retombe plus loin : on raccourcit un peu la distance avant l'oxer.",
+      "difficulte": 3,
+      "fiche": "g6-fiche-combinaisons",
+      "fiche_auto": true
+    },
+    {
+      "id": "g6-tendons-flechisseurs-role",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Le tendon fléchisseur superficiel est surtout sollicité…",
+      "choix": [
+        "à la réception des sauts et aux allures rapides",
+        "quand le cheval mange son foin, tête en bas",
+        "au pas sur un terrain mou, et seulement là",
+        "quand le cheval reste au repos dans son box",
+        "au moment de reculer, sur quelques pas",
+        "pendant le pansage, quand on lève les pieds"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "À la réception et au galop rapide, le boulet descend très bas : ce tendon s'étire au maximum, d'où les tendinites.",
+      "difficulte": 3,
+      "fiche": "g6-fiche-tendons",
+      "fiche_auto": true
+    },
+    {
+      "id": "g6-muscles-fatigue",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Après un effort intense, pour aider les muscles à récupérer, on…",
+      "choix": [
+        "marche le cheval jusqu'à ce qu'il soit calme et sec",
+        "le met au box tout de suite, sans le marcher",
+        "lui donne aussitôt un grand seau d'eau glacée",
+        "le fait trotter encore longtemps",
+        "lui sert un gros repas de grain",
+        "l'attache sans couverture en plein vent"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le pas de retour au calme fait baisser le cœur et la respiration et évacue les déchets de l'effort.",
+      "difficulte": 2,
+      "fiche": "g6-fiche-respiration",
+      "fiche_auto": true
+    },
+    {
+      "id": "g6-sch-parcours-efforts",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Combien d’efforts compte ce parcours ?",
+      "choix": [
+        "12",
+        "9",
+        "10",
+        "11",
+        "13",
+        "14"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "9 numéros, dont un triple (4a, 4b, 4c) et un double (8a, 8b) : 7 + 3 + 2 = 12 efforts.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "parcours-2"
+      },
+      "fiche": "g6-fiche-combinaisons"
+    },
+    {
+      "id": "g6-sch-parcours-refus-4b",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Ton cheval refuse au 4b. Que ressautes-tu ?",
+      "choix": [
+        "Toute la combinaison, depuis le 4a",
+        "Seulement le 4b, là où il a refusé",
+        "Le 4b puis le 4c, sans le 4a",
+        "Rien : on continue au 5 directement",
+        "Le 4c seulement, pour finir le triple",
+        "Le 3, puis toute la combinaison"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Après un refus dans une combinaison, on reprend la combinaison entière : 4a, 4b, 4c.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "parcours-2"
+      },
+      "fiche": "g6-fiche-combinaisons"
+    },
+    {
+      "id": "g6-sch-parcours-sens-5",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Dans quel sens se saute l’obstacle 5 ?",
+      "choix": [
+        "Vers le bas du schéma",
+        "Vers le haut du schéma",
+        "Vers la gauche du schéma",
+        "Vers la droite du schéma",
+        "Dans un sens ou dans l’autre",
+        "En diagonale vers le haut"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Au 5, le drapeau rouge est à gauche du schéma. Un cavalier qui va vers le bas du schéma a sa droite du côté gauche du schéma : il voit bien le rouge à droite.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "parcours-2"
+      },
+      "fiche": "g6-fiche-combinaisons"
+    },
+    {
+      "id": "g6-sch-parcours-depart",
+      "domaine": "pratique_a_cheval",
+      "type": "zone",
+      "difficulte": 2,
+      "enonce": "Sur ce parcours, touche la ligne de départ.",
+      "choix": [
+        "Ligne de départ",
+        "Ligne d’arrivée"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le départ se trouve avant le 1 (en bas à droite) ; l’arrivée, après le dernier obstacle (le 9).",
+      "illustration": {
+        "schema": "parcours-2"
+      },
+      "zones": [
+        [
+          0.9,
+          0.8026,
+          0.09
+        ],
+        [
+          0.72,
+          0.3158,
+          0.09
+        ]
+      ],
+      "fiche": "g6-fiche-combinaisons"
+    },
+    {
+      "id": "g6-sch-mors-pelham",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Quel est ce mors ?",
+      "choix": [
+        "Pelham",
+        "Filet à simple brisure",
+        "Filet à double brisure",
+        "Filet à aiguilles",
+        "Mors Baucher",
+        "Hackamore"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le pelham a des branches, une gourmette et deux paires d’anneaux : rênes de filet en haut, rênes de bride en bas, sur un seul canon.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "mors-pelham"
+      },
+      "fiche": "g6-fiche-enrenements"
+    },
+    {
+      "id": "g6-sch-photo-cross",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette photo, dans quelle discipline le couple est-il engagé ?",
+      "choix": [
+        "Le cross (concours complet)",
+        "Le saut d’obstacles en carrière",
+        "Le dressage",
+        "L’endurance",
+        "Le TREC, en maîtrise des allures",
+        "Le hunter"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Obstacle fixe en bois, terrain naturel en extérieur : c’est un parcours de cross, l’une des trois épreuves du concours complet.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "photo-cross"
+      },
+      "fiche": "g6-fiche-cross"
     }
   ],
   "fiches": [
@@ -1811,14 +2183,14 @@
       "domaine": "pratique_a_cheval",
       "titre": "Le cross",
       "rang": 9,
-      "contenu": "Le **cross** se court **en terrain varié**, sur des **obstacles fixes** : troncs, haies, **fossés**, **talus**, **gués**, **contre-bas** (descentes). Il fait partie du **concours complet**. Il demande un cheval **franc**, **en avant** et **bien préparé**, et un cavalier **équilibré** et **lucide**, car les obstacles ne tombent pas.\n\n## La position\n- Une **position d'équilibre plus courte**, les **étriers raccourcis** (deux à quatre trous de plus que sur le plat).\n- Le cavalier reste **au-dessus de son cheval**, le buste moins incliné qu'au CSO, **prêt à se redresser** à tout moment.\n- Les **jambes** sont **fermes**, le **talon bas**, le **genou** souple : la jambe est la base de sécurité.\n- Les **rênes** se **laissent glisser** dans les mains si le cheval a besoin de son encolure (descente, sauts en contre-bas).\n\n## Les abords\n- **Montée** (talus, montée de terrain) : on **garde l'impulsion** et on **se penche avec le mouvement**, les mains en avant.\n- **Avant une descente** : on **régule l'allure** (on ralentit), on **se redresse**, on **garde les jambes et le contact**. Le cheval doit descendre droit, en regardant où il pose les pieds.\n- **Fossé** : on **regarde loin devant, au-delà du fossé**, **jamais au fond** ; on garde les jambes : le cheval hésite souvent devant un trou.\n- **Gué** (entrée dans l'eau) : on **entre au trot** ou au **galop calme**, le cheval doit pouvoir **regarder** l'eau ; on se redresse à l'entrée car l'eau freine brusquement.\n- **Obstacles étroits** (« coins », « flûtes ») : précision de la trajectoire et jambes pour éviter la dérobade.\n\n## La vitesse\nOn adapte la **vitesse** au **terrain**, à la **météo** (sol glissant, dur), au **type d'obstacle** et à la **forme** du cheval. Au cross, on galope en équilibre entre les obstacles, et on **régule** plusieurs foulées avant chaque difficulté. Il y a un temps idéal à respecter.\n\n## La sécurité\n- **Gilet de protection obligatoire**, **en plus du casque** aux normes, attaché.\n- Un **cheval bien préparé** physiquement : le cross est un effort intense.\n- **Reconnaître** le parcours à pied, avec les **options** (chemins plus longs mais plus faciles).\n- En cas de **chute**, le cavalier ne remonte pas sans l'avis du service médical.\n- On ne force pas un cheval qui refuse plusieurs fois : on se pose des questions sur sa préparation.\n\n> - Avant une descente : réguler, se redresser, garder jambes et contact.\n> - Fossé : regarder loin devant, au-delà.\n> - Gilet de protection obligatoire en plus du casque."
+      "contenu": "Le **cross** se court **en terrain varié**, sur des **obstacles fixes** : troncs, haies, **fossés**, **talus**, **gués**, **contre-bas** (descentes). Il fait partie du **concours complet**. Il demande un cheval **franc**, **en avant** et **bien préparé**, et un cavalier **équilibré** et **lucide**, car les obstacles ne tombent pas.\n\n## La position\n- Une **position d'équilibre plus courte**, les **étriers raccourcis** (deux à quatre trous de plus que sur le plat).\n- Le cavalier reste **au-dessus de son cheval**, le buste moins incliné qu'au CSO, **prêt à se redresser** à tout moment.\n- Les **jambes** sont **fermes**, le **talon bas**, le **genou** souple : la jambe est la base de sécurité.\n- Les **rênes** se **laissent glisser** dans les mains si le cheval a besoin de son encolure (descente, sauts en contre-bas).\n\n## Les abords\n- **Montée** (talus, montée de terrain) : on **garde l'impulsion** et on **se penche avec le mouvement**, les mains en avant.\n- **Avant une descente** : on **régule l'allure** (on ralentit), on **se redresse**, on **garde les jambes et le contact**. Le cheval doit descendre droit, en regardant où il pose les pieds.\n- **Fossé** : on **regarde loin devant, au-delà du fossé**, **jamais au fond** ; on garde les jambes : le cheval hésite souvent devant un trou.\n- **Gué** (entrée dans l'eau) : on **entre au trot** ou au **galop calme**, le cheval doit pouvoir **regarder** l'eau ; on se redresse à l'entrée car l'eau freine brusquement.\n- **Obstacles étroits** (« coins », « flûtes ») : précision de la trajectoire et jambes pour éviter la dérobade.\n\n[[photo:cross|Un obstacle de cross : buste redressé, regard loin devant.]]\n\n## La vitesse\nOn adapte la **vitesse** au **terrain**, à la **météo** (sol glissant, dur), au **type d'obstacle** et à la **forme** du cheval. Au cross, on galope en équilibre entre les obstacles, et on **régule** plusieurs foulées avant chaque difficulté. Il y a un temps idéal à respecter.\n\n## La sécurité\n- **Gilet de protection obligatoire**, **en plus du casque** aux normes, attaché.\n- Un **cheval bien préparé** physiquement : le cross est un effort intense.\n- **Reconnaître** le parcours à pied, avec les **options** (chemins plus longs mais plus faciles).\n- En cas de **chute**, le cavalier ne remonte pas sans l'avis du service médical.\n- On ne force pas un cheval qui refuse plusieurs fois : on se pose des questions sur sa préparation.\n\n> - Avant une descente : réguler, se redresser, garder jambes et contact.\n> - Fossé : regarder loin devant, au-delà.\n> - Gilet de protection obligatoire en plus du casque."
     },
     {
       "id": "g6-fiche-races",
       "domaine": "connaissances_generales",
       "titre": "Les races de chevaux et de poneys",
       "rang": 10,
-      "contenu": "Il existe des **centaines de races** de chevaux et de poneys dans le monde. Au Galop 6, on connaît les **principales races françaises** et celles que l'on rencontre souvent en club et en compétition, avec leurs **aptitudes**.\n\n## Les chevaux de sport et de course\n- **Selle Français** (SF) : **cheval de sport français**, issu du croisement de juments normandes et de Pur-sang. Il **brille notamment en saut d'obstacles** (nombreux champions olympiques) et en complet.\n- **Pur-sang** (anglais) : **cheval de course au galop**, rapide, sensible, fin. Il a amélioré de nombreuses races de sport.\n- **Trotteur Français** : **cheval de course au trot** (monté ou attelé). Reconverti après les courses, il devient souvent un bon cheval de loisir.\n- **Anglo-arabe** : issu du **croisement du Pur-sang et de l'Arabe**, **endurant**, vif, bon en complet et en endurance. Race du sud-ouest de la France.\n- **Arabe** (pur-sang arabe) : **race ancienne**, petite, à la tête concave, **endurante**, **très utilisée en endurance**.\n- Les races étrangères de sport : **KWPN** (Pays-Bas), **Holsteiner**, **Hanovrien**, **BWP** (Belgique)… souvent appelées « warmbloods ».\n\n## Les races ibériques et baroques\n**Lusitanien** (Portugal), **Pure Race Espagnole** (PRE, Espagne), **Frison** (Pays-Bas) : chevaux aux allures relevées, prisés pour le **dressage**, le **spectacle** et l'équitation de tradition.\n\n## Les races françaises rustiques\n- **Camargue** : cheval gris, rustique, vit en semi-liberté dans les marais, utilisé pour le travail du bétail (les manades).\n- **Mérens** : petit cheval noir des Pyrénées, rustique, bon en randonnée.\n- **Henson**, **Auxois**, **Landais**…\n\n## Les races françaises de trait\n**Percheron**, **Comtois**, **Breton**, **Boulonnais**, **Ardennais**, **Trait du Nord**, **Auxois**, **Cob normand**, **Poitevin mulassier** : **chevaux lourds**, puissants et calmes, utilisés autrefois aux champs, aujourd'hui en attelage, débardage, travail en ville et loisir.\n\n## Les poneys\n**Shetland** (très petit, robuste), **Welsh** (élégant), **Connemara** (bon sauteur), **Poney Français de Selle** (sport), **New Forest**, **Haflinger** (alezan à crins clairs, polyvalent), **Fjord** (isabelle à crinière bicolore)…\n\n## L'IFCE et les stud-books\nChaque race a un **stud-book** (livre généalogique) qui fixe ses règles. Le document d'identification indique la race.\n\n> - Selle Français : cheval de sport, champion de saut d'obstacles.\n> - Anglo-arabe : Pur-sang × Arabe.\n> - Percheron, Comtois, Breton, Boulonnais : races françaises de trait.\n> - Camargue et Mérens : chevaux rustiques."
+      "contenu": "Il existe des **centaines de races** de chevaux et de poneys dans le monde. Au Galop 6, on connaît les **principales races françaises** et celles que l'on rencontre souvent en club et en compétition, avec leurs **aptitudes**.\n\n## Les chevaux de sport et de course\n- **Selle Français** (SF) : **cheval de sport français**, issu du croisement de juments normandes et de Pur-sang. Il **brille notamment en saut d'obstacles** (nombreux champions olympiques) et en complet.\n- **Pur-sang** (anglais) : **cheval de course au galop**, rapide, sensible, fin. Il a amélioré de nombreuses races de sport.\n- **Trotteur Français** : **cheval de course au trot** (monté ou attelé). Reconverti après les courses, il devient souvent un bon cheval de loisir.\n- **Anglo-arabe** : issu du **croisement du Pur-sang et de l'Arabe**, **endurant**, vif, bon en complet et en endurance. Race du sud-ouest de la France.\n- **Arabe** (pur-sang arabe) : **race ancienne**, petite, à la tête concave, **endurante**, **très utilisée en endurance**.\n- Les races étrangères de sport : **KWPN** (Pays-Bas), **Holsteiner**, **Hanovrien**, **BWP** (Belgique)… souvent appelées « warmbloods ».\n\n[[photo:race-selle-francais|Un Selle Français, cheval de sport français.]]\n\n## Les races ibériques et baroques\n**Lusitanien** (Portugal), **Pure Race Espagnole** (PRE, Espagne), **Frison** (Pays-Bas) : chevaux aux allures relevées, prisés pour le **dressage**, le **spectacle** et l'équitation de tradition.\n\n## Les races françaises rustiques\n- **Camargue** : cheval gris, rustique, vit en semi-liberté dans les marais, utilisé pour le travail du bétail (les manades).\n- **Mérens** : petit cheval noir des Pyrénées, rustique, bon en randonnée.\n- **Henson**, **Auxois**, **Landais**…\n\n## Les races françaises de trait\n**Percheron**, **Comtois**, **Breton**, **Boulonnais**, **Ardennais**, **Trait du Nord**, **Auxois**, **Cob normand**, **Poitevin mulassier** : **chevaux lourds**, puissants et calmes, utilisés autrefois aux champs, aujourd'hui en attelage, débardage, travail en ville et loisir.\n\n## Les poneys\n**Shetland** (très petit, robuste), **Welsh** (élégant), **Connemara** (bon sauteur), **Poney Français de Selle** (sport), **New Forest**, **Haflinger** (alezan à crins clairs, polyvalent), **Fjord** (isabelle à crinière bicolore)…\n\n## L'IFCE et les stud-books\nChaque race a un **stud-book** (livre généalogique) qui fixe ses règles. Le document d'identification indique la race.\n\n> - Selle Français : cheval de sport, champion de saut d'obstacles.\n> - Anglo-arabe : Pur-sang × Arabe.\n> - Percheron, Comtois, Breton, Boulonnais : races françaises de trait.\n> - Camargue et Mérens : chevaux rustiques."
     },
     {
       "id": "g6-fiche-reproduction",
@@ -1874,7 +2246,7 @@
       "domaine": "pratique_a_cheval",
       "titre": "Les combinaisons d'obstacles",
       "rang": 18,
-      "contenu": "Une **combinaison** regroupe **deux** (**double**) ou **trois** (**triple**) obstacles **très proches**, séparés d'**une ou deux foulées**. Elle teste l'**équilibre**, l'**impulsion** et la **précision** du couple : une erreur au premier élément se répercute sur les suivants.\n\n## Les règles\n- Les éléments portent le **même numéro**, suivi de **A, B et C** (par exemple 7A, 7B, 7C).\n- **Un refus ou une dérobade** dans la combinaison **oblige à la recommencer entièrement**, depuis le premier élément, selon le règlement.\n- Les éléments sont comptés comme des **efforts** séparés pour les fautes (barre tombée).\n- Les distances sont calculées pour une **foulée normale** du galop de parcours ; le cavalier doit **arriver avec le bon galop**, ni trop court, ni trop long.\n\n## Bien les aborder\n- **Un galop actif et équilibré dès l'abord du premier élément** : il est trop tard pour corriger dans la combinaison.\n- **Arriver droit et au centre** : les **erreurs se cumulent** dans la ligne (un abord de travers devient de plus en plus de travers).\n- **Garder le regard au loin**, **vers le dernier élément**.\n- **Rester discret entre les éléments**, **jambes au contact**, le buste qui accompagne sans se jeter.\n- Aborder un premier élément **vertical** avec un galop plus équilibré ; un **oxer** en entrée demande un peu plus d'impulsion.\n\n## Les distances types (cheval)\n- Environ **7 à 8 m** pour **une foulée**.\n- **10 à 11 m** pour **deux foulées**.\n- À **adapter** selon la **hauteur**, le **type d'obstacle** (vertical ou oxer : on raccourcit un peu entre deux verticaux, on allonge un peu vers un oxer) et le **niveau** de l'épreuve.\n- Pour les poneys, les distances sont plus courtes et dépendent de leur catégorie.\n\n[[schema:distances|Une foulée, deux foulées : les distances types.]]\n\n## À l'entraînement\nOn travaille d'abord avec des **barres au sol** et des **petits obstacles**, en **gymnastique**, à des distances confortables, puis on monte progressivement.\n\n> - Double ou triple, éléments A, B, C, à une ou deux foulées.\n> - Refus dans une combinaison : on la recommence entièrement.\n> - Une foulée : 7 à 8 m ; deux foulées : 10 à 11 m."
+      "contenu": "Une **combinaison** regroupe **deux** (**double**) ou **trois** (**triple**) obstacles **très proches**, séparés d'**une ou deux foulées**. Elle teste l'**équilibre**, l'**impulsion** et la **précision** du couple : une erreur au premier élément se répercute sur les suivants.\n\n## Les règles\n- Les éléments portent le **même numéro**, suivi de **A, B et C** (par exemple 7A, 7B, 7C).\n- **Un refus ou une dérobade** dans la combinaison **oblige à la recommencer entièrement**, depuis le premier élément, selon le règlement.\n- Les éléments sont comptés comme des **efforts** séparés pour les fautes (barre tombée).\n- Les distances sont calculées pour une **foulée normale** du galop de parcours ; le cavalier doit **arriver avec le bon galop**, ni trop court, ni trop long.\n\n[[schema:parcours-2|Un parcours avec un triple (4a, 4b, 4c) et un double (8a, 8b).]]\n\n## Bien les aborder\n- **Un galop actif et équilibré dès l'abord du premier élément** : il est trop tard pour corriger dans la combinaison.\n- **Arriver droit et au centre** : les **erreurs se cumulent** dans la ligne (un abord de travers devient de plus en plus de travers).\n- **Garder le regard au loin**, **vers le dernier élément**.\n- **Rester discret entre les éléments**, **jambes au contact**, le buste qui accompagne sans se jeter.\n- Aborder un premier élément **vertical** avec un galop plus équilibré ; un **oxer** en entrée demande un peu plus d'impulsion.\n\n## Les distances types (cheval)\n- Environ **7 à 8 m** pour **une foulée**.\n- **10 à 11 m** pour **deux foulées**.\n- À **adapter** selon la **hauteur**, le **type d'obstacle** (vertical ou oxer : on raccourcit un peu entre deux verticaux, on allonge un peu vers un oxer) et le **niveau** de l'épreuve.\n- Pour les poneys, les distances sont plus courtes et dépendent de leur catégorie.\n\n[[schema:distances|Une foulée, deux foulées : les distances types.]]\n\n## À l'entraînement\nOn travaille d'abord avec des **barres au sol** et des **petits obstacles**, en **gymnastique**, à des distances confortables, puis on monte progressivement.\n\n> - Double ou triple, éléments A, B, C, à une ou deux foulées.\n> - Refus dans une combinaison : on la recommence entièrement.\n> - Une foulée : 7 à 8 m ; deux foulées : 10 à 11 m."
     },
     {
       "id": "g6-fiche-ferrure",

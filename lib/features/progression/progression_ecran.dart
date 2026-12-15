@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../design/theme.dart';
 import '../../domain/serie.dart';
+import '../../widgets/badges_widgets.dart';
 import '../../domain/galop.dart';
 import '../../domain/progression.dart';
 import '../../state/providers.dart';
@@ -40,6 +41,10 @@ class ProgressionEcran extends ConsumerWidget {
                 Expanded(child: _Chiffre(valeur: '$lues/${fiches.length}', libelle: 'fiches lues', icone: Icons.menu_book_outlined)),
               ],
             ),
+            const SizedBox(height: 24),
+            Text('Badges', style: textes.titleLarge),
+            const SizedBox(height: 10),
+            const GrilleBadges(),
             const SizedBox(height: 24),
             Text('Réussite par domaine', style: textes.titleLarge),
             const SizedBox(height: 12),

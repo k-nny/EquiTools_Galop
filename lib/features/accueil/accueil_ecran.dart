@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../design/palette.dart';
 import '../../design/theme.dart';
+import '../../domain/defi_chrono.dart';
 import '../../domain/examen.dart';
 import '../../domain/programme.dart';
 import '../../domain/serie.dart';
@@ -17,6 +18,9 @@ import '../../domain/quota.dart';
 import '../../domain/repetition.dart';
 import '../../domain/session_quiz.dart';
 import '../../state/providers.dart';
+import '../../widgets/badges_widgets.dart';
+import '../cartes/cartes_ecran.dart';
+import '../defi/defi_chrono_ecran.dart';
 import '../fiches/fiches_ecran.dart';
 import '../lexique/lexique_ecran.dart';
 import '../recherche/recherche_ecran.dart';
@@ -35,7 +39,8 @@ class AccueilEcran extends ConsumerWidget {
     final contenu = ref.watch(contenuProvider(galop));
     final offre = ref.watch(offreProvider);
 
-    return Scaffold(
+    return GuetteurBadges(
+      child: Scaffold(
       appBar: AppBar(
         titleSpacing: 12,
         title: Row(
@@ -106,6 +111,14 @@ class AccueilEcran extends ConsumerWidget {
             icon: const Icon(Icons.translate),
             label: const Text('Lexique équestre'),
           ),
+          const SizedBox(height: 10),
+          OutlinedButton.icon(
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const CartesEcran()),
+            ),
+            icon: const Icon(Icons.style_outlined),
+            label: const Text('Cartes de révision'),
+          ),
           const SizedBox(height: 32),
           if (inclureBrouillons)
             const _Bandeau(
@@ -118,6 +131,7 @@ class AccueilEcran extends ConsumerWidget {
             style: Theme.of(context).textTheme.bodySmall,
           ),
         ],
+      ),
       ),
     );
   }
@@ -247,6 +261,16 @@ class _PanneauGalop extends ConsumerWidget {
                       ? 'Tous les domaines du programme, corrigé à la fin. Il compte comme un quiz du mois.'
                       : 'Medium et Premium : un examen blanc de ${ExamenBlanc.taille} questions, corrigé à la fin.',
                   style: textes.bodySmall,
+                ),
+                const SizedBox(height: 10),
+                OutlinedButton.icon(
+                  onPressed: peutLancer
+                      ? () => Navigator.of(context).push(MaterialPageRoute<void>(
+                            builder: (_) => DefiChronoEcran(galopId: galopId, questions: DefiChrono.tirer(questions)),
+                          ))
+                      : null,
+                  icon: const Icon(Icons.timer_outlined),
+                  label: Text('Défi chrono (${DefiChrono.taille} questions)'),
                 ),
               ],
               if (reprise == null && profil != null && !peutLancer) ...[

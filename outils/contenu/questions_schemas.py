@@ -296,7 +296,7 @@ def generer():
     # Photos sous licence libre (assets/photos/, crédits affichés dans l'app).
     photos = json.loads((RACINE / 'assets' / 'photos' / 'credits.json').read_text(encoding='utf-8')) \
         if (RACINE / 'assets' / 'photos' / 'credits.json').exists() else {}
-    for robe, niveau in [('alezan', 1), ('bai', 1), ('noir', 1), ('gris', 1), ('isabelle', 2), ('palomino', 2)]:
+    for robe, niveau in [('alezan', 1), ('bai', 1), ('noir', 1), ('gris', 1), ('isabelle', 2), ('palomino', 2), ('pie-alezan', 2)]:
         if f'photo-robe-{robe}' not in photos:
             continue
         nom, expl = ROBES[robe]
@@ -379,10 +379,126 @@ def generer():
     return par_galop
 
 
+def questions_v12():
+    """Parcours vus de dessus, mors, ordres sur schéma."""
+    q = {n: [] for n in range(1, 8)}
+    cc, pac = 'connaissance_cheval', 'pratique_a_cheval'
+
+    # Parcours 1 (Galop 4)
+    p1 = 'g4-fiche-parcours'
+    q[4].append({
+        'id': 'g4-sch-parcours-arrivee', 'domaine': pac, 'type': 'zone', 'difficulte': 2,
+        'enonce': 'Sur ce parcours, touche la ligne d’arrivée.',
+        'choix': ['Ligne de départ', 'Ligne d’arrivée'], 'bonne_reponse': [1],
+        'explication': 'La ligne d’arrivée se franchit après le dernier obstacle (ici le 7) ; la ligne de départ, avant le 1. '
+                       'Toutes deux sont marquées par un drapeau rouge et un drapeau blanc.',
+        'illustration': {'schema': 'parcours-1'},
+        'zones': [repere('parcours-1', 'depart') + [0.09], repere('parcours-1', 'arrivee') + [0.09]], 'fiche': p1,
+    })
+    q[4].append(qcm_image('g4-sch-parcours-efforts', pac, 3, 'parcours-1',
+                          'Combien d’efforts (sauts) compte ce parcours ?', '8',
+                          ['7', '9', '6', '10', '5'],
+                          'Il y a 7 numéros, mais le 5 est un double (5a et 5b) : chaque élément d’une combinaison compte comme un effort. 6 + 2 = 8.', p1))
+    q[4].append(qcm_image('g4-sch-parcours-sens-6', pac, 3, 'parcours-1',
+                          'Dans quel sens se saute l’obstacle 6 ?', 'Vers le haut et la droite du schéma',
+                          ['Vers le bas et la gauche du schéma', 'Vers le haut et la gauche du schéma',
+                           'Vers le bas et la droite du schéma', 'Dans un sens ou dans l’autre, au choix', 'Vers la gauche du schéma'],
+                          'Le drapeau rouge est toujours à droite du cavalier, le blanc à gauche. Au 6, le rouge est en bas à droite : '
+                          'on saute donc vers le haut et la droite.', p1))
+    q[4].append(qcm_image('g4-sch-parcours-triple-barre', pac, 2, 'parcours-1',
+                          'Sur ce parcours, quel obstacle est une triple barre ?', 'Le 7',
+                          ['Le 2', 'Le 4', 'Le 5b', 'Le 3', 'Le 6'],
+                          'Vu de dessus, chaque trait est un plan de barres : le 7 en a trois (triple barre). Le 2, le 4 et le 5b en ont deux : ce sont des oxers.', p1))
+    q[4].append(qcm_image('g4-sch-parcours-drapeau', pac, 2, 'parcours-1-legende',
+                          'En abordant un obstacle, où doit se trouver le drapeau rouge ?', 'À ta droite',
+                          ['À ta gauche', 'Devant toi, au milieu', 'Sur le plan de barres le plus haut', 'Côté sortie de piste', 'Côté juges'],
+                          'Rouge à droite, blanc à gauche : c’est ainsi qu’on sait dans quel sens sauter un obstacle, et quand on passe les lignes de départ et d’arrivée.', p1))
+
+    # Parcours 2 (Galop 6)
+    p2 = 'g6-fiche-combinaisons'
+    q[6].append(qcm_image('g6-sch-parcours-efforts', pac, 3, 'parcours-2',
+                          'Combien d’efforts compte ce parcours ?', '12',
+                          ['9', '10', '11', '13', '14'],
+                          '9 numéros, dont un triple (4a, 4b, 4c) et un double (8a, 8b) : 7 + 3 + 2 = 12 efforts.', p2))
+    q[6].append(qcm_image('g6-sch-parcours-refus-4b', pac, 3, 'parcours-2',
+                          'Ton cheval refuse au 4b. Que ressautes-tu ?', 'Toute la combinaison, depuis le 4a',
+                          ['Seulement le 4b, là où il a refusé', 'Le 4b puis le 4c, sans le 4a', 'Rien : on continue au 5 directement', 'Le 4c seulement, pour finir le triple', 'Le 3, puis toute la combinaison'],
+                          'Après un refus dans une combinaison, on reprend la combinaison entière : 4a, 4b, 4c.', p2))
+    q[6].append(qcm_image('g6-sch-parcours-sens-5', pac, 2, 'parcours-2',
+                          'Dans quel sens se saute l’obstacle 5 ?', 'Vers le bas du schéma',
+                          ['Vers le haut du schéma', 'Vers la gauche du schéma', 'Vers la droite du schéma', 'Dans un sens ou dans l’autre', 'En diagonale vers le haut'],
+                          'Au 5, le drapeau rouge est à gauche du schéma. Un cavalier qui va vers le bas du schéma a sa droite du côté gauche du schéma : il voit bien le rouge à droite.', p2))
+    q[6].append({
+        'id': 'g6-sch-parcours-depart', 'domaine': pac, 'type': 'zone', 'difficulte': 2,
+        'enonce': 'Sur ce parcours, touche la ligne de départ.',
+        'choix': ['Ligne de départ', 'Ligne d’arrivée'], 'bonne_reponse': [0],
+        'explication': 'Le départ se trouve avant le 1 (en bas à droite) ; l’arrivée, après le dernier obstacle (le 9).',
+        'illustration': {'schema': 'parcours-2'},
+        'zones': [repere('parcours-2', 'depart') + [0.09], repere('parcours-2', 'arrivee') + [0.09]], 'fiche': p2,
+    })
+
+    # Mors
+    noms_mors = ['Filet à simple brisure', 'Filet à double brisure', 'Filet à aiguilles', 'Mors Baucher', 'Pelham', 'Mors de bride']
+    infos = {
+        'mors-filet-simple': (0, 5, 'g5-fiche-mors', 'Deux anneaux libres et un canon brisé en son milieu : le filet le plus courant, sans effet de levier.'),
+        'mors-filet-double': (1, 5, 'g5-fiche-mors', 'Le canon est brisé deux fois, avec une petite pièce au centre : il épouse mieux la langue et pince moins.'),
+        'mors-filet-aiguilles': (2, 5, 'g5-fiche-mors', 'Les aiguilles de chaque côté empêchent le mors de glisser dans la bouche et aident à tourner : utile pour les jeunes chevaux.'),
+        'mors-baucher': (3, 5, 'g5-fiche-mors', 'Le Baucher a un petit anneau au-dessus du canon pour le montant : le mors est stable dans la bouche.'),
+        'mors-pelham': (4, 6, 'g6-fiche-enrenements', 'Le pelham a des branches, une gourmette et deux paires d’anneaux : rênes de filet en haut, rênes de bride en bas, sur un seul canon.'),
+        'mors-bride': (5, 7, 'g7-fiche-bride', 'Branches, gourmette et liberté de langue au milieu du canon : c’est le mors de bride, utilisé avec un filet de bride.'),
+    }
+    for schema, (i, niveau, fiche, expl) in infos.items():
+        leurres = [n for n in noms_mors if n != noms_mors[i]][:4] + ['Hackamore']
+        q[niveau].append(qcm_image(f'g{niveau}-sch-{schema}', 'soins_cheval', 3 if niveau > 5 else 2, schema,
+                                   'Quel est ce mors ?', noms_mors[i], leurres, expl, fiche))
+
+    # Photos : race, obstacle
+    photos = json.loads((RACINE / 'assets' / 'photos' / 'credits.json').read_text(encoding='utf-8'))
+    if 'photo-cso-vertical' in photos:
+        q[3].append(qcm_image('g3-sch-photo-vertical', pac, 2, 'photo-cso-vertical',
+                              'D’après cette photo, quel type d’obstacle le cheval saute-t-il ?', 'Un vertical',
+                              ['Un oxer carré', 'Une triple barre', 'Une croix', 'Un oxer montant', 'Une rivière'],
+                              'Les barres sont les unes au-dessus des autres, dans un seul plan : c’est un vertical, sans largeur.',
+                              'g3-fiche-obstacles'))
+    if 'photo-cross' in photos:
+        q[6].append(qcm_image('g6-sch-photo-cross', pac, 2, 'photo-cross',
+                              'Sur cette photo, dans quelle discipline le couple est-il engagé ?', 'Le cross (concours complet)',
+                              ['Le saut d’obstacles en carrière', 'Le dressage', 'L’endurance', 'Le TREC, en maîtrise des allures', 'Le hunter'],
+                              'Obstacle fixe en bois, terrain naturel en extérieur : c’est un parcours de cross, l’une des trois épreuves du concours complet.',
+                              'g6-fiche-cross'))
+
+    # Ordres sur schéma
+    def ordre(id_, niveau, domaine, schema, enonce, etapes, expl, fiche, difficulte=2):
+        q[niveau].append({'id': id_, 'domaine': domaine, 'type': 'ordre', 'enonce': enonce, 'choix': etapes,
+                          'explication': expl, 'difficulte': difficulte, 'illustration': {'schema': schema}, 'fiche': fiche})
+
+    ordre('g1-sch-ordre-dessus', 1, cc, 'cheval', 'Remets dans l’ordre, de la tête vers la queue, le dessus du cheval.',
+          ['Toupet', 'Encolure', 'Garrot', 'Dos', 'Croupe', 'Queue'],
+          'Du toupet entre les oreilles, on suit l’encolure jusqu’au garrot, puis le dos (sous la selle), la croupe et la queue.', 'g1-fiche-corps', 1)
+    ordre('g3-sch-ordre-anterieur', 3, cc, 'cheval', 'Remets dans l’ordre, de haut en bas, les parties de l’antérieur.',
+          ['Épaule', 'Avant-bras', 'Genou', 'Canon', 'Boulet', 'Paturon'],
+          'Sous l’épaule, l’avant-bras descend jusqu’au genou ; puis le canon, le boulet, le paturon et le sabot.', 'g3-fiche-avant-main', 3)
+    ordre('g3-sch-ordre-posterieur', 3, cc, 'cheval', 'Remets dans l’ordre, de haut en bas, les parties du postérieur.',
+          ['Hanche', 'Cuisse', 'Jambe', 'Jarret', 'Canon', 'Boulet'],
+          'Sous la hanche, la cuisse puis la jambe mènent au jarret ; plus bas, le canon et le boulet, comme à l’antérieur.', 'g3-fiche-arriere-main', 3)
+    ordre('g3-sch-ordre-dessus', 3, cc, 'cheval', 'Remets dans l’ordre, de la tête vers la queue, le dessus du cheval.',
+          ['Nuque', 'Encolure', 'Garrot', 'Dos', 'Rein', 'Croupe'],
+          'Le rein, partie la plus fragile du dessus, se trouve entre le dos et la croupe.', 'g3-fiche-arriere-main', 2)
+    ordre('g2-sch-ordre-filet', 2, 'soins_cheval', 'filet', 'Remets dans l’ordre, de haut en bas, les pièces du filet.',
+          ['Têtière', 'Frontal', 'Muserolle', 'Mors'],
+          'La têtière passe sur la nuque, le frontal sur le front ; la muserolle entoure le nez au-dessus du mors.', 'g2-fiche-filet', 2)
+    ordre('g3-sch-ordre-pied', 3, 'soins_cheval', 'pied-dessous', 'Pied vu de dessous : remets dans l’ordre, de l’extérieur vers le centre.',
+          ['Paroi', 'Ligne blanche', 'Sole', 'Fourchette'],
+          'La paroi entoure le pied ; la ligne blanche la joint à la sole ; la fourchette est au centre, vers les talons.', 'g3-fiche-pied', 3)
+    return q
+
+
 def main():
     random.seed(7)
     total = 0
+    supplement = questions_v12()
     for niveau, questions in generer().items():
+        questions = questions + supplement[niveau]
         chemin = CONTENU / f'galop{niveau}.json'
         donnees = json.loads(chemin.read_text(encoding='utf-8'))
         ids_fiches = {f['id'] for f in donnees['fiches']}
@@ -393,6 +509,8 @@ def main():
             assert len(set(q['choix'])) == len(q['choix']), (q['id'], q['choix'])
             if q['type'] == 'qcm':
                 assert len(q['choix']) >= 6, q['id']
+            if q['type'] == 'ordre':
+                assert 'bonne_reponse' not in q and len(q['choix']) >= 3, q['id']
         donnees['questions'] = gardees + questions
         chemin.write_text(json.dumps(donnees, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         total += len(questions)
@@ -400,5 +518,39 @@ def main():
     print(f'{total} questions illustrées au total')
 
 
+def ecrire_cartes():
+    """Cartes de révision « parties » (assets/contenu/cartes_parties.json) :
+    un repère sur un schéma au recto, son nom et son explication au verso."""
+    jeux = [
+        ('cheval', ZONES_G1, 1, 'g1-fiche-corps'),
+        ('cheval', [z for z in ZONES_G3 if z not in ZONES_G1] + ['paturon_anterieur'], 3, None),
+        ('pied-dessous', ZONES_PIED, 3, 'g3-fiche-pied'),
+        ('selle', ZONES_SELLE + ['etriviere'], 2, 'g2-fiche-selle'),
+        ('filet', ZONES_FILET + ['frontal'], 2, 'g2-fiche-filet'),
+    ]
+    cartes = []
+    for schema, noms, galop, fiche in jeux:
+        for nom in noms:
+            if nom not in EXPLICATIONS:
+                continue
+            x, y = repere(schema, nom)
+            avant = {'nuque', 'chanfrein', 'ganache', 'garrot', 'poitrail', 'epaule', 'coude', 'avant_bras', 'genou',
+                     'canon_anterieur', 'boulet_anterieur', 'paturon_anterieur', 'passage_de_sangle'}
+            cartes.append({
+                'id': f'part:{schema}:{nom}',
+                'recto': 'Comment s’appelle la partie marquée ?',
+                'verso': NOMS[nom][1] if nom not in ('canon_anterieur', 'boulet_anterieur', 'canon_posterieur')
+                else NOMS[nom][0][3:].capitalize(),
+                'explication': EXPLICATIONS[nom],
+                'galop': galop,
+                'schema': schema,
+                'repere': [x, y],
+                'fiche': fiche or ('g3-fiche-avant-main' if nom in avant else 'g3-fiche-arriere-main'),
+            })
+    (CONTENU / 'cartes_parties.json').write_text(json.dumps({'cartes': cartes}, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    print(f'{len(cartes)} cartes « parties »')
+
+
 if __name__ == '__main__':
     main()
+    ecrire_cartes()

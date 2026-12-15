@@ -37,7 +37,7 @@ def appeler(url, essais=5):
     demande de ralentir (429 ou « too busy »)."""
     global _dernier
     for i in range(essais):
-        attente = 1.2 - (time.time() - _dernier)
+        attente = 3.0 - (time.time() - _dernier)
         if attente > 0:
             time.sleep(attente)
         _dernier = time.time()
@@ -46,7 +46,7 @@ def appeler(url, essais=5):
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code in (429, 503) and i < essais - 1:
-                time.sleep(4 * (i + 1))
+                time.sleep(15 * (i + 1))
                 continue
             raise
     raise RuntimeError('Commons ne répond pas')
@@ -107,7 +107,7 @@ def telecharger(titre, nom, largeur=1000, qualite=80):
     PHOTOS.mkdir(parents=True, exist_ok=True)
     img.save(PHOTOS / f'{nom}.jpg', quality=qualite, optimize=True, progressive=True)
     credits = json.loads(CREDITS.read_text(encoding='utf-8')) if CREDITS.exists() else {}
-    auteur = re.sub(r'\s+', ' ', info['auteur'])[:120]
+    auteur = re.sub(r'\s*\([^)]*\)', '', re.sub(r'\s+', ' ', info['auteur'])).strip()[:120]
     credits[nom] = {
         'auteur': auteur,
         'licence': info['licence'],

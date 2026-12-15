@@ -1,3 +1,5 @@
+import '../domain/cartes.dart';
+import '../domain/defi_chrono.dart';
 import '../domain/domaine.dart';
 import '../domain/progression.dart';
 import '../domain/quota.dart';
@@ -54,6 +56,12 @@ class DonneesLocales {
     this.dateExamen,
     this.theme = ThemeChoisi.systeme,
     this.tailleTexte = 1.0,
+    this.recordsChrono = const {},
+    this.cartes = const {},
+    this.badgesVus = const {},
+    this.accueilVu = false,
+    this.rappelActif = false,
+    this.rappelHeure = 18,
   });
 
   static const versionFormat = 1;
@@ -89,6 +97,22 @@ class DonneesLocales {
   /// Facteur de taille du texte (1 : taille normale).
   final double tailleTexte;
 
+  /// Meilleur défi chrono par Galop (identifiant du Galop).
+  final Map<String, RecordChrono> recordsChrono;
+
+  /// État des cartes de révision (flashcards), par identifiant de carte.
+  final Map<String, EtatCarte> cartes;
+
+  /// Badges déjà montrés (codes).
+  final Set<String> badgesVus;
+
+  /// Présentation de l'app déjà vue au premier lancement.
+  final bool accueilVu;
+
+  /// Rappel quotidien de révision (notification) et son heure.
+  final bool rappelActif;
+  final int rappelHeure;
+
   DonneesLocales copyWith({
     int? galopVise,
     TrancheAge? trancheAge,
@@ -102,6 +126,12 @@ class DonneesLocales {
     bool effacerDateExamen = false,
     ThemeChoisi? theme,
     double? tailleTexte,
+    Map<String, RecordChrono>? recordsChrono,
+    Map<String, EtatCarte>? cartes,
+    Set<String>? badgesVus,
+    bool? accueilVu,
+    bool? rappelActif,
+    int? rappelHeure,
   }) {
     final toutes = reponses ?? this.reponses;
     return DonneesLocales(
@@ -116,6 +146,12 @@ class DonneesLocales {
       dateExamen: effacerDateExamen ? null : (dateExamen ?? this.dateExamen),
       theme: theme ?? this.theme,
       tailleTexte: (tailleTexte ?? this.tailleTexte).clamp(tailleTexteMin, tailleTexteMax).toDouble(),
+      recordsChrono: recordsChrono ?? this.recordsChrono,
+      cartes: cartes ?? this.cartes,
+      badgesVus: badgesVus ?? this.badgesVus,
+      accueilVu: accueilVu ?? this.accueilVu,
+      rappelActif: rappelActif ?? this.rappelActif,
+      rappelHeure: (rappelHeure ?? this.rappelHeure).clamp(0, 23).toInt(),
     );
   }
 
@@ -158,6 +194,12 @@ class DonneesLocales {
         'date_examen': dateExamen?.toIso8601String(),
         'theme': theme.code,
         'taille_texte': tailleTexte,
+        'records_chrono': {for (final e in recordsChrono.entries) e.key: e.value.toJson()},
+        'cartes': {for (final e in cartes.entries) e.key: e.value.toJson()},
+        'badges_vus': badgesVus.toList(),
+        'accueil_vu': accueilVu,
+        'rappel_actif': rappelActif,
+        'rappel_heure': rappelHeure,
       };
 
   /// Lève une exception si le JSON est illisible : l'appelant repart
@@ -207,6 +249,21 @@ class DonneesLocales {
       dateExamen: DateTime.tryParse((json['date_examen'] as String?) ?? ''),
       theme: ThemeChoisi.depuisCode(json['theme']),
       tailleTexte: ((json['taille_texte'] as num?)?.toDouble() ?? 1.0).clamp(tailleTexteMin, tailleTexteMax).toDouble(),
+      recordsChrono: {
+        if (json['records_chrono'] is Map)
+          for (final e in (json['records_chrono'] as Map).entries)
+            if (RecordChrono.depuisJson(e.value) != null) '${e.key}': RecordChrono.depuisJson(e.value)!,
+      },
+      cartes: {
+        if (json['cartes'] is Map)
+          for (final e in (json['cartes'] as Map).entries)
+            if (EtatCarte.depuisJson(e.value) != null) '${e.key}': EtatCarte.depuisJson(e.value)!,
+      },
+      badgesVus: _ensemble(json['badges_vus']),
+      // Anciennes données : l'élève connaît déjà l'app, on ne lui remontre pas l'accueil.
+      accueilVu: json['accueil_vu'] == true || (!json.containsKey('accueil_vu') && json.containsKey('quiz')),
+      rappelActif: json['rappel_actif'] == true,
+      rappelHeure: ((json['rappel_heure'] as num?)?.toInt() ?? 18).clamp(0, 23).toInt(),
     );
   }
 

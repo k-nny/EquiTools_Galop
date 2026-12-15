@@ -60,6 +60,13 @@ service cloud.firestore {
       allow write: if false;
     }
 
+    // Corrections et questions ajoutées en ligne par l'administration (un
+    // document par Galop) : lues par l'app, écrites seulement par le serveur.
+    match /corrections_contenu/{galopId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
     // Statistiques anonymes des questions (stats_questions) : serveur seulement.
 
     // Tout le reste est fermé.

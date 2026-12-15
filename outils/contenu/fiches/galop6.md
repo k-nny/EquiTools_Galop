@@ -260,6 +260,8 @@ Le **cross** se court **en terrain varié**, sur des **obstacles fixes** : tronc
 - **Gué** (entrée dans l'eau) : on **entre au trot** ou au **galop calme**, le cheval doit pouvoir **regarder** l'eau ; on se redresse à l'entrée car l'eau freine brusquement.
 - **Obstacles étroits** (« coins », « flûtes ») : précision de la trajectoire et jambes pour éviter la dérobade.
 
+[[photo:cross|Un obstacle de cross : buste redressé, regard loin devant.]]
+
 ## La vitesse
 On adapte la **vitesse** au **terrain**, à la **météo** (sol glissant, dur), au **type d'obstacle** et à la **forme** du cheval. Au cross, on galope en équilibre entre les obstacles, et on **régule** plusieurs foulées avant chaque difficulté. Il y a un temps idéal à respecter.
 
@@ -284,6 +286,8 @@ Il existe des **centaines de races** de chevaux et de poneys dans le monde. Au G
 - **Anglo-arabe** : issu du **croisement du Pur-sang et de l'Arabe**, **endurant**, vif, bon en complet et en endurance. Race du sud-ouest de la France.
 - **Arabe** (pur-sang arabe) : **race ancienne**, petite, à la tête concave, **endurante**, **très utilisée en endurance**.
 - Les races étrangères de sport : **KWPN** (Pays-Bas), **Holsteiner**, **Hanovrien**, **BWP** (Belgique)… souvent appelées « warmbloods ».
+
+[[photo:race-selle-francais|Un Selle Français, cheval de sport français.]]
 
 ## Les races ibériques et baroques
 **Lusitanien** (Portugal), **Pure Race Espagnole** (PRE, Espagne), **Frison** (Pays-Bas) : chevaux aux allures relevées, prisés pour le **dressage**, le **spectacle** et l'équitation de tradition.
@@ -531,6 +535,8 @@ Une **combinaison** regroupe **deux** (**double**) ou **trois** (**triple**) obs
 - **Un refus ou une dérobade** dans la combinaison **oblige à la recommencer entièrement**, depuis le premier élément, selon le règlement.
 - Les éléments sont comptés comme des **efforts** séparés pour les fautes (barre tombée).
 - Les distances sont calculées pour une **foulée normale** du galop de parcours ; le cavalier doit **arriver avec le bon galop**, ni trop court, ni trop long.
+
+[[schema:parcours-2|Un parcours avec un triple (4a, 4b, 4c) et un double (8a, 8b).]]
 
 ## Bien les aborder
 - **Un galop actif et équilibré dès l'abord du premier élément** : il est trop tard pour corriger dans la combinaison.

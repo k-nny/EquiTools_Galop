@@ -816,7 +816,9 @@
         0
       ],
       "explication": "C'est le devant de la tête, sous le front, jusqu'aux naseaux.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-avant-main",
+      "fiche_auto": true
     },
     {
       "id": "g3-coude",
@@ -835,7 +837,9 @@
         0
       ],
       "explication": "Le coude est près du passage de sangle : une sangle trop en avant le blesse.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-arriere-main",
+      "fiche_auto": true
     },
     {
       "id": "g3-genou-equivalent",
@@ -854,7 +858,9 @@
         0
       ],
       "explication": "Le grasset, avec sa rotule, correspond à notre genou. Le « genou » du cheval, à l'antérieur, correspond à notre poignet.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-arriere-main",
+      "fiche_auto": true
     },
     {
       "id": "g3-ordre-posterieur",
@@ -873,7 +879,9 @@
         0
       ],
       "explication": "Cuisse, jambe, jarret, canon, boulet, paturon, couronne, sabot.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-arriere-main",
+      "fiche_auto": true
     },
     {
       "id": "g3-rein-fragile",
@@ -892,7 +900,9 @@
         0
       ],
       "explication": "Les vertèbres lombaires ne portent pas de côtes : un cavalier assis trop en arrière y fait mal.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-arriere-main",
+      "fiche_auto": true
     },
     {
       "id": "g3-couronne-pousse",
@@ -911,7 +921,9 @@
         0
       ],
       "explication": "La paroi pousse depuis la couronne : une blessure à la couronne peut laisser une marque sur tout le sabot.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-pied",
+      "fiche_auto": true
     },
     {
       "id": "g3-renouvellement",
@@ -930,7 +942,9 @@
         0
       ],
       "explication": "Elle pousse d'environ un centimètre par mois ; il faut donc près d'un an pour qu'elle descende de la couronne jusqu'au sol.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-pied",
+      "fiche_auto": true
     },
     {
       "id": "g3-fourchette-role",
@@ -949,7 +963,9 @@
         0
       ],
       "explication": "Elle sert d'amortisseur et de pompe à sang.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-pied",
+      "fiche_auto": true
     },
     {
       "id": "g3-clou-piqure",
@@ -968,7 +984,9 @@
         0
       ],
       "explication": "C'est une « piqûre » : le clou touche la partie sensible et le cheval boite.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-pied",
+      "fiche_auto": true
     },
     {
       "id": "g3-muqueuses",
@@ -987,7 +1005,9 @@
         0
       ],
       "explication": "Des muqueuses pâles, très rouges, jaunes ou violacées sont des signes d'alerte.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-sante",
+      "fiche_auto": true
     },
     {
       "id": "g3-pli-peau",
@@ -1006,7 +1026,9 @@
         0
       ],
       "explication": "Une peau souple reprend tout de suite sa place ; un pli qui reste montre un manque d'eau.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-sante",
+      "fiche_auto": true
     },
     {
       "id": "g3-pouls-ou",
@@ -1025,7 +1047,9 @@
         0
       ],
       "explication": "L'artère faciale passe sous la ganache ; on la sent rouler sous les doigts.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-sante",
+      "fiche_auto": true
     },
     {
       "id": "g3-respiration-compter",
@@ -1044,7 +1068,9 @@
         0
       ],
       "explication": "Une inspiration et une expiration font un mouvement de flanc.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-sante",
+      "fiche_auto": true
     },
     {
       "id": "g3-couteau-chaleur",
@@ -1063,7 +1089,9 @@
         0
       ],
       "explication": "L'eau tiède restée sur la peau garde la chaleur : on l'enlève pour que le cheval refroidisse.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-apres-travail",
+      "fiche_auto": true
     },
     {
       "id": "g3-foin-qualite",
@@ -1082,7 +1110,9 @@
         0
       ],
       "explication": "La poussière et les moisissures font tousser ; un foin chaud a fermenté.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-alimentation",
+      "fiche_auto": true
     },
     {
       "id": "g3-foin-quantite",
@@ -1101,7 +1131,9 @@
         0
       ],
       "explication": "Au moins 1,5 kg de foin pour 100 kg de poids : environ 7 à 8 kg pour 500 kg.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-alimentation",
+      "fiche_auto": true
     },
     {
       "id": "g3-estomac-taille",
@@ -1120,7 +1152,9 @@
         0
       ],
       "explication": "Petit et qui se vide vite : d'où les repas fractionnés. Il ne peut pas vomir.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-digestion",
+      "fiche_auto": true
     },
     {
       "id": "g3-cecum",
@@ -1139,7 +1173,9 @@
         0
       ],
       "explication": "Des micro-organismes du gros intestin fermentent les fibres et en tirent l'énergie.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-digestion",
+      "fiche_auto": true
     },
     {
       "id": "g3-crottins-frequence",
@@ -1158,7 +1194,9 @@
         0
       ],
       "explication": "Des crottins réguliers, bien formés, montrent un intestin qui fonctionne.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-crottins",
+      "fiche_auto": true
     },
     {
       "id": "g3-urine-trouble",
@@ -1177,7 +1215,9 @@
         0
       ],
       "explication": "Elle contient du calcium qui la trouble. Une urine très foncée ou rare, elle, se signale.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-crottins",
+      "fiche_auto": true
     },
     {
       "id": "g3-magasin",
@@ -1196,7 +1236,9 @@
         0
       ],
       "explication": "On dit qu'il « fait magasin » : souvent des pointes dentaires qui le gênent pour mâcher.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-crottins",
+      "fiche_auto": true
     },
     {
       "id": "g3-faux-pied",
@@ -1215,7 +1257,9 @@
         0
       ],
       "explication": "À main droite, il doit galoper à droite. Ici, il est à faux pied (sauf si le cavalier a demandé un contre-galop).",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-galop",
+      "fiche_auto": true
     },
     {
       "id": "g3-desuni",
@@ -1234,7 +1278,9 @@
         0
       ],
       "explication": "Le désuni est inconfortable et déséquilibré : on repasse au trot et on repart.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-galop",
+      "fiche_auto": true
     },
     {
       "id": "g3-voix-reprise",
@@ -1253,7 +1299,9 @@
         0
       ],
       "explication": "La voix est une aide naturelle, mais elle n'est pas autorisée en reprise de dressage.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-aides",
+      "fiche_auto": true
     },
     {
       "id": "g3-cravache-usage",
@@ -1272,7 +1320,9 @@
         0
       ],
       "explication": "Elle complète la jambe quand le cheval n'y répond pas, jamais pour punir.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-aides",
+      "fiche_auto": true
     },
     {
       "id": "g3-independance",
@@ -1291,7 +1341,9 @@
         0
       ],
       "explication": "Elle demande une bonne position : sinon, une action de main entraîne une action de jambe non voulue.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-aides",
+      "fiche_auto": true
     },
     {
       "id": "g3-jambe-exterieure",
@@ -1310,7 +1362,8 @@
         0
       ],
       "explication": "La jambe intérieure crée l'impulsion et l'incurvation ; l'extérieure contrôle les hanches.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-aides"
     },
     {
       "id": "g3-boucle-5m",
@@ -1329,7 +1382,9 @@
         0
       ],
       "explication": "On quitte la piste après K, on s'en écarte au plus en face de E, et on la reprend avant H.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-figures",
+      "fiche_auto": true
     },
     {
       "id": "g3-oxer-montant",
@@ -1348,7 +1403,9 @@
         0
       ],
       "explication": "La barre arrière plus haute suit la courbe du saut : le cheval voit et passe mieux.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-obstacles",
+      "fiche_auto": true
     },
     {
       "id": "g3-triple-barre",
@@ -1367,7 +1424,9 @@
         0
       ],
       "explication": "C'est un obstacle large qui demande beaucoup d'impulsion.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-obstacles",
+      "fiche_auto": true
     },
     {
       "id": "g3-cce-epreuves",
@@ -1386,7 +1445,9 @@
         0
       ],
       "explication": "Le même cheval enchaîne les trois tests ; c'est une discipline olympique.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-disciplines",
+      "fiche_auto": true
     },
     {
       "id": "g3-endurance",
@@ -1405,7 +1466,9 @@
         0
       ],
       "explication": "Le cheval doit récupérer vite : son pouls est contrôlé aux étapes.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-disciplines",
+      "fiche_auto": true
     },
     {
       "id": "g3-cadence-def",
@@ -1424,7 +1487,9 @@
         0
       ],
       "explication": "Le rythme est la succession des battues ; la cadence, sa régularité et son énergie.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-vocabulaire-travail",
+      "fiche_auto": true
     },
     {
       "id": "g3-impulsion-vitesse",
@@ -1443,7 +1508,9 @@
         0
       ],
       "explication": "L'impulsion vient des postérieurs ; la vitesse seule n'en est pas.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-vocabulaire-travail",
+      "fiche_auto": true
     },
     {
       "id": "g3-presenter-trot",
@@ -1462,7 +1529,9 @@
         0
       ],
       "explication": "Une tête qui hoche révèle une boiterie d'antérieur ; une longe tendue la cache.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-pied-a-terre",
+      "fiche_auto": true
     },
     {
       "id": "g3-barriere-ouverte",
@@ -1481,7 +1550,9 @@
         0
       ],
       "explication": "On laisse une barrière comme on l'a trouvée : ouverte, elle l'est peut-être pour un troupeau qui passe.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-groupe",
+      "fiche_auto": true
     },
     {
       "id": "g3-grasset-hanche",
@@ -1492,7 +1563,9 @@
         1
       ],
       "explication": "Faux. Cette pointe est la hanche. Le grasset est une articulation à l'avant de la cuisse, près du ventre.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-arriere-main",
+      "fiche_auto": true
     },
     {
       "id": "g3-coliques-vomir",
@@ -1503,7 +1576,9 @@
         0
       ],
       "explication": "Vrai. C'est pourquoi un estomac trop rempli de grain est dangereux.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-digestion",
+      "fiche_auto": true
     },
     {
       "id": "g3-trot-assis-genoux",
@@ -1514,7 +1589,9 @@
         1
       ],
       "explication": "Faux. Serrer les genoux fait rebondir. On laisse les jambes descendre et le bassin souple.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g3-fiche-trot-assis",
+      "fiche_auto": true
     },
     {
       "id": "g3-digestion-ordre",
@@ -1529,7 +1606,9 @@
         "Cæcum et côlon"
       ],
       "explication": "L'estomac est petit ; les fibres sont fermentées à la fin, dans le gros intestin.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-digestion",
+      "fiche_auto": true
     },
     {
       "id": "g3-saut-abord-ordre",
@@ -1544,7 +1623,9 @@
         "Revenir au pas et féliciter le cheval"
       ],
       "explication": "Le regard vers l'obstacle suivant dès la réception est la clé d'un bon enchaînement.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g3-fiche-enchainement",
+      "fiche_auto": true
     },
     {
       "id": "g3-sch-zone-ganache",
@@ -5010,6 +5091,107 @@
         "schema": "obstacle-triple-barre"
       },
       "fiche": "g3-fiche-obstacles"
+    },
+    {
+      "id": "g3-sch-photo-vertical",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "D’après cette photo, quel type d’obstacle le cheval saute-t-il ?",
+      "choix": [
+        "Un vertical",
+        "Un oxer carré",
+        "Une triple barre",
+        "Une croix",
+        "Un oxer montant",
+        "Une rivière"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les barres sont les unes au-dessus des autres, dans un seul plan : c’est un vertical, sans largeur.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "photo-cso-vertical"
+      },
+      "fiche": "g3-fiche-obstacles"
+    },
+    {
+      "id": "g3-sch-ordre-anterieur",
+      "domaine": "connaissance_cheval",
+      "type": "ordre",
+      "enonce": "Remets dans l’ordre, de haut en bas, les parties de l’antérieur.",
+      "choix": [
+        "Épaule",
+        "Avant-bras",
+        "Genou",
+        "Canon",
+        "Boulet",
+        "Paturon"
+      ],
+      "explication": "Sous l’épaule, l’avant-bras descend jusqu’au genou ; puis le canon, le boulet, le paturon et le sabot.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-sch-ordre-posterieur",
+      "domaine": "connaissance_cheval",
+      "type": "ordre",
+      "enonce": "Remets dans l’ordre, de haut en bas, les parties du postérieur.",
+      "choix": [
+        "Hanche",
+        "Cuisse",
+        "Jambe",
+        "Jarret",
+        "Canon",
+        "Boulet"
+      ],
+      "explication": "Sous la hanche, la cuisse puis la jambe mènent au jarret ; plus bas, le canon et le boulet, comme à l’antérieur.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-ordre-dessus",
+      "domaine": "connaissance_cheval",
+      "type": "ordre",
+      "enonce": "Remets dans l’ordre, de la tête vers la queue, le dessus du cheval.",
+      "choix": [
+        "Nuque",
+        "Encolure",
+        "Garrot",
+        "Dos",
+        "Rein",
+        "Croupe"
+      ],
+      "explication": "Le rein, partie la plus fragile du dessus, se trouve entre le dos et la croupe.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-sch-ordre-pied",
+      "domaine": "soins_cheval",
+      "type": "ordre",
+      "enonce": "Pied vu de dessous : remets dans l’ordre, de l’extérieur vers le centre.",
+      "choix": [
+        "Paroi",
+        "Ligne blanche",
+        "Sole",
+        "Fourchette"
+      ],
+      "explication": "La paroi entoure le pied ; la ligne blanche la joint à la sole ; la fourchette est au centre, vers les talons.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "pied-dessous"
+      },
+      "fiche": "g3-fiche-pied"
     }
   ],
   "fiches": [
@@ -5130,7 +5312,7 @@
       "domaine": "pratique_a_cheval",
       "titre": "Les types d'obstacles",
       "rang": 17,
-      "contenu": "Au Galop 3, on reconnaît les principaux **types d'obstacles** et on sait ce que chacun demande au cheval et au cavalier. On distingue les obstacles **droits** (un seul plan) et **larges** (plusieurs plans).\n\n## Les obstacles droits\n- **Le vertical** : des barres **l'une au-dessus de l'autre**, sur **un seul plan**. Il demande un **abord précis** et un cheval **équilibré**, qui monte bien. Il est souvent plus fautif qu'il n'en a l'air.\n- **La croix** (croisillon) : **deux barres croisées**, qui **guident le cheval vers le centre**. Idéale pour **débuter** et pour travailler la trajectoire.\n- **Le mur**, la **palanque** : des verticaux pleins, impressionnants pour un cheval inexpérimenté.\n\n[[schema:obstacles|Les principaux obstacles, de profil.]]\n\n## Les obstacles larges\n- **L'oxer** : **deux plans** de barres, l'un derrière l'autre. Il demande de l'**impulsion** et un saut en arc de cercle.\n  - **Oxer montant** : la barre arrière plus haute que l'avant. Plus **facile** : le cheval voit l'obstacle et son arrondi suit la forme.\n  - **Oxer carré** : les deux barres à la même hauteur. Plus difficile.\n- **La spa** ou le **triple barre** : **trois plans de hauteur croissante**. Il demande beaucoup d'impulsion.\n- **La rivière** : un bassin d'eau à franchir en largeur.\n\n## Les éléments d'un obstacle\n- **Barre de réglage au sol** : posée devant l'obstacle, elle aide le cheval à trouver sa **battue** (l'endroit où il décolle).\n- **Chandeliers** : les montants qui portent les barres.\n- **Taquets** (ou cuillères) : les supports des barres. Les taquets de sécurité, pour les barres arrière des oxers, se décrochent en cas de choc.\n- **Drapeaux** : **rouge à droite**, **blanc à gauche**. On passe entre les deux, le rouge à sa droite : cela indique le **sens** de franchissement.\n\n## Les combinaisons\n**Deux ou trois obstacles** séparés d'**une ou deux foulées**, numérotés **A, B, C** (par exemple 5A, 5B). En cas de **refus dans une combinaison**, on **recommence au premier élément**.\n\n> - Vertical : un plan ; oxer : deux plans ; triple barre : trois.\n> - Oxer montant : plus facile que l'oxer carré.\n> - Drapeau rouge à droite, blanc à gauche.\n> - Refus dans une combinaison : on recommence au premier élément."
+      "contenu": "Au Galop 3, on reconnaît les principaux **types d'obstacles** et on sait ce que chacun demande au cheval et au cavalier. On distingue les obstacles **droits** (un seul plan) et **larges** (plusieurs plans).\n\n## Les obstacles droits\n- **Le vertical** : des barres **l'une au-dessus de l'autre**, sur **un seul plan**. Il demande un **abord précis** et un cheval **équilibré**, qui monte bien. Il est souvent plus fautif qu'il n'en a l'air.\n- **La croix** (croisillon) : **deux barres croisées**, qui **guident le cheval vers le centre**. Idéale pour **débuter** et pour travailler la trajectoire.\n- **Le mur**, la **palanque** : des verticaux pleins, impressionnants pour un cheval inexpérimenté.\n\n[[schema:obstacles|Les principaux obstacles, de profil.]]\n\n[[photo:cso-vertical|Un vertical en concours de saut d’obstacles.]]\n\n## Les obstacles larges\n- **L'oxer** : **deux plans** de barres, l'un derrière l'autre. Il demande de l'**impulsion** et un saut en arc de cercle.\n  - **Oxer montant** : la barre arrière plus haute que l'avant. Plus **facile** : le cheval voit l'obstacle et son arrondi suit la forme.\n  - **Oxer carré** : les deux barres à la même hauteur. Plus difficile.\n- **La spa** ou le **triple barre** : **trois plans de hauteur croissante**. Il demande beaucoup d'impulsion.\n- **La rivière** : un bassin d'eau à franchir en largeur.\n\n## Les éléments d'un obstacle\n- **Barre de réglage au sol** : posée devant l'obstacle, elle aide le cheval à trouver sa **battue** (l'endroit où il décolle).\n- **Chandeliers** : les montants qui portent les barres.\n- **Taquets** (ou cuillères) : les supports des barres. Les taquets de sécurité, pour les barres arrière des oxers, se décrochent en cas de choc.\n- **Drapeaux** : **rouge à droite**, **blanc à gauche**. On passe entre les deux, le rouge à sa droite : cela indique le **sens** de franchissement.\n\n## Les combinaisons\n**Deux ou trois obstacles** séparés d'**une ou deux foulées**, numérotés **A, B, C** (par exemple 5A, 5B). En cas de **refus dans une combinaison**, on **recommence au premier élément**.\n\n> - Vertical : un plan ; oxer : deux plans ; triple barre : trois.\n> - Oxer montant : plus facile que l'oxer carré.\n> - Drapeau rouge à droite, blanc à gauche.\n> - Refus dans une combinaison : on recommence au premier élément."
     },
     {
       "id": "g3-fiche-disciplines",

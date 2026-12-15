@@ -119,3 +119,22 @@ List<Segment> segmentsGras(String texte) {
 
 /// Texte sans les marques de gras (recherche, longueur, accessibilité).
 String sansMarques(String texte) => segmentsGras(texte).map((s) => s.texte).join();
+
+/// Texte d'une fiche à lire à voix haute : sans les images, avec des
+/// pauses entre les blocs et la mention des encadrés.
+String texteALire(String titre, String contenu) {
+  final morceaux = <String>[titre];
+  for (final b in decouperFiche(contenu)) {
+    switch (b.type) {
+      case TypeBloc.schema || TypeBloc.carriere:
+        continue;
+      case TypeBloc.retenir:
+        morceaux.add('À retenir. ${sansMarques(b.lignes.join('. '))}');
+      case TypeBloc.securite:
+        morceaux.add('Sécurité. ${sansMarques(b.lignes.join('. '))}');
+      default:
+        morceaux.add(sansMarques(b.lignes.join('. ')));
+    }
+  }
+  return morceaux.join('.\n').replaceAll(RegExp(r'\.\s*\.'), '.');
+}

@@ -1,4 +1,22 @@
 {
+ "photo-cross": {
+  "auteur": "Voyager",
+  "licence": "Public domain",
+  "lien_licence": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Foxpitt2.jpg",
+  "fichier": "File:Foxpitt2.jpg",
+  "largeur": 900,
+  "hauteur": 419
+ },
+ "photo-cso-vertical": {
+  "auteur": "Eponimm",
+  "licence": "CC BY-SA 4.0",
+  "lien_licence": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Anciaume_Litsam02.JPG",
+  "fichier": "File:Anciaume Litsam02.JPG",
+  "largeur": 900,
+  "hauteur": 675
+ },
  "photo-filet": {
   "auteur": "Pitke",
   "licence": "CC BY-SA 3.0",
@@ -7,6 +25,15 @@
   "fichier": "File:143-o-Mirlakka-03.jpg",
   "largeur": 900,
   "hauteur": 600
+ },
+ "photo-race-selle-francais": {
+  "auteur": "Karlyne",
+  "licence": "Public domain",
+  "lien_licence": "",
+  "source": "https://commons.wikimedia.org/wiki/File:He012002_1.jpg",
+  "fichier": "File:He012002 1.jpg",
+  "largeur": 800,
+  "hauteur": 606
  },
  "photo-robe-alezan": {
   "auteur": "Acabashi",
@@ -27,7 +54,7 @@
   "hauteur": 1200
  },
  "photo-robe-gris": {
-  "auteur": "Sheba_Also 43,000 photos",
+  "auteur": "Sheba_Also",
   "licence": "CC BY-SA 2.0",
   "lien_licence": "https://creativecommons.org/licenses/by-sa/2.0",
   "source": "https://commons.wikimedia.org/wiki/File:A_beautiful_Grey_at_Brackenridge-1_(8852554330).jpg",
@@ -61,6 +88,15 @@
   "fichier": "File:126 0 Hillan Jarran 05.JPG",
   "largeur": 900,
   "hauteur": 637
+ },
+ "photo-robe-pie-alezan": {
+  "auteur": "inkknife_2000",
+  "licence": "CC BY-SA 2.0",
+  "lien_licence": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Shady_Grazin%27,_Cherry_Valley,_CA_3-13_(23524665799).jpg",
+  "fichier": "File:Shady Grazin', Cherry Valley, CA 3-13 (23524665799).jpg",
+  "largeur": 900,
+  "hauteur": 762
  },
  "photo-selle": {
   "auteur": "Roland zh",

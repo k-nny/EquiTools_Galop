@@ -265,7 +265,8 @@
         0
       ],
       "explication": "Le cheval est une proie : la fuite est son premier réflexe. C'est la base de toutes les règles de sécurité.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-troupeau"
     },
     {
       "id": "g1-vision",
@@ -353,7 +354,8 @@
         0
       ],
       "explication": "Antérieurs : membres de devant. Postérieurs : membres de derrière.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-corps"
     },
     {
       "id": "g1-crins",
@@ -372,7 +374,9 @@
         0
       ],
       "explication": "On démêle en partant du bas, en tenant les crins : un crin arraché met très longtemps à repousser.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-pansage",
+      "fiche_auto": true
     },
     {
       "id": "g1-approche",
@@ -644,7 +648,8 @@
         0
       ],
       "explication": "Doigts posés sur la boucle de l'étrivière, l'étrier doit arriver sous l'aisselle. On ajuste ensuite une fois en selle.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-monter"
     },
     {
       "id": "g1-monter-cote",
@@ -684,7 +689,8 @@
         0
       ],
       "explication": "Une sangle trop lâche fait tourner la selle quand on met le pied à l'étrier.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-monter"
     },
     {
       "id": "g1-avancer",
@@ -939,7 +945,8 @@
         0
       ],
       "explication": "Ses yeux sur les côtés lui donnent une vue très large, sauf juste derrière la croupe et juste devant et sous le nez.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-securite"
     },
     {
       "id": "g1-passer-derriere",
@@ -958,7 +965,9 @@
         0
       ],
       "explication": "Tout près et la main sur la croupe, un coup de pied pousse au lieu de frapper. Sinon, on passe très loin, hors de portée.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-securite",
+      "fiche_auto": true
     },
     {
       "id": "g1-oreilles-couchees-box",
@@ -977,7 +986,8 @@
         0
       ],
       "explication": "C'est une menace : il peut ruer. On n'entre pas et on demande de l'aide.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-securite"
     },
     {
       "id": "g1-pas-temps",
@@ -996,7 +1006,9 @@
         0
       ],
       "explication": "Le pas est une allure marchée à 4 temps : les membres se posent l'un après l'autre.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-allures",
+      "fiche_auto": true
     },
     {
       "id": "g1-transition-montante",
@@ -1015,7 +1027,9 @@
         0
       ],
       "explication": "Une transition montante passe à une allure plus vive.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-allures",
+      "fiche_auto": true
     },
     {
       "id": "g1-galop-gauche",
@@ -1034,7 +1048,9 @@
         0
       ],
       "explication": "On nomme le galop d'après l'antérieur qui mène : à gauche, c'est l'antérieur gauche.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-allures",
+      "fiche_auto": true
     },
     {
       "id": "g1-lettres-ordre",
@@ -1053,7 +1069,9 @@
         0
       ],
       "explication": "À gauche : K, V, E, S, H. À droite : F, P, B, R, M. D, L, X, I, G sont sur la ligne du milieu.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-carriere",
+      "fiche_auto": true
     },
     {
       "id": "g1-lettre-face-e",
@@ -1072,7 +1090,9 @@
         0
       ],
       "explication": "E et B sont face à face, au milieu des grands côtés. X est entre les deux, au centre.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-carriere",
+      "fiche_auto": true
     },
     {
       "id": "g1-centre",
@@ -1091,7 +1111,9 @@
         0
       ],
       "explication": "X est le centre, au niveau de E et B, sur la ligne du milieu.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-carriere",
+      "fiche_auto": true
     },
     {
       "id": "g1-etrille-ou",
@@ -1110,7 +1132,9 @@
         0
       ],
       "explication": "L'étrille est réservée aux parties charnues : sur la tête et les membres, l'os est juste sous la peau.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-pansage",
+      "fiche_auto": true
     },
     {
       "id": "g1-brosse-tete",
@@ -1129,7 +1153,9 @@
         0
       ],
       "explication": "La brosse douce est la seule assez douce pour la tête, avec des gestes calmes.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-pansage",
+      "fiche_auto": true
     },
     {
       "id": "g1-sous-gorge",
@@ -1148,7 +1174,9 @@
         0
       ],
       "explication": "Serrée, la sous-gorge gênerait la respiration. On passe la largeur d'une main.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-harnachement",
+      "fiche_auto": true
     },
     {
       "id": "g1-mors-place",
@@ -1167,7 +1195,9 @@
         0
       ],
       "explication": "Les barres sont l'espace de gencive sans dents entre les incisives et les molaires.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-harnachement",
+      "fiche_auto": true
     },
     {
       "id": "g1-robe-gris-age",
@@ -1186,7 +1216,9 @@
         0
       ],
       "explication": "Presque tous les chevaux qui paraissent blancs sont des gris âgés : leur peau est noire.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-robes",
+      "fiche_auto": true
     },
     {
       "id": "g1-garrot-mesure",
@@ -1205,7 +1237,9 @@
         0
       ],
       "explication": "On mesure au garrot, avec une toise, sur un sol plat.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-poney-cheval",
+      "fiche_auto": true
     },
     {
       "id": "g1-poney-taille",
@@ -1224,7 +1258,9 @@
         0
       ],
       "explication": "Au-delà d'environ 1,48 m (non ferré), c'est un cheval pour la FFE.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-poney-cheval",
+      "fiche_auto": true
     },
     {
       "id": "g1-noeud-rapide",
@@ -1243,7 +1279,9 @@
         0
       ],
       "explication": "C'est tout son intérêt : il tient quand le cheval tire, et se défait d'un geste sur le bout libre.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-licol",
+      "fiche_auto": true
     },
     {
       "id": "g1-attacher-renes",
@@ -1262,7 +1300,9 @@
         0
       ],
       "explication": "S'il tire au renard, le mors lui arrache la bouche. On attache toujours au licol.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-licol",
+      "fiche_auto": true
     },
     {
       "id": "g1-mener-tourner",
@@ -1281,7 +1321,9 @@
         0
       ],
       "explication": "On tourne en s'éloignant de lui : il ne nous marche pas sur les pieds.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-mener",
+      "fiche_auto": true
     },
     {
       "id": "g1-etriers-monter",
@@ -1300,7 +1342,9 @@
         0
       ],
       "explication": "Pointe vers la sangle : on évite de planter la pointe du pied dans le flanc en montant.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-monter",
+      "fiche_auto": true
     },
     {
       "id": "g1-descendre",
@@ -1319,7 +1363,9 @@
         0
       ],
       "explication": "Avec un pied resté à l'étrier, on serait traîné si le cheval bougeait.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-monter",
+      "fiche_auto": true
     },
     {
       "id": "g1-aide-relacher",
@@ -1338,7 +1384,9 @@
         0
       ],
       "explication": "C'est l'arrêt de la demande qui lui dit qu'il a bien répondu. Serrer en continu l'endort.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-aides",
+      "fiche_auto": true
     },
     {
       "id": "g1-renes-longues",
@@ -1357,7 +1405,8 @@
         0
       ],
       "explication": "Le cheval étire son encolure pour se détendre, le cavalier garde le bout des rênes.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-vocabulaire"
     },
     {
       "id": "g1-casque-chute",
@@ -1376,7 +1425,9 @@
         0
       ],
       "explication": "La coque peut cacher des dégâts dans la mousse : après un choc violent, on le remplace.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-tenue",
+      "fiche_auto": true
     },
     {
       "id": "g1-chaussures",
@@ -1395,7 +1446,9 @@
         0
       ],
       "explication": "Un pied passé à travers l'étrier peut faire traîner le cavalier en cas de chute.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-tenue",
+      "fiche_auto": true
     },
     {
       "id": "g1-ecurie-feu",
@@ -1414,7 +1467,9 @@
         0
       ],
       "explication": "Un incendie se propage en quelques minutes dans la paille et le foin.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-ecurie",
+      "fiche_auto": true
     },
     {
       "id": "g1-cheval-echappe",
@@ -1433,7 +1488,9 @@
         0
       ],
       "explication": "Courir ou crier l'affole. On limite l'espace et on laisse un adulte le récupérer calmement.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-ecurie",
+      "fiche_auto": true
     },
     {
       "id": "g1-eau-litres",
@@ -1452,7 +1509,9 @@
         0
       ],
       "explication": "Davantage quand il fait chaud ou qu'il travaille. L'eau propre doit être à volonté.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-alimentation",
+      "fiche_auto": true
     },
     {
       "id": "g1-repas-travail",
@@ -1471,7 +1530,9 @@
         0
       ],
       "explication": "Le travail juste après un repas de concentrés expose aux coliques.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-alimentation",
+      "fiche_auto": true
     },
     {
       "id": "g1-retour-calme",
@@ -1490,7 +1551,9 @@
         0
       ],
       "explication": "Le pas rênes longues ramène la respiration au calme avant de rentrer.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-apres-seance",
+      "fiche_auto": true
     },
     {
       "id": "g1-attache-haut",
@@ -1501,7 +1564,9 @@
         1
       ],
       "explication": "Faux. Trop long, il peut passer un membre par-dessus la longe et paniquer. On attache à hauteur du garrot, longe assez courte.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-licol",
+      "fiche_auto": true
     },
     {
       "id": "g1-monter-gauche",
@@ -1512,7 +1577,9 @@
         0
       ],
       "explication": "Vrai. C'est la tradition, mais un cheval bien éduqué accepte qu'on monte des deux côtés.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g1-fiche-monter",
+      "fiche_auto": true
     },
     {
       "id": "g1-doubler-main",
@@ -1523,7 +1590,9 @@
         1
       ],
       "explication": "Faux. On traverse la carrière et on reprend la piste à la même main.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-vocabulaire",
+      "fiche_auto": true
     },
     {
       "id": "g1-desseller-ordre",
@@ -1537,7 +1606,9 @@
         "Retirer le filet"
       ],
       "explication": "On peut aussi commencer par le filet après avoir mis le licol, mais les étriers se remontent toujours en premier.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-desseller",
+      "fiche_auto": true
     },
     {
       "id": "g1-monter-ordre",
@@ -1552,7 +1623,9 @@
         "S'asseoir doucement dans la selle"
       ],
       "explication": "On vérifie le matériel avant de monter, puis on s'assoit sans se laisser tomber.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g1-fiche-monter",
+      "fiche_auto": true
     },
     {
       "id": "g1-sch-zone-garrot",
@@ -2896,6 +2969,26 @@
         "schema": "photo-robe-gris"
       },
       "fiche": "g1-fiche-robes"
+    },
+    {
+      "id": "g1-sch-ordre-dessus",
+      "domaine": "connaissance_cheval",
+      "type": "ordre",
+      "enonce": "Remets dans l’ordre, de la tête vers la queue, le dessus du cheval.",
+      "choix": [
+        "Toupet",
+        "Encolure",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue"
+      ],
+      "explication": "Du toupet entre les oreilles, on suit l’encolure jusqu’au garrot, puis le dos (sous la selle), la croupe et la queue.",
+      "difficulte": 1,
+      "illustration": {
+        "schema": "cheval"
+      },
+      "fiche": "g1-fiche-corps"
     }
   ],
   "fiches": [

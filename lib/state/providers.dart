@@ -7,7 +7,9 @@ import '../comptes/api_abonnement.dart';
 import '../comptes/profil_compte.dart';
 import '../comptes/service_compte.dart';
 import '../data/donnees_locales.dart';
+import '../domain/cartes.dart';
 import '../domain/contenu_galop.dart';
+import '../domain/defi_chrono.dart';
 import '../domain/fiche.dart';
 import '../domain/lexique.dart';
 import '../domain/serie.dart';
@@ -41,6 +43,9 @@ final contenuBrutProvider = FutureProvider.family<ContenuGalop?, Galop>(
 /// publient une question ou une fiche sans nouvelle version de l'app.
 abstract interface class SourceStatuts {
   Stream<Map<String, StatutContenu>> statuts(String galopId);
+
+  /// Corrections et questions ajoutées en ligne.
+  Stream<Map<String, Map<String, dynamic>>> corrections(String galopId);
 }
 
 class SourceStatutsAbsente implements SourceStatuts {
@@ -48,6 +53,9 @@ class SourceStatutsAbsente implements SourceStatuts {
 
   @override
   Stream<Map<String, StatutContenu>> statuts(String galopId) => Stream.value(const {});
+
+  @override
+  Stream<Map<String, Map<String, dynamic>>> corrections(String galopId) => Stream.value(const {});
 }
 
 /// Remplacé dans main() par Firestore quand Firebase est configuré.
@@ -57,11 +65,19 @@ final statutsContenuProvider = StreamProvider.family<Map<String, StatutContenu>,
   (ref, galopId) => ref.watch(sourceStatutsProvider).statuts(galopId),
 );
 
-/// Contenu d'un Galop, statuts en ligne appliqués. Tant que les statuts en
-/// ligne ne sont pas arrivés, ceux des fichiers s'appliquent.
+/// Corrections et questions ajoutées en ligne (voir
+/// [ContenuGalop.avecCorrections]).
+final correctionsContenuProvider = StreamProvider.family<Map<String, Map<String, dynamic>>, String>(
+  (ref, galopId) => ref.watch(sourceStatutsProvider).corrections(galopId),
+);
+
+/// Contenu d'un Galop, corrections et statuts en ligne appliqués. Tant
+/// qu'ils ne sont pas arrivés, ceux des fichiers s'appliquent.
 final contenuProvider = Provider.family<AsyncValue<ContenuGalop?>, Galop>((ref, galop) {
   final statuts = ref.watch(statutsContenuProvider(galop.id)).valueOrNull ?? const <String, StatutContenu>{};
-  return ref.watch(contenuBrutProvider(galop)).whenData((c) => c?.avecStatuts(statuts));
+  final corrections =
+      ref.watch(correctionsContenuProvider(galop.id)).valueOrNull ?? const <String, Map<String, dynamic>>{};
+  return ref.watch(contenuBrutProvider(galop)).whenData((c) => c?.avecCorrections(corrections).avecStatuts(statuts));
 });
 
 /// Les fiches visibles des sept Galops (recherche, liens vers une fiche
@@ -178,12 +194,24 @@ class Suivi {
     this.favoris = const {},
     this.joursActifs = const {},
     this.dateExamen,
+    this.recordsChrono = const {},
+    this.cartes = const {},
+    this.badgesVus = const {},
+    this.accueilVu = false,
+    this.rappelActif = false,
+    this.rappelHeure = 18,
   });
 
   final Set<String> fichesLues;
   final Set<String> favoris;
   final Set<String> joursActifs;
   final DateTime? dateExamen;
+  final Map<String, RecordChrono> recordsChrono;
+  final Map<String, EtatCarte> cartes;
+  final Set<String> badgesVus;
+  final bool accueilVu;
+  final bool rappelActif;
+  final int rappelHeure;
 }
 
 class SuiviNotifier extends Notifier<Suivi> {
@@ -195,6 +223,12 @@ class SuiviNotifier extends Notifier<Suivi> {
         favoris: d.favoris,
         joursActifs: d.joursActifs,
         dateExamen: d.dateExamen,
+        recordsChrono: d.recordsChrono,
+        cartes: d.cartes,
+        badgesVus: d.badgesVus,
+        accueilVu: d.accueilVu,
+        rappelActif: d.rappelActif,
+        rappelHeure: d.rappelHeure,
       );
 
   void _modifier(DonneesLocales Function(DonneesLocales) changement) {
@@ -229,6 +263,34 @@ class SuiviNotifier extends Notifier<Suivi> {
   void fixerExamen(DateTime? date) {
     _modifier((d) => date == null ? d.copyWith(effacerDateExamen: true) : d.copyWith(dateExamen: date));
   }
+
+  /// Enregistre un défi chrono ; renvoie vrai si c'est un nouveau record.
+  bool enregistrerChrono(String galopId, RecordChrono resultat) {
+    final ancien = state.recordsChrono[galopId];
+    if (ancien != null && ancien.points >= resultat.points) return false;
+    _modifier((d) => d.copyWith(recordsChrono: {...d.recordsChrono, galopId: resultat}));
+    return true;
+  }
+
+  /// Carte de révision retournée : sue ou à revoir.
+  void noterCarte(String carteId, bool sue) {
+    final le = ref.read(horlogeProvider)();
+    final etat = state.cartes[carteId] ?? EtatCarte(boite: 0, prochainJour: cleJour(le));
+    _modifier((d) => d.copyWith(
+          cartes: {...d.cartes, carteId: etat.apres(sue, le)},
+          joursActifs: avecJour(d.joursActifs, le),
+        ));
+  }
+
+  void marquerBadgesVus(Iterable<String> codes) {
+    if (codes.every(state.badgesVus.contains)) return;
+    _modifier((d) => d.copyWith(badgesVus: {...d.badgesVus, ...codes}));
+  }
+
+  void terminerAccueil() => _modifier((d) => d.copyWith(accueilVu: true));
+
+  void reglerRappel({required bool actif, int? heure}) =>
+      _modifier((d) => d.copyWith(rappelActif: actif, rappelHeure: heure));
 }
 
 final suiviProvider = NotifierProvider<SuiviNotifier, Suivi>(SuiviNotifier.new);

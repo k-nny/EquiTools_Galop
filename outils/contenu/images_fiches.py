@@ -39,7 +39,7 @@ IMAGES = {
         ('## Les robes « diluées »', '[[photo:robe-palomino|Palomino : corps doré, crins clairs.]]'),
         ('## Les robes « diluées »', '[[schema:robe-souris|Souris : gris cendré, extrémités noires, raie de mulet.]]'),
         ('## Les robes à taches', '[[schema:robe-pie-noir|Pie noir.]]'),
-        ('## Les robes à taches', '[[schema:robe-pie-alezan|Pie alezan.]]'),
+        ('## Les robes à taches', '[[photo:robe-pie-alezan|Pie alezan, en photo.]]'),
         ('## Le rouan', '[[schema:robe-rouan|Rouan : poils blancs mêlés à une robe baie, tête foncée.]]'),
     ],
     'g2-fiche-marques': [
@@ -75,6 +75,7 @@ IMAGES = {
     ],
     'g3-fiche-obstacles': [
         ('## Les obstacles droits', '[[schema:obstacles|Les principaux obstacles, de profil.]]'),
+        ('## Les obstacles droits', '[[photo:cso-vertical|Un vertical en concours de saut d’obstacles.]]'),
     ],
     'g4-fiche-signalement': [
         ('## Ce que l\'on note', '[[schema:marque-quatre|Liste, trois balzanes et une balzane haut-chaussée au postérieur gauche.]]'),
@@ -85,6 +86,28 @@ IMAGES = {
     ],
     'g6-fiche-combinaisons': [
         ('## Les distances types (cheval)', '[[schema:distances|Une foulée, deux foulées : les distances types.]]'),
+    ],
+    'g4-fiche-parcours': [
+        ('## Reconnaître le parcours', '[[schema:parcours-1-legende|Un parcours vu de dessus : drapeau rouge à droite, blanc à gauche ; le 5 est un double (5a, 5b).]]'),
+    ],
+    'g5-fiche-mors': [
+        ('## Les mors de filet (sans levier)', '[[schema:mors-filet-simple|Filet à simple brisure.]]'),
+        ('## Les mors de filet (sans levier)', '[[schema:mors-filet-double|Filet à double brisure.]]'),
+        ('## Les mors de filet (sans levier)', '[[schema:mors-filet-aiguilles|Filet à aiguilles.]]'),
+        ('## Les mors de filet (sans levier)', '[[schema:mors-baucher|Mors Baucher : petit anneau pour le montant.]]'),
+        ('## Les mors à levier', '[[schema:mors-pelham|Pelham : branches, gourmette, deux paires d’anneaux.]]'),
+    ],
+    'g6-fiche-combinaisons': [
+        ('## Les règles', '[[schema:parcours-2|Un parcours avec un triple (4a, 4b, 4c) et un double (8a, 8b).]]'),
+    ],
+    'g7-fiche-bride': [
+        ('## La composition', '[[schema:mors-bride|Mors de bride : branches, gourmette et liberté de langue.]]'),
+    ],
+    'g6-fiche-races': [
+        ('## Les chevaux de sport et de course', '[[photo:race-selle-francais|Un Selle Français, cheval de sport français.]]'),
+    ],
+    'g6-fiche-cross': [
+        ('## Les abords', '[[photo:cross|Un obstacle de cross : buste redressé, regard loin devant.]]'),
     ],
     'g7-fiche-aplombs': [
         ('## Vus de profil', '[[schema:aplombs|Aplombs de l’antérieur, de profil et de face.]]'),

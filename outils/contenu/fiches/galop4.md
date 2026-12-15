@@ -350,6 +350,8 @@ Avant de monter, on **marche le parcours à pied** pour :
 - **compter les foulées** entre deux obstacles en ligne (une foulée de galop fait environ 3,50 m pour un cheval, et on compte un peu moins de 2 m de réception et de battue autour des obstacles) ;
 - repérer où **regarder** et où le cheval risque de se déconcentrer (sortie de la carrière, obstacle impressionnant).
 
+[[schema:parcours-1-legende|Un parcours vu de dessus : drapeau rouge à droite, blanc à gauche ; le 5 est un double (5a, 5b).]]
+
 ## Pendant le parcours
 - **Partir au galop sur le bon pied**, à une **cadence régulière** dès le premier obstacle.
 - **Tourner assez large** pour **arriver droit et au centre** de chaque obstacle. **Couper un tournant** risque surtout de faire **arriver le cheval de travers** : **refus** ou **faute**.

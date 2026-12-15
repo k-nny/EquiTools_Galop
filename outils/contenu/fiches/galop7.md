@@ -8,6 +8,8 @@ Une **bride complète** se compose :
 - de la **gourmette** : une **chaînette** (avec souvent un protège-gourmette en cuir ou caoutchouc) accrochée en haut des branches, qui **passe dans la barbe**, **le creux sous le menton**.
 Le cavalier tient donc **quatre rênes**. Le filet a sa propre têtière fine (la « passe »), et la muserolle est souvent une muserolle simple.
 
+[[schema:mors-bride|Mors de bride : branches, gourmette et liberté de langue.]]
+
 ## Les effets
 - **Le bridon** agit **comme un filet** : il **dirige**, peut **relever** l'encolure et assouplit latéralement.
 - **Le mors de bride** agit **par levier** **sur la bouche** (les barres et la langue), **la barbe** (par la gourmette) **et la nuque** (par la têtière). Il **invite le cheval à fléchir à la nuque** et à **céder dans la mâchoire**, l'encolure se plaçant plus haut et plus « fermée ».

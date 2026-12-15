@@ -317,6 +317,37 @@ class Question {
         ficheId: ficheId,
       );
 
+  /// La même question, corrigée en ligne par l'administration (énoncé,
+  /// réponses ou explication). Un énoncé corrigé remplace aussi ses autres
+  /// formulations. La question corrigée est revalidée : une correction
+  /// incohérente est ignorée (la question d'origine est gardée).
+  Question corrigee({String? enonce, List<String>? choix, String? explication}) {
+    final q = Question(
+      id: id,
+      galopId: galopId,
+      domaine: domaine,
+      type: type,
+      enonce: enonce ?? this.enonce,
+      choix: choix ?? this.choix,
+      bonneReponse: bonneReponse,
+      explication: explication ?? this.explication,
+      difficulte: difficulte,
+      statut: statut,
+      figure: figure,
+      variantes: enonce == null ? variantes : const [],
+      dessin: dessin,
+      illustration: illustration,
+      zones: zones,
+      ficheId: ficheId,
+    );
+    try {
+      q.valider();
+      return q;
+    } on FormatException {
+      return this;
+    }
+  }
+
   /// La même question, avec un autre statut (relecture faite depuis
   /// l'administration, enregistrée en ligne).
   Question avecStatut(StatutContenu nouveau) => nouveau == statut

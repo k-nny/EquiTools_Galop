@@ -392,3 +392,75 @@ ordre | g5-squelette-anterieur | connaissance_cheval | 3 | Remets dans l'ordre, 
 + Canon
 + Phalanges
 = L'omoplate n'est reliée au tronc que par des muscles.
+
+qcm | g5-mors-filet-effet | soins_cheval | 2 | Un filet à anneaux simple agit surtout…
++ sur les commissures des lèvres et les barres, sans levier
+- sur la nuque, par un effet de levier marqué
+- sur la barbe, grâce à une gourmette serrée
+- sur le chanfrein seulement, comme un licol
+- sur le palais, en appuyant fortement dessus
+- sur les dents de devant, pour arrêter le cheval
+= Sans branches ni gourmette, le filet n'a pas d'effet de levier : il agit directement sur la bouche.
+
+qcm | g5-mors-aiguilles | soins_cheval | 2 | À quoi servent les aiguilles d'un filet à aiguilles ?
++ À empêcher le mors de glisser et à aider à tourner
+- À piquer le cheval pour le faire avancer plus vite
+- À tenir la gourmette bien en place dans la barbe
+- À attacher la martingale de chaque côté du mors
+- À remplacer la muserolle sur un jeune cheval
+- À faire baisser la tête par un effet de levier
+= En appuyant sur la joue du côté opposé, les aiguilles aident le cheval à tourner ; elles évitent aussi que le mors traverse la bouche.
+
+qcm | g5-mors-largeur | soins_cheval | 2 | Un mors bien ajusté en largeur…
++ dépasse d'environ un demi-centimètre de chaque côté de la bouche
+- touche juste les lèvres, sans laisser aucun jeu
+- dépasse d'au moins 3 cm de chaque côté de la bouche
+- est toujours le plus large possible, pour le confort
+- est choisi selon la taille de la main du cavalier
+- se règle en serrant plus ou moins la sous-gorge
+= Trop étroit, il pince les lèvres ; trop large, il bouge et la brisure descend sur la langue.
+
+qcm | g5-mors-hauteur | soins_cheval | 2 | Un filet bien réglé en hauteur…
++ forme un ou deux petits plis au coin des lèvres
+- tape doucement contre les crochets et les incisives
+- tire fort vers le haut et forme quatre plis
+- pend sous les lèvres, sans toucher les commissures
+- repose directement sur les dents de devant
+- touche le menton quand le cheval baisse la tête
+= Un ou deux plis à la commissure : trop bas, il cogne les dents ; trop haut, il gêne le cheval en permanence.
+
+qcm | g5-muscles-dos | connaissance_cheval | 3 | Quel muscle long, de chaque côté de la colonne, porte la selle et transmet la poussée des postérieurs ?
++ Le long dorsal
+- Le trapèze
+- Le grand dentelé
+- Le sterno-céphalique
+- Le biceps
+- Le pectoral
+= Le long dorsal court du garrot jusqu'au bassin : un cheval qui se creuse le fatigue ; un cheval qui se tend dans le bon sens le muscle.
+
+qcm | g5-muscles-abdominaux | connaissance_cheval | 3 | Pour que le cheval « monte son dos », quels muscles doivent travailler ?
++ Les abdominaux, avec une encolure qui s'étend
+- Seulement les muscles de la croupe et des cuisses
+- Ceux de la mâchoire, pour bien mâchonner
+- Les muscles du dessus de l'encolure, tête haute
+- Aucun : c'est le cavalier qui porte le dos
+- Les muscles des joues
+= Les abdominaux soulèvent le dos ; l'encolure s'étend vers l'avant et le bas. Un cheval tête haute et dos creux fait l'inverse.
+
+qcm | g5-squelette-cervicales | connaissance_cheval | 2 | Combien de vertèbres cervicales a un cheval ?
++ 7
+- 5
+- 6
+- 12
+- 18
+- 3
+= Comme presque tous les mammifères, le cheval a 7 cervicales, longues et très mobiles.
+
+qcm | g5-squelette-dorsales | connaissance_cheval | 3 | Combien de vertèbres dorsales, qui portent les côtes, a en général un cheval ?
++ 18
+- 7
+- 12
+- 6
+- 24
+- 15
+= 18 dorsales et 18 paires de côtes : 8 vraies côtes reliées au sternum et 10 fausses côtes.

@@ -103,6 +103,11 @@ def main():
         ajoutees = 0
         for q in nouvelles:
             if q['id'] in existantes:
+                ancienne = donnees['questions'][existantes[q['id']]]
+                # Le lien vers la fiche (lier_fiches.py) n'est pas dans le .txt : on le garde.
+                for cle in ('fiche', 'fiche_auto'):
+                    if cle in ancienne and cle not in q:
+                        q[cle] = ancienne[cle]
                 donnees['questions'][existantes[q['id']]] = q
             else:
                 donnees['questions'].append(q)

@@ -620,9 +620,19 @@ Le **mors** transmet les indications de la **main** à la **bouche**. Il en exis
 - **Olives** : le mors est plus fixe et ne pince pas les lèvres.
 - **Aiguilles** : elles aident à tourner en appuyant sur la joue.
 
+[[schema:mors-filet-simple|Filet à simple brisure.]]
+
+[[schema:mors-filet-double|Filet à double brisure.]]
+
+[[schema:mors-filet-aiguilles|Filet à aiguilles.]]
+
+[[schema:mors-baucher|Mors Baucher : petit anneau pour le montant.]]
+
 ## Les mors à levier
 - **Pelham**, **mors de bride**, **releveur** (« 3 anneaux »), **hackamore** (sans mors, sur le nez).
 - Ils agissent **plus fort** : réservés aux cavaliers confirmés et aux besoins précis.
+
+[[schema:mors-pelham|Pelham : branches, gourmette, deux paires d’anneaux.]]
 
 ## Choisir la taille
 Le mors doit **dépasser d'environ 0,5 cm** de chaque côté de la bouche. Trop étroit, il pince ; trop large, il glisse et tape les dents.

@@ -95,7 +95,7 @@ class _Messages extends StatelessWidget {
           if (erreur != null)
             Padding(
               padding: const EdgeInsets.only(top: 8),
-              child: Text(erreur!, style: const TextStyle(color: Palette.faux)),
+              child: Text(erreur!, style: TextStyle(color: context.teintes.faux)),
             ),
           if (info != null)
             Padding(
@@ -119,7 +119,9 @@ class _OngletResume extends ConsumerStatefulWidget {
 
 class _OngletResumeState extends ConsumerState<_OngletResume> {
   Map<String, dynamic>? _resume;
+  Map<String, dynamic>? _revenus;
   String? _erreur;
+  String? _erreurRevenus;
 
   @override
   void initState() {
@@ -137,6 +139,20 @@ class _OngletResumeState extends ConsumerState<_OngletResume> {
     } on ErreurAdmin catch (e) {
       if (mounted) setState(() => _erreur = e.message);
     }
+    try {
+      final d = await ref.read(serviceAdminProvider).appeler({'action': 'revenus'});
+      if (mounted) setState(() {
+        _revenus = d;
+        _erreurRevenus = null;
+      });
+    } on ErreurAdmin catch (e) {
+      if (mounted) setState(() => _erreurRevenus = e.message);
+    }
+  }
+
+  static String _euros(Object? centimes) {
+    final c = (centimes as num?)?.toInt() ?? 0;
+    return '${c ~/ 100},${(c % 100).toString().padLeft(2, '0')} €';
   }
 
   @override
@@ -165,9 +181,45 @@ class _OngletResumeState extends ConsumerState<_OngletResume> {
                 title: Text(libelle),
                 trailing: Text('${r[cle] ?? 0}', style: textes.titleLarge),
               ),
+          const SizedBox(height: 20),
+          Text('Ce mois-ci (Stripe)', style: textes.titleMedium),
+          if (_erreurRevenus != null) _Messages(erreur: _erreurRevenus),
+          if (_revenus case final rev?) ...[
+            if (rev['modeTest'] == true)
+              Padding(
+                padding: const EdgeInsets.only(top: 4),
+                child: Text('Mode test : ces montants ne sont pas réels.', style: TextStyle(color: context.teintes.faux)),
+              ),
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              title: const Text('Encaissé depuis le 1er du mois'),
+              subtitle: Text('${rev['paiements'] ?? 0} paiement(s), avant frais Stripe et remboursements'),
+              trailing: Text(_euros(rev['totalCentimes']), style: textes.titleLarge),
+            ),
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              title: const Text('dont Medium'),
+              trailing: Text(_euros((rev['parOffre'] as Map?)?['medium'])),
+            ),
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              title: const Text('dont Premium'),
+              trailing: Text(_euros((rev['parOffre'] as Map?)?['premium'])),
+            ),
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              title: const Text('Abonnements actifs (Medium / Premium)'),
+              trailing: Text(
+                '${(rev['abonnesActifs'] as Map?)?['medium'] ?? 0} / ${(rev['abonnesActifs'] as Map?)?['premium'] ?? 0}',
+                style: textes.titleMedium,
+              ),
+            ),
+          ] else if (_erreurRevenus == null)
+            const Padding(padding: EdgeInsets.all(16), child: Center(child: CircularProgressIndicator())),
           const SizedBox(height: 8),
           Text(
-            'Les abonnements, paiements et remboursements se gèrent dans le tableau de bord Stripe.',
+            'Aucune donnée personnelle ici : seulement des totaux. Le détail des paiements et les remboursements '
+            'se gèrent dans le tableau de bord Stripe.',
             style: textes.bodySmall,
           ),
         ],
@@ -576,6 +628,9 @@ class _OngletJournalState extends ConsumerState<_OngletJournal> {
     'promo_activer': 'Code promo activé',
     'promo_desactiver': 'Code promo désactivé',
     'statuts': 'Statuts de contenu modifiés',
+    'correction': 'Question corrigée en ligne',
+    'ajout': 'Question ajoutée en ligne',
+    'correction_annulee': 'Correction annulée',
   };
 
   @override

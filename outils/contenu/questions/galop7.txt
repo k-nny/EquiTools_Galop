@@ -409,3 +409,57 @@ ordre | g7-verif-document | connaissances_generales | 3 | Remets dans l'ordre la
 + Lire la puce et comparer le numéro
 + Vérifier les vaccinations
 = Les épis et la puce sont les repères les plus sûrs.
+
+qcm | g7-bride-deux-renes | soins_cheval | 3 | Dans une bride, quelle est la rêne qui agit sans levier ?
++ La rêne de filet (de bridon)
+- La rêne de bride
+- Les deux agissent par levier
+- Aucune : la gourmette fait tout
+- Celle qui est la plus courte
+- Celle tenue dans la main droite
+= Le filet de bride (bridon) agit directement sur la bouche ; le mors de bride agit par levier, avec la gourmette.
+
+qcm | g7-bride-gourmette-reglage | soins_cheval | 3 | Une gourmette bien réglée…
++ agit quand la branche s'incline d'environ 45°
+- est serrée au maximum pour être bien efficace
+- pend librement et ne touche jamais la barbe
+- se place sur le chanfrein, au-dessus des naseaux
+- se règle avant même de mettre le filet de bride
+- se met torsadée pour pincer davantage la barbe
+= On doit pouvoir glisser deux doigts : elle agit quand la branche s'incline d'environ 45°, pas avant.
+
+qcm | g7-branches-longues | soins_cheval | 3 | Pourquoi un mors de bride à longues branches est-il plus sévère ?
++ Le levier est plus long : la même main agit plus fort
+- Il pèse plus lourd et fatigue la bouche du cheval
+- Il oblige le cavalier à serrer davantage la muserolle
+- Il empêche le cheval de mâcher et de décontracter
+- Il ne peut pas être utilisé avec une gourmette
+- Il se place beaucoup plus haut dans la bouche
+= Plus la branche inférieure est longue par rapport à la branche supérieure, plus le levier sur la nuque et la barbe est fort.
+
+qcm | g7-squelette-boulet | connaissance_cheval | 3 | Les os sésamoïdes proximaux se trouvent…
++ à l'arrière du boulet
+- dans le genou
+- dans le jarret
+- sous la sole
+- dans le garrot
+- au bout du canon, à l'avant
+= Ces deux petits os, à l'arrière du boulet, servent de poulie aux tendons fléchisseurs.
+
+qcm | g7-ligament-suspenseur | connaissance_cheval | 3 | Le ligament suspenseur du boulet…
++ soutient le boulet et l'empêche de trop descendre
+- relie la tête à l'encolure, au niveau de la nuque
+- maintient la selle en place sur le dos du cheval
+- relie le grasset au jarret, le long de la jambe
+- permet au genou de plier pendant la foulée
+- forme la saillie osseuse du garrot, sous la crinière
+= Il part de l'arrière du canon et se divise sur les sésamoïdes : il amortit chaque foulée.
+
+qcm | g7-trace-option | pratique_a_cheval | 3 | Au barrage, un cavalier coupe un tournant plus court que les autres. Le risque principal est…
++ d'arriver mal placé, sans abord ni équilibre
+- d'être éliminé pour tracé non respecté
+- de prendre 4 points automatiquement
+- de faire tomber la ligne de départ
+- d'avoir une pénalité de temps
+- de devoir ressauter l'obstacle précédent
+= Couper court est permis (le tracé reste celui des numéros), mais il faut garder équilibre, cadence et une ligne droite avant l'obstacle.

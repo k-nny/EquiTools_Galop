@@ -516,6 +516,8 @@ Au Galop 3, on reconnaît les principaux **types d'obstacles** et on sait ce que
 
 [[schema:obstacles|Les principaux obstacles, de profil.]]
 
+[[photo:cso-vertical|Un vertical en concours de saut d’obstacles.]]
+
 ## Les obstacles larges
 - **L'oxer** : **deux plans** de barres, l'un derrière l'autre. Il demande de l'**impulsion** et un saut en arc de cercle.
   - **Oxer montant** : la barre arrière plus haute que l'avant. Plus **facile** : le cheval voit l'obstacle et son arrondi suit la forme.

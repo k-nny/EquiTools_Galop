@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../comptes/config.dart';
+import '../cartes/cartes_ecran.dart';
 import '../lexique/lexique_ecran.dart';
 import '../recherche/recherche_ecran.dart';
 import '../reglages/reglages_ecran.dart';
@@ -38,9 +39,10 @@ class MenuInfos extends StatelessWidget {
         tooltip: 'Informations',
         icon: const Icon(Icons.more_vert),
         onSelected: (valeur) {
-          final ecran = switch (valeur) {
+          final Widget? ecran = switch (valeur) {
             '#affichage' => const ReglagesEcran(),
             '#lexique' => const LexiqueEcran(),
+            '#cartes' => const CartesEcran(),
             '#recherche' => const RechercheEcran(),
             _ => null,
           };
@@ -51,8 +53,9 @@ class MenuInfos extends StatelessWidget {
           }
         },
         itemBuilder: (context) => [
-          const PopupMenuItem<String>(value: '#affichage', child: Text('Affichage (thème, texte)')),
+          const PopupMenuItem<String>(value: '#affichage', child: Text('Réglages (affichage, rappel, sauvegarde)')),
           const PopupMenuItem<String>(value: '#lexique', child: Text('Lexique équestre')),
+          const PopupMenuItem<String>(value: '#cartes', child: Text('Cartes de révision')),
           const PopupMenuItem<String>(value: '#recherche', child: Text('Rechercher dans les fiches')),
           const PopupMenuDivider(),
           for (final (fichier, titre) in pagesInfo) PopupMenuItem<String>(value: fichier, child: Text(titre)),

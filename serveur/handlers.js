@@ -13,8 +13,16 @@
 import { appliquerMaj, majDepuisEvenement } from './abonnement.js';
 import { NB_VIE_ATTENDU, emailValide, estAdmin, estCodeGalop, validerCodePromo, vuePromo } from './admin.js';
 import { jetonBearer, lireCorpsBrut, lireJson, repondre, urlApp } from './http.js';
-import { prixPour } from './offres.js';
-import { lireStatistiques, plusRatees, validerStatuts } from './contenu.js';
+import { niveauDepuisPrix, prixPour } from './offres.js';
+import {
+  debutDuMoisParis,
+  lireStatistiques,
+  plusRatees,
+  resumerRevenus,
+  validerCorrection,
+  validerNouvelleQuestion,
+  validerStatuts,
+} from './contenu.js';
 import { decompter, galopValide, lireDebutQuiz, moisDe, nouveauQuizEnCours } from './quota.js';
 
 async function utilisateurConnecte(req, auth) {
@@ -85,6 +93,22 @@ export function creerCheckout({ stripe, auth, profils, env }) {
       success_url: `${app}/?paiement=ok`,
       cancel_url: `${app}/?paiement=annule`,
       locale: 'fr',
+      // Case à cocher obligatoire sur la page de paiement : acceptation des
+      // conditions de vente et demande d'activation immédiate (droit de
+      // rétractation). Activée par STRIPE_CONSENTEMENT_CGV=oui, une fois
+      // l'adresse des conditions renseignée dans Stripe (Paramètres → Public).
+      ...(env.STRIPE_CONSENTEMENT_CGV === 'oui'
+        ? {
+            consent_collection: { terms_of_service: 'required' },
+            custom_text: {
+              terms_of_service_acceptance: {
+                message:
+                  `J'accepte les [conditions de vente](${app}/conditions-de-vente.html) et je demande l'activation immédiate ` +
+                  "de mon abonnement. Si je me rétracte dans les 14 jours, je paierai la part de l'abonnement déjà utilisée.",
+              },
+            },
+          }
+        : {}),
     });
     return repondre(res, 200, { url: session.url, portail: false });
   };
@@ -174,7 +198,7 @@ export function creerDebutQuiz({ auth, profils, maintenant = () => new Date() })
     const resultat = await profils.decompterQuiz(
       utilisateur.id,
       (profil) => decompter(profil, debut.galopId, mois, { examen: debut.examen }),
-      nouveauQuizEnCours(debut, date),
+      debut.chrono ? null : nouveauQuizEnCours(debut, date),
     );
     if (!resultat) return repondre(res, 404, { erreur: 'profil_absent' });
     if (resultat.offreInsuffisante) {
@@ -225,7 +249,7 @@ export function creerStatistiques({ auth, stats }) {
  *   journalLister                         → { entrees }
  * Chaque modification est inscrite dans la collection admin_journal.
  */
-export function creerAdmin({ auth, profils, journal, stripe, stats, statuts, env, maintenant = () => Date.now() }) {
+export function creerAdmin({ auth, profils, journal, stripe, stats, statuts, corrections, env, maintenant = () => Date.now() }) {
   return async (req, res) => {
     if (req.method !== 'POST') return repondre(res, 405, { erreur: 'methode' });
     const utilisateur = await utilisateurConnecte(req, auth);
@@ -318,6 +342,27 @@ export function creerAdmin({ auth, profils, journal, stripe, stats, statuts, env
         return repondre(res, 200, { ok: true });
       }
 
+      case 'revenus': {
+        // Factures payées depuis le début du mois (heure de Paris).
+        const depuis = debutDuMoisParis(new Date(maintenant()));
+        const factures = [];
+        for await (const f of stripe.invoices.list({ status: 'paid', created: { gte: depuis }, limit: 100 })) {
+          factures.push(f);
+          if (factures.length >= 5000) break;
+        }
+        const abonnes = { medium: 0, premium: 0 };
+        for await (const a of stripe.subscriptions.list({ status: 'active', limit: 100 })) {
+          const niveau = niveauDepuisPrix(a.items?.data?.[0]?.price?.id, env);
+          if (niveau) abonnes[niveau] += 1;
+        }
+        return repondre(res, 200, {
+          ...resumerRevenus(factures, (prix) => niveauDepuisPrix(prix, env)),
+          abonnesActifs: abonnes,
+          depuis: new Date(depuis * 1000).toISOString(),
+          modeTest: String(env.STRIPE_SECRET_KEY ?? '').startsWith('sk_test_'),
+        });
+      }
+
       case 'statsQuestions': {
         if (!galopValide(corps.galopId)) return repondre(res, 400, { erreur: 'saisie', message: 'Galop inconnu.' });
         return repondre(res, 200, { questions: plusRatees(await stats.lire(corps.galopId)) });
@@ -336,6 +381,39 @@ export function creerAdmin({ auth, profils, journal, stripe, stats, statuts, env
         const resume = ids.length === 1 ? `${ids[0]} → ${v.statuts[ids[0]]}` : `${ids.length} contenus (${v.galopId})`;
         await noter('statuts', resume);
         return repondre(res, 200, { ok: true, nombre: ids.length });
+      }
+
+      case 'correctionsLister': {
+        if (!galopValide(corps.galopId)) return repondre(res, 400, { erreur: 'saisie', message: 'Galop inconnu.' });
+        return repondre(res, 200, { corrections: await corrections.lire(corps.galopId) });
+      }
+
+      case 'questionCorriger': {
+        const v = validerCorrection(corps);
+        if (v.erreur) return repondre(res, 400, { erreur: 'saisie', message: v.erreur });
+        const existantes = await corrections.lire(v.galopId);
+        // Corriger une question ajoutée en ligne : on modifie la question elle-même.
+        const valeur = existantes[v.id]?.nouvelle === true ? { ...existantes[v.id], ...v.champs } : { ...(existantes[v.id] ?? {}), ...v.champs };
+        await corrections.definir(v.galopId, v.id, valeur);
+        await noter('correction', v.id);
+        return repondre(res, 200, { ok: true });
+      }
+
+      case 'questionAjouter': {
+        const v = validerNouvelleQuestion(corps);
+        if (v.erreur) return repondre(res, 400, { erreur: 'saisie', message: v.erreur });
+        await corrections.definir(v.galopId, v.id, v.question);
+        await noter('ajout', v.id);
+        return repondre(res, 200, { ok: true, id: v.id });
+      }
+
+      case 'correctionAnnuler': {
+        if (!galopValide(corps.galopId) || typeof corps.id !== 'string') {
+          return repondre(res, 400, { erreur: 'saisie', message: 'Galop ou question inconnus.' });
+        }
+        await corrections.supprimer(corps.galopId, corps.id);
+        await noter('correction_annulee', corps.id);
+        return repondre(res, 200, { ok: true });
       }
 
       case 'journalLister':

@@ -1,10 +1,10 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../comptes/profil_compte.dart';
-import '../../design/palette.dart';
 import '../../design/theme.dart';
 import '../../domain/choix.dart';
 import '../../domain/figures/comparaison.dart';
@@ -112,6 +112,9 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
   Future<void> _repondre(List<int> reponse) async {
     if (!await _decompterSiBesoin()) return;
     setState(() => _session.repondre(_index, reponse));
+    if (_session.corrigeAuFurEtAMesure) {
+      _session.estCorrecte(_index) == true ? HapticFeedback.lightImpact() : HapticFeedback.mediumImpact();
+    }
     _sauver();
   }
 
@@ -241,7 +244,25 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
               SchemaImage(schema: illustration.schema, repere: illustration.repere),
             ],
             const SizedBox(height: 20),
-            if (_question.estZone && illustration != null) ...[
+            // Avec un lecteur d'écran, toucher un point précis du schéma est
+            // impossible : les zones sont proposées comme des réponses.
+            if (_question.estZone && MediaQuery.of(context).accessibleNavigation) ...[
+              for (var i = 0; i < _question.choix.length; i++)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: _BoutonChoix(
+                    texte: _question.choix[i],
+                    etat: !repondue
+                        ? _EtatChoix.neutre
+                        : !corrige
+                            ? (_session.reponseA(_index)!.contains(i) ? _EtatChoix.choisi : _EtatChoix.neutre)
+                            : _question.bonneReponse.contains(i)
+                                ? _EtatChoix.juste
+                                : (_session.reponseA(_index)!.contains(i) ? _EtatChoix.faux : _EtatChoix.neutre),
+                    onTap: repondue || _verification ? null : () => _repondre([i]),
+                  ),
+                ),
+            ] else if (_question.estZone && illustration != null) ...[
               if (!repondue)
                 Text('Touche le schéma au bon endroit.', style: textes.bodySmall),
               const SizedBox(height: 6),
@@ -348,12 +369,22 @@ class _BoutonChoix extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final (bordure, icone) = switch (etat) {
-      _EtatChoix.neutre => (context.teintes.trait, null),
-      _EtatChoix.juste => (Palette.juste, Icons.check_circle),
-      _EtatChoix.faux => (Palette.faux, Icons.cancel),
+      _EtatChoix.neutre => (context.teintes.bordure, null),
+      _EtatChoix.juste => (context.teintes.juste, Icons.check_circle),
+      _EtatChoix.faux => (context.teintes.faux, Icons.cancel),
       _EtatChoix.choisi => (context.teintes.accent, Icons.radio_button_checked),
     };
-    return Material(
+    final etatLu = switch (etat) {
+      _EtatChoix.juste => ', bonne réponse',
+      _EtatChoix.faux => ', mauvaise réponse',
+      _EtatChoix.choisi => ', choisie',
+      _EtatChoix.neutre => '',
+    };
+    return Semantics(
+      button: onTap != null,
+      label: '$texte$etatLu',
+      excludeSemantics: true,
+      child: Material(
       color: context.teintes.surface,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(14),
@@ -375,6 +406,7 @@ class _BoutonChoix extends StatelessWidget {
           ),
         ),
       ),
+    ),
     );
   }
 }
@@ -387,7 +419,7 @@ class _Correction extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final couleur = correcte ? Palette.juste : Palette.faux;
+    final couleur = correcte ? context.teintes.juste : context.teintes.faux;
     return Container(
       padding: const EdgeInsets.all(16),
       decoration: BoxDecoration(
@@ -400,7 +432,14 @@ class _Correction extends StatelessWidget {
         children: [
           Row(
             children: [
-              Icon(correcte ? Icons.check_circle : Icons.cancel, color: couleur),
+              // Petite animation à la correction (rebond si c'est juste).
+              TweenAnimationBuilder<double>(
+                tween: Tween(begin: correcte ? 0.4 : 0.8, end: 1),
+                duration: Duration(milliseconds: correcte ? 600 : 250),
+                curve: correcte ? Curves.elasticOut : Curves.easeOut,
+                builder: (_, e, enfant) => Transform.scale(scale: e, child: enfant),
+                child: Icon(correcte ? Icons.check_circle : Icons.cancel, color: couleur),
+              ),
               const SizedBox(width: 8),
               Text(
                 correcte ? 'Bonne réponse' : 'Pas tout à fait',

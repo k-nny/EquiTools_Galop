@@ -1,0 +1,23 @@
+{
+ "g1-proie": "g1-fiche-troupeau",
+ "g1-anterieurs": "g1-fiche-corps",
+ "g1-etriers": "g1-fiche-monter",
+ "g1-monter": "g1-fiche-monter",
+ "g1-angle-mort-avant": "g1-fiche-securite",
+ "g1-oreilles-couchees-box": "g1-fiche-securite",
+ "g1-renes-longues": "g1-fiche-vocabulaire",
+ "g2-oreilles": "g2-fiche-comportement",
+ "g2-cercle": "g2-fiche-figures",
+ "g2-cercle-a-touche": "g2-fiche-figures-60",
+ "g2-protections-attaches": "g2-fiche-protections",
+ "g2-pie-balzanes": "g2-fiche-robes",
+ "g3-jambe-exterieure": "g3-fiche-aides",
+ "g4-blesse-casque": "g4-fiche-imprevus",
+ "g4-montee": "g4-fiche-sortie",
+ "g5-detente": "g5-fiche-competition",
+ "g5-rendre-main-saut": "g5-fiche-equilibre-obstacle",
+ "g6-martingale": "g6-fiche-enrenements",
+ "g6-defense-douleur": "g6-fiche-defenses",
+ "g7-bpjeps": "g7-fiche-organisation",
+ "g7-trace-option": "g7-fiche-concours"
+}

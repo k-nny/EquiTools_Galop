@@ -7,6 +7,7 @@ import 'design/theme.dart';
 import 'features/accueil/accueil_ecran.dart';
 import 'features/bienvenue/bienvenue_ecran.dart';
 import 'features/compte/retours_ecran.dart';
+import 'features/presentation/presentation_ecran.dart';
 import 'state/providers.dart';
 
 class EquiToolsGalopApp extends ConsumerStatefulWidget {
@@ -22,6 +23,7 @@ class _EquiToolsGalopAppState extends ConsumerState<EquiToolsGalopApp> {
   @override
   Widget build(BuildContext context) {
     final premierLancement = ref.watch(trancheAgeProvider) == null;
+    final presentationVue = ref.watch(suiviProvider.select((s) => s.accueilVu));
     final reglages = ref.watch(reglagesProvider);
     return MaterialApp(
       title: 'EquiTools Galop',
@@ -49,7 +51,11 @@ class _EquiToolsGalopAppState extends ConsumerState<EquiToolsGalopApp> {
       scaffoldMessengerKey: _messager,
       home: Retours(
         messager: _messager,
-        child: premierLancement ? const BienvenueEcran() : const AccueilEcran(),
+        child: !presentationVue
+            ? const PresentationEcran()
+            : premierLancement
+                ? const BienvenueEcran()
+                : const AccueilEcran(),
       ),
     );
   }

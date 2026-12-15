@@ -437,3 +437,57 @@ ordre | g6-seance-ordre | pratique_a_cheval | 2 | Remets dans l'ordre une séanc
 + Exercice réussi pour finir
 + Retour au calme au pas
 = On finit toujours sur une réussite, puis au pas.
+
+qcm | g6-pelham-renes | soins_cheval | 3 | Sur un pelham utilisé avec deux paires de rênes, la rêne fixée en bas de la branche…
++ agit par levier, comme une rêne de bride
+- agit comme un filet simple
+- ne sert qu'à attacher le cheval
+- remplace la gourmette
+- agit seulement sur la muserolle
+- n'a aucun effet si la gourmette est mise
+= En haut, la rêne de filet agit sur les commissures ; en bas, la rêne de bride fait levier sur la nuque et la barbe, par la gourmette.
+
+qcm | g6-hackamore | soins_cheval | 3 | Un hackamore est…
++ une embouchure sans mors, qui agit sur le chanfrein et la barbe
+- un filet à double brisure, avec une olive au centre
+- un mors en caoutchouc souple pour jeunes chevaux
+- une muserolle croisée qui empêche d'ouvrir la bouche
+- un enrênement utilisé seulement pour le travail en longe
+- un filet à aiguilles avec une gourmette ajoutée
+= Sans rien dans la bouche, il agit par levier sur le nez et la barbe : il peut être sévère dans des mains dures.
+
+qcm | g6-combinaison-distance | pratique_a_cheval | 3 | Dans un double « à une foulée » pour chevaux, la distance entre deux verticaux est souvent d'environ…
++ 7,50 à 8 m
+- 3,50 m
+- 5 m
+- 11 m
+- 14 m
+- 18 m
+= Réception (environ 2 m) + une foulée (environ 3,50 m) + battue (environ 2 m) : 7,50 à 8 m. Vers un oxer, la distance se raccourcit un peu.
+
+qcm | g6-oxer-vertical-distance | pratique_a_cheval | 3 | Pour un double vertical-oxer, par rapport à vertical-vertical, la distance est en général…
++ un peu plus courte
+- un peu plus longue
+- exactement la même
+- doublée
+- divisée par deux
+- sans importance
+= Sur l'oxer, le cheval saute plus près de la barre et retombe plus loin : on raccourcit un peu la distance avant l'oxer.
+
+qcm | g6-tendons-flechisseurs-role | connaissance_cheval | 3 | Le tendon fléchisseur superficiel est surtout sollicité…
++ à la réception des sauts et aux allures rapides
+- quand le cheval mange son foin, tête en bas
+- au pas sur un terrain mou, et seulement là
+- quand le cheval reste au repos dans son box
+- au moment de reculer, sur quelques pas
+- pendant le pansage, quand on lève les pieds
+= À la réception et au galop rapide, le boulet descend très bas : ce tendon s'étire au maximum, d'où les tendinites.
+
+qcm | g6-muscles-fatigue | connaissance_cheval | 2 | Après un effort intense, pour aider les muscles à récupérer, on…
++ marche le cheval jusqu'à ce qu'il soit calme et sec
+- le met au box tout de suite, sans le marcher
+- lui donne aussitôt un grand seau d'eau glacée
+- le fait trotter encore longtemps
+- lui sert un gros repas de grain
+- l'attache sans couverture en plein vent
+= Le pas de retour au calme fait baisser le cœur et la respiration et évacue les déchets de l'effort.

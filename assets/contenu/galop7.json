@@ -795,7 +795,9 @@
         0
       ],
       "explication": "Plus le bras de levier est long, plus l'action sur la bouche, la barbe et la nuque est forte.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-bride",
+      "fiche_auto": true
     },
     {
       "id": "g7-gourmette-serree",
@@ -814,7 +816,9 @@
         0
       ],
       "explication": "Trop lâche, les branches basculent ; trop serrée, l'action est immédiate et dure.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-bride",
+      "fiche_auto": true
     },
     {
       "id": "g7-bride-place-mors",
@@ -833,7 +837,9 @@
         0
       ],
       "explication": "Le bridon forme un petit pli ; le mors de bride est juste en dessous, sans toucher les crochets.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-bride",
+      "fiche_auto": true
     },
     {
       "id": "g7-bride-introduire",
@@ -852,7 +858,9 @@
         0
       ],
       "explication": "Elle affine des aides déjà acquises : on y va par courtes séances.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-bride",
+      "fiche_auto": true
     },
     {
       "id": "g7-epaule-angle",
@@ -871,7 +879,9 @@
         0
       ],
       "explication": "Un angle plus marqué donne une épaule en dedans à quatre pistes, plus difficile.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-epaule-dedans",
+      "fiche_auto": true
     },
     {
       "id": "g7-epaule-amorcer",
@@ -890,7 +900,9 @@
         0
       ],
       "explication": "On garde l'incurvation de la courbe et on continue le long de la piste, épaules en dedans.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-epaule-dedans",
+      "fiche_auto": true
     },
     {
       "id": "g7-epaule-direction",
@@ -909,7 +921,9 @@
         0
       ],
       "explication": "Incurvé à droite, il s'éloigne de la jambe droite, dans la direction opposée à son pli.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-appuyer",
+      "fiche_auto": true
     },
     {
       "id": "g7-appuyer-faute",
@@ -928,7 +942,9 @@
         0
       ],
       "explication": "Les épaules doivent précéder légèrement les hanches.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-appuyer",
+      "fiche_auto": true
     },
     {
       "id": "g7-appuyer-poids",
@@ -947,7 +963,9 @@
         0
       ],
       "explication": "Du côté du déplacement, sans se pencher.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-appuyer",
+      "fiche_auto": true
     },
     {
       "id": "g7-zigzag",
@@ -966,7 +984,9 @@
         0
       ],
       "explication": "C'est un exercice de haut niveau, en zigzag de part et d'autre de la ligne du milieu.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-appuyer",
+      "fiche_auto": true
     },
     {
       "id": "g7-travers-signe",
@@ -985,7 +1005,9 @@
         0
       ],
       "explication": "On redresse en plaçant l'avant-main dans l'axe de l'arrière-main, par exemple en épaule en dedans.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-rectitude",
+      "fiche_auto": true
     },
     {
       "id": "g7-ligne-quart",
@@ -1004,7 +1026,9 @@
         0
       ],
       "explication": "Loin du mur, le cheval de travers se trahit ; on corrige plus honnêtement.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-rectitude",
+      "fiche_auto": true
     },
     {
       "id": "g7-aplomb-face",
@@ -1023,7 +1047,9 @@
         0
       ],
       "explication": "Elle partage l'avant-bras, le genou, le canon, le boulet et le pied en deux.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-aplombs",
+      "fiche_auto": true
     },
     {
       "id": "g7-axe-paturon",
@@ -1042,7 +1068,9 @@
         0
       ],
       "explication": "Un axe « cassé » surcharge les tendons ou les articulations.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-aplombs",
+      "fiche_auto": true
     },
     {
       "id": "g7-genou-creux",
@@ -1061,7 +1089,9 @@
         0
       ],
       "explication": "Il fatigue les tendons ; arqué, c'est l'inverse (en avant de la verticale).",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-defauts",
+      "fiche_auto": true
     },
     {
       "id": "g7-long-jointe",
@@ -1080,7 +1110,9 @@
         0
       ],
       "explication": "Court-jointé : chocs plus forts sur les articulations ; long-jointé : tendons plus sollicités.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-defauts",
+      "fiche_auto": true
     },
     {
       "id": "g7-billarder",
@@ -1099,7 +1131,9 @@
         0
       ],
       "explication": "Souvent lié à un aplomb cagneux.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-defauts",
+      "fiche_auto": true
     },
     {
       "id": "g7-lecteur-cote",
@@ -1118,7 +1152,9 @@
         0
       ],
       "explication": "Le transpondeur est posé dans le tiers moyen de l'encolure, côté gauche.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-document",
+      "fiche_auto": true
     },
     {
       "id": "g7-non-exclu-traitement",
@@ -1137,7 +1173,9 @@
         0
       ],
       "explication": "Le statut conditionne les traitements possibles ; l'exclusion, elle, est définitive.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-document",
+      "fiche_auto": true
     },
     {
       "id": "g7-descente-main",
@@ -1156,7 +1194,9 @@
         0
       ],
       "explication": "Un cheval vraiment rassemblé ne s'effondre pas ni n'accélère quand le cavalier rend.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-rassembler",
+      "fiche_auto": true
     },
     {
       "id": "g7-rassembler-age",
@@ -1175,7 +1215,9 @@
         0
       ],
       "explication": "Le rassembler demande un cheval musclé et assez âgé, par courtes périodes.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-rassembler",
+      "fiche_auto": true
     },
     {
       "id": "g7-portee-poussee",
@@ -1194,7 +1236,9 @@
         0
       ],
       "explication": "Familiarisation, puis poussée, puis portée, avec la rectitude et le rassembler.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-progression",
+      "fiche_auto": true
     },
     {
       "id": "g7-baucher",
@@ -1213,7 +1257,9 @@
         0
       ],
       "explication": "Baucher cherchait la légèreté et décomposait les difficultés.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-ecuyers",
+      "fiche_auto": true
     },
     {
       "id": "g7-pluvinel",
@@ -1232,7 +1278,9 @@
         0
       ],
       "explication": "Il prônait la patience, la douceur et l'usage des piliers.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-ecuyers",
+      "fiche_auto": true
     },
     {
       "id": "g7-xenophon",
@@ -1251,7 +1299,9 @@
         0
       ],
       "explication": "Son traité d'équitation prône déjà la douceur et la compréhension du cheval.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-ecuyers",
+      "fiche_auto": true
     },
     {
       "id": "g7-comte-aure",
@@ -1270,7 +1320,9 @@
         0
       ],
       "explication": "Elle complétait la recherche de légèreté de Baucher ; L'Hotte fut leur élève.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-ecuyers",
+      "fiche_auto": true
     },
     {
       "id": "g7-sauts-ecole",
@@ -1289,7 +1341,9 @@
         0
       ],
       "explication": "Le Cadre noir les présente dans ses galas.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-ecuyers",
+      "fiche_auto": true
     },
     {
       "id": "g7-fei-lieu",
@@ -1308,7 +1362,9 @@
         0
       ],
       "explication": "La FEI fixe les règles internationales et olympiques.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-organisation",
+      "fiche_auto": true
     },
     {
       "id": "g7-lamotte",
@@ -1327,7 +1383,9 @@
         0
       ],
       "explication": "On y court notamment les championnats de France.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-organisation",
+      "fiche_auto": true
     },
     {
       "id": "g7-shf",
@@ -1346,7 +1404,9 @@
         0
       ],
       "explication": "Cycles classiques pour les chevaux de 4 à 6 ans.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-jeune-cheval",
+      "fiche_auto": true
     },
     {
       "id": "g7-marechal-veille",
@@ -1365,7 +1425,9 @@
         0
       ],
       "explication": "Un clou mal placé se révèle souvent après un ou deux jours.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-concours",
+      "fiche_auto": true
     },
     {
       "id": "g7-condition-tendons",
@@ -1384,7 +1446,9 @@
         0
       ],
       "explication": "Un cheval qui paraît en forme peut encore avoir des tendons fragiles.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-condition",
+      "fiche_auto": true
     },
     {
       "id": "g7-fractionne",
@@ -1403,7 +1467,9 @@
         0
       ],
       "explication": "Pour le complet et les courses, sous contrôle, après un bon travail de fond.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-condition",
+      "fiche_auto": true
     },
     {
       "id": "g7-battue-defaut",
@@ -1422,7 +1488,9 @@
         0
       ],
       "explication": "Trop près, le cheval n'a pas le temps de replier ses antérieurs.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-saut-phases",
+      "fiche_auto": true
     },
     {
       "id": "g7-barre-arriere",
@@ -1441,7 +1509,9 @@
         0
       ],
       "explication": "Gêné, le cheval ne « bascule » pas et laisse traîner ses postérieurs.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-saut-phases",
+      "fiche_auto": true
     },
     {
       "id": "g7-pas-amble",
@@ -1460,7 +1530,9 @@
         0
       ],
       "explication": "Le pas est l'allure la plus fragile : son rythme doit rester à 4 temps purs.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-variations",
+      "fiche_auto": true
     },
     {
       "id": "g7-allonge-empreinte",
@@ -1479,7 +1551,9 @@
         0
       ],
       "explication": "C'est le signe d'un vrai engagement.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-variations",
+      "fiche_auto": true
     },
     {
       "id": "g7-jeune-duree",
@@ -1498,7 +1572,9 @@
         0
       ],
       "explication": "Séances courtes, variées, qui finissent sur une réussite.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-jeune-cheval",
+      "fiche_auto": true
     },
     {
       "id": "g7-jeune-couple",
@@ -1517,7 +1593,9 @@
         0
       ],
       "explication": "Le jeune cheval a besoin d'un cavalier confirmé, encadré par un professionnel.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-jeune-cheval",
+      "fiche_auto": true
     },
     {
       "id": "g7-croissance",
@@ -1536,7 +1614,9 @@
         0
       ],
       "explication": "D'où la prudence avec les jeunes : pas de sauts hauts ni de travail long.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-jeune-cheval",
+      "fiche_auto": true
     },
     {
       "id": "g7-quarantaine-duree",
@@ -1555,7 +1635,9 @@
         0
       ],
       "explication": "On isole, on vérifie vaccins et état, avec un matériel dédié.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-plan-sanitaire",
+      "fiche_auto": true
     },
     {
       "id": "g7-soins-malade",
@@ -1574,7 +1656,9 @@
         0
       ],
       "explication": "On évite ainsi de transporter les germes vers les chevaux sains.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-plan-sanitaire",
+      "fiche_auto": true
     },
     {
       "id": "g7-bpjeps",
@@ -1593,7 +1677,8 @@
         0
       ],
       "explication": "Il se prépare après des conditions d'entrée, dont un niveau technique (souvent le Galop 7).",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-organisation"
     },
     {
       "id": "g7-bride-tirer",
@@ -1604,7 +1689,9 @@
         1
       ],
       "explication": "Faux. Elle affine des aides acquises ; un cheval qui tire en filet tirera, ou se cachera, en bride.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-bride",
+      "fiche_auto": true
     },
     {
       "id": "g7-epis-gris",
@@ -1615,7 +1702,9 @@
         0
       ],
       "explication": "Vrai. Les épis ne changent pas avec l'âge, contrairement à la couleur du gris.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-document",
+      "fiche_auto": true
     },
     {
       "id": "g7-unesco",
@@ -1626,7 +1715,9 @@
         0
       ],
       "explication": "Vrai, depuis 2011. Le Cadre noir de Saumur la transmet.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g7-fiche-ecuyers",
+      "fiche_auto": true
     },
     {
       "id": "g7-saut-phases-ordre",
@@ -1641,7 +1732,9 @@
         "Foulée de reprise"
       ],
       "explication": "La battue dépend de l'abord ; la réception est la phase la plus dure pour les antérieurs.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-saut-phases",
+      "fiche_auto": true
     },
     {
       "id": "g7-verif-document",
@@ -1656,7 +1749,134 @@
         "Vérifier les vaccinations"
       ],
       "explication": "Les épis et la puce sont les repères les plus sûrs.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g7-fiche-document",
+      "fiche_auto": true
+    },
+    {
+      "id": "g7-bride-deux-renes",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Dans une bride, quelle est la rêne qui agit sans levier ?",
+      "choix": [
+        "La rêne de filet (de bridon)",
+        "La rêne de bride",
+        "Les deux agissent par levier",
+        "Aucune : la gourmette fait tout",
+        "Celle qui est la plus courte",
+        "Celle tenue dans la main droite"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le filet de bride (bridon) agit directement sur la bouche ; le mors de bride agit par levier, avec la gourmette.",
+      "difficulte": 3,
+      "fiche": "g7-fiche-bride",
+      "fiche_auto": true
+    },
+    {
+      "id": "g7-bride-gourmette-reglage",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Une gourmette bien réglée…",
+      "choix": [
+        "agit quand la branche s'incline d'environ 45°",
+        "est serrée au maximum pour être bien efficace",
+        "pend librement et ne touche jamais la barbe",
+        "se place sur le chanfrein, au-dessus des naseaux",
+        "se règle avant même de mettre le filet de bride",
+        "se met torsadée pour pincer davantage la barbe"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On doit pouvoir glisser deux doigts : elle agit quand la branche s'incline d'environ 45°, pas avant.",
+      "difficulte": 3,
+      "fiche": "g7-fiche-bride",
+      "fiche_auto": true
+    },
+    {
+      "id": "g7-branches-longues",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Pourquoi un mors de bride à longues branches est-il plus sévère ?",
+      "choix": [
+        "Le levier est plus long : la même main agit plus fort",
+        "Il pèse plus lourd et fatigue la bouche du cheval",
+        "Il oblige le cavalier à serrer davantage la muserolle",
+        "Il empêche le cheval de mâcher et de décontracter",
+        "Il ne peut pas être utilisé avec une gourmette",
+        "Il se place beaucoup plus haut dans la bouche"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Plus la branche inférieure est longue par rapport à la branche supérieure, plus le levier sur la nuque et la barbe est fort.",
+      "difficulte": 3,
+      "fiche": "g7-fiche-bride",
+      "fiche_auto": true
+    },
+    {
+      "id": "g7-squelette-boulet",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Les os sésamoïdes proximaux se trouvent…",
+      "choix": [
+        "à l'arrière du boulet",
+        "dans le genou",
+        "dans le jarret",
+        "sous la sole",
+        "dans le garrot",
+        "au bout du canon, à l'avant"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Ces deux petits os, à l'arrière du boulet, servent de poulie aux tendons fléchisseurs.",
+      "difficulte": 3,
+      "fiche": "g7-fiche-aplombs",
+      "fiche_auto": true
+    },
+    {
+      "id": "g7-ligament-suspenseur",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Le ligament suspenseur du boulet…",
+      "choix": [
+        "soutient le boulet et l'empêche de trop descendre",
+        "relie la tête à l'encolure, au niveau de la nuque",
+        "maintient la selle en place sur le dos du cheval",
+        "relie le grasset au jarret, le long de la jambe",
+        "permet au genou de plier pendant la foulée",
+        "forme la saillie osseuse du garrot, sous la crinière"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Il part de l'arrière du canon et se divise sur les sésamoïdes : il amortit chaque foulée.",
+      "difficulte": 3,
+      "fiche": "g7-fiche-aplombs",
+      "fiche_auto": true
+    },
+    {
+      "id": "g7-trace-option",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Au barrage, un cavalier coupe un tournant plus court que les autres. Le risque principal est…",
+      "choix": [
+        "d'arriver mal placé, sans abord ni équilibre",
+        "d'être éliminé pour tracé non respecté",
+        "de prendre 4 points automatiquement",
+        "de faire tomber la ligne de départ",
+        "d'avoir une pénalité de temps",
+        "de devoir ressauter l'obstacle précédent"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Couper court est permis (le tracé reste celui des numéros), mais il faut garder équilibre, cadence et une ligne droite avant l'obstacle.",
+      "difficulte": 3,
+      "fiche": "g7-fiche-concours"
     },
     {
       "id": "g7-sch-aplomb-profil-regulier",
@@ -1795,6 +2015,29 @@
         "schema": "aplomb-face-cagneux"
       },
       "fiche": "g7-fiche-defauts"
+    },
+    {
+      "id": "g7-sch-mors-bride",
+      "domaine": "soins_cheval",
+      "type": "qcm",
+      "enonce": "Quel est ce mors ?",
+      "choix": [
+        "Mors de bride",
+        "Filet à simple brisure",
+        "Filet à double brisure",
+        "Filet à aiguilles",
+        "Mors Baucher",
+        "Hackamore"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Branches, gourmette et liberté de langue au milieu du canon : c’est le mors de bride, utilisé avec un filet de bride.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "mors-bride"
+      },
+      "fiche": "g7-fiche-bride"
     }
   ],
   "fiches": [
@@ -1803,7 +2046,7 @@
       "domaine": "pratique_a_pied",
       "titre": "La bride",
       "rang": 1,
-      "contenu": "La **bride** est un **harnachement** destiné aux **cavaliers et aux chevaux confirmés**. Elle permet des **aides plus fines** et plus nuancées. Elle est **obligatoire** à partir d'un certain niveau en dressage, et autorisée selon les règlements dans d'autres disciplines.\n\n## La composition\nUne **bride complète** se compose :\n- du **bridon** : un **mors de filet fin** (souvent brisé, à petits anneaux), avec **sa paire de rênes** ;\n- du **mors de bride** : un **mors à branches** (canon droit ou avec une liberté de langue), avec **sa paire de rênes**, fixées au bas des branches ;\n- de la **gourmette** : une **chaînette** (avec souvent un protège-gourmette en cuir ou caoutchouc) accrochée en haut des branches, qui **passe dans la barbe**, **le creux sous le menton**.\nLe cavalier tient donc **quatre rênes**. Le filet a sa propre têtière fine (la « passe »), et la muserolle est souvent une muserolle simple.\n\n## Les effets\n- **Le bridon** agit **comme un filet** : il **dirige**, peut **relever** l'encolure et assouplit latéralement.\n- **Le mors de bride** agit **par levier** **sur la bouche** (les barres et la langue), **la barbe** (par la gourmette) **et la nuque** (par la têtière). Il **invite le cheval à fléchir à la nuque** et à **céder dans la mâchoire**, l'encolure se plaçant plus haut et plus « fermée ».\n- Plus les **branches** sont **longues**, plus l'**effet de levier** est fort.\n\n## La tenue des rênes\nIl existe plusieurs façons de tenir quatre rênes : le plus souvent, rênes de bridon à l'extérieur des petits doigts et rênes de bride entre le petit doigt et l'annulaire, ou l'inverse (« 2 et 2 », « 3 et 1 » selon les écoles). La rêne de bride est en général **un peu plus longue** que celle du bridon : elle agit en second.\n\n## Le réglage\n- Le **bridon** forme **un petit pli** au coin des lèvres ; le **mors de bride** est placé **juste en dessous**, sans toucher les crochets.\n- Une **gourmette bien réglée** laisse les **branches** du mors de bride **former un angle d'environ 45°** avec la bouche **quand on tend les rênes**. Trop serrée, elle agit dès le moindre contact ; trop lâche, les branches basculent jusqu'à l'horizontale.\n- La gourmette est **à plat** dans la barbe, sans torsion.\n\n## Les précautions\n- Une **main fixe, fine, indépendante de l'assiette** : la bride amplifie toutes les erreurs de main.\n- La bride **ne sert pas à « tenir »** un cheval qui tire : **elle affine des aides déjà acquises** sur un cheval qui se porte en avant et accepte le contact. Un cheval qui tire en filet tirera, ou se cachera, en bride.\n- On l'introduit **progressivement**, d'abord au pas, en séances courtes.\n\n> - Bride : bridon + mors de bride + gourmette, soit quatre rênes.\n> - Gourmette dans la barbe ; angle d'environ 45° des branches rênes tendues.\n> - Le mors de bride agit par levier sur la bouche, la barbe et la nuque.\n> - La bride ne sert pas à tenir un cheval qui tire."
+      "contenu": "La **bride** est un **harnachement** destiné aux **cavaliers et aux chevaux confirmés**. Elle permet des **aides plus fines** et plus nuancées. Elle est **obligatoire** à partir d'un certain niveau en dressage, et autorisée selon les règlements dans d'autres disciplines.\n\n## La composition\nUne **bride complète** se compose :\n- du **bridon** : un **mors de filet fin** (souvent brisé, à petits anneaux), avec **sa paire de rênes** ;\n- du **mors de bride** : un **mors à branches** (canon droit ou avec une liberté de langue), avec **sa paire de rênes**, fixées au bas des branches ;\n- de la **gourmette** : une **chaînette** (avec souvent un protège-gourmette en cuir ou caoutchouc) accrochée en haut des branches, qui **passe dans la barbe**, **le creux sous le menton**.\nLe cavalier tient donc **quatre rênes**. Le filet a sa propre têtière fine (la « passe »), et la muserolle est souvent une muserolle simple.\n\n[[schema:mors-bride|Mors de bride : branches, gourmette et liberté de langue.]]\n\n## Les effets\n- **Le bridon** agit **comme un filet** : il **dirige**, peut **relever** l'encolure et assouplit latéralement.\n- **Le mors de bride** agit **par levier** **sur la bouche** (les barres et la langue), **la barbe** (par la gourmette) **et la nuque** (par la têtière). Il **invite le cheval à fléchir à la nuque** et à **céder dans la mâchoire**, l'encolure se plaçant plus haut et plus « fermée ».\n- Plus les **branches** sont **longues**, plus l'**effet de levier** est fort.\n\n## La tenue des rênes\nIl existe plusieurs façons de tenir quatre rênes : le plus souvent, rênes de bridon à l'extérieur des petits doigts et rênes de bride entre le petit doigt et l'annulaire, ou l'inverse (« 2 et 2 », « 3 et 1 » selon les écoles). La rêne de bride est en général **un peu plus longue** que celle du bridon : elle agit en second.\n\n## Le réglage\n- Le **bridon** forme **un petit pli** au coin des lèvres ; le **mors de bride** est placé **juste en dessous**, sans toucher les crochets.\n- Une **gourmette bien réglée** laisse les **branches** du mors de bride **former un angle d'environ 45°** avec la bouche **quand on tend les rênes**. Trop serrée, elle agit dès le moindre contact ; trop lâche, les branches basculent jusqu'à l'horizontale.\n- La gourmette est **à plat** dans la barbe, sans torsion.\n\n## Les précautions\n- Une **main fixe, fine, indépendante de l'assiette** : la bride amplifie toutes les erreurs de main.\n- La bride **ne sert pas à « tenir »** un cheval qui tire : **elle affine des aides déjà acquises** sur un cheval qui se porte en avant et accepte le contact. Un cheval qui tire en filet tirera, ou se cachera, en bride.\n- On l'introduit **progressivement**, d'abord au pas, en séances courtes.\n\n> - Bride : bridon + mors de bride + gourmette, soit quatre rênes.\n> - Gourmette dans la barbe ; angle d'environ 45° des branches rênes tendues.\n> - Le mors de bride agit par levier sur la bouche, la barbe et la nuque.\n> - La bride ne sert pas à tenir un cheval qui tire."
     },
     {
       "id": "g7-fiche-epaule-dedans",

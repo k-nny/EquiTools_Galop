@@ -382,3 +382,69 @@ ordre | g4-route-traverser | connaissances_generales | 3 | Remets dans l'ordre l
 + Tout le groupe traverse ensemble, au pas
 + Le groupe se reforme de l'autre côté
 = On ne laisse jamais un cavalier seul d'un côté de la route.
+
+qcm | g4-cso-efforts-combinaison | pratique_a_cheval | 2 | Dans un parcours, un double (6a et 6b) compte pour…
++ deux efforts, mais un seul numéro
+- un seul effort, puisqu'il n'a qu'un numéro
+- deux numéros et deux efforts
+- trois efforts, avec la foulée entre les deux
+- un effort et demi
+- aucun effort supplémentaire
+= Chaque élément d'une combinaison est un saut (un effort), sous un même numéro suivi de a, b, c.
+
+qcm | g4-cso-ligne-depart | pratique_a_cheval | 2 | Quand le chronomètre démarre-t-il sur un parcours ?
++ Quand le cheval franchit la ligne de départ
+- Au coup de cloche du jury
+- Au saut du premier obstacle
+- Quand le cavalier salue le jury
+- Quand le cheval prend le galop
+- 45 secondes après la cloche, quoi qu'il arrive
+= Après la cloche, le cavalier a 45 secondes pour franchir la ligne de départ ; le chrono part à ce moment-là.
+
+qcm | g4-cso-reconnaissance | pratique_a_cheval | 2 | Pendant la reconnaissance du parcours à pied, on regarde surtout…
++ le tracé, les numéros, les combinaisons et les distances
+- la hauteur exacte de chaque barre, au centimètre
+- les couleurs des barres, pour les retenir
+- les obstacles et le tracé des autres épreuves
+- le premier et le dernier obstacle, rien de plus
+- l'endroit où se placent les juges et le public
+= On marche le tracé comme on le montera : abords, tournants, distances des lignes et des combinaisons.
+
+qcm | g4-cso-oubli-obstacle | pratique_a_cheval | 3 | Tu oublies de sauter un obstacle et tu passes au suivant. Le résultat est…
++ l'élimination, si tu ne corriges pas ton erreur
+- 4 points de pénalité, comme une barre tombée
+- 8 points de pénalité, comme deux refus
+- une pénalité de temps, sans autre sanction
+- aucune sanction si l'obstacle était le plus facile
+- un simple avertissement du jury, sans pénalité
+= Ne pas respecter le tracé (obstacle oublié, sauté dans le désordre ou dans le mauvais sens) entraîne l'élimination si l'erreur n'est pas rectifiée.
+
+qcm | g4-cso-barre-points | pratique_a_cheval | 1 | En barème A, une barre tombée coûte…
++ 4 points
+- 2 points
+- 3 points
+- 8 points
+- 1 point
+- l'élimination
+= Une faute à l'obstacle (barre ou pied dans la rivière) coûte 4 points ; un premier refus aussi.
+
+qcm | g4-tendon-place | connaissance_cheval | 2 | Où se trouvent les tendons fléchisseurs de l'antérieur ?
++ À l'arrière du canon
+- À l'avant du canon
+- Sur le côté du genou
+- Sous le sabot
+- À l'avant de l'avant-bras
+- Dans le garrot
+= Les tendons fléchisseurs (superficiel et profond) passent à l'arrière du canon : on y vérifie chaleur et gonflement.
+
+qcm | g4-tendon-controle | connaissance_cheval | 2 | Après le travail, en passant la main sur les tendons, on cherche surtout…
++ de la chaleur ou un gonflement
+- les poils mal brossés
+- la longueur des crins
+- des traces de sueur
+- la taille des châtaignes
+- le pouls à l'avant du genou
+= Un tendon chaud ou gonflé peut annoncer une tendinite : on arrête le travail et on demande conseil.
+
+vf | g4-guetres-tendons | connaissance_cheval | 2 | Les guêtres protègent les tendons des coups, mais ne les empêchent pas de se fatiguer. | V
+= Vrai. Elles évitent les chocs (atteintes), pas la fatigue : la remise en condition progressive reste indispensable.

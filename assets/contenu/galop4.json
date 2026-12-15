@@ -605,7 +605,9 @@
         0
       ],
       "explication": "La personne est au sommet du triangle, au centre du cercle.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-longe",
+      "fiche_auto": true
     },
     {
       "id": "g4-chambriere",
@@ -869,7 +871,9 @@
         0
       ],
       "explication": "C'est la base nationale d'identification des équidés, gérée par l'IFCE.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-identification",
+      "fiche_auto": true
     },
     {
       "id": "g4-puce-chiffres",
@@ -888,7 +892,9 @@
         0
       ],
       "explication": "Le lecteur affiche un numéro à 15 chiffres, qu'on compare à celui du document.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-identification",
+      "fiche_auto": true
     },
     {
       "id": "g4-vente-declaration",
@@ -907,7 +913,9 @@
         0
       ],
       "explication": "La carte d'immatriculation indique le propriétaire : on déclare le changement à l'IFCE.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-identification",
+      "fiche_auto": true
     },
     {
       "id": "g4-exclusion-definitive",
@@ -926,7 +934,9 @@
         0
       ],
       "explication": "L'exclusion est définitive ; elle permet certains traitements interdits aux chevaux non exclus.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-identification",
+      "fiche_auto": true
     },
     {
       "id": "g4-registre",
@@ -945,7 +955,9 @@
         0
       ],
       "explication": "Tout lieu qui détient des équidés tient ce registre sanitaire.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-identification",
+      "fiche_auto": true
     },
     {
       "id": "g4-epis-ordre-description",
@@ -964,7 +976,9 @@
         0
       ],
       "explication": "Antérieur gauche, antérieur droit, postérieur gauche, postérieur droit, après la tête et le corps.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-signalement",
+      "fiche_auto": true
     },
     {
       "id": "g4-tetanos-mortel",
@@ -983,7 +997,9 @@
         0
       ],
       "explication": "Une petite plaie suffit ; le vaccin le protège efficacement.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-sante",
+      "fiche_auto": true
     },
     {
       "id": "g4-vermifuge-resistance",
@@ -1002,7 +1018,9 @@
         0
       ],
       "explication": "On fait une coproscopie et on traite si besoin, avec le bon produit.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-sante",
+      "fiche_auto": true
     },
     {
       "id": "g4-dents-signes",
@@ -1021,7 +1039,9 @@
         0
       ],
       "explication": "Pointes dentaires : mastication difficile, foin qui tombe, défenses au mors.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-sante",
+      "fiche_auto": true
     },
     {
       "id": "g4-fer-chaud",
@@ -1040,7 +1060,9 @@
         0
       ],
       "explication": "La paroi est de la corne insensible ; la fumée impressionne mais ne fait pas mal.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-ferrure",
+      "fiche_auto": true
     },
     {
       "id": "g4-rivet",
@@ -1059,7 +1081,9 @@
         0
       ],
       "explication": "Le bout de clou relevé peut entailler le membre opposé ; on le signale au maréchal.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-ferrure",
+      "fiche_auto": true
     },
     {
       "id": "g4-fer-perdu",
@@ -1078,7 +1102,9 @@
         0
       ],
       "explication": "Les clous du fer perdu sont dangereux pour les autres chevaux, et le pied nu s'abîme sur le dur.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-ferrure",
+      "fiche_auto": true
     },
     {
       "id": "g4-boiterie-posterieur",
@@ -1097,7 +1123,9 @@
         0
       ],
       "explication": "Pour les antérieurs, on regarde la tête ; pour les postérieurs, les hanches.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-boiterie",
+      "fiche_auto": true
     },
     {
       "id": "g4-tete-baisse-sain",
@@ -1116,7 +1144,9 @@
         0
       ],
       "explication": "La tête baisse sur le membre sain et se relève sur le membre douloureux.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-boiterie",
+      "fiche_auto": true
     },
     {
       "id": "g4-boiterie-cause",
@@ -1135,7 +1165,9 @@
         0
       ],
       "explication": "Caillou, bleime, abcès, clou mal posé : on regarde le pied en premier.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-boiterie",
+      "fiche_auto": true
     },
     {
       "id": "g4-colique-medicament",
@@ -1154,7 +1186,9 @@
         0
       ],
       "explication": "Le vétérinaire doit voir la vraie douleur pour juger si une opération est nécessaire.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-coliques",
+      "fiche_auto": true
     },
     {
       "id": "g4-colique-sable",
@@ -1173,7 +1207,9 @@
         0
       ],
       "explication": "Le sable s'accumule dans l'intestin et peut le boucher.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-coliques",
+      "fiche_auto": true
     },
     {
       "id": "g4-concentres-repas",
@@ -1192,7 +1228,9 @@
         0
       ],
       "explication": "Au-delà, l'estomac est débordé et le grain mal digéré fermente dans le gros intestin.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-ration",
+      "fiche_auto": true
     },
     {
       "id": "g4-peser",
@@ -1211,7 +1249,9 @@
         0
       ],
       "explication": "Un seau de granulés pèse bien plus qu'un seau de floconnés.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-ration",
+      "fiche_auto": true
     },
     {
       "id": "g4-route-file",
@@ -1230,7 +1270,9 @@
         0
       ],
       "explication": "On respecte le Code de la route et on reste sur la droite, en file.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-route",
+      "fiche_auto": true
     },
     {
       "id": "g4-goudron",
@@ -1249,7 +1291,9 @@
         0
       ],
       "explication": "Le goudron glisse, surtout avec des fers.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-route",
+      "fiche_auto": true
     },
     {
       "id": "g4-112",
@@ -1268,7 +1312,9 @@
         0
       ],
       "explication": "Le 112 fonctionne dans toute l'Europe ; en France, il y a aussi le 15 (SAMU) et le 18 (pompiers).",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g4-fiche-sortie",
+      "fiche_auto": true
     },
     {
       "id": "g4-blesse-casque",
@@ -1287,7 +1333,8 @@
         0
       ],
       "explication": "Un blessé du dos ou de la nuque ne se déplace pas ; on appelle les secours.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-imprevus"
     },
     {
       "id": "g4-telephone",
@@ -1306,7 +1353,9 @@
         0
       ],
       "explication": "Si l'on tombe et que le cheval part, le téléphone part avec lui.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-sortie",
+      "fiche_auto": true
     },
     {
       "id": "g4-montee",
@@ -1325,7 +1374,8 @@
         0
       ],
       "explication": "Le poids en avant libère l'arrière-main qui pousse.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-sortie"
     },
     {
       "id": "g4-voix-longe",
@@ -1344,7 +1394,9 @@
         0
       ],
       "explication": "Une voix qui monte encourage ; une voix grave et longue apaise et ralentit.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-longe",
+      "fiche_auto": true
     },
     {
       "id": "g4-se-placer-longe",
@@ -1363,7 +1415,9 @@
         0
       ],
       "explication": "Se placer vers l'arrière pousse en avant ; vers l'avant, on ralentit.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-longe",
+      "fiche_auto": true
     },
     {
       "id": "g4-equilibre-deux-points",
@@ -1382,7 +1436,9 @@
         0
       ],
       "explication": "En « trois points », le siège touche la selle ; en « deux points », il est soulevé.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-position",
+      "fiche_auto": true
     },
     {
       "id": "g4-foulee-metres",
@@ -1401,7 +1457,9 @@
         0
       ],
       "explication": "On s'en sert pour compter les foulées entre deux obstacles.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-parcours",
+      "fiche_auto": true
     },
     {
       "id": "g4-sortie-piste",
@@ -1420,7 +1478,9 @@
         0
       ],
       "explication": "Il est attiré vers la sortie : on garde l'équilibre et on régule.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-parcours",
+      "fiche_auto": true
     },
     {
       "id": "g4-tic-ours",
@@ -1439,7 +1499,9 @@
         0
       ],
       "explication": "C'est un balancement répétitif ; le tic à l'appui, lui, consiste à mordre en avalant de l'air.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-vie",
+      "fiche_auto": true
     },
     {
       "id": "g4-litiere-ammoniac",
@@ -1458,7 +1520,9 @@
         0
       ],
       "explication": "Respiration irritée et fourchette qui pourrit : on cure tous les jours.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-vie",
+      "fiche_auto": true
     },
     {
       "id": "g4-nouveau-groupe",
@@ -1477,7 +1541,9 @@
         0
       ],
       "explication": "Une introduction progressive limite les bagarres.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-vie",
+      "fiche_auto": true
     },
     {
       "id": "g4-if",
@@ -1496,7 +1562,9 @@
         0
       ],
       "explication": "L'if, arbuste des haies et jardins, est mortel à très petite dose.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-plantes",
+      "fiche_auto": true
     },
     {
       "id": "g4-senecon",
@@ -1515,7 +1583,9 @@
         0
       ],
       "explication": "Toxique pour le foie, il s'accumule sans signe pendant des mois.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-plantes",
+      "fiche_auto": true
     },
     {
       "id": "g4-sycomore",
@@ -1534,7 +1604,9 @@
         0
       ],
       "explication": "Une maladie musculaire souvent mortelle, surtout à l'automne et au printemps.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-plantes",
+      "fiche_auto": true
     },
     {
       "id": "g4-trousse-ciseaux",
@@ -1553,7 +1625,9 @@
         0
       ],
       "explication": "Des bouts ronds évitent de blesser le cheval en coupant un pansement.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-pharmacie",
+      "fiche_auto": true
     },
     {
       "id": "g4-carte-courbes",
@@ -1572,7 +1646,9 @@
         0
       ],
       "explication": "Les courbes relient les points de même altitude : rapprochées, le terrain monte vite.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-itineraire",
+      "fiche_auto": true
     },
     {
       "id": "g4-carte-echelle",
@@ -1591,7 +1667,9 @@
         0
       ],
       "explication": "25 000 cm = 250 m.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-itineraire",
+      "fiche_auto": true
     },
     {
       "id": "g4-balisage-gr",
@@ -1610,7 +1688,9 @@
         0
       ],
       "explication": "Ces chemins ne sont pas toujours ouverts aux chevaux ; le balisage équestre est orange.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-itineraire",
+      "fiche_auto": true
     },
     {
       "id": "g4-puce-droite",
@@ -1621,7 +1701,9 @@
         1
       ],
       "explication": "Faux. Il se pose côté gauche, dans le tiers moyen de l'encolure.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-identification",
+      "fiche_auto": true
     },
     {
       "id": "g4-pied-nu-parage",
@@ -1632,7 +1714,9 @@
         1
       ],
       "explication": "Faux. Le parage reste indispensable toutes les 6 à 8 semaines environ.",
-      "difficulte": 2
+      "difficulte": 2,
+      "fiche": "g4-fiche-ferrure",
+      "fiche_auto": true
     },
     {
       "id": "g4-boiterie-repos",
@@ -1643,7 +1727,9 @@
         1
       ],
       "explication": "Faux. On ne travaille pas un cheval qui boite : on cherche la cause et on prévient.",
-      "difficulte": 1
+      "difficulte": 1,
+      "fiche": "g4-fiche-boiterie",
+      "fiche_auto": true
     },
     {
       "id": "g4-route-traverser",
@@ -1657,7 +1743,169 @@
         "Le groupe se reforme de l'autre côté"
       ],
       "explication": "On ne laisse jamais un cavalier seul d'un côté de la route.",
-      "difficulte": 3
+      "difficulte": 3,
+      "fiche": "g4-fiche-route",
+      "fiche_auto": true
+    },
+    {
+      "id": "g4-cso-efforts-combinaison",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Dans un parcours, un double (6a et 6b) compte pour…",
+      "choix": [
+        "deux efforts, mais un seul numéro",
+        "un seul effort, puisqu'il n'a qu'un numéro",
+        "deux numéros et deux efforts",
+        "trois efforts, avec la foulée entre les deux",
+        "un effort et demi",
+        "aucun effort supplémentaire"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Chaque élément d'une combinaison est un saut (un effort), sous un même numéro suivi de a, b, c.",
+      "difficulte": 2,
+      "fiche": "g4-fiche-parcours",
+      "fiche_auto": true
+    },
+    {
+      "id": "g4-cso-ligne-depart",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Quand le chronomètre démarre-t-il sur un parcours ?",
+      "choix": [
+        "Quand le cheval franchit la ligne de départ",
+        "Au coup de cloche du jury",
+        "Au saut du premier obstacle",
+        "Quand le cavalier salue le jury",
+        "Quand le cheval prend le galop",
+        "45 secondes après la cloche, quoi qu'il arrive"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Après la cloche, le cavalier a 45 secondes pour franchir la ligne de départ ; le chrono part à ce moment-là.",
+      "difficulte": 2,
+      "fiche": "g4-fiche-parcours",
+      "fiche_auto": true
+    },
+    {
+      "id": "g4-cso-reconnaissance",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Pendant la reconnaissance du parcours à pied, on regarde surtout…",
+      "choix": [
+        "le tracé, les numéros, les combinaisons et les distances",
+        "la hauteur exacte de chaque barre, au centimètre",
+        "les couleurs des barres, pour les retenir",
+        "les obstacles et le tracé des autres épreuves",
+        "le premier et le dernier obstacle, rien de plus",
+        "l'endroit où se placent les juges et le public"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "On marche le tracé comme on le montera : abords, tournants, distances des lignes et des combinaisons.",
+      "difficulte": 2,
+      "fiche": "g4-fiche-parcours",
+      "fiche_auto": true
+    },
+    {
+      "id": "g4-cso-oubli-obstacle",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Tu oublies de sauter un obstacle et tu passes au suivant. Le résultat est…",
+      "choix": [
+        "l'élimination, si tu ne corriges pas ton erreur",
+        "4 points de pénalité, comme une barre tombée",
+        "8 points de pénalité, comme deux refus",
+        "une pénalité de temps, sans autre sanction",
+        "aucune sanction si l'obstacle était le plus facile",
+        "un simple avertissement du jury, sans pénalité"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Ne pas respecter le tracé (obstacle oublié, sauté dans le désordre ou dans le mauvais sens) entraîne l'élimination si l'erreur n'est pas rectifiée.",
+      "difficulte": 3,
+      "fiche": "g4-fiche-parcours",
+      "fiche_auto": true
+    },
+    {
+      "id": "g4-cso-barre-points",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "En barème A, une barre tombée coûte…",
+      "choix": [
+        "4 points",
+        "2 points",
+        "3 points",
+        "8 points",
+        "1 point",
+        "l'élimination"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Une faute à l'obstacle (barre ou pied dans la rivière) coûte 4 points ; un premier refus aussi.",
+      "difficulte": 1,
+      "fiche": "g4-fiche-parcours",
+      "fiche_auto": true
+    },
+    {
+      "id": "g4-tendon-place",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Où se trouvent les tendons fléchisseurs de l'antérieur ?",
+      "choix": [
+        "À l'arrière du canon",
+        "À l'avant du canon",
+        "Sur le côté du genou",
+        "Sous le sabot",
+        "À l'avant de l'avant-bras",
+        "Dans le garrot"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les tendons fléchisseurs (superficiel et profond) passent à l'arrière du canon : on y vérifie chaleur et gonflement.",
+      "difficulte": 2,
+      "fiche": "g4-fiche-boiterie",
+      "fiche_auto": true
+    },
+    {
+      "id": "g4-tendon-controle",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Après le travail, en passant la main sur les tendons, on cherche surtout…",
+      "choix": [
+        "de la chaleur ou un gonflement",
+        "les poils mal brossés",
+        "la longueur des crins",
+        "des traces de sueur",
+        "la taille des châtaignes",
+        "le pouls à l'avant du genou"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Un tendon chaud ou gonflé peut annoncer une tendinite : on arrête le travail et on demande conseil.",
+      "difficulte": 2,
+      "fiche": "g4-fiche-boiterie",
+      "fiche_auto": true
+    },
+    {
+      "id": "g4-guetres-tendons",
+      "domaine": "connaissance_cheval",
+      "type": "vrai_faux",
+      "enonce": "Les guêtres protègent les tendons des coups, mais ne les empêchent pas de se fatiguer.",
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Vrai. Elles évitent les chocs (atteintes), pas la fatigue : la remise en condition progressive reste indispensable.",
+      "difficulte": 2,
+      "fiche": "g4-fiche-ferrure",
+      "fiche_auto": true
     },
     {
       "id": "g4-sch-robe-rouan",
@@ -1750,6 +1998,129 @@
         "schema": "marque-quatre"
       },
       "fiche": "g4-fiche-signalement"
+    },
+    {
+      "id": "g4-sch-parcours-arrivee",
+      "domaine": "pratique_a_cheval",
+      "type": "zone",
+      "difficulte": 2,
+      "enonce": "Sur ce parcours, touche la ligne d’arrivée.",
+      "choix": [
+        "Ligne de départ",
+        "Ligne d’arrivée"
+      ],
+      "bonne_reponse": [
+        1
+      ],
+      "explication": "La ligne d’arrivée se franchit après le dernier obstacle (ici le 7) ; la ligne de départ, avant le 1. Toutes deux sont marquées par un drapeau rouge et un drapeau blanc.",
+      "illustration": {
+        "schema": "parcours-1"
+      },
+      "zones": [
+        [
+          0.13,
+          0.7368,
+          0.09
+        ],
+        [
+          0.88,
+          0.3684,
+          0.09
+        ]
+      ],
+      "fiche": "g4-fiche-parcours"
+    },
+    {
+      "id": "g4-sch-parcours-efforts",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Combien d’efforts (sauts) compte ce parcours ?",
+      "choix": [
+        "8",
+        "7",
+        "9",
+        "6",
+        "10",
+        "5"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Il y a 7 numéros, mais le 5 est un double (5a et 5b) : chaque élément d’une combinaison compte comme un effort. 6 + 2 = 8.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "parcours-1"
+      },
+      "fiche": "g4-fiche-parcours"
+    },
+    {
+      "id": "g4-sch-parcours-sens-6",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Dans quel sens se saute l’obstacle 6 ?",
+      "choix": [
+        "Vers le haut et la droite du schéma",
+        "Vers le bas et la gauche du schéma",
+        "Vers le haut et la gauche du schéma",
+        "Vers le bas et la droite du schéma",
+        "Dans un sens ou dans l’autre, au choix",
+        "Vers la gauche du schéma"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le drapeau rouge est toujours à droite du cavalier, le blanc à gauche. Au 6, le rouge est en bas à droite : on saute donc vers le haut et la droite.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "parcours-1"
+      },
+      "fiche": "g4-fiche-parcours"
+    },
+    {
+      "id": "g4-sch-parcours-triple-barre",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "Sur ce parcours, quel obstacle est une triple barre ?",
+      "choix": [
+        "Le 7",
+        "Le 2",
+        "Le 4",
+        "Le 5b",
+        "Le 3",
+        "Le 6"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Vu de dessus, chaque trait est un plan de barres : le 7 en a trois (triple barre). Le 2, le 4 et le 5b en ont deux : ce sont des oxers.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "parcours-1"
+      },
+      "fiche": "g4-fiche-parcours"
+    },
+    {
+      "id": "g4-sch-parcours-drapeau",
+      "domaine": "pratique_a_cheval",
+      "type": "qcm",
+      "enonce": "En abordant un obstacle, où doit se trouver le drapeau rouge ?",
+      "choix": [
+        "À ta droite",
+        "À ta gauche",
+        "Devant toi, au milieu",
+        "Sur le plan de barres le plus haut",
+        "Côté sortie de piste",
+        "Côté juges"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Rouge à droite, blanc à gauche : c’est ainsi qu’on sait dans quel sens sauter un obstacle, et quand on passe les lignes de départ et d’arrivée.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "parcours-1-legende"
+      },
+      "fiche": "g4-fiche-parcours"
     }
   ],
   "fiches": [
@@ -1835,7 +2206,7 @@
       "domaine": "pratique_a_cheval",
       "titre": "Enchaîner un parcours",
       "rang": 12,
-      "contenu": "Au Galop 4, on **enchaîne un parcours** d'obstacles avec des **changements de direction**, en gardant le **cheval équilibré**, sur le **bon pied**, et à une **cadence régulière**.\n\n## Reconnaître le parcours\nAvant de monter, on **marche le parcours à pied** pour :\n- **mémoriser l'ordre** des obstacles et leurs numéros ;\n- **repérer les tracés** : où tourner, où arriver droit, quelle ligne suivre ;\n- **compter les foulées** entre deux obstacles en ligne (une foulée de galop fait environ 3,50 m pour un cheval, et on compte un peu moins de 2 m de réception et de battue autour des obstacles) ;\n- repérer où **regarder** et où le cheval risque de se déconcentrer (sortie de la carrière, obstacle impressionnant).\n\n## Pendant le parcours\n- **Partir au galop sur le bon pied**, à une **cadence régulière** dès le premier obstacle.\n- **Tourner assez large** pour **arriver droit et au centre** de chaque obstacle. **Couper un tournant** risque surtout de faire **arriver le cheval de travers** : **refus** ou **faute**.\n- Garder l'**équilibre** et **regarder le suivant** dès la réception.\n- **En changeant de direction, le cheval doit changer de pied** pour rester **à juste pied** dans le tournant. Il le fait souvent seul au-dessus de l'obstacle, si le cavalier regarde déjà la nouvelle direction. Sinon, on **repasse quelques foulées au trot** et on repart sur l'autre pied (changement de pied de ferme).\n- Garder les **jambes au contact** jusqu'au bout.\n\n## Les erreurs fréquentes\n- **Accélérer** à l'approche de l'obstacle : le cheval s'allonge et fait tomber.\n- **Couper les tournants**.\n- **Regarder par terre** au lieu de regarder loin.\n- Oublier un obstacle ou se tromper d'ordre : c'est l'élimination.\n\n## Après\nOn **félicite** le cheval, on revient au **pas**, et on refait le parcours dans sa tête : ce qui a marché, ce qui est à retravailler.\n\n> - Reconnaissance à pied : ordre, tracés, foulées.\n> - Couper un tournant : arrivée de travers, refus ou faute.\n> - En changeant de direction, le cheval change de pied."
+      "contenu": "Au Galop 4, on **enchaîne un parcours** d'obstacles avec des **changements de direction**, en gardant le **cheval équilibré**, sur le **bon pied**, et à une **cadence régulière**.\n\n## Reconnaître le parcours\nAvant de monter, on **marche le parcours à pied** pour :\n- **mémoriser l'ordre** des obstacles et leurs numéros ;\n- **repérer les tracés** : où tourner, où arriver droit, quelle ligne suivre ;\n- **compter les foulées** entre deux obstacles en ligne (une foulée de galop fait environ 3,50 m pour un cheval, et on compte un peu moins de 2 m de réception et de battue autour des obstacles) ;\n- repérer où **regarder** et où le cheval risque de se déconcentrer (sortie de la carrière, obstacle impressionnant).\n\n[[schema:parcours-1-legende|Un parcours vu de dessus : drapeau rouge à droite, blanc à gauche ; le 5 est un double (5a, 5b).]]\n\n## Pendant le parcours\n- **Partir au galop sur le bon pied**, à une **cadence régulière** dès le premier obstacle.\n- **Tourner assez large** pour **arriver droit et au centre** de chaque obstacle. **Couper un tournant** risque surtout de faire **arriver le cheval de travers** : **refus** ou **faute**.\n- Garder l'**équilibre** et **regarder le suivant** dès la réception.\n- **En changeant de direction, le cheval doit changer de pied** pour rester **à juste pied** dans le tournant. Il le fait souvent seul au-dessus de l'obstacle, si le cavalier regarde déjà la nouvelle direction. Sinon, on **repasse quelques foulées au trot** et on repart sur l'autre pied (changement de pied de ferme).\n- Garder les **jambes au contact** jusqu'au bout.\n\n## Les erreurs fréquentes\n- **Accélérer** à l'approche de l'obstacle : le cheval s'allonge et fait tomber.\n- **Couper les tournants**.\n- **Regarder par terre** au lieu de regarder loin.\n- Oublier un obstacle ou se tromper d'ordre : c'est l'élimination.\n\n## Après\nOn **félicite** le cheval, on revient au **pas**, et on refait le parcours dans sa tête : ce qui a marché, ce qui est à retravailler.\n\n> - Reconnaissance à pied : ordre, tracés, foulées.\n> - Couper un tournant : arrivée de travers, refus ou faute.\n> - En changeant de direction, le cheval change de pied."
     },
     {
       "id": "g4-fiche-transitions",

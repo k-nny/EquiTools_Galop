@@ -151,7 +151,21 @@ function firebase(env) {
     },
   };
 
-  return { auth, profils, journal, stats, statuts };
+  // Corrections et questions ajoutées en ligne (lues par l'app).
+  const collectionCorrections = getFirestore(app).collection('corrections_contenu');
+  const corrections = {
+    async lire(galopId) {
+      return (await collectionCorrections.doc(galopId).get()).data() ?? {};
+    },
+    async definir(galopId, id, valeur) {
+      await collectionCorrections.doc(galopId).set({ [id]: valeur }, { merge: true });
+    },
+    async supprimer(galopId, id) {
+      await collectionCorrections.doc(galopId).set({ [id]: FieldValue.delete() }, { merge: true });
+    },
+  };
+
+  return { auth, profils, journal, stats, statuts, corrections };
 }
 
 export function dependances() {
