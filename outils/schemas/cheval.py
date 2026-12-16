@@ -170,3 +170,69 @@ PARTIES = {
     'sabot_posterieur': (752, 712),
     'couronne_anterieur': (334, 698),
 }
+
+
+# Régions des parties du corps : des polygones (repère 1000 × 760) qui
+# délimitent chaque partie, pour les questions « Touche … » (le doigt doit
+# tomber dans la partie, pas près d'un point) et pour la correction, qui
+# montre la partie entière. Une partie peut avoir plusieurs morceaux (par
+# exemple le membre proche et le membre éloigné). Quand des régions se
+# chevauchent, la plus petite l'emporte (le garrot sur l'épaule, le coude
+# sur le passage de sangle…).
+def _membre_loin(pts, dx, y_min=492):
+    """Morceau visible du membre éloigné (sous le ventre)."""
+    return [(x + dx, max(y, y_min)) for x, y in pts]
+
+
+_AVANT_BRAS = [(302, 478), (368, 478), (360, 576), (312, 576)]
+_GENOU = [(310, 572), (360, 572), (356, 608), (316, 608)]
+_CANON_ANT = [(316, 606), (354, 606), (350, 662), (320, 662)]
+_BOULET_ANT = [(318, 658), (362, 658), (360, 684), (320, 684)]
+_PATURON_ANT = [(318, 682), (360, 682), (352, 700), (318, 700)]
+_SABOT_ANT = [(312, 694), (354, 694), (352, 728), (312, 728)]
+_JAMBE = [(688, 488), (782, 474), (774, 574), (738, 588), (714, 552)]
+_JARRET = [(728, 572), (790, 570), (786, 616), (738, 616)]
+_CANON_POST = [(738, 612), (776, 612), (772, 664), (740, 664)]
+_BOULET_POST = [(736, 660), (780, 660), (774, 690), (740, 690)]
+_SABOT_POST = [(734, 692), (770, 692), (768, 728), (732, 728)]
+
+REGIONS = {
+    'nuque': [[(198, 100), (236, 104), (254, 130), (236, 146), (206, 144), (190, 120)]],
+    'toupet': [[(182, 110), (212, 108), (210, 142), (190, 174), (164, 164), (172, 130)]],
+    'front': [[(132, 150), (180, 140), (188, 178), (160, 200), (128, 192)]],
+    'chanfrein': [[(128, 192), (160, 200), (142, 252), (118, 278), (90, 272), (100, 240)]],
+    'naseaux': [[(82, 268), (118, 270), (124, 300), (94, 304), (78, 292)]],
+    'bouche': [[(80, 300), (124, 298), (128, 330), (88, 334)]],
+    'ganache': [[(168, 246), (224, 248), (222, 282), (198, 308), (160, 302)]],
+    'encolure': [[(226, 140), (252, 128), (290, 150), (332, 186), (366, 226), (382, 246),
+                  (344, 296), (304, 352), (288, 378), (276, 330), (256, 292), (236, 268), (220, 250)]],
+    'garrot': [[(366, 232), (410, 244), (424, 264), (410, 284), (384, 274)]],
+    'epaule': [[(372, 258), (386, 274), (411, 284), (404, 318), (382, 388), (356, 436), (322, 430),
+                (296, 396), (292, 376), (304, 352), (344, 296)]],
+    'poitrail': [[(278, 366), (292, 376), (296, 396), (322, 430), (326, 456), (304, 468), (280, 436), (270, 398)]],
+    'dos': [[(420, 254), (534, 256), (534, 306), (410, 306), (410, 284), (424, 264)]],
+    'rein': [[(534, 252), (612, 246), (612, 304), (534, 306)]],
+    'hanche': [[(606, 272), (654, 268), (662, 308), (614, 316)]],
+    'croupe': [[(612, 244), (700, 242), (756, 260), (770, 300), (744, 306), (662, 308), (654, 268), (612, 272)]],
+    'queue': [[(740, 262), (770, 270), (792, 304), (806, 360), (814, 430), (820, 510), (816, 584),
+               (796, 632), (770, 600), (768, 530), (766, 460), (760, 400), (756, 340), (746, 296)]],
+    'fesse': [[(744, 306), (770, 300), (792, 316), (796, 404), (762, 418)]],
+    'cuisse': [[(664, 306), (744, 306), (762, 418), (746, 466), (704, 484), (690, 446)]],
+    'flanc': [[(576, 306), (664, 306), (690, 446), (632, 452), (588, 418)]],
+    'grasset': [[(672, 452), (708, 446), (716, 494), (684, 506)]],
+    'ventre': [[(436, 432), (588, 418), (632, 452), (690, 446), (700, 500), (436, 502)]],
+    'passage_de_sangle': [[(364, 404), (424, 410), (436, 432), (436, 502), (366, 502), (364, 472)]],
+    'coude': [[(326, 438), (366, 436), (374, 476), (330, 484)]],
+    'avant_bras': [_AVANT_BRAS, _membre_loin(_AVANT_BRAS, 40)],
+    'genou': [_GENOU, _membre_loin(_GENOU, 40)],
+    'canon_anterieur': [_CANON_ANT, _membre_loin(_CANON_ANT, 40)],
+    'boulet_anterieur': [_BOULET_ANT, _membre_loin(_BOULET_ANT, 40)],
+    'paturon_anterieur': [_PATURON_ANT, _membre_loin(_PATURON_ANT, 40)],
+    'sabot_anterieur': [_SABOT_ANT, _membre_loin(_SABOT_ANT, 40)],
+    'jambe': [_JAMBE, _membre_loin(_JAMBE, -42)],
+    'jarret': [_JARRET, _membre_loin(_JARRET, -42)],
+    'canon_posterieur': [_CANON_POST, _membre_loin(_CANON_POST, -42)],
+    'boulet_posterieur': [_BOULET_POST, _membre_loin(_BOULET_POST, -42)],
+    'sabot_posterieur': [_SABOT_POST, _membre_loin(_SABOT_POST, -42)],
+}
+REGIONS['criniere'] = [[(x, y) for x, y in CRINIERE]]

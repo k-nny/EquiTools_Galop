@@ -1,3 +1,5 @@
+import 'dart:math' show sqrt;
+
 import 'domaine.dart';
 import 'figures/figure_reprise.dart';
 import 'statut_contenu.dart';
@@ -140,12 +142,34 @@ class Illustration {
   String get chemin => 'assets/schemas/$schema.png';
 }
 
-/// Zone ronde d'un schéma, en coordonnées de 0 à 1 (le rayon est une part
-/// de la largeur de l'image).
+/// Zone d'un schéma, en coordonnées de 0 à 1 dans l'image.
+///
+/// Deux formes :
+/// - un rond (JSON `[x, y, rayon]`, le rayon est une part de la largeur) ;
+/// - une partie délimitée (JSON `{"centre": [x, y], "polygones": [[[x, y], …], …]}`) :
+///   un ou plusieurs polygones qui suivent les limites de la partie (par
+///   exemple l'épaule, du garrot à la pointe de l'épaule). [x] et [y] sont
+///   alors un point bien à l'intérieur de la partie.
 class ZoneSchema {
-  const ZoneSchema(this.x, this.y, this.rayon);
+  const ZoneSchema(this.x, this.y, this.rayon) : polygones = const [];
+
+  const ZoneSchema.partie({required this.x, required this.y, required this.polygones}) : rayon = 0;
 
   factory ZoneSchema.fromJson(Object? json) {
+    if (json is Map) {
+      final centre = json['centre'] as List;
+      return ZoneSchema.partie(
+        x: (centre[0] as num).toDouble(),
+        y: (centre[1] as num).toDouble(),
+        polygones: [
+          for (final poly in json['polygones'] as List)
+            [
+              for (final p in (poly as List).cast<List<dynamic>>())
+                (x: (p[0] as num).toDouble(), y: (p[1] as num).toDouble()),
+            ],
+        ],
+      );
+    }
     final l = json as List;
     return ZoneSchema((l[0] as num).toDouble(), (l[1] as num).toDouble(), (l[2] as num).toDouble());
   }
@@ -153,7 +177,64 @@ class ZoneSchema {
   final double x;
   final double y;
   final double rayon;
+  final List<List<({double x, double y})>> polygones;
+
+  bool get estPartie => polygones.isNotEmpty;
+
+  /// Le point ([px], [py]) est-il dans la partie ?
+  bool contient(double px, double py) {
+    for (final poly in polygones) {
+      var dedans = false;
+      for (var i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+        final a = poly[i];
+        final b = poly[j];
+        if ((a.y > py) != (b.y > py) && px < (b.x - a.x) * (py - a.y) / (b.y - a.y) + a.x) {
+          dedans = !dedans;
+        }
+      }
+      if (dedans) return true;
+    }
+    return false;
+  }
+
+  /// Surface de la partie (en parts de largeur au carré).
+  double surface({double rapport = 1}) {
+    var total = 0.0;
+    for (final poly in polygones) {
+      var s = 0.0;
+      for (var i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+        s += (poly[j].x * poly[i].y - poly[i].x * poly[j].y) * rapport;
+      }
+      total += s.abs() / 2;
+    }
+    return total;
+  }
+
+  /// Distance du point au bord le plus proche de la partie (en part de la largeur).
+  double distanceAuBord(double px, double py, {double rapport = 1}) {
+    var meilleure = double.infinity;
+    for (final poly in polygones) {
+      for (var i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+        final ax = poly[j].x, ay = poly[j].y * rapport;
+        final bx = poly[i].x, by = poly[i].y * rapport;
+        final qx = px, qy = py * rapport;
+        final dx = bx - ax, dy = by - ay;
+        final longueur2 = dx * dx + dy * dy;
+        var t = longueur2 == 0 ? 0.0 : ((qx - ax) * dx + (qy - ay) * dy) / longueur2;
+        t = t.clamp(0.0, 1.0).toDouble();
+        final ex = ax + t * dx - qx, ey = ay + t * dy - qy;
+        final d = ex * ex + ey * ey;
+        if (d < meilleure) meilleure = d;
+      }
+    }
+    return meilleure == double.infinity ? meilleure : sqrt(meilleure);
+  }
 }
+
+/// Marge autour des parties délimitées (en part de la largeur) : un doigt
+/// qui tombe juste à côté de la partie, sur son bord, compte quand même s'il
+/// n'est dans aucune autre partie.
+const margeZone = 0.015;
 
 class Question {
   const Question({
@@ -271,14 +352,39 @@ class Question {
   bool get estZone => type == TypeQuestion.zone;
 
   /// Indice de la zone touchée en ([x], [y]) (de 0 à 1), ou `choix.length`
-  /// si aucune zone n'est touchée. La zone la plus proche l'emporte.
-  /// [rapport] : hauteur / largeur de l'image (le rayon est une part de la
-  /// largeur).
+  /// si aucune zone n'est touchée. [rapport] : hauteur / largeur de l'image.
+  ///
+  /// Parties délimitées : le doigt doit tomber dans la partie ; si plusieurs
+  /// parties se chevauchent, la plus petite l'emporte (le garrot sur
+  /// l'épaule). Juste à côté d'une partie (moins de [margeZone]) et dans
+  /// aucune autre, c'est la plus proche qui compte.
+  /// Ronds : la zone la plus proche du doigt, dans son rayon.
   int zoneTouchee(double x, double y, {double rapport = 1}) {
+    var partie = choix.length;
+    var plusPetite = double.infinity;
+    for (var i = 0; i < zones.length; i++) {
+      final z = zones[i];
+      if (!z.estPartie || !z.contient(x, y)) continue;
+      final s = z.surface(rapport: rapport);
+      if (s < plusPetite) {
+        partie = i;
+        plusPetite = s;
+      }
+    }
+    if (partie < choix.length) return partie;
+
     var meilleure = choix.length;
     var meilleureDistance = double.infinity;
     for (var i = 0; i < zones.length; i++) {
       final z = zones[i];
+      if (z.estPartie) {
+        final d = z.distanceAuBord(x, y, rapport: rapport);
+        if (d <= margeZone && d * d < meilleureDistance) {
+          meilleure = i;
+          meilleureDistance = d * d;
+        }
+        continue;
+      }
       final dx = x - z.x;
       final dy = (y - z.y) * rapport;
       final d = dx * dx + dy * dy;

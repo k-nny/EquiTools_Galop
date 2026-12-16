@@ -52,7 +52,7 @@ def nouvelle(largeur, hauteur):
     return s, c
 
 
-def enregistrer(nom, surface, largeur, hauteur, reperes=None):
+def enregistrer(nom, surface, largeur, hauteur, reperes=None, regions=None):
     """PNG en palette (formes plates : fichier léger), et entrée d'index."""
     SORTIE.mkdir(parents=True, exist_ok=True)
     tmp = SORTIE / f'.{nom}.png'
@@ -63,6 +63,12 @@ def enregistrer(nom, surface, largeur, hauteur, reperes=None):
     entree = {'largeur': largeur, 'hauteur': hauteur}
     if reperes:
         entree['reperes'] = {k: [round(x / largeur, 4), round(y / hauteur, 4)] for k, (x, y) in reperes.items()}
+    if regions:
+        # Parties délimitées (polygones), pour les questions « Touche … ».
+        entree['regions'] = {
+            k: [[[round(x / largeur, 4), round(y / hauteur, 4)] for x, y in poly] for poly in polys]
+            for k, polys in regions.items()
+        }
     INDEX[nom] = entree
 
 
@@ -139,7 +145,59 @@ def assombrir(couleur, f=0.78):
     return tuple(v * f for v in couleur)
 
 
-def dessiner_cheval(c, robe='bai', marques=(), balzanes=None, contour=True):
+# Traits anatomiques (repère 1000 × 760) : ils délimitent les parties du
+# corps sur le schéma, aux mêmes limites que les régions de cheval.REGIONS.
+# Chaque trait : liste de points lissés (courbe ouverte).
+TRAITS_ANATOMIE = [
+    [(382, 250), (346, 294), (312, 342), (294, 372)],            # épaule : bord avant (avec l'encolure)
+    [(410, 266), (404, 318), (384, 386), (358, 434)],            # épaule : bord arrière
+    [(292, 362), (302, 382), (298, 400), (288, 404)],            # pointe de l'épaule
+    [(300, 402), (318, 428), (326, 452)],                        # épaule / poitrail
+    [(334, 446), (352, 440), (366, 452), (368, 472)],            # coude
+    [(612, 276), (634, 268), (656, 276), (662, 300)],            # pointe de la hanche
+    [(664, 306), (680, 380), (692, 448)],                        # avant de la cuisse (flanc)
+    [(746, 308), (756, 362), (762, 416)],                        # fesse / cuisse
+    [(676, 458), (692, 450), (708, 456)],                        # grasset
+    [(440, 434), (520, 424), (588, 420), (632, 450)],            # bas des côtes (ventre)
+    [(586, 310), (580, 360), (590, 418)],                        # creux du flanc
+]
+# Côtes : traits plus discrets (ce ne sont pas des limites de parties).
+TRAITS_COTES = [
+    [(470, 330), (484, 372), (480, 412)],
+    [(510, 324), (522, 368), (518, 410)],
+    [(548, 322), (556, 364), (554, 408)],
+]
+
+
+def courbe_ouverte(c, pts):
+    """Courbe lissée passant par les points, sans boucle aux extrémités."""
+    pts = [pts[0]] + list(pts) + [pts[-1]]
+    c.move_to(*pts[1])
+    for i in range(1, len(pts) - 2):
+        p0, p1, p2, p3 = pts[i - 1], pts[i], pts[i + 1], pts[i + 2]
+        c1 = (p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6)
+        c2 = (p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6)
+        c.curve_to(*c1, *c2, *p2)
+
+
+def dessiner_traits_anatomie(c, corps):
+    c.save()
+    C.chemin(c, C.CORPS)
+    c.clip()
+    c.set_source_rgba(*assombrir(corps, 0.62), 0.9)
+    c.set_line_width(3)
+    for pts in TRAITS_ANATOMIE:
+        courbe_ouverte(c, pts)
+        c.stroke()
+    c.set_source_rgba(*assombrir(corps, 0.75), 0.6)
+    c.set_line_width(2)
+    for pts in TRAITS_COTES:
+        courbe_ouverte(c, pts)
+        c.stroke()
+    c.restore()
+
+
+def dessiner_cheval(c, robe='bai', marques=(), balzanes=None, contour=True, details=False):
     corps_hex, crins_hex, ext_hex, motif = ROBES[robe]
     corps, crins = rgb(corps_hex), rgb(crins_hex)
     ext = rgb(ext_hex) if ext_hex else corps
@@ -260,6 +318,9 @@ def dessiner_cheval(c, robe='bai', marques=(), balzanes=None, contour=True):
         c.stroke()
         c.restore()
 
+    if details:
+        dessiner_traits_anatomie(c, corps)
+
     for pts in crins_formes:
         C.chemin(c, pts)
         c.set_source_rgb(*crins)
@@ -301,10 +362,10 @@ def dessiner_cheval(c, robe='bai', marques=(), balzanes=None, contour=True):
     c.stroke()
 
 
-def cheval_seul(nom, **robe):
+def cheval_seul(nom, regions=False, **robe):
     s, c = nouvelle(C.LARGEUR, C.HAUTEUR)
     dessiner_cheval(c, **robe)
-    enregistrer(nom, s, C.LARGEUR, C.HAUTEUR, reperes=C.PARTIES)
+    enregistrer(nom, s, C.LARGEUR, C.HAUTEUR, reperes=C.PARTIES, regions=C.REGIONS if regions else None)
 
 
 def cheval_legende(nom, titre_schema, legendes):
@@ -312,7 +373,7 @@ def cheval_legende(nom, titre_schema, legendes):
     s, c = nouvelle(larg, haut)
     c.save()
     c.translate(150, 40)
-    dessiner_cheval(c, robe='bai')
+    dessiner_cheval(c, robe='bai', details=True)
     c.restore()
     titre(c, titre_schema, larg)
     for chaine, partie, ancre, aligne in legendes:
@@ -322,7 +383,8 @@ def cheval_legende(nom, titre_schema, legendes):
 
 
 def schemas_cheval():
-    cheval_seul('cheval', robe='bai')
+    # Schéma des questions « Touche … » : traits anatomiques et parties délimitées.
+    cheval_seul('cheval', regions=True, robe='bai', details=True)
     # Parties à connaître au Galop 1.
     cheval_legende('cheval-parties-g1', 'Les parties du cheval (Galop 1)', [
         ('Toupet', 'toupet', (240, 150), 'droite'),

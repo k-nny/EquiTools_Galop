@@ -222,28 +222,49 @@ class _Repere extends CustomPainter {
   bool shouldRepaint(covariant _Repere ancien) => ancien.point != point;
 }
 
-/// Correction d'une question de zone : la bonne zone en vert, le point
-/// touché en vert (juste) ou en rouge (faux).
+/// Correction d'une question de zone : la bonne partie en vert (toute la
+/// partie, avec ses limites, quand elle est délimitée), la partie touchée
+/// par erreur en rouge, et le point touché.
 class CalqueZone extends CustomPainter {
-  CalqueZone({required this.bonne, this.touche, required this.juste});
+  CalqueZone({required this.bonne, this.touchee, this.touche, required this.juste});
 
   final ZoneSchema bonne;
+
+  /// Partie touchée par erreur (null si juste ou si aucune partie touchée).
+  final ZoneSchema? touchee;
   final Offset? touche;
   final bool juste;
 
+  static void _dessinerZone(Canvas canvas, Size size, ZoneSchema zone, Color couleur, {double remplissage = 0.28}) {
+    final fond = Paint()..color = couleur.withValues(alpha: remplissage);
+    final trait = Paint()
+      ..color = couleur
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 3
+      ..strokeJoin = StrokeJoin.round;
+    if (zone.estPartie) {
+      for (final poly in zone.polygones) {
+        final chemin = Path()..moveTo(poly.first.x * size.width, poly.first.y * size.height);
+        for (final p in poly.skip(1)) {
+          chemin.lineTo(p.x * size.width, p.y * size.height);
+        }
+        chemin.close();
+        canvas.drawPath(chemin, fond);
+        canvas.drawPath(chemin, trait);
+      }
+      return;
+    }
+    final centre = Offset(zone.x * size.width, zone.y * size.height);
+    final rayon = zone.rayon * size.width;
+    canvas.drawCircle(centre, rayon, fond);
+    canvas.drawCircle(centre, rayon, trait);
+  }
+
   @override
   void paint(Canvas canvas, Size size) {
-    final centre = Offset(bonne.x * size.width, bonne.y * size.height);
-    final rayon = bonne.rayon * size.width;
-    canvas.drawCircle(centre, rayon, Paint()..color = Palette.juste.withValues(alpha: 0.22));
-    canvas.drawCircle(
-      centre,
-      rayon,
-      Paint()
-        ..color = Palette.juste
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = 3,
-    );
+    final erreur = touchee;
+    if (erreur != null) _dessinerZone(canvas, size, erreur, Palette.faux, remplissage: 0.18);
+    _dessinerZone(canvas, size, bonne, Palette.juste);
     final t = touche;
     if (t != null) {
       final p = Offset(t.dx * size.width, t.dy * size.height);
@@ -253,5 +274,6 @@ class CalqueZone extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(covariant CalqueZone ancien) => ancien.touche != touche || ancien.juste != juste;
+  bool shouldRepaint(covariant CalqueZone ancien) =>
+      ancien.touche != touche || ancien.juste != juste || ancien.bonne != bonne || ancien.touchee != touchee;
 }

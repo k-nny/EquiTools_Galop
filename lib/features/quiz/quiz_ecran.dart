@@ -134,6 +134,15 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
     ecriture.catchError((Object erreur) => debugPrint('Quiz en cours non enregistré : $erreur'));
   }
 
+  /// Partie touchée à la place de la bonne (pour la montrer en rouge), ou null.
+  ZoneSchema? _zoneToucheeParErreur() {
+    final reponse = _session.reponseA(_index);
+    if (reponse == null || reponse.isEmpty) return null;
+    final i = reponse.first;
+    if (i == _question.bonneReponse.first || i < 0 || i >= _question.zones.length) return null;
+    return _question.zones[i];
+  }
+
   Future<void> _repondreZone(double x, double y, double rapport) async {
     if (_session.estRepondue(_index) || _verification) return;
     final zone = _question.zoneTouchee(x, y, rapport: rapport);
@@ -270,6 +279,7 @@ class _QuizEcranState extends ConsumerState<QuizEcran> {
                 calque: repondue && corrige
                     ? CalqueZone(
                         bonne: _question.zones[_question.bonneReponse.first],
+                        touchee: _zoneToucheeParErreur(),
                         touche: _touches[_index],
                         juste: _session.estCorrecte(_index) == true,
                       )

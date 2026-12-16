@@ -2,7 +2,8 @@
 """Génère les questions illustrées par les schémas d'assets/schemas/ :
 
 - « Touche le garrot » : questions de type zone (le cavalier touche le
-  schéma, la zone la plus proche du doigt est retenue) ;
+  schéma ; sur le cheval, chaque partie est délimitée par un polygone,
+  ailleurs la zone ronde la plus proche du doigt est retenue) ;
 - « Comment s'appelle la partie marquée ? » : QCM avec un repère « ? » ;
 - robes, marques blanches, obstacles et aplombs : QCM sur un dessin.
 
@@ -154,7 +155,13 @@ def repere(schema, nom):
 
 
 def question_zone(id_, galop, domaine, difficulte, schema, cibles, cible, fiche, rayon=0.055, enonce=None):
-    zones = [repere(schema, n) + [rayon] for n in cibles]
+    regions = SCHEMAS[schema].get('regions', {})
+    if all(n in regions for n in cibles):
+        # Parties délimitées : le doigt doit tomber dans la partie, et la
+        # correction montre la partie entière (pas un rond autour d'un point).
+        zones = [{'centre': repere(schema, n), 'polygones': regions[n]} for n in cibles]
+    else:
+        zones = [repere(schema, n) + [rayon] for n in cibles]
     # Noms des zones (deux canons : on précise le membre pour les distinguer).
     noms = [NOMS[n][1] for n in cibles]
     noms = [NOMS[n][0][3:].capitalize() if noms.count(NOMS[n][1]) > 1 else NOMS[n][1] for n in cibles]

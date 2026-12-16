@@ -136,11 +136,15 @@ void main() {
           expect(q.zones.length, q.choix.length, reason: q.id);
           expect(q.bonneReponse.single, lessThan(q.zones.length), reason: q.id);
           for (final z in q.zones) {
-            expect(z.x >= 0 && z.x <= 1 && z.y >= 0 && z.y <= 1 && z.rayon > 0, isTrue, reason: q.id);
+            expect(z.x >= 0 && z.x <= 1 && z.y >= 0 && z.y <= 1, isTrue, reason: q.id);
+            expect(z.estPartie ? z.polygones.every((p) => p.length >= 3) : z.rayon > 0, isTrue, reason: q.id);
           }
-          // Le centre de la bonne zone est bien reconnu comme touché.
-          final bonne = q.zones[q.bonneReponse.single];
-          expect(q.zoneTouchee(bonne.x, bonne.y), q.bonneReponse.single, reason: q.id);
+          // Le centre de chaque zone est bien reconnu comme cette zone
+          // (aucune partie voisine ne la recouvre à cet endroit).
+          final rapport = q.illustration!.schema == 'cheval' ? 760 / 1000 : 1.0;
+          for (var i = 0; i < q.zones.length; i++) {
+            expect(q.zoneTouchee(q.zones[i].x, q.zones[i].y, rapport: rapport), i, reason: '${q.id} : ${q.choix[i]}');
+          }
         }
       });
 
