@@ -14,6 +14,7 @@ SOURCES = RACINE / 'outils' / 'contenu' / 'fiches'
 IMAGES = {
     'g1-fiche-corps': [
         ('## La tête', '[[schema:cheval-parties-g1|Les parties du cheval à connaître au Galop 1.]]'),
+        ('## Le corps', '[[photo:profil-gris|Un cheval de profil : repère le garrot, le dos, la croupe et le poitrail.]]'),
     ],
     'g1-fiche-robes': [
         ('## Les quatre robes de base', '[[photo:robe-alezan|Alezan : corps et crins de la même couleur.]]'),
@@ -108,6 +109,14 @@ IMAGES = {
     ],
     'g6-fiche-cross': [
         ('## Les abords', '[[photo:cross|Un obstacle de cross : buste redressé, regard loin devant.]]'),
+    ],
+    'g5-fiche-squelette': [
+        ('## La colonne vertébrale', '[[photo:squelette|Un squelette de cheval monté : crâne, colonne, côtes, membres.]]'),
+        ('## L\'arrière-main', '[[photo:squelette-gravure|Le squelette du cheval, gravure ancienne.]]'),
+        ('## Ce que cela change à cheval', '[[photo:ecorche|Un modèle anatomique : les muscles qui recouvrent le squelette (long dorsal, fessiers, abdominaux).]]'),
+    ],
+    'g6-fiche-tendons': [
+        ('## Les tendons de l\'arrière du canon', '[[photo:ecorche|Sur ce modèle, les tendons blancs passent à l’arrière des canons.]]'),
     ],
     'g7-fiche-aplombs': [
         ('## Vus de profil', '[[schema:aplombs|Aplombs de l’antérieur, de profil et de face.]]'),

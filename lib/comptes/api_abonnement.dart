@@ -52,8 +52,16 @@ class ApiAbonnement {
         'quota_atteint' => 'Tu as fait tes quiz du mois pour ce Galop.',
         'offre_insuffisante' => 'L’examen blanc est inclus dans les offres Medium et Premium.',
         'quiz_invalide' => 'Ce quiz ne peut pas être enregistré. Relance-le depuis l’accueil.',
+        'prix_inconnu' => 'Ton paiement est bien enregistré, mais l’offre n’est pas reconnue. Écris-nous : nous l’activons à la main.',
         _ => 'Le serveur n’a pas pu traiter la demande. Réessaie plus tard.',
       };
+
+  /// Relit l'abonnement dans Stripe et met le profil à jour (utile si le
+  /// webhook n'est pas arrivé). Renvoie l'offre connue après coup.
+  Future<String> synchroniser({required String jeton}) async {
+    final json = await _post('/api/synchroniser', jeton);
+    return (json['plan'] as String?) ?? 'gratuit';
+  }
 
   /// Adresse de la page de paiement Stripe (ou du portail si déjà abonné).
   Future<Uri> paiement({required String jeton, required String niveau, required String periode}) async {

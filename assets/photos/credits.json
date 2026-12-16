@@ -17,6 +17,16 @@
   "largeur": 900,
   "hauteur": 675
  },
+ "photo-ecorche": {
+  "auteur": "Universitätsbibliothek Leipzig",
+  "licence": "CC BY 4.0",
+  "lien_licence": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ausstellungsraum_Von_der_Sch%C3%B6nheit_und_den_Leiden_der_Pferde_5.jpg",
+  "fichier": "File:Ausstellungsraum Von der Schönheit und den Leiden der Pferde 5.jpg",
+  "largeur": 744,
+  "hauteur": 656,
+  "retouche": "recadrée"
+ },
  "photo-filet": {
   "auteur": "Pitke",
   "licence": "CC BY-SA 3.0",
@@ -25,6 +35,15 @@
   "fichier": "File:143-o-Mirlakka-03.jpg",
   "largeur": 900,
   "hauteur": 600
+ },
+ "photo-profil-gris": {
+  "auteur": "Khalil NEBLAOUI",
+  "licence": "CC0",
+  "lien_licence": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:BARBE_MAROCAIN_1.jpg",
+  "fichier": "File:BARBE MAROCAIN 1.jpg",
+  "largeur": 960,
+  "hauteur": 638
  },
  "photo-race-selle-francais": {
   "auteur": "Karlyne",
@@ -106,5 +125,23 @@
   "fichier": "File:2015 Sechseläuten - Münsterhof 2015-04-13 15-00-56.JPG",
   "largeur": 900,
   "hauteur": 596
+ },
+ "photo-squelette": {
+  "auteur": "Osborn, Henry Fairfield, 1857-1935. Huntington, Randolph.",
+  "licence": "Public domain",
+  "lien_licence": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Arabian_horse_skeleton.jpg",
+  "fichier": "File:Arabian horse skeleton.jpg",
+  "largeur": 1200,
+  "hauteur": 1088
+ },
+ "photo-squelette-gravure": {
+  "auteur": "Ballou, William Rice",
+  "licence": "Public domain",
+  "lien_licence": "",
+  "source": "https://commons.wikimedia.org/wiki/File:A_compend_of_equine_anatomy_and_physiology_BHL22513931.jpg",
+  "fichier": "File:A compend of equine anatomy and physiology BHL22513931.jpg",
+  "largeur": 1200,
+  "hauteur": 730
  }
 }

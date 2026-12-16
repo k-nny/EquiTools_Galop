@@ -10,7 +10,7 @@
 //   statuts : { definir(galopId, statuts), lire(galopId) } (statuts_contenu)
 //   stripe  : client Stripe
 
-import { appliquerMaj, majDepuisEvenement } from './abonnement.js';
+import { appliquerMaj, majDepuisClient, majDepuisEvenement } from './abonnement.js';
 import { NB_VIE_ATTENDU, emailValide, estAdmin, estCodeGalop, validerCodePromo, vuePromo } from './admin.js';
 import { jetonBearer, lireCorpsBrut, lireJson, repondre, urlApp } from './http.js';
 import { niveauDepuisPrix, prixPour } from './offres.js';
@@ -146,6 +146,42 @@ export function creerWebhook({ stripe, profils, env }) {
     if (!maj) return repondre(res, 200, { recu: true, ignore: evenement.type });
     const resultat = await appliquerMaj(maj, profils);
     return repondre(res, 200, { recu: true, ...resultat });
+  };
+}
+
+/**
+ * POST /api/synchroniser : relit l'abonnement de l'utilisateur dans Stripe
+ * et met son profil à jour. Appelé par l'app au retour du paiement et par
+ * le bouton « Actualiser mon offre » : si le webhook n'est pas arrivé, le
+ * profil passe quand même à l'offre payée. Ne fait que recopier ce que
+ * Stripe indique : impossible de changer d'offre sans payer.
+ * → 200 {plan} | 200 {plan: 'gratuit', aucun: true} | 409 {erreur: 'prix_inconnu'}
+ */
+export function creerSynchronisation({ stripe, auth, profils, env }) {
+  return async (req, res) => {
+    if (req.method !== 'POST') return repondre(res, 405, { erreur: 'methode' });
+    const utilisateur = await utilisateurConnecte(req, auth);
+    if (!utilisateur) return repondre(res, 401, { erreur: 'non_connecte' });
+    const profil = await profils.lire(utilisateur.id);
+    if (!profil) return repondre(res, 404, { erreur: 'profil_absent' });
+    if (profil.vie === true) return repondre(res, 200, { plan: 'premium', vie: true });
+    if (!profil.stripeCustomerId) return repondre(res, 200, { plan: profil.plan ?? 'gratuit', aucun: true });
+
+    const resultat = await majDepuisClient(profil.stripeCustomerId, { stripe, env });
+    if (resultat.prixInconnu !== undefined) {
+      console.error('[equitools-galop] abonnement actif avec un prix inconnu :', resultat.prixInconnu);
+      return repondre(res, 409, {
+        erreur: 'prix_inconnu',
+        message: 'Ton paiement est bien enregistré, mais l’offre n’est pas reconnue. Écris-nous : nous l’activons à la main.',
+      });
+    }
+    if (resultat.aucun) {
+      // Rien d'actif dans Stripe : on ne touche pas au profil (le webhook
+      // de résiliation s'en charge), on renvoie simplement l'état connu.
+      return repondre(res, 200, { plan: profil.plan ?? 'gratuit', aucun: true });
+    }
+    await appliquerMaj({ ...resultat.maj, userId: utilisateur.id }, profils);
+    return repondre(res, 200, { plan: resultat.maj.plan, planFinLe: resultat.maj.planFinLe });
   };
 }
 

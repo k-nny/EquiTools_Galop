@@ -65,8 +65,15 @@ def fichiers_de(categorie, n=30):
     return [m['title'] for m in d['query']['categorymembers'] if re.search(r'\.(jpe?g|png)$', m['title'], re.I)]
 
 
+# Largeurs de vignettes que Commons garde en cache (https://w.wiki/GHai) :
+# demander une autre largeur est limité plus sévèrement.
+LARGEURS_STANDARD = [120, 250, 330, 500, 960, 1280, 1920]
+
+
 def infos(titres, largeur=1000):
-    """Métadonnées (licence, auteur) et URL d'une vignette à [largeur] px."""
+    """Métadonnées (licence, auteur) et URL d'une vignette d'au moins
+    [largeur] px, dans une largeur standard de Commons."""
+    largeur = next((l for l in LARGEURS_STANDARD if l >= largeur), LARGEURS_STANDARD[-1])
     d = api(action='query', titles='|'.join(titres), prop='imageinfo',
             iiprop='url|extmetadata|size|user', iiurlwidth=largeur)
     resultat = {}

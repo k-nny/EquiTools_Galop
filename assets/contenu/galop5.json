@@ -2036,6 +2036,1040 @@
         "schema": "mors-baucher"
       },
       "fiche": "g5-fiche-mors"
+    },
+    {
+      "id": "g5-photo-os-omoplate",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette de cheval, quel os est marqué d’un « ? » ?",
+      "choix": [
+        "Omoplate (scapula)",
+        "Humérus",
+        "Bassin (os coxal)",
+        "Sternum",
+        "Radius",
+        "Vertèbres dorsales"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Grand os plat de l’épaule, sans attache osseuse au tronc : il est tenu par des muscles.",
+      "illustration": {
+        "schema": "photo-squelette",
+        "repere": [
+          0.38,
+          0.35
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-os-humerus",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette de cheval, quel os est marqué d’un « ? » ?",
+      "choix": [
+        "Humérus",
+        "Radius",
+        "Omoplate (scapula)",
+        "Fémur",
+        "Tibia",
+        "Sternum"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Os du bras, entre la pointe de l’épaule et le coude, oblique vers l’arrière.",
+      "illustration": {
+        "schema": "photo-squelette",
+        "repere": [
+          0.32,
+          0.5
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-os-radius",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette de cheval, quel os est marqué d’un « ? » ?",
+      "choix": [
+        "Radius",
+        "Humérus",
+        "Tibia",
+        "Métacarpien (canon)",
+        "Fémur",
+        "Carpe (genou)"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Os de l’avant-bras, entre le coude et le genou.",
+      "illustration": {
+        "schema": "photo-squelette",
+        "repere": [
+          0.36,
+          0.66
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-os-carpe",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette de cheval, quel os est marqué d’un « ? » ?",
+      "choix": [
+        "Carpe (genou)",
+        "Tarse (jarret)",
+        "Rotule",
+        "Phalanges",
+        "Sésamoïdes",
+        "Coude"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les petits os du genou du cheval, qui correspond à notre poignet.",
+      "illustration": {
+        "schema": "photo-squelette",
+        "repere": [
+          0.38,
+          0.76
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-os-metacarpe",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette de cheval, quel os est marqué d’un « ? » ?",
+      "choix": [
+        "Métacarpien (canon)",
+        "Radius (avant-bras)",
+        "Tibia (jambe)",
+        "Phalanges (paturon)",
+        "Fémur (cuisse)",
+        "Humérus (bras)"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le canon : un grand métacarpien, avec deux petits métacarpiens en arrière (les « péronés »).",
+      "illustration": {
+        "schema": "photo-squelette",
+        "repere": [
+          0.36,
+          0.84
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-os-cotes",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette de cheval, quel os est marqué d’un « ? » ?",
+      "choix": [
+        "Côtes",
+        "Sternum",
+        "Vertèbres lombaires",
+        "Omoplate (scapula)",
+        "Bassin (os coxal)",
+        "Vertèbres dorsales"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "18 paires de côtes forment la cage thoracique qui protège cœur et poumons.",
+      "illustration": {
+        "schema": "photo-squelette",
+        "repere": [
+          0.56,
+          0.46
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-os-lombaires",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette de cheval, quel os est marqué d’un « ? » ?",
+      "choix": [
+        "Vertèbres lombaires",
+        "Vertèbres dorsales",
+        "Sacrum",
+        "Vertèbres cervicales",
+        "Vertèbres coccygiennes",
+        "Bassin (os coxal)"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "En général 6 vertèbres, sans côtes : c’est le squelette du rein.",
+      "illustration": {
+        "schema": "photo-squelette",
+        "repere": [
+          0.69,
+          0.3
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-os-bassin",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette de cheval, quel os est marqué d’un « ? » ?",
+      "choix": [
+        "Bassin (os coxal)",
+        "Sacrum",
+        "Fémur",
+        "Omoplate (scapula)",
+        "Vertèbres lombaires",
+        "Rotule"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Il relie les postérieurs à la colonne ; sa pointe avant forme la pointe de la hanche.",
+      "illustration": {
+        "schema": "photo-squelette",
+        "repere": [
+          0.84,
+          0.37
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-os-femur",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette de cheval, quel os est marqué d’un « ? » ?",
+      "choix": [
+        "Fémur",
+        "Tibia",
+        "Humérus",
+        "Bassin (os coxal)",
+        "Radius",
+        "Métacarpien (canon)"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Os de la cuisse, le plus gros du squelette, entre la hanche et le grasset.",
+      "illustration": {
+        "schema": "photo-squelette",
+        "repere": [
+          0.79,
+          0.49
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-os-rotule",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette de cheval, quel os est marqué d’un « ? » ?",
+      "choix": [
+        "Rotule",
+        "Carpe (genou)",
+        "Tarse (jarret)",
+        "Sésamoïdes",
+        "Coude",
+        "Tibia"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Petit os à l’avant du grasset, comme notre rotule au genou.",
+      "illustration": {
+        "schema": "photo-squelette",
+        "repere": [
+          0.75,
+          0.55
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-os-tibia",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette de cheval, quel os est marqué d’un « ? » ?",
+      "choix": [
+        "Tibia",
+        "Fémur",
+        "Radius",
+        "Métacarpien (canon)",
+        "Humérus",
+        "Péroné"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Os de la jambe du cheval, entre le grasset et le jarret.",
+      "illustration": {
+        "schema": "photo-squelette",
+        "repere": [
+          0.8,
+          0.64
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-os-tarse",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette de cheval, quel os est marqué d’un « ? » ?",
+      "choix": [
+        "Tarse (jarret)",
+        "Carpe (genou)",
+        "Rotule",
+        "Phalanges",
+        "Tibia",
+        "Sésamoïdes"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les petits os du jarret ; le calcanéum en forme la pointe, en arrière.",
+      "illustration": {
+        "schema": "photo-squelette",
+        "repere": [
+          0.87,
+          0.73
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-os-cervicales",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette de cheval, quel os est marqué d’un « ? » ?",
+      "choix": [
+        "Vertèbres cervicales",
+        "Vertèbres dorsales",
+        "Vertèbres lombaires",
+        "Atlas seul",
+        "Côtes",
+        "Omoplate (scapula)"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les 7 vertèbres du cou (encolure), longues et très mobiles.",
+      "illustration": {
+        "schema": "photo-squelette",
+        "repere": [
+          0.27,
+          0.22
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-os-phalanges",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette de cheval, quel os est marqué d’un « ? » ?",
+      "choix": [
+        "Phalanges",
+        "Métacarpien (canon)",
+        "Carpe (genou)",
+        "Sésamoïdes",
+        "Tarse (jarret)",
+        "Radius"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Trois phalanges sous le boulet : la dernière est l’os du pied, dans le sabot.",
+      "illustration": {
+        "schema": "photo-squelette",
+        "repere": [
+          0.34,
+          0.93
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-zone-omoplate",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette, touche : omoplate (scapula).",
+      "choix": [
+        "Crâne",
+        "Vertèbres cervicales",
+        "Omoplate (scapula)",
+        "Humérus",
+        "Côtes",
+        "Vertèbres lombaires",
+        "Bassin (os coxal)",
+        "Fémur",
+        "Tibia",
+        "Tarse (jarret)",
+        "Radius",
+        "Carpe (genou)",
+        "Métacarpien (canon)",
+        "Phalanges",
+        "Vertèbres coccygiennes",
+        "Rotule"
+      ],
+      "bonne_reponse": [
+        2
+      ],
+      "explication": "Grand os plat de l’épaule, sans attache osseuse au tronc : il est tenu par des muscles.",
+      "illustration": {
+        "schema": "photo-squelette"
+      },
+      "zones": [
+        [
+          0.12,
+          0.1,
+          0.045
+        ],
+        [
+          0.27,
+          0.22,
+          0.045
+        ],
+        [
+          0.38,
+          0.35,
+          0.045
+        ],
+        [
+          0.32,
+          0.5,
+          0.045
+        ],
+        [
+          0.56,
+          0.46,
+          0.045
+        ],
+        [
+          0.69,
+          0.3,
+          0.045
+        ],
+        [
+          0.84,
+          0.37,
+          0.045
+        ],
+        [
+          0.79,
+          0.49,
+          0.045
+        ],
+        [
+          0.8,
+          0.64,
+          0.045
+        ],
+        [
+          0.87,
+          0.73,
+          0.045
+        ],
+        [
+          0.36,
+          0.66,
+          0.045
+        ],
+        [
+          0.38,
+          0.76,
+          0.045
+        ],
+        [
+          0.36,
+          0.84,
+          0.045
+        ],
+        [
+          0.34,
+          0.93,
+          0.045
+        ],
+        [
+          0.96,
+          0.36,
+          0.045
+        ],
+        [
+          0.75,
+          0.55,
+          0.045
+        ]
+      ],
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-zone-femur",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette, touche : fémur.",
+      "choix": [
+        "Crâne",
+        "Vertèbres cervicales",
+        "Omoplate (scapula)",
+        "Humérus",
+        "Côtes",
+        "Vertèbres lombaires",
+        "Bassin (os coxal)",
+        "Fémur",
+        "Tibia",
+        "Tarse (jarret)",
+        "Radius",
+        "Carpe (genou)",
+        "Métacarpien (canon)",
+        "Phalanges",
+        "Vertèbres coccygiennes",
+        "Rotule"
+      ],
+      "bonne_reponse": [
+        7
+      ],
+      "explication": "Os de la cuisse, le plus gros du squelette, entre la hanche et le grasset.",
+      "illustration": {
+        "schema": "photo-squelette"
+      },
+      "zones": [
+        [
+          0.12,
+          0.1,
+          0.045
+        ],
+        [
+          0.27,
+          0.22,
+          0.045
+        ],
+        [
+          0.38,
+          0.35,
+          0.045
+        ],
+        [
+          0.32,
+          0.5,
+          0.045
+        ],
+        [
+          0.56,
+          0.46,
+          0.045
+        ],
+        [
+          0.69,
+          0.3,
+          0.045
+        ],
+        [
+          0.84,
+          0.37,
+          0.045
+        ],
+        [
+          0.79,
+          0.49,
+          0.045
+        ],
+        [
+          0.8,
+          0.64,
+          0.045
+        ],
+        [
+          0.87,
+          0.73,
+          0.045
+        ],
+        [
+          0.36,
+          0.66,
+          0.045
+        ],
+        [
+          0.38,
+          0.76,
+          0.045
+        ],
+        [
+          0.36,
+          0.84,
+          0.045
+        ],
+        [
+          0.34,
+          0.93,
+          0.045
+        ],
+        [
+          0.96,
+          0.36,
+          0.045
+        ],
+        [
+          0.75,
+          0.55,
+          0.045
+        ]
+      ],
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-zone-bassin",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette, touche : bassin (os coxal).",
+      "choix": [
+        "Crâne",
+        "Vertèbres cervicales",
+        "Omoplate (scapula)",
+        "Humérus",
+        "Côtes",
+        "Vertèbres lombaires",
+        "Bassin (os coxal)",
+        "Fémur",
+        "Tibia",
+        "Tarse (jarret)",
+        "Radius",
+        "Carpe (genou)",
+        "Métacarpien (canon)",
+        "Phalanges",
+        "Vertèbres coccygiennes",
+        "Rotule"
+      ],
+      "bonne_reponse": [
+        6
+      ],
+      "explication": "Il relie les postérieurs à la colonne ; sa pointe avant forme la pointe de la hanche.",
+      "illustration": {
+        "schema": "photo-squelette"
+      },
+      "zones": [
+        [
+          0.12,
+          0.1,
+          0.045
+        ],
+        [
+          0.27,
+          0.22,
+          0.045
+        ],
+        [
+          0.38,
+          0.35,
+          0.045
+        ],
+        [
+          0.32,
+          0.5,
+          0.045
+        ],
+        [
+          0.56,
+          0.46,
+          0.045
+        ],
+        [
+          0.69,
+          0.3,
+          0.045
+        ],
+        [
+          0.84,
+          0.37,
+          0.045
+        ],
+        [
+          0.79,
+          0.49,
+          0.045
+        ],
+        [
+          0.8,
+          0.64,
+          0.045
+        ],
+        [
+          0.87,
+          0.73,
+          0.045
+        ],
+        [
+          0.36,
+          0.66,
+          0.045
+        ],
+        [
+          0.38,
+          0.76,
+          0.045
+        ],
+        [
+          0.36,
+          0.84,
+          0.045
+        ],
+        [
+          0.34,
+          0.93,
+          0.045
+        ],
+        [
+          0.96,
+          0.36,
+          0.045
+        ],
+        [
+          0.75,
+          0.55,
+          0.045
+        ]
+      ],
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-zone-radius",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette, touche : radius.",
+      "choix": [
+        "Crâne",
+        "Vertèbres cervicales",
+        "Omoplate (scapula)",
+        "Humérus",
+        "Côtes",
+        "Vertèbres lombaires",
+        "Bassin (os coxal)",
+        "Fémur",
+        "Tibia",
+        "Tarse (jarret)",
+        "Radius",
+        "Carpe (genou)",
+        "Métacarpien (canon)",
+        "Phalanges",
+        "Vertèbres coccygiennes",
+        "Rotule"
+      ],
+      "bonne_reponse": [
+        10
+      ],
+      "explication": "Os de l’avant-bras, entre le coude et le genou.",
+      "illustration": {
+        "schema": "photo-squelette"
+      },
+      "zones": [
+        [
+          0.12,
+          0.1,
+          0.045
+        ],
+        [
+          0.27,
+          0.22,
+          0.045
+        ],
+        [
+          0.38,
+          0.35,
+          0.045
+        ],
+        [
+          0.32,
+          0.5,
+          0.045
+        ],
+        [
+          0.56,
+          0.46,
+          0.045
+        ],
+        [
+          0.69,
+          0.3,
+          0.045
+        ],
+        [
+          0.84,
+          0.37,
+          0.045
+        ],
+        [
+          0.79,
+          0.49,
+          0.045
+        ],
+        [
+          0.8,
+          0.64,
+          0.045
+        ],
+        [
+          0.87,
+          0.73,
+          0.045
+        ],
+        [
+          0.36,
+          0.66,
+          0.045
+        ],
+        [
+          0.38,
+          0.76,
+          0.045
+        ],
+        [
+          0.36,
+          0.84,
+          0.045
+        ],
+        [
+          0.34,
+          0.93,
+          0.045
+        ],
+        [
+          0.96,
+          0.36,
+          0.045
+        ],
+        [
+          0.75,
+          0.55,
+          0.045
+        ]
+      ],
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-zone-tarse",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "difficulte": 3,
+      "enonce": "Sur ce squelette, touche : tarse (jarret).",
+      "choix": [
+        "Crâne",
+        "Vertèbres cervicales",
+        "Omoplate (scapula)",
+        "Humérus",
+        "Côtes",
+        "Vertèbres lombaires",
+        "Bassin (os coxal)",
+        "Fémur",
+        "Tibia",
+        "Tarse (jarret)",
+        "Radius",
+        "Carpe (genou)",
+        "Métacarpien (canon)",
+        "Phalanges",
+        "Vertèbres coccygiennes",
+        "Rotule"
+      ],
+      "bonne_reponse": [
+        9
+      ],
+      "explication": "Les petits os du jarret ; le calcanéum en forme la pointe, en arrière.",
+      "illustration": {
+        "schema": "photo-squelette"
+      },
+      "zones": [
+        [
+          0.12,
+          0.1,
+          0.045
+        ],
+        [
+          0.27,
+          0.22,
+          0.045
+        ],
+        [
+          0.38,
+          0.35,
+          0.045
+        ],
+        [
+          0.32,
+          0.5,
+          0.045
+        ],
+        [
+          0.56,
+          0.46,
+          0.045
+        ],
+        [
+          0.69,
+          0.3,
+          0.045
+        ],
+        [
+          0.84,
+          0.37,
+          0.045
+        ],
+        [
+          0.79,
+          0.49,
+          0.045
+        ],
+        [
+          0.8,
+          0.64,
+          0.045
+        ],
+        [
+          0.87,
+          0.73,
+          0.045
+        ],
+        [
+          0.36,
+          0.66,
+          0.045
+        ],
+        [
+          0.38,
+          0.76,
+          0.045
+        ],
+        [
+          0.36,
+          0.84,
+          0.045
+        ],
+        [
+          0.34,
+          0.93,
+          0.045
+        ],
+        [
+          0.96,
+          0.36,
+          0.045
+        ],
+        [
+          0.75,
+          0.55,
+          0.045
+        ]
+      ],
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-muscle-long-dorsal",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce modèle anatomique, quel muscle est marqué d’un « ? » ?",
+      "choix": [
+        "Le long dorsal",
+        "Le grand dentelé",
+        "Le trapèze",
+        "Le fessier moyen",
+        "Le grand oblique de l’abdomen",
+        "Le splénius"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le long dorsal longe la colonne, du garrot au bassin : il porte la selle et transmet la poussée des postérieurs.",
+      "illustration": {
+        "schema": "photo-ecorche",
+        "repere": [
+          0.53,
+          0.34
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-muscle-fessiers",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce modèle anatomique, quels muscles sont marqués d’un « ? » ?",
+      "choix": [
+        "Les fessiers",
+        "Les ischio-tibiaux",
+        "Le long dorsal",
+        "Les abdominaux",
+        "Les pectoraux",
+        "Le grand dorsal"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les fessiers couvrent la croupe : ils étendent la hanche et propulsent le cheval vers l’avant.",
+      "illustration": {
+        "schema": "photo-ecorche",
+        "repere": [
+          0.8,
+          0.4
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
+    },
+    {
+      "id": "g5-photo-muscle-abdominaux",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce modèle anatomique, quels muscles sont marqués d’un « ? » ?",
+      "choix": [
+        "Les abdominaux",
+        "Les intercostaux",
+        "Le long dorsal",
+        "Les pectoraux",
+        "Le grand dentelé",
+        "Les fessiers"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les abdominaux tiennent le ventre et, en se contractant, aident le cheval à soulever son dos.",
+      "illustration": {
+        "schema": "photo-ecorche",
+        "repere": [
+          0.58,
+          0.52
+        ]
+      },
+      "fiche": "g5-fiche-squelette"
     }
   ],
   "fiches": [
@@ -2044,7 +3078,7 @@
       "domaine": "connaissance_cheval",
       "titre": "Le squelette du cheval",
       "rang": 1,
-      "contenu": "Le **squelette** soutient le corps, **protège les organes** (cœur, poumons, cerveau) et sert d'**appui aux muscles**, qui le font bouger. Le cheval compte **environ 205 os**. Connaître le squelette aide à comprendre les **allures**, les **blessures** et la **façon de porter un cavalier**.\n\n## La colonne vertébrale\nDe la tête à la queue :\n- **7 vertèbres cervicales** : l'**encolure**. Comme chez presque tous les mammifères, girafe comprise.\n- **18 vertèbres dorsales** en général, qui portent les **18 paires de côtes**. Le **garrot** est formé par leurs **grandes apophyses** (des pointes osseuses vers le haut).\n- **6 vertèbres lombaires** en général : le **rein**, la **zone fragile** sous l'**arrière de la selle**. Elles ne sont soutenues par aucune côte : un cavalier assis trop en arrière ou lourd y fait mal.\n- **5 vertèbres sacrées** soudées : le **sacrum**, sous la croupe.\n- **Une quinzaine à une vingtaine de vertèbres coccygiennes** : la **queue**.\n\n## L'avant-main\n- Le cheval **n'a pas de clavicule** : l'antérieur n'est **pas attaché au tronc par un os**, mais par des **muscles** et des tendons. Le thorax est comme « suspendu » entre les deux épaules, ce qui amortit les chocs.\n- De haut en bas : **omoplate** (scapula), **humérus** (le bras), **radius** et **cubitus** soudés (l'avant-bras), **carpe** (le **genou**, notre poignet), **canon** (métacarpe), bordé de deux petits os, les **métacarpiens accessoires** (on dit souvent « péronés »), **os du boulet** (sésamoïdes), puis les trois **phalanges** : la première dans le paturon, la deuxième dans la couronne, la troisième dans le sabot.\n\n## L'arrière-main\n- Le **bassin**, soudé au sacrum : il transmet la poussée des postérieurs à la colonne.\n- Le **fémur** (la cuisse), le **grasset** avec la **rotule** (notre genou), le **tibia** (la jambe), le **jarret** (le tarse, notre cheville), le **canon** (métatarse), puis le **boulet** et les **phalanges**, comme à l'antérieur.\n\n## Ce que cela change à cheval\n- La colonne du cheval est **peu souple** sur la partie dorsale et lombaire : un « dos souple » vient surtout des **muscles** qui la soutiennent.\n- Le **rein** est la zone à ménager : la selle ne doit jamais appuyer au-delà de la dernière côte.\n\n> - Pas de clavicule chez le cheval.\n> - 7 cervicales, 18 dorsales, 6 lombaires, 5 sacrées.\n> - Le rein (région lombaire) est fragile.\n> - Environ 205 os."
+      "contenu": "Le **squelette** soutient le corps, **protège les organes** (cœur, poumons, cerveau) et sert d'**appui aux muscles**, qui le font bouger. Le cheval compte **environ 205 os**. Connaître le squelette aide à comprendre les **allures**, les **blessures** et la **façon de porter un cavalier**.\n\n## La colonne vertébrale\nDe la tête à la queue :\n- **7 vertèbres cervicales** : l'**encolure**. Comme chez presque tous les mammifères, girafe comprise.\n- **18 vertèbres dorsales** en général, qui portent les **18 paires de côtes**. Le **garrot** est formé par leurs **grandes apophyses** (des pointes osseuses vers le haut).\n- **6 vertèbres lombaires** en général : le **rein**, la **zone fragile** sous l'**arrière de la selle**. Elles ne sont soutenues par aucune côte : un cavalier assis trop en arrière ou lourd y fait mal.\n- **5 vertèbres sacrées** soudées : le **sacrum**, sous la croupe.\n- **Une quinzaine à une vingtaine de vertèbres coccygiennes** : la **queue**.\n\n[[photo:squelette|Un squelette de cheval monté : crâne, colonne, côtes, membres.]]\n\n## L'avant-main\n- Le cheval **n'a pas de clavicule** : l'antérieur n'est **pas attaché au tronc par un os**, mais par des **muscles** et des tendons. Le thorax est comme « suspendu » entre les deux épaules, ce qui amortit les chocs.\n- De haut en bas : **omoplate** (scapula), **humérus** (le bras), **radius** et **cubitus** soudés (l'avant-bras), **carpe** (le **genou**, notre poignet), **canon** (métacarpe), bordé de deux petits os, les **métacarpiens accessoires** (on dit souvent « péronés »), **os du boulet** (sésamoïdes), puis les trois **phalanges** : la première dans le paturon, la deuxième dans la couronne, la troisième dans le sabot.\n\n## L'arrière-main\n- Le **bassin**, soudé au sacrum : il transmet la poussée des postérieurs à la colonne.\n- Le **fémur** (la cuisse), le **grasset** avec la **rotule** (notre genou), le **tibia** (la jambe), le **jarret** (le tarse, notre cheville), le **canon** (métatarse), puis le **boulet** et les **phalanges**, comme à l'antérieur.\n\n[[photo:squelette-gravure|Le squelette du cheval, gravure ancienne.]]\n\n## Ce que cela change à cheval\n- La colonne du cheval est **peu souple** sur la partie dorsale et lombaire : un « dos souple » vient surtout des **muscles** qui la soutiennent.\n- Le **rein** est la zone à ménager : la selle ne doit jamais appuyer au-delà de la dernière côte.\n\n> - Pas de clavicule chez le cheval.\n> - 7 cervicales, 18 dorsales, 6 lombaires, 5 sacrées.\n> - Le rein (région lombaire) est fragile.\n> - Environ 205 os.\n\n[[photo:ecorche|Un modèle anatomique : les muscles qui recouvrent le squelette (long dorsal, fessiers, abdominaux).]]"
     },
     {
       "id": "g5-fiche-locomotion",

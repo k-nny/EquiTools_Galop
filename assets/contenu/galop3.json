@@ -16337,6 +16337,222 @@
         "schema": "pied-dessous"
       },
       "fiche": "g3-fiche-pied"
+    },
+    {
+      "id": "g3-photo-nom-ganache",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Ganache",
+        "Joue",
+        "Nuque",
+        "Chanfrein",
+        "Gorge",
+        "Naseaux"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La ganache est la partie arrondie de la mâchoire inférieure, sous la joue.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "photo-profil-gris",
+        "repere": [
+          0.73,
+          0.27
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-nom-coude",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Coude",
+        "Genou",
+        "Épaule",
+        "Avant-bras",
+        "Passage de sangle",
+        "Grasset"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le coude est la pointe à l’arrière du haut de l’antérieur, contre le passage de sangle.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "photo-profil-gris",
+        "repere": [
+          0.58,
+          0.58
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-nom-genou",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Genou",
+        "Jarret",
+        "Coude",
+        "Boulet",
+        "Grasset",
+        "Canon"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le genou est l’articulation de l’antérieur entre l’avant-bras et le canon : il correspond à notre poignet.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "photo-profil-gris",
+        "repere": [
+          0.61,
+          0.74
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-nom-jarret",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Jarret",
+        "Genou",
+        "Grasset",
+        "Boulet",
+        "Jambe",
+        "Canon"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le jarret est la grosse articulation du postérieur, au-dessus du canon : il correspond à notre cheville.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "photo-profil-gris",
+        "repere": [
+          0.22,
+          0.76
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-photo-nom-rein",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Rein",
+        "Dos",
+        "Croupe",
+        "Flanc",
+        "Hanche",
+        "Garrot"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le rein est la partie du dessus entre le dos et la croupe ; il transmet la poussée des postérieurs.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "photo-profil-gris",
+        "repere": [
+          0.36,
+          0.39
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-photo-nom-fesse",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Fesse",
+        "Cuisse",
+        "Croupe",
+        "Jambe",
+        "Hanche",
+        "Grasset"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La fesse est l’arrière de l’arrière-main, sous la queue.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "photo-profil-gris",
+        "repere": [
+          0.25,
+          0.48
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-photo-nom-boulet-anterieur",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Boulet",
+        "Paturon",
+        "Couronne",
+        "Genou",
+        "Canon",
+        "Jarret"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le boulet est l’articulation entre le canon et le paturon.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "photo-profil-gris",
+        "repere": [
+          0.61,
+          0.86
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-nom-chanfrein",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Chanfrein",
+        "Front",
+        "Naseaux",
+        "Ganache",
+        "Toupet",
+        "Bout du nez"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le chanfrein est le devant de la tête, du front jusqu’aux naseaux.",
+      "difficulte": 3,
+      "illustration": {
+        "schema": "photo-profil-gris",
+        "repere": [
+          0.79,
+          0.26
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
     }
   ],
   "fiches": [

@@ -9,6 +9,8 @@ De la tête à la queue :
 - **5 vertèbres sacrées** soudées : le **sacrum**, sous la croupe.
 - **Une quinzaine à une vingtaine de vertèbres coccygiennes** : la **queue**.
 
+[[photo:squelette|Un squelette de cheval monté : crâne, colonne, côtes, membres.]]
+
 ## L'avant-main
 - Le cheval **n'a pas de clavicule** : l'antérieur n'est **pas attaché au tronc par un os**, mais par des **muscles** et des tendons. Le thorax est comme « suspendu » entre les deux épaules, ce qui amortit les chocs.
 - De haut en bas : **omoplate** (scapula), **humérus** (le bras), **radius** et **cubitus** soudés (l'avant-bras), **carpe** (le **genou**, notre poignet), **canon** (métacarpe), bordé de deux petits os, les **métacarpiens accessoires** (on dit souvent « péronés »), **os du boulet** (sésamoïdes), puis les trois **phalanges** : la première dans le paturon, la deuxième dans la couronne, la troisième dans le sabot.
@@ -16,6 +18,8 @@ De la tête à la queue :
 ## L'arrière-main
 - Le **bassin**, soudé au sacrum : il transmet la poussée des postérieurs à la colonne.
 - Le **fémur** (la cuisse), le **grasset** avec la **rotule** (notre genou), le **tibia** (la jambe), le **jarret** (le tarse, notre cheville), le **canon** (métatarse), puis le **boulet** et les **phalanges**, comme à l'antérieur.
+
+[[photo:squelette-gravure|Le squelette du cheval, gravure ancienne.]]
 
 ## Ce que cela change à cheval
 - La colonne du cheval est **peu souple** sur la partie dorsale et lombaire : un « dos souple » vient surtout des **muscles** qui la soutiennent.
@@ -25,6 +29,8 @@ De la tête à la queue :
 > - 7 cervicales, 18 dorsales, 6 lombaires, 5 sacrées.
 > - Le rein (région lombaire) est fragile.
 > - Environ 205 os.
+
+[[photo:ecorche|Un modèle anatomique : les muscles qui recouvrent le squelette (long dorsal, fessiers, abdominaux).]]
 
 @@ g5-fiche-locomotion
 Le cheval se déplace grâce à ses **muscles**, qui tirent sur les **os** par l'intermédiaire des **tendons**. Comprendre comment il bouge explique pourquoi on cherche un cheval **en avant**, **le dos souple** et **engagé**.

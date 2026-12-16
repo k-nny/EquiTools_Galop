@@ -150,6 +150,8 @@ REPERES_SCHEMA = {'quartier_selle': 'quartier'}
 
 
 def repere(schema, nom):
+    if schema.startswith('photo-'):
+        return rp(schema, nom)
     x, y = SCHEMAS[schema]['reperes'][REPERES_SCHEMA.get(nom, nom)]
     return [round(x, 4), round(y, 4)]
 
@@ -500,16 +502,174 @@ def questions_v12():
     return q
 
 
+# ---------------------------------------------------------------------------
+# Vraies images (Wikimedia Commons) : squelette monté, modèle anatomique,
+# cheval de profil. Repères placés à la main sur chaque photo (fractions de
+# la largeur et de la hauteur), vérifiés sur une grille.
+# ---------------------------------------------------------------------------
+
+REPERES_PHOTOS = {
+    'photo-squelette': {
+        'crane': (0.12, 0.10), 'cervicales': (0.27, 0.22), 'omoplate': (0.38, 0.35), 'humerus': (0.32, 0.50),
+        'cotes': (0.56, 0.46), 'sternum': (0.42, 0.55), 'dorsales': (0.57, 0.31), 'lombaires': (0.69, 0.30),
+        'sacrum': (0.80, 0.30), 'coccygiennes': (0.96, 0.36), 'bassin': (0.84, 0.37), 'femur': (0.79, 0.49),
+        'rotule': (0.75, 0.55), 'tibia': (0.80, 0.64), 'tarse': (0.87, 0.73), 'radius': (0.36, 0.66),
+        'carpe': (0.38, 0.76), 'metacarpe': (0.36, 0.84), 'phalanges': (0.34, 0.93),
+    },
+    'photo-profil-gris': {
+        'nuque': (0.70, 0.12), 'chanfrein': (0.79, 0.26), 'naseaux': (0.80, 0.30), 'ganache': (0.73, 0.27),
+        'criniere': (0.60, 0.22), 'encolure': (0.65, 0.30), 'garrot': (0.53, 0.37), 'dos': (0.44, 0.38),
+        'rein': (0.36, 0.39), 'croupe': (0.29, 0.41), 'queue': (0.26, 0.62), 'epaule': (0.61, 0.46),
+        'poitrail': (0.67, 0.52), 'coude': (0.58, 0.58), 'avant_bras': (0.61, 0.66), 'genou': (0.61, 0.74),
+        'canon_anterieur': (0.61, 0.80), 'boulet_anterieur': (0.61, 0.86), 'sabot_anterieur': (0.62, 0.91),
+        'ventre': (0.47, 0.59), 'flanc': (0.37, 0.50), 'cuisse': (0.31, 0.56), 'fesse': (0.25, 0.48),
+        'jarret': (0.22, 0.76),
+    },
+    'photo-ecorche': {
+        'long_dorsal': (0.53, 0.34), 'fessiers': (0.80, 0.40), 'abdominaux': (0.58, 0.52),
+        'tendons': (0.40, 0.76), 'muscles_encolure': (0.25, 0.28), 'intercostaux': (0.55, 0.40),
+    },
+}
+
+OS = {
+    'crane': ('Crâne', 'La tête osseuse : le crâne protège le cerveau, les mâchoires portent les dents.'),
+    'cervicales': ('Vertèbres cervicales', 'Les 7 vertèbres du cou (encolure), longues et très mobiles.'),
+    'omoplate': ('Omoplate (scapula)', 'Grand os plat de l’épaule, sans attache osseuse au tronc : il est tenu par des muscles.'),
+    'humerus': ('Humérus', 'Os du bras, entre la pointe de l’épaule et le coude, oblique vers l’arrière.'),
+    'cotes': ('Côtes', '18 paires de côtes forment la cage thoracique qui protège cœur et poumons.'),
+    'sternum': ('Sternum', 'Os du bas de la poitrine, entre les antérieurs, où s’attachent les vraies côtes.'),
+    'dorsales': ('Vertèbres dorsales', '18 vertèbres, une par paire de côtes ; leurs longues apophyses forment le garrot.'),
+    'lombaires': ('Vertèbres lombaires', 'En général 6 vertèbres, sans côtes : c’est le squelette du rein.'),
+    'sacrum': ('Sacrum', 'Os fait de vertèbres soudées, encastré entre les deux os du bassin.'),
+    'coccygiennes': ('Vertèbres coccygiennes', 'Les vertèbres de la queue, une quinzaine à une vingtaine.'),
+    'bassin': ('Bassin (os coxal)', 'Il relie les postérieurs à la colonne ; sa pointe avant forme la pointe de la hanche.'),
+    'femur': ('Fémur', 'Os de la cuisse, le plus gros du squelette, entre la hanche et le grasset.'),
+    'rotule': ('Rotule', 'Petit os à l’avant du grasset, comme notre rotule au genou.'),
+    'tibia': ('Tibia', 'Os de la jambe du cheval, entre le grasset et le jarret.'),
+    'tarse': ('Tarse (jarret)', 'Les petits os du jarret ; le calcanéum en forme la pointe, en arrière.'),
+    'radius': ('Radius', 'Os de l’avant-bras, entre le coude et le genou.'),
+    'carpe': ('Carpe (genou)', 'Les petits os du genou du cheval, qui correspond à notre poignet.'),
+    'metacarpe': ('Métacarpien (canon)', 'Le canon : un grand métacarpien, avec deux petits métacarpiens en arrière (les « péronés »).'),
+    'phalanges': ('Phalanges', 'Trois phalanges sous le boulet : la dernière est l’os du pied, dans le sabot.'),
+}
+LEURRES_OS = {
+    'crane': ['Mandibule seule', 'Atlas', 'Os hyoïde', 'Vertèbres cervicales', 'Sternum'],
+    'cervicales': ['Vertèbres dorsales', 'Vertèbres lombaires', 'Atlas seul', 'Côtes', 'Omoplate (scapula)'],
+    'omoplate': ['Humérus', 'Bassin (os coxal)', 'Sternum', 'Radius', 'Vertèbres dorsales'],
+    'humerus': ['Radius', 'Omoplate (scapula)', 'Fémur', 'Tibia', 'Sternum'],
+    'radius': ['Humérus', 'Tibia', 'Métacarpien (canon)', 'Fémur', 'Carpe (genou)'],
+    'carpe': ['Tarse (jarret)', 'Rotule', 'Phalanges', 'Sésamoïdes', 'Coude'],
+    'metacarpe': ['Radius (avant-bras)', 'Tibia (jambe)', 'Phalanges (paturon)', 'Fémur (cuisse)', 'Humérus (bras)'],
+    'phalanges': ['Métacarpien (canon)', 'Carpe (genou)', 'Sésamoïdes', 'Tarse (jarret)', 'Radius'],
+    'cotes': ['Sternum', 'Vertèbres lombaires', 'Omoplate (scapula)', 'Bassin (os coxal)', 'Vertèbres dorsales'],
+    'lombaires': ['Vertèbres dorsales', 'Sacrum', 'Vertèbres cervicales', 'Vertèbres coccygiennes', 'Bassin (os coxal)'],
+    'bassin': ['Sacrum', 'Fémur', 'Omoplate (scapula)', 'Vertèbres lombaires', 'Rotule'],
+    'femur': ['Tibia', 'Humérus', 'Bassin (os coxal)', 'Radius', 'Métacarpien (canon)'],
+    'rotule': ['Carpe (genou)', 'Tarse (jarret)', 'Sésamoïdes', 'Coude', 'Tibia'],
+    'tibia': ['Fémur', 'Radius', 'Métacarpien (canon)', 'Humérus', 'Péroné'],
+    'tarse': ['Carpe (genou)', 'Rotule', 'Phalanges', 'Tibia', 'Sésamoïdes'],
+}
+
+
+def rp(photo, nom):
+    x, y = REPERES_PHOTOS[photo][nom]
+    return [x, y]
+
+
+def questions_photos():
+    q = {n: [] for n in range(1, 8)}
+    cc = 'connaissance_cheval'
+
+    # Squelette monté (Galop 5)
+    for os_ in ['omoplate', 'humerus', 'radius', 'carpe', 'metacarpe', 'cotes', 'lombaires', 'bassin', 'femur',
+                'rotule', 'tibia', 'tarse', 'cervicales', 'phalanges']:
+        nom, expl = OS[os_]
+        q[5].append({
+            'id': f'g5-photo-os-{os_}', 'domaine': cc, 'type': 'qcm', 'difficulte': 3,
+            'enonce': 'Sur ce squelette de cheval, quel os est marqué d’un « ? » ?',
+            'choix': [nom] + LEURRES_OS[os_], 'bonne_reponse': [0], 'explication': expl,
+            'illustration': {'schema': 'photo-squelette', 'repere': rp('photo-squelette', os_)},
+            'fiche': 'g5-fiche-squelette',
+        })
+    zones_os = ['crane', 'cervicales', 'omoplate', 'humerus', 'cotes', 'lombaires', 'bassin', 'femur', 'tibia',
+                'tarse', 'radius', 'carpe', 'metacarpe', 'phalanges', 'coccygiennes', 'rotule']
+    for os_ in ['omoplate', 'femur', 'bassin', 'radius', 'tarse']:
+        q[5].append({
+            'id': f'g5-photo-zone-{os_}', 'domaine': cc, 'type': 'zone', 'difficulte': 3,
+            'enonce': f'Sur ce squelette, touche : {OS[os_][0].lower()}.',
+            'choix': [OS[o][0] for o in zones_os], 'bonne_reponse': [zones_os.index(os_)],
+            'explication': OS[os_][1],
+            'illustration': {'schema': 'photo-squelette'},
+            'zones': [rp('photo-squelette', o) + [0.045] for o in zones_os],
+            'fiche': 'g5-fiche-squelette',
+        })
+
+    # Cheval de profil en photo (Galop 1 et Galop 3)
+    zones_g1 = ['naseaux', 'encolure', 'criniere', 'garrot', 'dos', 'croupe', 'queue', 'epaule', 'poitrail',
+                'ventre', 'flanc', 'sabot_anterieur']
+    for cible in ['garrot', 'croupe', 'poitrail', 'flanc', 'epaule']:
+        q[1].append({
+            'id': f'g1-photo-zone-{cible}', 'domaine': cc, 'type': 'zone', 'difficulte': 2,
+            'enonce': f'Sur cette photo, touche {NOMS[cible][0]}.',
+            'choix': [NOMS[n][1] for n in zones_g1], 'bonne_reponse': [zones_g1.index(cible)],
+            'explication': EXPLICATIONS[cible],
+            'illustration': {'schema': 'photo-profil-gris'},
+            'zones': [rp('photo-profil-gris', n) + [0.05] for n in zones_g1],
+            'fiche': 'g1-fiche-corps',
+        })
+    for cible in ['garrot', 'croupe', 'poitrail', 'ventre', 'encolure']:
+        q[1].append(question_repere(f'g1-photo-nom-{cible}', cc, 2, 'photo-profil-gris', cible,
+                                    [z for z in zones_g1 if z != cible], 'g1-fiche-corps',
+                                    enonce='Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?')
+                    | {'illustration': {'schema': 'photo-profil-gris', 'repere': rp('photo-profil-gris', cible)}})
+    autres_g3 = ['nuque', 'chanfrein', 'ganache', 'coude', 'avant_bras', 'genou', 'canon_anterieur', 'boulet_anterieur',
+                 'rein', 'cuisse', 'fesse', 'jarret']
+    avant = {'nuque', 'chanfrein', 'ganache', 'coude', 'avant_bras', 'genou', 'canon_anterieur', 'boulet_anterieur'}
+    for cible in ['ganache', 'coude', 'genou', 'jarret', 'rein', 'fesse', 'boulet_anterieur', 'chanfrein']:
+        q[3].append(question_repere(f'g3-photo-nom-{cible.replace("_", "-")}', cc, 3, 'photo-profil-gris', cible,
+                                    [z for z in autres_g3 if z != cible],
+                                    'g3-fiche-avant-main' if cible in avant else 'g3-fiche-arriere-main',
+                                    enonce='Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?')
+                    | {'illustration': {'schema': 'photo-profil-gris', 'repere': rp('photo-profil-gris', cible)}})
+
+    # Modèle anatomique (muscles et tendons)
+    def muscle(id_, niveau, cible, enonce, bonne, leurres, expl, fiche):
+        q[niveau].append({
+            'id': id_, 'domaine': cc, 'type': 'qcm', 'difficulte': 3, 'enonce': enonce,
+            'choix': [bonne] + leurres, 'bonne_reponse': [0], 'explication': expl,
+            'illustration': {'schema': 'photo-ecorche', 'repere': rp('photo-ecorche', cible)}, 'fiche': fiche,
+        })
+    muscle('g5-photo-muscle-long-dorsal', 5, 'long_dorsal', 'Sur ce modèle anatomique, quel muscle est marqué d’un « ? » ?',
+           'Le long dorsal', ['Le grand dentelé', 'Le trapèze', 'Le fessier moyen', 'Le grand oblique de l’abdomen', 'Le splénius'],
+           'Le long dorsal longe la colonne, du garrot au bassin : il porte la selle et transmet la poussée des postérieurs.',
+           'g5-fiche-squelette')
+    muscle('g5-photo-muscle-fessiers', 5, 'fessiers', 'Sur ce modèle anatomique, quels muscles sont marqués d’un « ? » ?',
+           'Les fessiers', ['Les ischio-tibiaux', 'Le long dorsal', 'Les abdominaux', 'Les pectoraux', 'Le grand dorsal'],
+           'Les fessiers couvrent la croupe : ils étendent la hanche et propulsent le cheval vers l’avant.',
+           'g5-fiche-squelette')
+    muscle('g5-photo-muscle-abdominaux', 5, 'abdominaux', 'Sur ce modèle anatomique, quels muscles sont marqués d’un « ? » ?',
+           'Les abdominaux', ['Les intercostaux', 'Le long dorsal', 'Les pectoraux', 'Le grand dentelé', 'Les fessiers'],
+           'Les abdominaux tiennent le ventre et, en se contractant, aident le cheval à soulever son dos.',
+           'g5-fiche-squelette')
+    muscle('g6-photo-tendons', 6, 'tendons', 'Sur ce modèle, que sont les cordons blancs marqués à l’arrière du canon ?',
+           'Les tendons fléchisseurs', ['Les ligaments du genou', 'Les veines du membre', 'Les muscles de l’avant-bras',
+                                        'Les tendons extenseurs', 'Les nerfs du pied'],
+           'À l’arrière du canon passent les tendons fléchisseurs (superficiel et profond) : on y vérifie chaleur et gonflement.',
+           'g6-fiche-tendons')
+    return q
+
+
 def main():
     random.seed(7)
     total = 0
     supplement = questions_v12()
+    photos = questions_photos()
     for niveau, questions in generer().items():
-        questions = questions + supplement[niveau]
+        questions = questions + supplement[niveau] + photos[niveau]
         chemin = CONTENU / f'galop{niveau}.json'
         donnees = json.loads(chemin.read_text(encoding='utf-8'))
         ids_fiches = {f['id'] for f in donnees['fiches']}
-        gardees = [q for q in donnees['questions'] if '-sch-' not in q['id']]
+        gardees = [q for q in donnees['questions'] if '-sch-' not in q['id'] and '-photo-' not in q['id']]
         for q in questions:
             assert q['fiche'] in ids_fiches, (q['id'], q['fiche'])
             assert q['illustration']['schema'] in SCHEMAS or q['illustration']['schema'].startswith('photo-'), q['id']

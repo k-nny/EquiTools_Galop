@@ -259,6 +259,8 @@ Connaître le nom des parties du corps aide à comprendre les consignes, à soig
 - La **croupe**, à l'arrière, au-dessus de la queue.
 - La **queue**, avec son tronçon (l'os) et ses crins.
 
+[[photo:profil-gris|Un cheval de profil : repère le garrot, le dos, la croupe et le poitrail.]]
+
 ## Les membres
 - Les **antérieurs** : les membres de **devant**.
 - Les **postérieurs** : les membres de **derrière**.

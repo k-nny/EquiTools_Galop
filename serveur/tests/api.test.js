@@ -7,7 +7,16 @@ import Stripe from 'stripe';
 import { planDepuisAbonnement } from '../abonnement.js';
 import { estAdmin, validerCodePromo, vuePromo } from '../admin.js';
 import { debutDuMoisParis, plusRatees, resumerRevenus, validerCorrection, validerNouvelleQuestion } from '../contenu.js';
-import { creerAdmin, creerCheckout, creerDebutQuiz, creerPortail, creerStatistiques, creerSuppressionCompte, creerWebhook } from '../handlers.js';
+import {
+  creerAdmin,
+  creerCheckout,
+  creerDebutQuiz,
+  creerPortail,
+  creerStatistiques,
+  creerSuppressionCompte,
+  creerSynchronisation,
+  creerWebhook,
+} from '../handlers.js';
 import { niveauDepuisPrix, prixPour } from '../offres.js';
 import { decompter, lireDebutQuiz, moisDe, nouveauQuizEnCours } from '../quota.js';
 
@@ -790,5 +799,58 @@ describe('Correction du contenu en ligne (admin, v12)', () => {
     assert.deepEqual(vf.question.bonne_reponse, [0]);
     assert.ok(validerNouvelleQuestion({ galopId: 'cavalier-1', type: 'ordre' }).erreur);
     assert.ok(validerNouvelleQuestion({ galopId: 'cavalier-1', type: 'qcm', domaine: 'x' }).erreur);
+  });
+});
+
+describe('Synchronisation de l’offre sans webhook (v12.4)', () => {
+  const stripeAvec = (abonnements) => ({
+    subscriptions: {
+      list: async ({ customer }) => ({ data: abonnements.filter((a) => a.customer === customer) }),
+    },
+  });
+
+  async function synchroniser(stripe, profils, utilisateur = kenny) {
+    const res = reponse();
+    await creerSynchronisation({ stripe, auth: fauxAuth(utilisateur), profils, env })(requete({ jeton: 'jeton-valide' }), res);
+    return res;
+  }
+
+  it('Premium annuel payé mais webhook manqué : le profil passe en Premium', async () => {
+    const profils = fauxProfils({ u1: { plan: 'gratuit', stripeCustomerId: 'cus_1' } });
+    const res = await synchroniser(stripeAvec([abonnement({ prix: 'price_pa' })]), profils);
+    assert.equal(res.statusCode, 200);
+    assert.equal(res.corps.plan, 'premium');
+    assert.equal(profils.docs.u1.plan, 'premium');
+    assert.equal(profils.docs.u1.stripeSubscriptionId, 'sub_1');
+  });
+
+  it('aucun abonnement actif : le profil ne change pas', async () => {
+    const profils = fauxProfils({ u1: { plan: 'gratuit', stripeCustomerId: 'cus_1' } });
+    const res = await synchroniser(stripeAvec([abonnement({ statut: 'canceled' })]), profils);
+    assert.equal(res.corps.aucun, true);
+    assert.equal(profils.docs.u1.plan, 'gratuit');
+  });
+
+  it('prix inconnu des variables : erreur claire, sauf si le prix porte la métadonnée « niveau »', async () => {
+    const profils = fauxProfils({ u1: { plan: 'gratuit', stripeCustomerId: 'cus_1' } });
+    const res = await synchroniser(stripeAvec([abonnement({ prix: 'price_autre' })]), profils);
+    assert.equal(res.statusCode, 409);
+    assert.equal(res.corps.erreur, 'prix_inconnu');
+    assert.equal(profils.docs.u1.plan, 'gratuit');
+
+    const avecMeta = abonnement({ prix: 'price_autre' });
+    avecMeta.items.data[0].price.metadata = { niveau: 'premium' };
+    const res2 = await synchroniser(stripeAvec([avecMeta]), profils);
+    assert.equal(res2.statusCode, 200);
+    assert.equal(profils.docs.u1.plan, 'premium');
+  });
+
+  it('sans connexion : refusé ; sans client Stripe : rien à faire', async () => {
+    const profils = fauxProfils({ u1: { plan: 'gratuit' } });
+    const res = reponse();
+    await creerSynchronisation({ stripe: stripeAvec([]), auth: fauxAuth(kenny), profils, env })(requete({}), res);
+    assert.equal(res.statusCode, 401);
+    const res2 = await synchroniser(stripeAvec([]), profils);
+    assert.equal(res2.corps.aucun, true);
   });
 });

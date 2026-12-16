@@ -104,6 +104,8 @@ Les **tendons** transmettent la force des muscles aux os. Ceux de l'arrière du 
 - **Le ligament suspenseur du boulet**, plus profond encore, contre l'os.
 - Sur un membre sain, on sent à la main un « **cordon** » **net, froid** et sans épaississement, de même aspect sur les deux membres.
 
+[[photo:ecorche|Sur ce modèle, les tendons blancs passent à l’arrière des canons.]]
+
 ## La tendinite
 C'est une **lésion du tendon** : certaines fibres se déchirent.
 - **Signes** : **chaleur**, **gonflement à l'arrière du canon** (le profil devient bombé, « en arc »), **douleur à la palpation**, **boiterie** plus ou moins forte (parfois aucune au début).

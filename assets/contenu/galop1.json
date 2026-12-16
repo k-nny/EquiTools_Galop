@@ -8259,6 +8259,596 @@
         "schema": "cheval"
       },
       "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-zone-garrot",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "difficulte": 2,
+      "enonce": "Sur cette photo, touche le garrot.",
+      "choix": [
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        3
+      ],
+      "explication": "Le garrot est la saillie à la base de l’encolure, entre les épaules : c’est là qu’on mesure la taille du cheval.",
+      "illustration": {
+        "schema": "photo-profil-gris"
+      },
+      "zones": [
+        [
+          0.8,
+          0.3,
+          0.05
+        ],
+        [
+          0.65,
+          0.3,
+          0.05
+        ],
+        [
+          0.6,
+          0.22,
+          0.05
+        ],
+        [
+          0.53,
+          0.37,
+          0.05
+        ],
+        [
+          0.44,
+          0.38,
+          0.05
+        ],
+        [
+          0.29,
+          0.41,
+          0.05
+        ],
+        [
+          0.26,
+          0.62,
+          0.05
+        ],
+        [
+          0.61,
+          0.46,
+          0.05
+        ],
+        [
+          0.67,
+          0.52,
+          0.05
+        ],
+        [
+          0.47,
+          0.59,
+          0.05
+        ],
+        [
+          0.37,
+          0.5,
+          0.05
+        ],
+        [
+          0.62,
+          0.91,
+          0.05
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-zone-croupe",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "difficulte": 2,
+      "enonce": "Sur cette photo, touche la croupe.",
+      "choix": [
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        5
+      ],
+      "explication": "La croupe est le dessus de l’arrière-main, entre le rein et la queue.",
+      "illustration": {
+        "schema": "photo-profil-gris"
+      },
+      "zones": [
+        [
+          0.8,
+          0.3,
+          0.05
+        ],
+        [
+          0.65,
+          0.3,
+          0.05
+        ],
+        [
+          0.6,
+          0.22,
+          0.05
+        ],
+        [
+          0.53,
+          0.37,
+          0.05
+        ],
+        [
+          0.44,
+          0.38,
+          0.05
+        ],
+        [
+          0.29,
+          0.41,
+          0.05
+        ],
+        [
+          0.26,
+          0.62,
+          0.05
+        ],
+        [
+          0.61,
+          0.46,
+          0.05
+        ],
+        [
+          0.67,
+          0.52,
+          0.05
+        ],
+        [
+          0.47,
+          0.59,
+          0.05
+        ],
+        [
+          0.37,
+          0.5,
+          0.05
+        ],
+        [
+          0.62,
+          0.91,
+          0.05
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-zone-poitrail",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "difficulte": 2,
+      "enonce": "Sur cette photo, touche le poitrail.",
+      "choix": [
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        8
+      ],
+      "explication": "Le poitrail est l’avant de la poitrine, entre les deux antérieurs, sous l’encolure.",
+      "illustration": {
+        "schema": "photo-profil-gris"
+      },
+      "zones": [
+        [
+          0.8,
+          0.3,
+          0.05
+        ],
+        [
+          0.65,
+          0.3,
+          0.05
+        ],
+        [
+          0.6,
+          0.22,
+          0.05
+        ],
+        [
+          0.53,
+          0.37,
+          0.05
+        ],
+        [
+          0.44,
+          0.38,
+          0.05
+        ],
+        [
+          0.29,
+          0.41,
+          0.05
+        ],
+        [
+          0.26,
+          0.62,
+          0.05
+        ],
+        [
+          0.61,
+          0.46,
+          0.05
+        ],
+        [
+          0.67,
+          0.52,
+          0.05
+        ],
+        [
+          0.47,
+          0.59,
+          0.05
+        ],
+        [
+          0.37,
+          0.5,
+          0.05
+        ],
+        [
+          0.62,
+          0.91,
+          0.05
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-zone-flanc",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "difficulte": 2,
+      "enonce": "Sur cette photo, touche le flanc.",
+      "choix": [
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        10
+      ],
+      "explication": "Le flanc est le creux sur le côté, entre les côtes et la hanche : on y observe la respiration.",
+      "illustration": {
+        "schema": "photo-profil-gris"
+      },
+      "zones": [
+        [
+          0.8,
+          0.3,
+          0.05
+        ],
+        [
+          0.65,
+          0.3,
+          0.05
+        ],
+        [
+          0.6,
+          0.22,
+          0.05
+        ],
+        [
+          0.53,
+          0.37,
+          0.05
+        ],
+        [
+          0.44,
+          0.38,
+          0.05
+        ],
+        [
+          0.29,
+          0.41,
+          0.05
+        ],
+        [
+          0.26,
+          0.62,
+          0.05
+        ],
+        [
+          0.61,
+          0.46,
+          0.05
+        ],
+        [
+          0.67,
+          0.52,
+          0.05
+        ],
+        [
+          0.47,
+          0.59,
+          0.05
+        ],
+        [
+          0.37,
+          0.5,
+          0.05
+        ],
+        [
+          0.62,
+          0.91,
+          0.05
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-zone-epaule",
+      "domaine": "connaissance_cheval",
+      "type": "zone",
+      "difficulte": 2,
+      "enonce": "Sur cette photo, touche l’épaule.",
+      "choix": [
+        "Naseaux",
+        "Encolure",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe",
+        "Queue",
+        "Épaule",
+        "Poitrail",
+        "Ventre",
+        "Flanc",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        7
+      ],
+      "explication": "L’épaule est la grande partie oblique qui part du garrot et descend vers l’avant-bras.",
+      "illustration": {
+        "schema": "photo-profil-gris"
+      },
+      "zones": [
+        [
+          0.8,
+          0.3,
+          0.05
+        ],
+        [
+          0.65,
+          0.3,
+          0.05
+        ],
+        [
+          0.6,
+          0.22,
+          0.05
+        ],
+        [
+          0.53,
+          0.37,
+          0.05
+        ],
+        [
+          0.44,
+          0.38,
+          0.05
+        ],
+        [
+          0.29,
+          0.41,
+          0.05
+        ],
+        [
+          0.26,
+          0.62,
+          0.05
+        ],
+        [
+          0.61,
+          0.46,
+          0.05
+        ],
+        [
+          0.67,
+          0.52,
+          0.05
+        ],
+        [
+          0.47,
+          0.59,
+          0.05
+        ],
+        [
+          0.37,
+          0.5,
+          0.05
+        ],
+        [
+          0.62,
+          0.91,
+          0.05
+        ]
+      ],
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-nom-garrot",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Garrot",
+        "Nuque",
+        "Rein",
+        "Encolure",
+        "Dos",
+        "Épaule"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le garrot est la saillie à la base de l’encolure, entre les épaules : c’est là qu’on mesure la taille du cheval.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "photo-profil-gris",
+        "repere": [
+          0.53,
+          0.37
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-nom-croupe",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Croupe",
+        "Rein",
+        "Hanche",
+        "Fesse",
+        "Dos",
+        "Cuisse"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La croupe est le dessus de l’arrière-main, entre le rein et la queue.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "photo-profil-gris",
+        "repere": [
+          0.29,
+          0.41
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-nom-poitrail",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Poitrail",
+        "Épaule",
+        "Passage de sangle",
+        "Encolure",
+        "Coude",
+        "Ventre"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le poitrail est l’avant de la poitrine, entre les deux antérieurs, sous l’encolure.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "photo-profil-gris",
+        "repere": [
+          0.67,
+          0.52
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-nom-ventre",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Ventre",
+        "Flanc",
+        "Passage de sangle",
+        "Poitrail",
+        "Rein",
+        "Grasset"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le ventre est le dessous du tronc, entre le passage de sangle et les membres postérieurs.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "photo-profil-gris",
+        "repere": [
+          0.47,
+          0.59
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-nom-encolure",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "enonce": "Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?",
+      "choix": [
+        "Encolure",
+        "Naseaux",
+        "Crinière",
+        "Garrot",
+        "Dos",
+        "Croupe"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L’encolure relie la tête au corps ; la crinière pousse sur son bord supérieur.",
+      "difficulte": 2,
+      "illustration": {
+        "schema": "photo-profil-gris",
+        "repere": [
+          0.65,
+          0.3
+        ]
+      },
+      "fiche": "g1-fiche-corps"
     }
   ],
   "fiches": [
@@ -8316,7 +8906,7 @@
       "domaine": "connaissance_cheval",
       "titre": "Les premières parties du corps",
       "rang": 8,
-      "contenu": "Connaître le nom des parties du corps aide à comprendre les consignes, à soigner le cheval et à dire précisément où il a une blessure.\n\n## La tête\n- Le **toupet** : la mèche de crins entre les oreilles, qui tombe sur le front.\n- Le **front**, entre les yeux.\n- Le **chanfrein** : le devant de la tête, **entre les yeux et les naseaux**.\n- Les **naseaux** : les narines.\n- La **bouche** et le **menton** ; la **ganache** : l'arrière arrondi de la mâchoire.\n- La **nuque**, derrière les oreilles, où passe la têtière.\n\n[[schema:cheval-parties-g1|Les parties du cheval à connaître au Galop 1.]]\n\n## L'avant du corps\n- L'**encolure** : le cou, qui porte la **crinière**.\n- Le **garrot** : la **saillie entre l'encolure et le dos**. C'est là qu'on **mesure la taille** du cheval.\n- Le **poitrail**, devant, entre les deux antérieurs.\n- L'**épaule**, en biais au-dessus du bras.\n\n## Le corps\n- Le **dos**, où l'on pose la selle, et les **reins**, juste derrière.\n- Le **passage de sangle**, juste derrière les coudes, et le **ventre**.\n- Les **flancs**, sur les côtés, en arrière des côtes.\n- La **croupe**, à l'arrière, au-dessus de la queue.\n- La **queue**, avec son tronçon (l'os) et ses crins.\n\n## Les membres\n- Les **antérieurs** : les membres de **devant**.\n- Les **postérieurs** : les membres de **derrière**.\n- Le **genou** (antérieur) et le **jarret** (postérieur), le **canon**, le **boulet**, le **paturon**, la **couronne**.\n- Le **sabot** : le pied du cheval.\n\n## Les crins\nOn appelle **crins** les poils longs : la **crinière**, le **toupet** et la **queue**. Les poils courts du corps forment la robe.\n\n> - Garrot : entre l'encolure et le dos ; on y mesure le cheval.\n> - Chanfrein : entre les yeux et les naseaux.\n> - Antérieurs = devant, postérieurs = derrière.\n> - Crins = crinière, toupet et queue."
+      "contenu": "Connaître le nom des parties du corps aide à comprendre les consignes, à soigner le cheval et à dire précisément où il a une blessure.\n\n## La tête\n- Le **toupet** : la mèche de crins entre les oreilles, qui tombe sur le front.\n- Le **front**, entre les yeux.\n- Le **chanfrein** : le devant de la tête, **entre les yeux et les naseaux**.\n- Les **naseaux** : les narines.\n- La **bouche** et le **menton** ; la **ganache** : l'arrière arrondi de la mâchoire.\n- La **nuque**, derrière les oreilles, où passe la têtière.\n\n[[schema:cheval-parties-g1|Les parties du cheval à connaître au Galop 1.]]\n\n## L'avant du corps\n- L'**encolure** : le cou, qui porte la **crinière**.\n- Le **garrot** : la **saillie entre l'encolure et le dos**. C'est là qu'on **mesure la taille** du cheval.\n- Le **poitrail**, devant, entre les deux antérieurs.\n- L'**épaule**, en biais au-dessus du bras.\n\n## Le corps\n- Le **dos**, où l'on pose la selle, et les **reins**, juste derrière.\n- Le **passage de sangle**, juste derrière les coudes, et le **ventre**.\n- Les **flancs**, sur les côtés, en arrière des côtes.\n- La **croupe**, à l'arrière, au-dessus de la queue.\n- La **queue**, avec son tronçon (l'os) et ses crins.\n\n[[photo:profil-gris|Un cheval de profil : repère le garrot, le dos, la croupe et le poitrail.]]\n\n## Les membres\n- Les **antérieurs** : les membres de **devant**.\n- Les **postérieurs** : les membres de **derrière**.\n- Le **genou** (antérieur) et le **jarret** (postérieur), le **canon**, le **boulet**, le **paturon**, la **couronne**.\n- Le **sabot** : le pied du cheval.\n\n## Les crins\nOn appelle **crins** les poils longs : la **crinière**, le **toupet** et la **queue**. Les poils courts du corps forment la robe.\n\n> - Garrot : entre l'encolure et le dos ; on y mesure le cheval.\n> - Chanfrein : entre les yeux et les naseaux.\n> - Antérieurs = devant, postérieurs = derrière.\n> - Crins = crinière, toupet et queue."
     },
     {
       "id": "g1-fiche-alimentation",

@@ -344,6 +344,26 @@ class _ProfilState extends ConsumerState<_Profil> {
     }
   }
 
+  /// « Actualiser mon offre » : relit l'abonnement dans Stripe.
+  Future<void> _actualiser() async {
+    setState(() => _enCours = true);
+    try {
+      final jeton = await ref.read(serviceCompteProvider).jeton();
+      final plan = await ref.read(apiAbonnementProvider).synchroniser(jeton: jeton);
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+          content: Text(plan == 'gratuit'
+              ? 'Aucun abonnement payé trouvé pour ce compte.'
+              : 'Offre à jour : ${plan == 'premium' ? 'Premium' : 'Medium'}.'),
+        ));
+      }
+    } catch (e) {
+      if (mounted) afficherErreur(context, e);
+    } finally {
+      if (mounted) setState(() => _enCours = false);
+    }
+  }
+
   Future<void> _supprimer() async {
     final confirme = await showDialog<bool>(
       context: context,
@@ -423,12 +443,20 @@ class _ProfilState extends ConsumerState<_Profil> {
                 if (p?.vie == true)
                   const SizedBox.shrink()
                 else if ((p?.plan ?? NiveauOffre.gratuit) == NiveauOffre.gratuit)
+                ...[
                   FilledButton(
                     onPressed: () => Navigator.of(context).push(
                       MaterialPageRoute<void>(builder: (_) => const OffresEcran()),
                     ),
                     child: const Text('Voir les offres'),
-                  )
+                  ),
+                  // Déjà payé mais l'offre n'apparaît pas : relire Stripe.
+                  TextButton.icon(
+                    onPressed: _enCours ? null : _actualiser,
+                    icon: const Icon(Icons.refresh, size: 18),
+                    label: const Text('J’ai payé : actualiser mon offre'),
+                  ),
+                ]
                 else ...[
                   OutlinedButton(
                     onPressed: _enCours ? null : _portail,
