@@ -111,6 +111,8 @@ C'est une **lésion du tendon** : certaines fibres se déchirent.
 - **Signes** : **chaleur**, **gonflement à l'arrière du canon** (le profil devient bombé, « en arc »), **douleur à la palpation**, **boiterie** plus ou moins forte (parfois aucune au début).
 - **Causes** : **fatigue** (fin de séance, de saison), **sol inadapté** (**trop dur**, **trop profond**, glissant), **échauffement insuffisant**, **coup** (atteinte), pieds trop longs ou déséquilibrés, surpoids, travail trop intense pour la condition du cheval.
 
+[[photo:wiki-auzoux|Modèle d’anatomie du Dr Auzoux (École vétérinaire de Toulouse) : muscles du corps, tendons des membres.]]
+
 ## Que faire
 - **Arrêter le travail** immédiatement.
 - **Doucher le membre à l'eau froide** (ou glace protégée) une vingtaine de minutes, plusieurs fois par jour.

@@ -11,9 +11,13 @@ De la tête à la queue :
 
 [[photo:squelette|Un squelette de cheval monté : crâne, colonne, côtes, membres.]]
 
+[[photo:wiki-squelette-chauveau|Le squelette du cheval, planche d’anatomie vétérinaire de Chauveau.]]
+
 ## L'avant-main
 - Le cheval **n'a pas de clavicule** : l'antérieur n'est **pas attaché au tronc par un os**, mais par des **muscles** et des tendons. Le thorax est comme « suspendu » entre les deux épaules, ce qui amortit les chocs.
 - De haut en bas : **omoplate** (scapula), **humérus** (le bras), **radius** et **cubitus** soudés (l'avant-bras), **carpe** (le **genou**, notre poignet), **canon** (métacarpe), bordé de deux petits os, les **métacarpiens accessoires** (on dit souvent « péronés »), **os du boulet** (sésamoïdes), puis les trois **phalanges** : la première dans le paturon, la deuxième dans la couronne, la troisième dans le sabot.
+
+[[photo:wiki-squelette-legende|Squelette de cheval (schéma de l’article Wikipédia).]]
 
 ## L'arrière-main
 - Le **bassin**, soudé au sacrum : il transmet la poussée des postérieurs à la colonne.

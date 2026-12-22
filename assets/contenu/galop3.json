@@ -838,8 +838,7 @@
       ],
       "explication": "Le coude est près du passage de sangle : une sangle trop en avant le blesse.",
       "difficulte": 2,
-      "fiche": "g3-fiche-arriere-main",
-      "fiche_auto": true
+      "fiche": "g3-fiche-avant-main"
     },
     {
       "id": "g3-genou-equivalent",
@@ -16553,6 +16552,492 @@
         ]
       },
       "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-wiki-rein",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Rein",
+        "Avant-bras",
+        "Barbe",
+        "Boulet",
+        "Pointe de la hanche",
+        "Grasset"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le rein est la partie du dessus entre le dos et la croupe ; il transmet la poussée des postérieurs.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.5824,
+          0.197
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-photo-wiki-hanche",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Pointe de la hanche",
+        "Pointe de l’épaule",
+        "Pointe de la fesse",
+        "Attache de la queue",
+        "Sommet de la croupe",
+        "Pointe du jarret"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La pointe de la hanche est l’os saillant à l’avant de la croupe, au-dessus du flanc.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.873,
+          0.1738
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-photo-wiki-gorge",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Gorge",
+        "Boulet",
+        "Paturon",
+        "Avant-bras",
+        "Talon",
+        "Attache de la queue"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La gorge est le dessous de la tête, entre les ganaches : la sous-gorge du filet y passe.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.2448,
+          0.4619
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-wiki-barbe",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Barbe",
+        "Paturon",
+        "Attache de la queue",
+        "Pointe de la hanche",
+        "Ergot",
+        "Rein"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La barbe est le creux sous la mâchoire, derrière la lèvre inférieure : la gourmette y passe.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.152,
+          0.4043
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-wiki-coude",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Coude",
+        "Genou",
+        "Jambe",
+        "Couronne",
+        "Attache de la queue",
+        "Ergot"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le coude est la pointe à l’arrière du haut de l’antérieur, contre le passage de sangle.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.2851,
+          0.5335
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-wiki-avant-bras",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Avant-bras",
+        "Pointe de la hanche",
+        "Rein",
+        "Ergot",
+        "Paturon",
+        "Jambe"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L’avant-bras est la partie musclée de l’antérieur entre le coude et le genou.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.2772,
+          0.6441
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-wiki-genou",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Genou",
+        "Attache de la queue",
+        "Barbe",
+        "Jambe",
+        "Talon",
+        "Gorge"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le genou est l’articulation de l’antérieur entre l’avant-bras et le canon : il correspond à notre poignet.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.2973,
+          0.7528
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-wiki-canon",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Canon",
+        "Ergot",
+        "Boulet",
+        "Genou",
+        "Coude",
+        "Attache de la queue"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le canon est l’os long et fin entre le genou (ou le jarret) et le boulet.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.2894,
+          0.8253
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-wiki-boulet",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Boulet",
+        "Barbe",
+        "Couronne",
+        "Jarret",
+        "Coude",
+        "Ergot"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le boulet est l’articulation entre le canon et le paturon.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.9341,
+          0.8532
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-wiki-paturon",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Paturon",
+        "Grasset",
+        "Avant-bras",
+        "Pointe de la hanche",
+        "Jambe",
+        "Châtaigne"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le paturon est la partie entre le boulet et la couronne du sabot.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.3016,
+          0.8959
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-wiki-couronne",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Couronne",
+        "Jarret",
+        "Boulet",
+        "Coude",
+        "Attache de la queue",
+        "Barbe"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La couronne est le bourrelet au-dessus du sabot, d’où pousse la corne.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.6422,
+          0.8076
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-wiki-jarret",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Jarret",
+        "Barbe",
+        "Ergot",
+        "Grasset",
+        "Gorge",
+        "Couronne"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le jarret est la grosse articulation du postérieur, au-dessus du canon : il correspond à notre cheville.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.9206,
+          0.7035
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-photo-wiki-jambe",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Jambe",
+        "Canon",
+        "Châtaigne",
+        "Attache de la queue",
+        "Gorge",
+        "Coude"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Chez le cheval, la jambe est la partie du postérieur entre le grasset et le jarret.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.9158,
+          0.6106
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-photo-wiki-grasset",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Grasset",
+        "Barbe",
+        "Avant-bras",
+        "Ergot",
+        "Châtaigne",
+        "Jambe"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le grasset est l’articulation à l’avant du postérieur, contre le ventre : il correspond à notre genou.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.6716,
+          0.6626
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
+    },
+    {
+      "id": "g3-photo-wiki-chataigne",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Châtaigne",
+        "Genou",
+        "Coude",
+        "Couronne",
+        "Boulet",
+        "Pointe de la hanche"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La châtaigne est une plaque de corne sur la face interne des membres, au-dessus du genou et sous le jarret.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.5977,
+          0.737
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-wiki-ergot",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Ergot",
+        "Jambe",
+        "Couronne",
+        "Grasset",
+        "Boulet",
+        "Genou"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L’ergot est la petite corne derrière le boulet, souvent cachée dans les poils (les fanons).",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.5543,
+          0.8652
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-wiki-talon",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Talon",
+        "Rein",
+        "Canon",
+        "Jambe",
+        "Ergot",
+        "Barbe"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Les talons sont l’arrière du sabot.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.5305,
+          0.96
+        ]
+      },
+      "fiche": "g3-fiche-avant-main"
+    },
+    {
+      "id": "g3-photo-wiki-attache-queue",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 3,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Attache de la queue",
+        "Pointe de la hanche",
+        "Pointe de la fesse",
+        "Sommet de la croupe",
+        "Pli du grasset",
+        "Base du rein"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L’attache de la queue est le haut de la queue, à la sortie de la croupe.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.8761,
+          0.2574
+        ]
+      },
+      "fiche": "g3-fiche-arriere-main"
     }
   ],
   "fiches": [
@@ -16561,7 +17046,7 @@
       "domaine": "connaissance_cheval",
       "titre": "L'extérieur : tête et avant-main",
       "rang": 1,
-      "contenu": "L'**extérieur** du cheval, c'est l'ensemble des parties visibles de son corps. Au Galop 3, on les nomme **précisément**, ce qui permet de décrire une blessure, de comprendre le vétérinaire ou le maréchal-ferrant, et de juger un cheval. On le divise en trois : l'**avant-main** (tête, encolure, épaules, antérieurs), le **corps** et l'**arrière-main**.\n\n## La tête\n- Le **toupet**, le **front**, les **yeux**, les **salières** (les creux au-dessus des yeux).\n- Le **chanfrein** : le devant de la tête, **du front aux naseaux**.\n- Les **naseaux**, la **bouche**, les **lèvres** et le **menton**.\n- La **ganache** : **l'arrière arrondi de la mâchoire inférieure**. On règle la sous-gorge par rapport à elle.\n- La **nuque** : **juste derrière les oreilles**, là où passe la **têtière**. C'est le point le plus haut quand le cheval est bien mis en main.\n- La **gorge** : sous la tête, entre les deux ganaches.\n\n[[schema:cheval-parties-g3|L’extérieur du cheval au Galop 3.]]\n\n## L'encolure, le poitrail et l'épaule\n- L'**encolure** relie la tête au corps. Son bord supérieur porte la **crinière** ; son bord inférieur s'appelle le **bord trachéal**.\n- Le **poitrail** est à l'avant, **entre les deux antérieurs**.\n- L'**épaule** est oblique. Plus elle est **longue et inclinée**, plus les mouvements des antérieurs sont **amples**.\n- Le **garrot** termine l'encolure vers l'arrière.\n\n## L'antérieur, de haut en bas\n1. L'**épaule**, puis le **bras**, presque caché.\n2. Le **coude**, contre le corps, près du passage de sangle.\n3. L'**avant-bras**, musclé.\n4. Le **genou** : une articulation faite de plusieurs petits os.\n5. Le **canon** : l'os long et fin, avec les **tendons** à l'arrière.\n6. Le **boulet** : l'articulation qui **relie le canon au paturon**.\n7. Le **paturon**, incliné.\n8. La **couronne**, à la limite de la peau et de la corne.\n9. Le **sabot**.\n\n## Les repères utiles\n- Le **genou** est sur l'antérieur ; son équivalent sur le postérieur est le **jarret** (qui n'est pas au même niveau).\n- Le **châtaigne** est une petite plaque de corne sur la face intérieure de l'avant-bras, l'**ergot** une petite corne derrière le boulet.\n\n> - Ganache : arrière arrondi de la mâchoire.\n> - Nuque : derrière les oreilles, où passe la têtière.\n> - Antérieur : avant-bras, genou, canon, boulet, paturon, couronne, sabot.\n> - Le boulet relie le canon au paturon."
+      "contenu": "L'**extérieur** du cheval, c'est l'ensemble des parties visibles de son corps. Au Galop 3, on les nomme **précisément**, ce qui permet de décrire une blessure, de comprendre le vétérinaire ou le maréchal-ferrant, et de juger un cheval. On le divise en trois : l'**avant-main** (tête, encolure, épaules, antérieurs), le **corps** et l'**arrière-main**.\n\n## La tête\n- Le **toupet**, le **front**, les **yeux**, les **salières** (les creux au-dessus des yeux).\n- Le **chanfrein** : le devant de la tête, **du front aux naseaux**.\n- Les **naseaux**, la **bouche**, les **lèvres** et le **menton**.\n- La **ganache** : **l'arrière arrondi de la mâchoire inférieure**. On règle la sous-gorge par rapport à elle.\n- La **nuque** : **juste derrière les oreilles**, là où passe la **têtière**. C'est le point le plus haut quand le cheval est bien mis en main.\n- La **gorge** : sous la tête, entre les deux ganaches.\n\n[[schema:cheval-parties-g3|L’extérieur du cheval au Galop 3.]]\n\n## L'encolure, le poitrail et l'épaule\n- L'**encolure** relie la tête au corps. Son bord supérieur porte la **crinière** ; son bord inférieur s'appelle le **bord trachéal**.\n- Le **poitrail** est à l'avant, **entre les deux antérieurs**.\n- L'**épaule** est oblique. Plus elle est **longue et inclinée**, plus les mouvements des antérieurs sont **amples**.\n- Le **garrot** termine l'encolure vers l'arrière.\n\n## L'antérieur, de haut en bas\n1. L'**épaule**, puis le **bras**, presque caché.\n2. Le **coude**, contre le corps, près du passage de sangle.\n3. L'**avant-bras**, musclé.\n4. Le **genou** : une articulation faite de plusieurs petits os.\n5. Le **canon** : l'os long et fin, avec les **tendons** à l'arrière.\n6. Le **boulet** : l'articulation qui **relie le canon au paturon**.\n7. Le **paturon**, incliné.\n8. La **couronne**, à la limite de la peau et de la corne.\n9. Le **sabot**.\n\n[[photo:wiki-points-fr|Coude, avant-bras, genou, canon, boulet, paturon, couronne : le schéma de Wikipédia.]]\n\n## Les repères utiles\n- Le **genou** est sur l'antérieur ; son équivalent sur le postérieur est le **jarret** (qui n'est pas au même niveau).\n- Le **châtaigne** est une petite plaque de corne sur la face intérieure de l'avant-bras, l'**ergot** une petite corne derrière le boulet.\n\n> - Ganache : arrière arrondi de la mâchoire.\n> - Nuque : derrière les oreilles, où passe la têtière.\n> - Antérieur : avant-bras, genou, canon, boulet, paturon, couronne, sabot.\n> - Le boulet relie le canon au paturon."
     },
     {
       "id": "g3-fiche-arriere-main",

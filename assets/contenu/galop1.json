@@ -8849,6 +8849,330 @@
         ]
       },
       "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-wiki-nuque",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 2,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Nuque",
+        "Ventre",
+        "Flanc",
+        "Front",
+        "Garrot",
+        "Épaule"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La nuque est le haut de la tête, juste derrière les oreilles : la têtière du filet passe dessus.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.2442,
+          0.0288
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-wiki-front",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 2,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Front",
+        "Nuque",
+        "Flanc",
+        "Dos",
+        "Encolure",
+        "Bout du nez"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le front est le haut de la tête, entre les yeux et les oreilles.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.0794,
+          0.1255
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-wiki-encolure",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 2,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Encolure",
+        "Bout du nez",
+        "Front",
+        "Croupe",
+        "Queue",
+        "Dos"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L’encolure relie la tête au corps ; la crinière pousse sur son bord supérieur.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.3199,
+          0.0651
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-wiki-garrot",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 2,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Garrot",
+        "Croupe",
+        "Nuque",
+        "Queue",
+        "Dos",
+        "Bout du nez"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le garrot est la saillie à la base de l’encolure, entre les épaules : c’est là qu’on mesure la taille du cheval.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.533,
+          0.0836
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-wiki-dos",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 2,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Dos",
+        "Nuque",
+        "Front",
+        "Queue",
+        "Épaule",
+        "Encolure"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le dos se trouve entre le garrot et le rein : c’est là que repose la selle.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.5055,
+          0.197
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-wiki-croupe",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 2,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Croupe",
+        "Ventre",
+        "Queue",
+        "Front",
+        "Bout du nez",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La croupe est le dessus de l’arrière-main, entre le rein et la queue.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.7045,
+          0.1859
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-wiki-flanc",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 2,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Flanc",
+        "Sabot",
+        "Bout du nez",
+        "Croupe",
+        "Queue",
+        "Épaule"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le flanc est le creux sur le côté, entre les côtes et la hanche : on y observe la respiration.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.6538,
+          0.1338
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-wiki-epaule",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 2,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Épaule",
+        "Queue",
+        "Bout du nez",
+        "Sabot",
+        "Flanc",
+        "Front"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "L’épaule est la grande partie oblique qui part du garrot et descend vers l’avant-bras.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.409,
+          0.1283
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-wiki-queue",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 2,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Queue",
+        "Sabot",
+        "Croupe",
+        "Garrot",
+        "Flanc",
+        "Nuque"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "La queue prolonge la colonne vertébrale ; ses crins chassent les insectes.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.8846,
+          0.4554
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-wiki-sabot",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 2,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Sabot",
+        "Ventre",
+        "Queue",
+        "Encolure",
+        "Front",
+        "Épaule"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le sabot est la boîte de corne qui protège le pied.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.6172,
+          0.934
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-wiki-ventre",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 2,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Ventre",
+        "Queue",
+        "Encolure",
+        "Épaule",
+        "Garrot",
+        "Sabot"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le ventre est le dessous du tronc, entre le passage de sangle et les membres postérieurs.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.5806,
+          0.6543
+        ]
+      },
+      "fiche": "g1-fiche-corps"
+    },
+    {
+      "id": "g1-photo-wiki-bout-du-nez",
+      "domaine": "connaissance_cheval",
+      "type": "qcm",
+      "difficulte": 2,
+      "enonce": "Sur ce schéma, que désigne le trait marqué d’un « ? » ?",
+      "choix": [
+        "Bout du nez",
+        "Dos",
+        "Nuque",
+        "Garrot",
+        "Encolure",
+        "Ventre"
+      ],
+      "bonne_reponse": [
+        0
+      ],
+      "explication": "Le bout du nez porte les naseaux et les lèvres ; on y voit parfois du ladre.",
+      "illustration": {
+        "schema": "photo-wiki-points-vierge",
+        "repere": [
+          0.0525,
+          0.2416
+        ]
+      },
+      "fiche": "g1-fiche-corps"
     }
   ],
   "fiches": [
@@ -8906,7 +9230,7 @@
       "domaine": "connaissance_cheval",
       "titre": "Les premières parties du corps",
       "rang": 8,
-      "contenu": "Connaître le nom des parties du corps aide à comprendre les consignes, à soigner le cheval et à dire précisément où il a une blessure.\n\n## La tête\n- Le **toupet** : la mèche de crins entre les oreilles, qui tombe sur le front.\n- Le **front**, entre les yeux.\n- Le **chanfrein** : le devant de la tête, **entre les yeux et les naseaux**.\n- Les **naseaux** : les narines.\n- La **bouche** et le **menton** ; la **ganache** : l'arrière arrondi de la mâchoire.\n- La **nuque**, derrière les oreilles, où passe la têtière.\n\n[[schema:cheval-parties-g1|Les parties du cheval à connaître au Galop 1.]]\n\n## L'avant du corps\n- L'**encolure** : le cou, qui porte la **crinière**.\n- Le **garrot** : la **saillie entre l'encolure et le dos**. C'est là qu'on **mesure la taille** du cheval.\n- Le **poitrail**, devant, entre les deux antérieurs.\n- L'**épaule**, en biais au-dessus du bras.\n\n## Le corps\n- Le **dos**, où l'on pose la selle, et les **reins**, juste derrière.\n- Le **passage de sangle**, juste derrière les coudes, et le **ventre**.\n- Les **flancs**, sur les côtés, en arrière des côtes.\n- La **croupe**, à l'arrière, au-dessus de la queue.\n- La **queue**, avec son tronçon (l'os) et ses crins.\n\n[[photo:profil-gris|Un cheval de profil : repère le garrot, le dos, la croupe et le poitrail.]]\n\n## Les membres\n- Les **antérieurs** : les membres de **devant**.\n- Les **postérieurs** : les membres de **derrière**.\n- Le **genou** (antérieur) et le **jarret** (postérieur), le **canon**, le **boulet**, le **paturon**, la **couronne**.\n- Le **sabot** : le pied du cheval.\n\n## Les crins\nOn appelle **crins** les poils longs : la **crinière**, le **toupet** et la **queue**. Les poils courts du corps forment la robe.\n\n> - Garrot : entre l'encolure et le dos ; on y mesure le cheval.\n> - Chanfrein : entre les yeux et les naseaux.\n> - Antérieurs = devant, postérieurs = derrière.\n> - Crins = crinière, toupet et queue."
+      "contenu": "Connaître le nom des parties du corps aide à comprendre les consignes, à soigner le cheval et à dire précisément où il a une blessure.\n\n## La tête\n- Le **toupet** : la mèche de crins entre les oreilles, qui tombe sur le front.\n- Le **front**, entre les yeux.\n- Le **chanfrein** : le devant de la tête, **entre les yeux et les naseaux**.\n- Les **naseaux** : les narines.\n- La **bouche** et le **menton** ; la **ganache** : l'arrière arrondi de la mâchoire.\n- La **nuque**, derrière les oreilles, où passe la têtière.\n\n[[schema:cheval-parties-g1|Les parties du cheval à connaître au Galop 1.]]\n\n## L'avant du corps\n- L'**encolure** : le cou, qui porte la **crinière**.\n- Le **garrot** : la **saillie entre l'encolure et le dos**. C'est là qu'on **mesure la taille** du cheval.\n- Le **poitrail**, devant, entre les deux antérieurs.\n- L'**épaule**, en biais au-dessus du bras.\n\n## Le corps\n- Le **dos**, où l'on pose la selle, et les **reins**, juste derrière.\n- Le **passage de sangle**, juste derrière les coudes, et le **ventre**.\n- Les **flancs**, sur les côtés, en arrière des côtes.\n- La **croupe**, à l'arrière, au-dessus de la queue.\n- La **queue**, avec son tronçon (l'os) et ses crins.\n\n[[photo:profil-gris|Un cheval de profil : repère le garrot, le dos, la croupe et le poitrail.]]\n\n## Les membres\n- Les **antérieurs** : les membres de **devant**.\n- Les **postérieurs** : les membres de **derrière**.\n- Le **genou** (antérieur) et le **jarret** (postérieur), le **canon**, le **boulet**, le **paturon**, la **couronne**.\n- Le **sabot** : le pied du cheval.\n\n[[photo:wiki-points-fr|Les parties du cheval (schéma de Wikipédia, légendes en français).]]\n\n## Les crins\nOn appelle **crins** les poils longs : la **crinière**, le **toupet** et la **queue**. Les poils courts du corps forment la robe.\n\n> - Garrot : entre l'encolure et le dos ; on y mesure le cheval.\n> - Chanfrein : entre les yeux et les naseaux.\n> - Antérieurs = devant, postérieurs = derrière.\n> - Crins = crinière, toupet et queue."
     },
     {
       "id": "g1-fiche-alimentation",

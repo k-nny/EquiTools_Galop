@@ -15,6 +15,7 @@ IMAGES = {
     'g1-fiche-corps': [
         ('## La tête', '[[schema:cheval-parties-g1|Les parties du cheval à connaître au Galop 1.]]'),
         ('## Le corps', '[[photo:profil-gris|Un cheval de profil : repère le garrot, le dos, la croupe et le poitrail.]]'),
+        ('## Les membres', '[[photo:wiki-points-fr|Les parties du cheval (schéma de Wikipédia, légendes en français).]]'),
     ],
     'g1-fiche-robes': [
         ('## Les quatre robes de base', '[[photo:robe-alezan|Alezan : corps et crins de la même couleur.]]'),
@@ -67,6 +68,7 @@ IMAGES = {
     ],
     'g3-fiche-avant-main': [
         ('## La tête', '[[schema:cheval-parties-g3|L’extérieur du cheval au Galop 3.]]'),
+        ('## L\'antérieur, de haut en bas', '[[photo:wiki-points-fr|Coude, avant-bras, genou, canon, boulet, paturon, couronne : le schéma de Wikipédia.]]'),
     ],
     'g3-fiche-arriere-main': [
         ('## L\'arrière-main', '[[schema:cheval-parties-g3|Repère le grasset, la jambe et le jarret.]]'),
@@ -113,10 +115,13 @@ IMAGES = {
     'g5-fiche-squelette': [
         ('## La colonne vertébrale', '[[photo:squelette|Un squelette de cheval monté : crâne, colonne, côtes, membres.]]'),
         ('## L\'arrière-main', '[[photo:squelette-gravure|Le squelette du cheval, gravure ancienne.]]'),
+        ('## La colonne vertébrale', '[[photo:wiki-squelette-chauveau|Le squelette du cheval, planche d’anatomie vétérinaire de Chauveau.]]'),
+        ('## L\'avant-main', '[[photo:wiki-squelette-legende|Squelette de cheval (schéma de l’article Wikipédia).]]'),
         ('## Ce que cela change à cheval', '[[photo:ecorche|Un modèle anatomique : les muscles qui recouvrent le squelette (long dorsal, fessiers, abdominaux).]]'),
     ],
     'g6-fiche-tendons': [
         ('## Les tendons de l\'arrière du canon', '[[photo:ecorche|Sur ce modèle, les tendons blancs passent à l’arrière des canons.]]'),
+        ('## La tendinite', '[[photo:wiki-auzoux|Modèle d’anatomie du Dr Auzoux (École vétérinaire de Toulouse) : muscles du corps, tendons des membres.]]'),
     ],
     'g7-fiche-aplombs': [
         ('## Vus de profil', '[[schema:aplombs|Aplombs de l’antérieur, de profil et de face.]]'),

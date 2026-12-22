@@ -28,6 +28,8 @@ L'**extérieur** du cheval, c'est l'ensemble des parties visibles de son corps. 
 8. La **couronne**, à la limite de la peau et de la corne.
 9. Le **sabot**.
 
+[[photo:wiki-points-fr|Coude, avant-bras, genou, canon, boulet, paturon, couronne : le schéma de Wikipédia.]]
+
 ## Les repères utiles
 - Le **genou** est sur l'antérieur ; son équivalent sur le postérieur est le **jarret** (qui n'est pas au même niveau).
 - Le **châtaigne** est une petite plaque de corne sur la face intérieure de l'avant-bras, l'**ergot** une petite corne derrière le boulet.

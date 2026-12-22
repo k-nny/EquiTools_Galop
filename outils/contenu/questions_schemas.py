@@ -632,6 +632,49 @@ def questions_photos():
                                     enonce='Sur cette photo, comment s’appelle la partie marquée d’un « ? » ?')
                     | {'illustration': {'schema': 'photo-profil-gris', 'repere': rp('photo-profil-gris', cible)}})
 
+    # Schéma « Points of a horse » de Wikipédia, légendes retirées : on
+    # demande ce que désigne le trait marqué (Galop 1 et Galop 3).
+    import sys as _sys
+    _sys.path.insert(0, str(RACINE / 'outils' / 'photos'))
+    from legendes_fr import LEGENDES
+    largeur, hauteur = 819, 538
+    explications = {**EXPLICATIONS, 'epaule': EXPLICATIONS['epaule'], 'front': 'Le front est le haut de la tête, entre les yeux et les oreilles.',
+                    'bout_du_nez': 'Le bout du nez porte les naseaux et les lèvres ; on y voit parfois du ladre.',
+                    'attache_queue': 'L’attache de la queue est le haut de la queue, à la sortie de la croupe.',
+                    'barbe': 'La barbe est le creux sous la mâchoire, derrière la lèvre inférieure : la gourmette y passe.',
+                    'gorge': 'La gorge est le dessous de la tête, entre les ganaches : la sous-gorge du filet y passe.',
+                    'hanche': EXPLICATIONS['hanche'], 'chataigne': 'La châtaigne est une plaque de corne sur la face interne des membres, au-dessus du genou et sous le jarret.',
+                    'ergot': 'L’ergot est la petite corne derrière le boulet, souvent cachée dans les poils (les fanons).',
+                    'couronne': 'La couronne est le bourrelet au-dessus du sabot, d’où pousse la corne.',
+                    'talon': 'Les talons sont l’arrière du sabot.', 'sabot': 'Le sabot est la boîte de corne qui protège le pied.',
+                    'canon': EXPLICATIONS['canon_anterieur'], 'boulet': EXPLICATIONS['boulet_anterieur'],
+                    'paturon': EXPLICATIONS['paturon_anterieur'], 'ventre': EXPLICATIONS['ventre']}
+    noms = {k: v[2] for k, v in LEGENDES.items()}
+    def repere_legende(k):
+        x0, y0, x1, y1 = LEGENDES[k][0]
+        return [round((x0 + x1) / 2 / largeur, 4), round((y0 + y1) / 2 / hauteur, 4)]
+    g1 = ['nuque', 'front', 'encolure', 'garrot', 'dos', 'croupe', 'flanc', 'epaule', 'queue', 'sabot', 'ventre', 'bout_du_nez']
+    g3 = ['rein', 'hanche', 'gorge', 'barbe', 'coude', 'avant_bras', 'genou', 'canon', 'boulet', 'paturon', 'couronne',
+          'jarret', 'jambe', 'grasset', 'chataigne', 'ergot', 'talon', 'attache_queue']
+    for niveau, liste, fiche_de in ((1, g1, lambda k: 'g1-fiche-corps'),
+                                    (3, g3, lambda k: 'g3-fiche-avant-main' if k in {'gorge', 'barbe', 'coude', 'avant_bras', 'genou', 'canon', 'boulet', 'paturon', 'couronne', 'chataigne', 'ergot', 'talon'} else 'g3-fiche-arriere-main')):
+        for k in liste:
+            leurres = [noms[a] for a in liste if a != k and noms[a] != noms[k]]
+            random.Random(k).shuffle(leurres)
+            # Réponses longues : des leurres de même longueur, pour ne pas la trahir.
+            leurres = {
+                'hanche': ['Pointe de l’épaule', 'Pointe de la fesse', 'Attache de la queue', 'Sommet de la croupe', 'Pointe du jarret'],
+                'attache_queue': ['Pointe de la hanche', 'Pointe de la fesse', 'Sommet de la croupe', 'Pli du grasset', 'Base du rein'],
+            }.get(k, leurres)
+            q[niveau].append({
+                'id': f'g{niveau}-photo-wiki-{k.replace("_", "-")}', 'domaine': cc, 'type': 'qcm', 'difficulte': niveau if niveau == 3 else 2,
+                'enonce': 'Sur ce schéma, que désigne le trait marqué d’un « ? » ?',
+                'choix': [noms[k]] + leurres[:5], 'bonne_reponse': [0],
+                'explication': explications.get(k, f'C’est {noms[k].lower()}.'),
+                'illustration': {'schema': 'photo-wiki-points-vierge', 'repere': repere_legende(k)},
+                'fiche': fiche_de(k),
+            })
+
     # Modèle anatomique (muscles et tendons)
     def muscle(id_, niveau, cible, enonce, bonne, leurres, expl, fiche):
         q[niveau].append({

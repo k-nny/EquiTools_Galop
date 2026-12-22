@@ -28,7 +28,10 @@ final creditsPhotosProvider = FutureProvider<Map<String, String>>((ref) async {
     final json = jsonDecode(await rootBundle.loadString('assets/photos/credits.json')) as Map<String, dynamic>;
     return {
       for (final e in json.entries)
-        e.key: 'Photo : ${(e.value as Map)['auteur']}, ${(e.value as Map)['licence']} (Wikimedia Commons)',
+        // Une image modifiée (légendes traduites, recadrage…) le dit, comme
+        // le demandent les licences Creative Commons.
+        e.key: 'Image : ${(e.value as Map)['auteur']}, ${(e.value as Map)['licence']} (Wikimedia Commons)'
+            '${(e.value as Map)['retouche'] is String ? ', ${(e.value as Map)['retouche']}' : ''}',
     };
   } catch (_) {
     return const {};

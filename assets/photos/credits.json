@@ -25,7 +25,7 @@
   "fichier": "File:Ausstellungsraum Von der Schönheit und den Leiden der Pferde 5.jpg",
   "largeur": 744,
   "hauteur": 656,
-  "retouche": "recadrée"
+  "retouche": "recadrée, panneau en allemand masqué"
  },
  "photo-filet": {
   "auteur": "Pitke",
@@ -142,6 +142,63 @@
   "source": "https://commons.wikimedia.org/wiki/File:A_compend_of_equine_anatomy_and_physiology_BHL22513931.jpg",
   "fichier": "File:A compend of equine anatomy and physiology BHL22513931.jpg",
   "largeur": 1200,
-  "hauteur": 730
+  "hauteur": 730,
+  "retouche": "légende traduite en français"
+ },
+ "photo-wiki-auzoux": {
+  "auteur": "Darreenvt",
+  "licence": "CC BY-SA 3.0",
+  "lien_licence": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cheval_Dr_Auzoux_ENVT3.JPG",
+  "fichier": "File:Cheval Dr Auzoux ENVT3.JPG",
+  "largeur": 1280,
+  "hauteur": 859
+ },
+ "photo-wiki-points": {
+  "auteur": "Owain Davies",
+  "licence": "CC BY 3.0",
+  "lien_licence": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Points_of_a_horse.jpg",
+  "fichier": "File:Points of a horse.jpg",
+  "largeur": 819,
+  "hauteur": 538
+ },
+ "photo-wiki-points-fr": {
+  "auteur": "Owain Davies",
+  "licence": "CC BY 3.0",
+  "lien_licence": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Points_of_a_horse.jpg",
+  "fichier": "File:Points of a horse.jpg",
+  "largeur": 819,
+  "hauteur": 538,
+  "retouche": "légendes traduites en français"
+ },
+ "photo-wiki-points-vierge": {
+  "auteur": "Owain Davies",
+  "licence": "CC BY 3.0",
+  "lien_licence": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Points_of_a_horse.jpg",
+  "fichier": "File:Points of a horse.jpg",
+  "largeur": 819,
+  "hauteur": 538,
+  "retouche": "légendes retirées"
+ },
+ "photo-wiki-squelette-chauveau": {
+  "auteur": "Meyer C.",
+  "licence": "Public domain",
+  "lien_licence": "",
+  "source": "https://commons.wikimedia.org/wiki/File:SqueletteChevalChauveau1990.jpg",
+  "fichier": "File:SqueletteChevalChauveau1990.jpg",
+  "largeur": 1280,
+  "hauteur": 1048
+ },
+ "photo-wiki-squelette-legende": {
+  "auteur": "Berichard",
+  "licence": "CC BY-SA 3.0",
+  "lien_licence": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Squelette_de_cheval.png",
+  "fichier": "File:Squelette de cheval.png",
+  "largeur": 500,
+  "hauteur": 442
  }
 }

@@ -267,6 +267,8 @@ Connaître le nom des parties du corps aide à comprendre les consignes, à soig
 - Le **genou** (antérieur) et le **jarret** (postérieur), le **canon**, le **boulet**, le **paturon**, la **couronne**.
 - Le **sabot** : le pied du cheval.
 
+[[photo:wiki-points-fr|Les parties du cheval (schéma de Wikipédia, légendes en français).]]
+
 ## Les crins
 On appelle **crins** les poils longs : la **crinière**, le **toupet** et la **queue**. Les poils courts du corps forment la robe.
 
