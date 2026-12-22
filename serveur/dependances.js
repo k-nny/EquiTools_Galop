@@ -74,6 +74,19 @@ function firebase(env) {
     async maj(uid, champs) {
       await collection.doc(uid).set(champs, { merge: true });
     },
+    // Écrit l'offre lue dans Stripe, en transaction : jamais de profil créé
+    // (compte supprimé entre-temps), jamais d'écrasement par une lecture plus
+    // ancienne. → true si l'offre est écrite.
+    async ecrireOffre(uid, champs) {
+      const ref = collection.doc(uid);
+      return collection.firestore.runTransaction(async (transaction) => {
+        const doc = await transaction.get(ref);
+        if (!doc.exists) return false;
+        if ((doc.data().stripeLuLe ?? 0) > champs.stripeLuLe) return false;
+        transaction.update(ref, champs);
+        return true;
+      });
+    },
     async trouverParClient(clientId) {
       const resultat = await collection.where('stripeCustomerId', '==', clientId).limit(1).get();
       return resultat.empty ? null : { id: resultat.docs[0].id, ...resultat.docs[0].data() };
@@ -125,6 +138,17 @@ function firebase(env) {
     },
   };
 
+  // Derniers événements Stripe reçus, pour le diagnostic de l'administration.
+  const etatStripe = getFirestore(app).collection('etat_serveur').doc('stripe');
+  const suivi = {
+    async noterWebhook(champs) {
+      await etatStripe.set(champs, { merge: true });
+    },
+    async lireWebhook() {
+      return (await etatStripe.get()).data() ?? null;
+    },
+  };
+
   // Statistiques anonymes par question, un document par Galop.
   const collectionStats = getFirestore(app).collection('stats_questions');
   const stats = {
@@ -165,7 +189,7 @@ function firebase(env) {
     },
   };
 
-  return { auth, profils, journal, stats, statuts, corrections };
+  return { auth, profils, journal, suivi, stats, statuts, corrections };
 }
 
 export function dependances() {

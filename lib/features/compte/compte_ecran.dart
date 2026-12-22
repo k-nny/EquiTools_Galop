@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../admin/ecran_admin.dart';
+import '../../comptes/config.dart';
 import '../../comptes/profil_compte.dart';
 import '../../data/donnees_locales.dart';
 import '../../design/theme.dart';
@@ -331,11 +332,11 @@ class _Profil extends ConsumerStatefulWidget {
 class _ProfilState extends ConsumerState<_Profil> {
   bool _enCours = false;
 
-  Future<void> _portail() async {
+  Future<void> _portail({bool regler = false}) async {
     setState(() => _enCours = true);
     try {
       final jeton = await ref.read(serviceCompteProvider).jeton();
-      final url = await ref.read(apiAbonnementProvider).portail(jeton: jeton);
+      final url = await ref.read(apiAbonnementProvider).portail(jeton: jeton, regler: regler);
       await launchUrl(url, webOnlyWindowName: '_self');
     } catch (e) {
       if (mounted) afficherErreur(context, e);
@@ -435,13 +436,41 @@ class _ProfilState extends ConsumerState<_Profil> {
                         style: textes.titleLarge,
                       ),
                       if (p?.vie != true && p?.planFinLe != null)
-                        Text('Renouvellement le ${_date(p!.planFinLe!)}', style: textes.bodyMedium),
+                        Text(
+                          p!.planResilie
+                              ? 'Abonnement résilié : ton offre reste active jusqu’au ${_date(p.planFinLe!)}.'
+                              : 'Renouvellement le ${_date(p.planFinLe!)}',
+                          style: textes.bodyMedium,
+                        ),
+                      if (p?.vie != true && p?.planImpaye == true)
+                        Text(
+                          'Ton dernier paiement a été refusé : tes avantages sont suspendus. '
+                          'Ils reviennent dès que la facture est réglée. Ta progression est conservée.',
+                          style: textes.bodyMedium?.copyWith(color: context.teintes.faux),
+                        ),
                     ],
                   ),
                 ),
                 const SizedBox(height: 16),
                 if (p?.vie == true)
                   const SizedBox.shrink()
+                else if (p?.planImpaye == true) ...[
+                  if (paiementWebDisponible) ...[
+                    FilledButton(
+                      onPressed: _enCours ? null : () => _portail(regler: true),
+                      child: const Text('Régler ma facture'),
+                    ),
+                    TextButton.icon(
+                      onPressed: _enCours ? null : _actualiser,
+                      icon: const Icon(Icons.refresh, size: 18),
+                      label: const Text('J’ai réglé : actualiser mon offre'),
+                    ),
+                  ],
+                  TextButton(
+                    onPressed: _enCours ? null : _portail,
+                    child: const Text('Gérer ou résilier mon abonnement'),
+                  ),
+                ]
                 else if ((p?.plan ?? NiveauOffre.gratuit) == NiveauOffre.gratuit)
                 ...[
                   FilledButton(
@@ -464,10 +493,11 @@ class _ProfilState extends ConsumerState<_Profil> {
                   ),
                   // Résiliation accessible directement (obligation légale
                   // depuis 2023) : elle ouvre le même portail sécurisé.
-                  TextButton(
-                    onPressed: _enCours ? null : _portail,
-                    child: const Text('Résilier mon abonnement'),
-                  ),
+                  if (p?.planResilie != true)
+                    TextButton(
+                      onPressed: _enCours ? null : _portail,
+                      child: const Text('Résilier mon abonnement'),
+                    ),
                 ],
               ],
             ),

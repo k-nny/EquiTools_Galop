@@ -21,3 +21,6 @@ supabase/.temp/
 # Node (fonctions Vercel)
 node_modules/
 .vercel/
+
+# Python (outils)
+__pycache__/

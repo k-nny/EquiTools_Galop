@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../design/palette.dart';
 import '../design/theme.dart';
+import 'diagnostic_paiement.dart';
 import 'onglets_contenu.dart';
 import 'service_admin.dart';
 
@@ -226,6 +227,8 @@ class _OngletResumeState extends ConsumerState<_OngletResume> {
             'se gèrent dans le tableau de bord Stripe.',
             style: textes.bodySmall,
           ),
+          const SizedBox(height: 24),
+          const DiagnosticPaiement(),
         ],
       ),
     );

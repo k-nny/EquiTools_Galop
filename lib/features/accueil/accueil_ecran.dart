@@ -80,6 +80,13 @@ class AccueilEcran extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
         children: [
+          if (ref.watch(profilProvider).valueOrNull case final p? when p.planImpaye && !p.vie) ...[
+            const _Bandeau(
+              'Ton dernier paiement a été refusé : tes avantages sont suspendus. '
+              'Règle ta facture depuis « Mon compte » pour les retrouver.',
+            ),
+            const SizedBox(height: 16),
+          ],
           Text('Quel Galop prépares-tu ?', style: Theme.of(context).textTheme.titleLarge),
           const SizedBox(height: 12),
           Wrap(

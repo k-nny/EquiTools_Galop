@@ -10,7 +10,7 @@ class CompteConnecte {
 }
 
 /// Profil EquiTools Galop, document Firestore `profils/{uid}`.
-/// Le plan n'est écrit que par le webhook Stripe côté serveur : les règles
+/// Le plan n'est écrit que par le serveur, à partir de Stripe : les règles
 /// Firestore interdisent à l'app de le modifier.
 class ProfilCompte {
   const ProfilCompte({
@@ -18,6 +18,8 @@ class ProfilCompte {
     required this.pseudo,
     required this.plan,
     this.planFinLe,
+    this.planResilie = false,
+    this.planImpaye = false,
     this.trancheAge,
     this.quotas = const {},
     this.vie = false,
@@ -34,6 +36,8 @@ class ProfilCompte {
         orElse: () => NiveauOffre.gratuit,
       ),
       planFinLe: fin is String ? DateTime.tryParse(fin) : null,
+      planResilie: donnees['planResilie'] == true,
+      planImpaye: donnees['planImpaye'] == true,
       trancheAge: TrancheAge.depuisCode(donnees['trancheAge']),
       quotas: _lireQuotas(donnees['quotas']),
       vie: donnees['vie'] == true,
@@ -56,8 +60,16 @@ class ProfilCompte {
   final String pseudo;
   final NiveauOffre plan;
 
-  /// Fin de la période payée en cours (renouvelée automatiquement).
+  /// Fin de la période payée en cours : renouvelée automatiquement, sauf si
+  /// l'abonnement est résilié ([planResilie]).
   final DateTime? planFinLe;
+
+  /// Résiliation demandée : l'offre reste jusqu'à [planFinLe], puis s'arrête.
+  final bool planResilie;
+
+  /// Dernier paiement refusé : les avantages sont retirés jusqu'à ce que la
+  /// facture soit réglée ([plan] vaut alors Gratuit).
+  final bool planImpaye;
   final TrancheAge? trancheAge;
 
   /// Quiz commencés, par mois (« 2026-12 ») puis par Galop. Écrit par le
@@ -70,6 +82,15 @@ class ProfilCompte {
   /// Offre en vigueur : Premium si le Premium à vie est accordé, sinon
   /// celle de l'abonnement ([plan], écrit par le webhook Stripe).
   NiveauOffre get niveau => vie ? NiveauOffre.premium : plan;
+
+  /// L'offre est à relire dans Stripe : la période payée est passée, ou un
+  /// paiement refusé a pu être réglé depuis. Utile si le webhook est manqué.
+  bool offreAVerifier(DateTime maintenant) {
+    if (vie) return false;
+    if (planImpaye) return true;
+    final fin = planFinLe;
+    return plan != NiveauOffre.gratuit && fin != null && fin.isBefore(maintenant);
+  }
 
   /// Quiz déjà commencés ce mois-ci pour ce Galop.
   int quizUtilises(String galopId, DateTime maintenant) => quotas[cleMois(maintenant)]?[galopId] ?? 0;

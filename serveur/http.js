@@ -31,8 +31,17 @@ export function jetonBearer(req) {
   return correspondance ? correspondance[1].trim() : null;
 }
 
-/** Adresse publique de l'app, pour les retours depuis Stripe. */
-export function urlApp(env) {
+/**
+ * Adresse publique de l'app, pour les retours depuis Stripe.
+ * Sur un aperçu Vercel, c'est l'adresse d'où vient la demande : revenir sur un
+ * autre domaine ferait perdre la session, donc l'activation au retour.
+ */
+export function urlApp(env, req) {
+  if (env.VERCEL_ENV === 'preview') {
+    const hote = String(req?.headers?.['x-forwarded-host'] ?? req?.headers?.host ?? '');
+    if (/^[a-z0-9-]+\.vercel\.app$/i.test(hote)) return `https://${hote}`;
+    if (env.VERCEL_BRANCH_URL) return `https://${env.VERCEL_BRANCH_URL}`;
+  }
   if (env.APP_URL) return env.APP_URL.replace(/\/+$/, '');
   if (env.VERCEL_PROJECT_PRODUCTION_URL) return `https://${env.VERCEL_PROJECT_PRODUCTION_URL}`;
   if (env.VERCEL_URL) return `https://${env.VERCEL_URL}`;

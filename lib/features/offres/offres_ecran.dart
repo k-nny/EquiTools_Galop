@@ -89,6 +89,13 @@ class _OffresEcranState extends ConsumerState<OffresEcran> {
               ),
               const SizedBox(height: 12),
             ],
+            if (ref.watch(profilProvider).valueOrNull case final p? when p.planImpaye && !p.vie) ...[
+              Text(
+                'Ton dernier paiement a été refusé. Règle ta facture depuis « Mon compte » pour retrouver ton offre.',
+                style: textes.bodyMedium?.copyWith(fontWeight: FontWeight.w700, color: context.teintes.faux),
+              ),
+              const SizedBox(height: 12),
+            ],
             if (moinsDe15) ...[
               Text(
                 'Tu as moins de 15 ans : demande à un parent avant tout abonnement.',

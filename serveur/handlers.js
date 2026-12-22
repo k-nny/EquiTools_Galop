@@ -2,16 +2,19 @@
 //   auth    : { verifierJeton(jeton) → {id, email} | null, supprimerUtilisateur(uid),
 //               trouverParEmail(email) → {id, email} | null, emailDe(uid) → email | null }
 //   profils : { lire(uid), maj(uid, champs), trouverParClient(clientId), supprimer(uid),
+//               ecrireOffre(uid, champs) → bool : offre lue dans Stripe, en transaction,
 //               decompterQuiz(uid, calcul, enCours) : transaction lecture → calcul(profil) →
 //               écriture de quotas et du quiz en cours,
 //               listerVie() → [profil], compter() → {comptes, gratuit, medium, premium, vie} }
 //   journal : { ajouter(entree), lister(n) } (collection admin_journal)
+//   suivi   : { noterWebhook(champs), lireWebhook() } (etat_serveur/stripe)
 //   stats   : { ajouter(galopId, reponses), lire(galopId) } (stats_questions, anonymes)
 //   statuts : { definir(galopId, statuts), lire(galopId) } (statuts_contenu)
 //   stripe  : client Stripe
 
-import { appliquerMaj, majDepuisClient, majDepuisEvenement } from './abonnement.js';
+import { APP, abonnementsOuverts, estAbsentDeStripe, offreDepassee, relireOffre, traiterEvenement } from './abonnement.js';
 import { NB_VIE_ATTENDU, emailValide, estAdmin, estCodeGalop, validerCodePromo, vuePromo } from './admin.js';
+import { diagnostiquerPaiement } from './diagnostic.js';
 import { jetonBearer, lireCorpsBrut, lireJson, repondre, urlApp } from './http.js';
 import { niveauDepuisPrix, prixPour } from './offres.js';
 import {
@@ -31,13 +34,26 @@ async function utilisateurConnecte(req, auth) {
   return auth.verifierJeton(jeton);
 }
 
-async function sessionPortail(stripe, clientId, env) {
+async function sessionPortail(stripe, clientId, env, req) {
   const session = await stripe.billingPortal.sessions.create({
     customer: clientId,
-    return_url: `${urlApp(env)}/`,
+    return_url: `${urlApp(env, req)}/?abonnement=retour`,
     locale: 'fr',
+    // Compte Stripe partagé par plusieurs applis : un portail propre à Galop
+    // évite de proposer les offres des autres.
+    ...(env.STRIPE_PORTAIL_CONFIG ? { configuration: env.STRIPE_PORTAIL_CONFIG } : {}),
   });
   return session.url;
+}
+
+/** Ferme les pages de paiement restées ouvertes : on ne peut pas payer deux fois. */
+async function fermerPaiementsOuverts(stripe, clientId) {
+  try {
+    const { data } = await stripe.checkout.sessions.list({ customer: clientId, status: 'open', limit: 20 });
+    await Promise.all((data ?? []).map((s) => stripe.checkout.sessions.expire(s.id)));
+  } catch (erreur) {
+    console.warn('[equitools-galop] pages de paiement non fermées :', erreur?.message);
+  }
 }
 
 /** POST /api/checkout {niveau, periode} → {url} vers Stripe Checkout. */
@@ -63,31 +79,41 @@ export function creerCheckout({ stripe, auth, profils, env }) {
     // Premium à vie (accordé par l'admin) : rien à payer.
     if (profil.vie === true) return repondre(res, 409, { erreur: 'premium_a_vie' });
 
-    // Déjà abonné : changer d'offre ou résilier passe par le portail Stripe,
-    // pour ne jamais créer deux abonnements en parallèle.
-    if (profil.stripeSubscriptionId && profil.stripeCustomerId) {
-      const url = await sessionPortail(stripe, profil.stripeCustomerId, env);
-      return repondre(res, 200, { url, portail: true });
+    let clientId = profil.stripeCustomerId ?? null;
+    if (clientId) {
+      // On demande à Stripe, pas au profil : si le webhook a été manqué, le
+      // profil peut ignorer un abonnement en cours. Payé, impayé ou en pause,
+      // un abonnement ouvert se gère dans le portail : jamais deux à la fois.
+      const ouverts = await abonnementsOuverts(clientId, stripe);
+      if (ouverts === null) {
+        clientId = null; // client d'un autre compte ou d'un autre mode Stripe
+      } else if (ouverts.length > 0) {
+        await relireOffre(profil, { stripe, profils, env });
+        const url = await sessionPortail(stripe, clientId, env, req);
+        return repondre(res, 200, { url, portail: true });
+      } else {
+        await fermerPaiementsOuverts(stripe, clientId);
+      }
     }
 
-    let clientId = profil.stripeCustomerId;
-    if (!clientId) {
-      const client = await stripe.customers.create({
-        email: utilisateur.email ?? undefined,
-        metadata: { user_id: utilisateur.id, app: 'equitools-galop' },
-      });
-      clientId = client.id;
-      await profils.maj(utilisateur.id, { stripeCustomerId: clientId });
-    }
+    // Deux clics rapprochés ne créent qu'un seul client Stripe.
+    const nouveauClient = async (precedent) => {
+      const client = await stripe.customers.create(
+        { email: utilisateur.email ?? undefined, metadata: { user_id: utilisateur.id, app: APP } },
+        { idempotencyKey: `galop-client-${utilisateur.id}-${precedent ?? 'premier'}` },
+      );
+      await profils.maj(utilisateur.id, { stripeCustomerId: client.id });
+      return client.id;
+    };
+    clientId ??= await nouveauClient(profil.stripeCustomerId);
 
-    const app = urlApp(env);
-    const session = await stripe.checkout.sessions.create({
+    const app = urlApp(env, req);
+    const parametres = {
       mode: 'subscription',
-      customer: clientId,
       client_reference_id: utilisateur.id,
       line_items: [{ price: choix.prix, quantity: 1 }],
-      subscription_data: { metadata: { user_id: utilisateur.id, app: 'equitools-galop' } },
-      metadata: { user_id: utilisateur.id },
+      subscription_data: { metadata: { user_id: utilisateur.id, app: APP } },
+      metadata: { user_id: utilisateur.id, app: APP },
       // Codes promo créés depuis l'administration (champ sur la page Stripe).
       allow_promotion_codes: true,
       success_url: `${app}/?paiement=ok`,
@@ -109,53 +135,91 @@ export function creerCheckout({ stripe, auth, profils, env }) {
             },
           }
         : {}),
-    });
+    };
+    let session;
+    try {
+      session = await stripe.checkout.sessions.create({ ...parametres, customer: clientId });
+    } catch (erreur) {
+      // Client supprimé à la main dans Stripe : on repart avec un nouveau.
+      if (!estAbsentDeStripe(erreur) || erreur.param !== 'customer') throw erreur;
+      session = await stripe.checkout.sessions.create({ ...parametres, customer: await nouveauClient(clientId) });
+    }
     return repondre(res, 200, { url: session.url, portail: false });
   };
 }
 
-/** POST /api/portail → {url} du portail Stripe (changer d'offre, résilier, factures). */
+/** Page Stripe de la facture à régler, ou null s'il n'y en a pas. */
+async function factureARegler(stripe, clientId) {
+  const { data } = await stripe.invoices.list({ customer: clientId, status: 'open', limit: 10 });
+  return (data ?? []).find((f) => f.hosted_invoice_url)?.hosted_invoice_url ?? null;
+}
+
+/**
+ * POST /api/portail {regler?} → {url} du portail Stripe (changer d'offre,
+ * résilier, factures). Avec regler: true, la page de la facture refusée, pour
+ * la payer tout de suite avec une autre carte.
+ */
 export function creerPortail({ stripe, auth, profils, env }) {
   return async (req, res) => {
     if (req.method !== 'POST') return repondre(res, 405, { erreur: 'methode' });
     const utilisateur = await utilisateurConnecte(req, auth);
     if (!utilisateur) return repondre(res, 401, { erreur: 'non_connecte' });
+    let corps;
+    try {
+      corps = await lireJson(req);
+    } catch {
+      return repondre(res, 400, { erreur: 'corps_invalide' });
+    }
     const profil = await profils.lire(utilisateur.id);
     if (!profil?.stripeCustomerId) return repondre(res, 400, { erreur: 'aucun_abonnement' });
-    const url = await sessionPortail(stripe, profil.stripeCustomerId, env);
+    if (corps?.regler === true) {
+      const facture = await factureARegler(stripe, profil.stripeCustomerId);
+      if (facture) return repondre(res, 200, { url: facture, facture: true });
+    }
+    const url = await sessionPortail(stripe, profil.stripeCustomerId, env, req);
     return repondre(res, 200, { url });
   };
 }
 
-/** POST /api/webhook : événements Stripe signés → mise à jour du plan. */
-export function creerWebhook({ stripe, profils, env }) {
+/**
+ * POST /api/webhook : signal signé de Stripe → relecture de l'abonnement.
+ * 200 : traité ou sans rapport avec Galop. 400 : signature refusée.
+ * 500 : Stripe ou Firestore indisponible ; Stripe renverra l'événement.
+ */
+export function creerWebhook({ stripe, profils, suivi, env, maintenant = Date.now }) {
   return async (req, res) => {
     if (req.method !== 'POST') return repondre(res, 405, { erreur: 'methode' });
+    const secret = String(env.STRIPE_WEBHOOK_SECRET ?? '').trim();
+    if (!secret) {
+      console.error('[equitools-galop] STRIPE_WEBHOOK_SECRET est vide : aucun événement ne peut être vérifié.');
+      return repondre(res, 500, { erreur: 'webhook_non_configure' });
+    }
     let evenement;
     try {
       const brut = await lireCorpsBrut(req);
-      evenement = stripe.webhooks.constructEvent(
-        brut,
-        req.headers['stripe-signature'],
-        env.STRIPE_WEBHOOK_SECRET,
-      );
+      evenement = stripe.webhooks.constructEvent(brut, req.headers['stripe-signature'], secret);
     } catch {
+      console.error('[equitools-galop] webhook : signature refusée. STRIPE_WEBHOOK_SECRET est-il celui de ce point de terminaison ?');
       return repondre(res, 400, { erreur: 'signature_invalide' });
     }
-    const maj = await majDepuisEvenement(evenement, { stripe, env });
-    if (!maj) return repondre(res, 200, { recu: true, ignore: evenement.type });
-    const resultat = await appliquerMaj(maj, profils);
+    const resultat = await traiterEvenement(evenement, { stripe, profils, env, maintenant });
+
+    // Trace pour le diagnostic : sans elle, l'offre est quand même à jour.
+    const trace = { type: evenement.type, le: maintenant() };
+    await suivi
+      ?.noterWebhook(resultat.ignore ? { dernier: trace } : { dernier: trace, dernierApplique: trace })
+      .catch((e) => console.error('[equitools-galop] webhook : trace', e));
     return repondre(res, 200, { recu: true, ...resultat });
   };
 }
 
 /**
  * POST /api/synchroniser : relit l'abonnement de l'utilisateur dans Stripe
- * et met son profil à jour. Appelé par l'app au retour du paiement et par
- * le bouton « Actualiser mon offre » : si le webhook n'est pas arrivé, le
- * profil passe quand même à l'offre payée. Ne fait que recopier ce que
- * Stripe indique : impossible de changer d'offre sans payer.
- * → 200 {plan} | 200 {plan: 'gratuit', aucun: true} | 409 {erreur: 'prix_inconnu'}
+ * et met son profil à jour. Appelé par l'app au retour du paiement ou du
+ * portail, par « Actualiser mon offre », et quand la période payée est
+ * passée : l'offre est juste même si le webhook n'est pas arrivé. Ne fait que
+ * recopier ce que Stripe indique : impossible de changer d'offre sans payer.
+ * → 200 {plan, impaye} | 200 {plan, aucun: true} | 409 {erreur: 'prix_inconnu'}
  */
 export function creerSynchronisation({ stripe, auth, profils, env }) {
   return async (req, res) => {
@@ -165,31 +229,32 @@ export function creerSynchronisation({ stripe, auth, profils, env }) {
     const profil = await profils.lire(utilisateur.id);
     if (!profil) return repondre(res, 404, { erreur: 'profil_absent' });
     if (profil.vie === true) return repondre(res, 200, { plan: 'premium', vie: true });
-    if (!profil.stripeCustomerId) return repondre(res, 200, { plan: profil.plan ?? 'gratuit', aucun: true });
 
-    const resultat = await majDepuisClient(profil.stripeCustomerId, { stripe, env });
+    const resultat = await relireOffre(profil, { stripe, profils, env });
     if (resultat.prixInconnu !== undefined) {
-      console.error('[equitools-galop] abonnement actif avec un prix inconnu :', resultat.prixInconnu);
       return repondre(res, 409, {
         erreur: 'prix_inconnu',
         message: 'Ton paiement est bien enregistré, mais l’offre n’est pas reconnue. Écris-nous : nous l’activons à la main.',
       });
     }
-    if (resultat.aucun) {
-      // Rien d'actif dans Stripe : on ne touche pas au profil (le webhook
-      // de résiliation s'en charge), on renvoie simplement l'état connu.
-      return repondre(res, 200, { plan: profil.plan ?? 'gratuit', aucun: true });
+    if (resultat.plan === undefined) {
+      // Rien de lu dans Stripe, ou une lecture plus récente est passée.
+      const actuel = resultat.ignore ? await profils.lire(utilisateur.id) : profil;
+      return repondre(res, 200, {
+        plan: actuel?.plan ?? 'gratuit',
+        impaye: actuel?.planImpaye === true,
+        ...(resultat.aucun ? { aucun: true } : {}),
+      });
     }
-    await appliquerMaj({ ...resultat.maj, userId: utilisateur.id }, profils);
-    return repondre(res, 200, { plan: resultat.maj.plan, planFinLe: resultat.maj.planFinLe });
+    return repondre(res, 200, resultat);
   };
 }
 
 /**
  * POST /api/supprimer-compte : droit à l'effacement (RGPD).
- * Résilie l'abonnement Stripe, supprime le profil, puis le compte Firebase.
- * Le compte et l'abonnement sont propres à EquiTools Galop : les autres
- * applications EquiTools ne sont pas concernées.
+ * Résilie tout abonnement encore ouvert (même impayé), supprime le profil,
+ * puis le compte Firebase. Ne concerne que Galop : les autres applications
+ * EquiTools ne sont pas concernées.
  */
 export function creerSuppressionCompte({ stripe, auth, profils }) {
   return async (req, res) => {
@@ -197,8 +262,12 @@ export function creerSuppressionCompte({ stripe, auth, profils }) {
     const utilisateur = await utilisateurConnecte(req, auth);
     if (!utilisateur) return repondre(res, 401, { erreur: 'non_connecte' });
     const profil = await profils.lire(utilisateur.id);
-    if (profil?.stripeSubscriptionId) {
-      await stripe.subscriptions.cancel(profil.stripeSubscriptionId);
+    if (profil?.stripeCustomerId) {
+      // Si Stripe échoue ici, rien n'est effacé : on ne laisse pas courir un
+      // abonnement sans compte.
+      for (const abonnement of (await abonnementsOuverts(profil.stripeCustomerId, stripe)) ?? []) {
+        await stripe.subscriptions.cancel(abonnement.id);
+      }
     }
     await profils.supprimer(utilisateur.id);
     await auth.supprimerUtilisateur(utilisateur.id);
@@ -213,7 +282,7 @@ export function creerSuppressionCompte({ stripe, auth, profils }) {
  * quel appareil. Le compteur est dans le profil (champ `quotas`), que l'app
  * ne peut pas écrire. → 200 {restants} | 403 {erreur: 'quota_atteint'}
  */
-export function creerDebutQuiz({ auth, profils, maintenant = () => new Date() }) {
+export function creerDebutQuiz({ stripe, auth, profils, env, maintenant = () => new Date() }) {
   return async (req, res) => {
     if (req.method !== 'POST') return repondre(res, 405, { erreur: 'methode' });
     const utilisateur = await utilisateurConnecte(req, auth);
@@ -231,6 +300,15 @@ export function creerDebutQuiz({ auth, profils, maintenant = () => new Date() })
 
     const date = maintenant();
     const mois = moisDe(date);
+
+    // Période payée dépassée : le renouvellement ou la fin n'a pas été
+    // enregistré (webhook manqué). On relit Stripe avant de décompter ; si
+    // Stripe ne répond pas, l'élève garde l'offre connue.
+    const connu = await profils.lire(utilisateur.id);
+    if (offreDepassee(connu, date.getTime())) {
+      await relireOffre(connu, { stripe, profils, env }).catch((e) => console.error('[equitools-galop] relecture de l’offre', e));
+    }
+
     const resultat = await profils.decompterQuiz(
       utilisateur.id,
       (profil) => decompter(profil, debut.galopId, mois, { examen: debut.examen }),
@@ -276,6 +354,7 @@ export function creerStatistiques({ auth, stats }) {
  *   statsQuestions {galopId}              → { questions: [{id, vues, ratees, taux}] }
  *   statutsLister {galopId}               → { statuts: {id: statut} }
  *   statutsDefinir {galopId, statuts}     → publication sans nouvelle version de l'app
+ *   diagnosticPaiement                    → { mode, points, dernier, dernierApplique }
  *   resume                                → { comptes, gratuit, medium, premium, vie }
  *   vieLister                             → { comptes: [{uid, email}], attendu }
  *   vieAccorder {email, confirmer?} / vieRetirer {email}
@@ -285,7 +364,7 @@ export function creerStatistiques({ auth, stats }) {
  *   journalLister                         → { entrees }
  * Chaque modification est inscrite dans la collection admin_journal.
  */
-export function creerAdmin({ auth, profils, journal, stripe, stats, statuts, corrections, env, maintenant = () => Date.now() }) {
+export function creerAdmin({ auth, profils, journal, stripe, suivi, stats, statuts, corrections, env, maintenant = () => Date.now() }) {
   return async (req, res) => {
     if (req.method !== 'POST') return repondre(res, 405, { erreur: 'methode' });
     const utilisateur = await utilisateurConnecte(req, auth);
@@ -309,6 +388,9 @@ export function creerAdmin({ auth, profils, journal, stripe, stats, statuts, cor
     switch (corps.action) {
       case 'resume':
         return repondre(res, 200, await profils.compter());
+
+      case 'diagnosticPaiement':
+        return repondre(res, 200, await diagnostiquerPaiement({ stripe, env, suivi, req }));
 
       case 'vieLister': {
         const comptes = await Promise.all(

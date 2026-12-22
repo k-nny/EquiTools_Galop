@@ -1,18 +1,54 @@
-// Traduction des événements Stripe en niveau d'offre sur le profil Firestore.
+// Des abonnements Stripe à l'offre du profil Firestore.
+//
+// Principe (v14) : un événement Stripe n'est qu'un SIGNAL. Son contenu peut
+// être vieux, arriver deux fois ou dans le désordre. Le serveur ne l'applique
+// donc jamais : il relit dans Stripe les abonnements du client, en déduit
+// l'offre, et écrit cet état dans le profil. Traiter dix fois le même
+// événement donne dix fois le même résultat.
+//
 // C'est le SEUL chemin qui modifie le plan : les règles Firestore interdisent
 // à l'app de l'écrire, donc impossible de changer d'offre sans payer.
 
 import { niveauDepuisPrix } from './offres.js';
 
+/** Nom de l'app dans les métadonnées Stripe (le compte Stripe est partagé en dev). */
+export const APP = 'equitools-galop';
+
+/** Événements à cocher sur le point de terminaison du webhook Stripe. */
+export const EVENEMENTS_SUIVIS = [
+  'checkout.session.completed',
+  'customer.subscription.created',
+  'customer.subscription.updated',
+  'customer.subscription.deleted',
+  'invoice.paid',
+  'invoice.payment_failed',
+];
+
 /** Statuts Stripe qui donnent accès à l'offre payée. */
-const STATUTS_ACTIFS = new Set(['active', 'trialing', 'past_due']);
+const STATUTS_PAYES = new Set(['active', 'trialing']);
+
+/**
+ * Paiement refusé : l'abonnement existe encore (Stripe relance la carte),
+ * mais les avantages sont retirés dès le premier refus (règle du socle).
+ */
+const STATUTS_IMPAYES = new Set(['past_due', 'unpaid']);
+
+/** Statuts d'un abonnement qui n'existe plus ou n'a jamais commencé. */
+const STATUTS_FERMES = new Set(['canceled', 'incomplete', 'incomplete_expired']);
+
+const RANG = { medium: 1, premium: 2 };
+
+const enIso = (secondes) => (secondes ? new Date(secondes * 1000).toISOString() : null);
+
+const idDe = (objetOuId) => (typeof objetOuId === 'string' ? objetOuId : (objetOuId?.id ?? null));
+
+/** Vrai si Stripe répond que l'objet demandé n'existe pas. */
+export const estAbsentDeStripe = (erreur) => erreur?.code === 'resource_missing';
 
 function finDePeriode(abonnement) {
   // Selon la version de l'API Stripe, la fin de période est sur
   // l'abonnement ou sur chaque élément de l'abonnement.
-  const secondes =
-    abonnement.current_period_end ?? abonnement.items?.data?.[0]?.current_period_end ?? null;
-  return secondes ? new Date(secondes * 1000).toISOString() : null;
+  return abonnement.items?.data?.[0]?.current_period_end ?? abonnement.current_period_end ?? null;
 }
 
 /**
@@ -29,100 +65,160 @@ export function niveauDuPrix(prix, env) {
   return meta === 'medium' || meta === 'premium' ? meta : null;
 }
 
+const GRATUIT = {
+  plan: 'gratuit',
+  planFinLe: null,
+  planResilie: false,
+  planImpaye: false,
+  stripeSubscriptionId: null,
+};
+
 /**
- * Niveau donné par un abonnement Stripe.
- * @returns {{plan: string, planFinLe: string|null, actif: boolean}}
+ * L'offre donnée par l'ensemble des abonnements d'un client.
+ *  - payé          → son niveau (le plus élevé s'il y en a plusieurs) ;
+ *  - refusé        → Gratuit tout de suite, avec planImpaye et le lien vers
+ *                    l'abonnement, pour le régulariser sans en payer un autre ;
+ *  - rien d'ouvert → Gratuit.
+ * → { champs } à écrire dans le profil, ou { prixInconnu } si un abonnement
+ * payé a un prix que rien ne reconnaît (erreur de configuration : on ne
+ * touche pas au profil).
  */
-export function planDepuisAbonnement(abonnement, env) {
-  const prix = abonnement.items?.data?.[0]?.price;
-  const niveau = niveauDuPrix(prix, env);
-  const actif = STATUTS_ACTIFS.has(abonnement.status) && niveau !== null;
+export function offreDepuisAbonnements(abonnements, env) {
+  const payes = [];
+  let prixInconnu;
+  let impaye = null;
+  for (const abonnement of abonnements) {
+    if (STATUTS_PAYES.has(abonnement.status)) {
+      const prix = abonnement.items?.data?.[0]?.price;
+      const niveau = niveauDuPrix(prix, env);
+      if (niveau) payes.push({ abonnement, niveau, fin: finDePeriode(abonnement) ?? 0 });
+      else prixInconnu ??= prix?.id ?? '(sans prix)';
+    } else if (STATUTS_IMPAYES.has(abonnement.status)) {
+      impaye ??= abonnement;
+    }
+  }
+
+  if (payes.length > 0) {
+    payes.sort((a, b) => RANG[b.niveau] - RANG[a.niveau] || b.fin - a.fin);
+    if (payes.length > 1) {
+      console.warn(`[${APP}] plusieurs abonnements payés pour un client :`, payes.map((p) => p.abonnement.id).join(', '));
+    }
+    const { abonnement, niveau } = payes[0];
+    // Résiliation demandée : l'offre reste jusqu'à la date payée.
+    const resilieLe = abonnement.cancel_at ?? (abonnement.cancel_at_period_end ? finDePeriode(abonnement) : null);
+    return {
+      champs: {
+        plan: niveau,
+        planFinLe: enIso(resilieLe ?? finDePeriode(abonnement)),
+        planResilie: resilieLe !== null,
+        planImpaye: false,
+        stripeSubscriptionId: abonnement.id,
+        stripeCustomerId: idDe(abonnement.customer),
+      },
+    };
+  }
+  if (prixInconnu !== undefined) return { prixInconnu };
+  if (impaye) {
+    return {
+      champs: {
+        ...GRATUIT,
+        planImpaye: true,
+        stripeSubscriptionId: impaye.id,
+        stripeCustomerId: idDe(impaye.customer),
+      },
+    };
+  }
+  return { champs: { ...GRATUIT } };
+}
+
+/**
+ * Abonnements encore ouverts d'un client Stripe (payés, impayés, en pause).
+ * → null si le client n'existe pas dans ce compte Stripe.
+ */
+export async function abonnementsOuverts(clientId, stripe) {
+  try {
+    // Sans « status », Stripe renvoie tout sauf les abonnements terminés.
+    const liste = await stripe.subscriptions.list({ customer: clientId, limit: 100 });
+    return (liste.data ?? []).filter((a) => !STATUTS_FERMES.has(a.status));
+  } catch (erreur) {
+    if (estAbsentDeStripe(erreur)) return null;
+    throw erreur;
+  }
+}
+
+/**
+ * Relit les abonnements d'un profil dans Stripe et écrit l'offre qui en
+ * découle. Appelé par le webhook, au retour du paiement, par le bouton
+ * « Actualiser mon offre » et au début d'un quiz si la période est passée.
+ *
+ * L'heure de lecture est gardée dans le profil (stripeLuLe) : si deux
+ * lectures se croisent, la plus ancienne n'écrase pas la plus récente.
+ *
+ * → { plan, impaye } | { aucun: true } | { prixInconnu } | { ignore }
+ */
+export async function relireOffre(profil, { stripe, profils, env, clientId = null, maintenant = Date.now }) {
+  const clients = [...new Set([profil.stripeCustomerId, clientId].filter(Boolean))];
+  if (clients.length === 0) return { aucun: true };
+
+  const luLe = maintenant();
+  const lectures = await Promise.all(clients.map((id) => abonnementsOuverts(id, stripe)));
+  // Client inconnu de ce compte Stripe (clé d'un autre compte ?) : on ne
+  // retire pas une offre sur une erreur de configuration.
+  if (lectures.every((l) => l === null)) return { aucun: true, clientAbsent: true };
+
+  const resultat = offreDepuisAbonnements(lectures.flatMap((l) => l ?? []), env);
+  if (resultat.prixInconnu !== undefined) {
+    console.error(`[${APP}] abonnement payé avec un prix inconnu :`, resultat.prixInconnu);
+    return resultat;
+  }
+  const ecrit = await profils.ecrireOffre(profil.id, { ...resultat.champs, stripeLuLe: luLe });
+  if (!ecrit) return { ignore: 'lecture_depassee' };
   return {
-    plan: actif ? niveau : 'gratuit',
-    planFinLe: actif ? finDePeriode(abonnement) : null,
-    actif,
+    plan: resultat.champs.plan,
+    planFinLe: resultat.champs.planFinLe,
+    impaye: resultat.champs.planImpaye,
+    ...(resultat.champs.stripeSubscriptionId ? {} : { aucun: true }),
+  };
+}
+
+/** Métadonnées utiles d'un événement, selon le type d'objet qu'il porte. */
+function metadonnees(objet) {
+  return {
+    ...(objet.parent?.subscription_details?.metadata ?? objet.subscription_details?.metadata ?? {}),
+    ...(objet.metadata ?? {}),
   };
 }
 
 /**
- * Mise à jour à appliquer au profil pour un événement Stripe, ou null si
- * l'événement ne concerne pas les abonnements.
+ * Traite un événement Stripe déjà vérifié.
+ * Le compte Stripe de dev est commun aux applis EquiTools : un événement qui
+ * ne correspond à aucun profil Galop est ignoré, sans rien créer.
  */
-export async function majDepuisEvenement(evenement, { stripe, env }) {
-  let abonnement;
-  switch (evenement.type) {
-    case 'checkout.session.completed': {
-      const session = evenement.data.object;
-      if (session.mode !== 'subscription' || !session.subscription) return null;
-      abonnement = await stripe.subscriptions.retrieve(session.subscription);
-      abonnement.metadata = { ...(abonnement.metadata ?? {}) };
-      abonnement.metadata.user_id ??= session.client_reference_id ?? session.metadata?.user_id;
-      break;
-    }
-    case 'customer.subscription.created':
-    case 'customer.subscription.updated':
-    case 'customer.subscription.deleted':
-      abonnement = evenement.data.object;
-      break;
-    default:
-      return null;
-  }
+export async function traiterEvenement(evenement, { stripe, profils, env, maintenant }) {
+  if (!EVENEMENTS_SUIVIS.includes(evenement.type)) return { ignore: evenement.type };
+  const objet = evenement.data.object;
+  const clientId = idDe(objet.customer);
+  if (!clientId) return { ignore: 'sans_client' };
 
-  const supprime = evenement.type === 'customer.subscription.deleted';
-  const { plan, planFinLe, actif } = planDepuisAbonnement(abonnement, env);
-  const clientId = typeof abonnement.customer === 'string' ? abonnement.customer : abonnement.customer?.id;
-  return {
-    userId: abonnement.metadata?.user_id ?? null,
-    clientId: clientId ?? null,
-    abonnementId: abonnement.id,
-    plan: supprime ? 'gratuit' : plan,
-    planFinLe: supprime ? null : planFinLe,
-    actif: supprime ? false : actif,
-  };
+  const meta = metadonnees(objet);
+  if (meta.app && meta.app !== APP) return { ignore: 'autre_application' };
+
+  let profil = await profils.trouverParClient(clientId);
+  if (!profil) {
+    const uid = meta.user_id ?? objet.client_reference_id;
+    if (typeof uid === 'string' && uid !== '') profil = await profils.lire(uid);
+  }
+  if (!profil) return { ignore: 'profil_inconnu' };
+  return relireOffre(profil, { stripe, profils, env, clientId, maintenant });
 }
 
 /**
- * Applique la mise à jour au profil (Firebase Admin).
- * Un abonnement inactif ne rétrograde le profil que s'il est bien
- * l'abonnement en cours : un vieil abonnement supprimé n'efface pas le nouveau.
+ * L'offre du profil est-elle à revérifier ? Oui si la période payée est
+ * passée : le renouvellement ou la fin n'a pas été enregistré.
  */
-export async function appliquerMaj(maj, profils) {
-  let uid = maj.userId;
-  if (!uid && maj.clientId) uid = (await profils.trouverParClient(maj.clientId))?.id ?? null;
-  if (!uid) return { ignore: 'ni_utilisateur_ni_client' };
-
-  if (maj.actif) {
-    await profils.maj(uid, {
-      plan: maj.plan,
-      planFinLe: maj.planFinLe,
-      stripeSubscriptionId: maj.abonnementId,
-      ...(maj.clientId ? { stripeCustomerId: maj.clientId } : {}),
-    });
-    return { ok: true };
-  }
-
-  const profil = await profils.lire(uid);
-  if (profil?.stripeSubscriptionId !== maj.abonnementId) return { ignore: 'ancien_abonnement' };
-  await profils.maj(uid, { plan: 'gratuit', planFinLe: null, stripeSubscriptionId: null });
-  return { ok: true };
-}
-
-/**
- * Synchronisation à la demande (sans attendre le webhook) : lit dans Stripe
- * les abonnements du client et renvoie la mise à jour du profil.
- * → { maj } si un abonnement payé est actif ; { aucun: true } s'il n'y en a
- * pas ; { prixInconnu } si un abonnement actif a un prix qu'aucune variable
- * STRIPE_PRICE_* ne connaît (erreur de configuration à corriger).
- */
-export async function majDepuisClient(clientId, { stripe, env }) {
-  const liste = await stripe.subscriptions.list({ customer: clientId, status: 'all', limit: 20 });
-  const actifs = (liste.data ?? []).filter((a) => STATUTS_ACTIFS.has(a.status));
-  for (const abonnement of actifs) {
-    const { plan, planFinLe, actif } = planDepuisAbonnement(abonnement, env);
-    if (actif) {
-      return { maj: { userId: null, clientId, abonnementId: abonnement.id, plan, planFinLe, actif: true } };
-    }
-  }
-  if (actifs.length > 0) return { prixInconnu: actifs[0].items?.data?.[0]?.price?.id ?? null };
-  return { aucun: true };
+export function offreDepassee(profil, maintenant) {
+  if (!profil || profil.vie === true || !profil.stripeCustomerId) return false;
+  if (!profil.plan || profil.plan === 'gratuit' || typeof profil.planFinLe !== 'string') return false;
+  const fin = Date.parse(profil.planFinLe);
+  return Number.isFinite(fin) && fin < maintenant;
 }

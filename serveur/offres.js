@@ -11,6 +11,12 @@ export const TARIFS = {
   premium: { mensuel: '3,99 €', annuel: '39,90 €' },
 };
 
+/** Les mêmes montants, en centimes : comparés à Stripe par le diagnostic. */
+export const MONTANTS = {
+  medium: { mensuel: 199, annuel: 1990 },
+  premium: { mensuel: 399, annuel: 3990 },
+};
+
 function nomVariable(niveau, periode) {
   return `STRIPE_PRICE_${niveau.toUpperCase()}_${periode.toUpperCase()}`;
 }

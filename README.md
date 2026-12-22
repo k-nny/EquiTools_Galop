@@ -4,6 +4,8 @@ App mobile de révision de la théorie des Galops FFE (1 à 7), dans la gamme Eq
 
 ## Versions
 
+- **v14 (22/12/2026)** : paiement web fiable. L'offre est toujours relue dans Stripe (événements en double ou en désordre sans effet), avantages retirés dès le premier paiement refusé, jamais deux abonnements, diagnostic du paiement dans l'administration.
+- **v6 à v12.6** : voir l'historique Git. Le README complet est remis à jour avec la mise au socle (v13).
 - **v5 (01/12/2026)** : compte et abonnement propres à Galop (projet Firebase dédié) ; rotation hebdomadaire (formulations, questions de carrière et figures changent chaque semaine) ; questions de dessin de figure ; carrière 20 × 60 partout.
 - **v4 (30/11/2026)** : comptes Firebase (Auth + Firestore) à la place de Supabase ; 303 questions plus difficiles avec réserve de mauvaises réponses ; quiz renouvelés (questions jamais vues d'abord) ; carrière 20 × 60 avec toutes les lettres ; 134 fiches.
 - **v3 (30/11/2026)** : contenu des sept Galops (139 questions, 99 fiches) ; comptes Supabase ; abonnements Stripe (le niveau ne change qu'après paiement) ; suppression de compte.
@@ -127,12 +129,19 @@ Tant que le Galop 1 n'est pas relu, la production n'affiche aucune question. Pou
 ```
 app Flutter ──(jeton Firebase)──▶ /api/checkout ──▶ Stripe Checkout
                                                        │ paiement
-Stripe ──(événement signé)──▶ /api/webhook ──▶ Firestore profils/{uid}.plan (Firebase Admin)
+Stripe ──(événement signé)──▶ /api/webhook ──▶ relecture des abonnements dans Stripe
+                                                       │
+                                     Firestore profils/{uid}.plan (Firebase Admin)
 app Flutter ◀── lecture en direct du profil (règles Firestore) ──
 ```
 
 - Projet Firebase **propre à EquiTools Galop** : comptes et abonnements séparés de Dressage et du GPS. Profils dans la collection `profils`.
-- `api/` : fonctions Vercel (`checkout`, `portail`, `webhook`, `supprimer-compte`). Logique dans `serveur/`, testée par `npm test` (22 tests, faux Stripe et faux Firebase, vraie vérification de signature).
+- `api/` : fonctions Vercel (`checkout`, `portail`, `webhook`, `synchroniser`, `quiz-commence`, `statistiques`, `admin`, `supprimer-compte`). Logique dans `serveur/`, testée par `npm test` (faux Stripe et faux Firebase, vraie vérification de signature).
+- **Un événement Stripe n'est qu'un signal** (`serveur/abonnement.js`) : le serveur relit les abonnements du client et écrit l'état trouvé. La même relecture sert au retour du paiement, au retour du portail, au bouton « Actualiser mon offre », et au début d'un quiz si la période payée est passée.
+- Champs du profil écrits par le serveur : `plan`, `planFinLe`, `planResilie`, `planImpaye`, `stripeCustomerId`, `stripeSubscriptionId`, `stripeLuLe` (heure de lecture : une lecture ancienne n'écrase pas une récente).
+- **Paiement refusé** (`past_due`, `unpaid`) : retour en Gratuit tout de suite, sans supprimer de données. L'offre revient seule quand la facture est réglée.
+- Événements du webhook : `checkout.session.completed`, `customer.subscription.created`, `customer.subscription.updated`, `customer.subscription.deleted`, `invoice.paid`, `invoice.payment_failed`.
+- Administration → Résumé → « Vérifier le paiement » : contrôle les prix, le webhook, le portail et le dernier événement reçu.
 - `firestore.rules` (et `firebase.json`) : règles du projet, à déployer avec `firebase deploy --only firestore:rules`. L'app peut créer son profil en Gratuit et changer son pseudo, rien d'autre ; le plan et les champs Stripe ne sont écrits que par le serveur ; tout le reste est fermé.
 - « Supprimer mon compte » résilie l'abonnement, efface le profil puis le compte Firebase.
 
@@ -156,7 +165,8 @@ En attendant, la version web se configure avec les variables Vercel ci-dessous (
 | `STRIPE_SECRET_KEY` | Stripe → Développeurs → Clés (`sk_test_…`) | API, **secret** |
 | `STRIPE_WEBHOOK_SECRET` | Stripe → Webhooks → point de terminaison (`whsec_…`) | API, **secret** |
 | `STRIPE_PRICE_MEDIUM_MENSUEL`, `STRIPE_PRICE_MEDIUM_ANNUEL`, `STRIPE_PRICE_PREMIUM_MENSUEL`, `STRIPE_PRICE_PREMIUM_ANNUEL` | Stripe → Catalogue → prix (`price_…`) | API |
-| `APP_URL` | l'adresse du site, sans `/` final | API (retours de Stripe) |
+| `APP_URL` | l'adresse du site, sans `/` final (ignorée sur les aperçus : le retour se fait sur le même aperçu) | API (retours de Stripe) |
+| `STRIPE_PORTAIL_CONFIG` (facultatif) | identifiant `bpc_…` d'un portail propre à Galop, si le compte Stripe sert à plusieurs applis | API |
 
 Les secrets ne vont que dans Vercel, jamais dans le dépôt.
 

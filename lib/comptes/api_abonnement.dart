@@ -69,9 +69,10 @@ class ApiAbonnement {
     return Uri.parse(json['url'] as String);
   }
 
-  /// Portail Stripe : changer d'offre, résilier, factures.
-  Future<Uri> portail({required String jeton}) async {
-    final json = await _post('/api/portail', jeton);
+  /// Portail Stripe : changer d'offre, résilier, factures. Avec [regler], la
+  /// page de la facture refusée, pour la payer tout de suite.
+  Future<Uri> portail({required String jeton, bool regler = false}) async {
+    final json = await _post('/api/portail', jeton, {if (regler) 'regler': true});
     return Uri.parse(json['url'] as String);
   }
 

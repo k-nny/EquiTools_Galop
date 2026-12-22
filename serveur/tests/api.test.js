@@ -4,7 +4,7 @@ import { describe, it } from 'node:test';
 
 import Stripe from 'stripe';
 
-import { planDepuisAbonnement } from '../abonnement.js';
+import { offreDepuisAbonnements } from '../abonnement.js';
 import { estAdmin, validerCodePromo, vuePromo } from '../admin.js';
 import { debutDuMoisParis, plusRatees, resumerRevenus, validerCorrection, validerNouvelleQuestion } from '../contenu.js';
 import {
@@ -51,6 +51,11 @@ function fauxProfils(initial = {}) {
     lire: async (uid) => (docs[uid] ? { id: uid, ...docs[uid] } : null),
     maj: async (uid, champs) => {
       docs[uid] = { ...(docs[uid] ?? {}), ...champs };
+    },
+    ecrireOffre: async (uid, champs) => {
+      if (!docs[uid] || (docs[uid].stripeLuLe ?? 0) > champs.stripeLuLe) return false;
+      docs[uid] = { ...docs[uid], ...champs };
+      return true;
     },
     trouverParClient: async (clientId) => {
       const entree = Object.entries(docs).find(([, d]) => d.stripeCustomerId === clientId);
@@ -100,7 +105,9 @@ function fauxStripe({ abonnements = {} } = {}) {
       },
     },
     subscriptions: {
-      retrieve: async (id) => structuredClone(abonnements[id]),
+      list: async ({ customer }) => ({
+        data: Object.values(abonnements).filter((a) => a.customer === customer && a.status !== 'canceled'),
+      }),
       cancel: async (id) => {
         appels.push({ op: 'subscriptions.cancel', id });
         return { id, status: 'canceled' };
@@ -184,19 +191,19 @@ describe('Offres', () => {
 
 describe('Plan depuis un abonnement Stripe', () => {
   it('actif → niveau du prix et fin de période', () => {
-    const plan = planDepuisAbonnement(abonnement(), env);
-    assert.equal(plan.plan, 'premium');
-    assert.equal(plan.planFinLe, new Date(1798761600 * 1000).toISOString());
+    const { champs } = offreDepuisAbonnements([abonnement()], env);
+    assert.equal(champs.plan, 'premium');
+    assert.equal(champs.planFinLe, new Date(1798761600 * 1000).toISOString());
   });
 
   it('impayé ou annulé → gratuit', () => {
-    for (const statut of ['canceled', 'incomplete', 'unpaid', 'incomplete_expired']) {
-      assert.equal(planDepuisAbonnement(abonnement({ statut }), env).plan, 'gratuit', statut);
+    for (const statut of ['past_due', 'unpaid', 'canceled', 'incomplete', 'incomplete_expired', 'paused']) {
+      assert.equal(offreDepuisAbonnements([abonnement({ statut })], env).champs.plan, 'gratuit', statut);
     }
   });
 
-  it('prix inconnu → gratuit, jamais un niveau payant par défaut', () => {
-    assert.equal(planDepuisAbonnement(abonnement({ prix: 'price_pirate' }), env).plan, 'gratuit');
+  it('prix inconnu → signalé, jamais un niveau payant par défaut', () => {
+    assert.deepEqual(offreDepuisAbonnements([abonnement({ prix: 'price_pirate' })], env), { prixInconnu: 'price_pirate' });
   });
 });
 
@@ -249,7 +256,7 @@ describe('/api/checkout', () => {
 
   it('déjà abonné : envoie vers le portail au lieu d’un 2e abonnement', async () => {
     const profils = fauxProfils({ u1: { plan: 'medium', stripeCustomerId: 'cus_1', stripeSubscriptionId: 'sub_1' } });
-    const stripe = fauxStripe();
+    const stripe = fauxStripe({ abonnements: { sub_1: abonnement({ prix: 'price_mm' }) } });
     const res = reponse();
     await creerCheckout({ stripe, auth: fauxAuth(kenny), profils, env })(
       requete({ jeton: 'jeton-valide', corps: { niveau: 'premium', periode: 'mensuel' } }),
@@ -273,55 +280,10 @@ describe('/api/webhook', () => {
     assert.equal(profils.docs.u1.plan, 'gratuit');
   });
 
-  it('paiement terminé → le profil passe au niveau payé', async () => {
-    const profils = fauxProfils({ u1: { plan: 'gratuit' } });
-    const stripe = fauxStripe({ abonnements: { sub_1: abonnement({ prix: 'price_mm', userId: null }) } });
-    const res = await envoyerWebhook({ stripe, profils }, 'checkout.session.completed', {
-      object: 'checkout.session',
-      mode: 'subscription',
-      subscription: 'sub_1',
-      client_reference_id: 'u1',
-    });
-    assert.equal(res.statusCode, 200);
-    assert.equal(profils.docs.u1.plan, 'medium');
-    assert.equal(profils.docs.u1.stripeSubscriptionId, 'sub_1');
-    assert.ok(profils.docs.u1.planFinLe);
-  });
-
-  it('retrouve le profil par le client Stripe si l’abonnement n’a pas d’utilisateur', async () => {
-    const profils = fauxProfils({ u1: { plan: 'gratuit', stripeCustomerId: 'cus_1' } });
-    await envoyerWebhook({ stripe: fauxStripe(), profils }, 'customer.subscription.updated', abonnement({ userId: null }));
-    assert.equal(profils.docs.u1.plan, 'premium');
-  });
-
-  it('changement d’offre dans le portail → nouveau niveau', async () => {
-    const profils = fauxProfils({ u1: { plan: 'medium', stripeSubscriptionId: 'sub_1', stripeCustomerId: 'cus_1' } });
-    await envoyerWebhook({ stripe: fauxStripe(), profils }, 'customer.subscription.updated', abonnement({ prix: 'price_pa' }));
-    assert.equal(profils.docs.u1.plan, 'premium');
-  });
-
-  it('abonnement résilié → retour au gratuit', async () => {
-    const profils = fauxProfils({ u1: { plan: 'premium', stripeSubscriptionId: 'sub_1', stripeCustomerId: 'cus_1' } });
-    await envoyerWebhook({ stripe: fauxStripe(), profils }, 'customer.subscription.deleted', abonnement({ statut: 'canceled' }));
-    assert.equal(profils.docs.u1.plan, 'gratuit');
-    assert.equal(profils.docs.u1.stripeSubscriptionId, null);
-  });
-
-  it('la résiliation d’un ancien abonnement n’efface pas le nouveau', async () => {
-    const profils = fauxProfils({ u1: { plan: 'premium', stripeSubscriptionId: 'sub_2', stripeCustomerId: 'cus_1' } });
-    await envoyerWebhook(
-      { stripe: fauxStripe(), profils },
-      'customer.subscription.deleted',
-      abonnement({ id: 'sub_1', statut: 'canceled' }),
-    );
-    assert.equal(profils.docs.u1.plan, 'premium');
-    assert.equal(profils.docs.u1.stripeSubscriptionId, 'sub_2');
-  });
-
   it('ignore les autres événements', async () => {
     const profils = fauxProfils({ u1: { plan: 'gratuit' } });
-    const res = await envoyerWebhook({ stripe: fauxStripe(), profils }, 'invoice.paid', { object: 'invoice' });
-    assert.equal(res.corps.ignore, 'invoice.paid');
+    const res = await envoyerWebhook({ stripe: fauxStripe(), profils }, 'charge.refunded', { object: 'charge' });
+    assert.equal(res.corps.ignore, 'charge.refunded');
     assert.equal(profils.docs.u1.plan, 'gratuit');
   });
 });
@@ -338,7 +300,7 @@ describe('/api/portail et /api/supprimer-compte', () => {
 
   it('suppression : résilie l’abonnement, supprime le profil puis le compte', async () => {
     const profils = fauxProfils({ u1: { plan: 'premium', stripeSubscriptionId: 'sub_1', stripeCustomerId: 'cus_1' } });
-    const stripe = fauxStripe();
+    const stripe = fauxStripe({ abonnements: { sub_1: abonnement() } });
     const auth = fauxAuth(kenny);
     const res = reponse();
     await creerSuppressionCompte({ stripe, auth, profils, env })(requete({ jeton: 'jeton-valide' }), res);

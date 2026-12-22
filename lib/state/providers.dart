@@ -140,8 +140,8 @@ final profilProvider = StreamProvider<ProfilCompte?>((ref) {
   return ref.watch(serviceCompteProvider).profil(compte.id);
 });
 
-/// Niveau d'offre en vigueur : celui du profil, mis à jour uniquement par le
-/// webhook Stripe. Sans compte : Gratuit. L'app n'a aucun
+/// Niveau d'offre en vigueur : celui du profil, écrit uniquement par le
+/// serveur à partir de Stripe. Sans compte : Gratuit. L'app n'a aucun
 /// moyen de le changer elle-même.
 final offreProvider = Provider<NiveauOffre>((ref) {
   return ref.watch(profilProvider).valueOrNull?.niveau ?? NiveauOffre.gratuit;
